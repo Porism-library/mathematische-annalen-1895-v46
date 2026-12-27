@@ -1,8 +1,640 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="pochhammer-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 584 (PDF 588) -->
+    <!-- The F of the title is italic in print; it is kept as a plain letter so that the title can serve in the contents and running heads. -->
     <title>Ueber die Differentialgleichungen der F-Reihen dritter Ordnung</title>
+    <!-- Byline as printed: "Von L. Pochhammer in Kiel." -->
     <author>L. Pochhammer</author>
-    <p>
-        Not yet transcribed (printed pages 584-605).
-    </p>
+
+    <!-- The article has four sections with centred headings "§ 1." to "§ 4." and no titles; they are sections with empty titles, cited in the text as "§ 1" and so on.  The equations are numbered (1) to (54) through the whole article, with the variants (12a), (38a), (38b), (38c), which are hand-labelled.  An integral sign with a short bar over its top (\barint) is the author's sign for an integral along a closed path; its upper index lists the points or lines encircled.  Fraktur c (\mathfrak{c}) is the arbitrary or infinitesimal limit of PDF 590-591; italic c is the point c of the u-plane of PDF 593.  The summation index printed in the shape of the book's Latin v (see the conventions) is written v throughout.  The displays (38a), (38b), (38c) and others stand in footnotes, where PreTeXt allows no display; they are set there as inline \displaystyle mathematics. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="pochhammer-1895-s1">
+        <title/>
+        <p>
+            Die Differentialgleichung der allgemeineren <m>F</m>-Reihe
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-1" number="yes">\left\{\begin{aligned} \amp x^{n-1}\frac{d^n y}{dx^n} + L_1 x^{n-2}\frac{d^{n-1} y}{dx^{n-1}} + L_2 x^{n-3}\frac{d^{n-2} y}{dx^{n-2}}\\ \amp \qquad + \cdots + L_{n-2}\, x\frac{d^2 y}{dx^2} + L_{n-1}\frac{dy}{dx}\\ \amp = x^m\frac{d^m y}{dx^m} + K_1 x^{m-1}\frac{d^{m-1} y}{dx^{m-1}} + K_2 x^{m-2}\frac{d^{m-2} y}{dx^{m-2}}\\ \amp \qquad + \cdots + K_{m-2}\, x^2\frac{d^2 y}{dx^2} + K_{m-1}\, x\frac{dy}{dx} + K_m y, \end{aligned}\right.</mrow>
+            </md>
+            die vom Verfasser im <m>38^{\text{ten}}</m> Bande dieser Annalen<!-- Original: footnote *) on page 584 --><fn xml:id="pochhammer-1895-fn-1"><articletitle>Ueber die Differentialgleichung der allgemeineren <m>F</m>-Reihe</articletitle>, Bd. 38, pag. 587.<!-- XREF: Mathematische Annalen Bd. 38, not in this book --></fn> aufgestellt worden ist (<m>K_1, \ldots K_m</m>, <m>L_1, \ldots L_{n-1}</m> constant, <m>m \lt n</m>), lässt sich, wie er in einer weiteren Arbeit<!-- Original: footnote **) on page 584 --><fn xml:id="pochhammer-1895-fn-2"><articletitle>Ueber die Reduction der Differentialgleichung der allgemeineren <m>F</m>-Reihe</articletitle>, <pubtitle>Crelle's Journal für Math.</pubtitle> Bd. 112, pag. 58.</fn> gezeigt hat, sowohl durch die Substitution
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-2" number="yes">y = \int_g^h (t-x)^{-\alpha}\, t^\lambda\, T\, dt</mrow>
+            </md>
+            als auch durch die Substitution
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-3" number="yes">y = \int_g^h e^{\frac{x}{t}}\, t^\lambda\, T\, dt</mrow>
+            </md>
+            auf eine analog gebildete Differentialgleichung <m>(n-1)^{\text{ter}}</m> Ordnung zurückführen. Die letztere Gleichung dient zur Bestimmung von <m>T</m> als Function von <m>t</m>. Durch Wiederholung des Verfahrens gelangt man bis zu einer durch einfache bestimmte Integrale lösbaren Differentialgleichung <m>2^{\text{ter}}</m> Ordnung. Die letztgenannte Arbeit (in <pubtitle>Crelle's J.</pubtitle> Bd. 112) beschränkt sich darauf, die Reductionsmethode zu entwickeln. In nachstehendem Aufsatze soll nun auf den <em>Fall</em> <m>n = 3</m> der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> näher eingegangen und eine Uebersicht der bestimmten Doppelintegrale, welche dann particuläre Lösungen von <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> sind, gegeben werden<!-- Original: footnote *) on page 585 --><fn xml:id="pochhammer-1895-fn-3">Für <m>m = n</m> entsteht aus <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> die Differentialgleichung der allgemeineren hypergeometrischen Reihe mit 2 endlichen singulären Punkten, welche im <m>102^{\text{ten}}</m> Bande des Crelle'schen Journals vom Verfasser ausführlicher behandelt worden ist. In vorliegender Arbeit bleibt der Fall <m>m = n</m> von der Betrachtung ausgeschlossen.</fn>.
+            <!-- page 585 (PDF 589) -->
+        </p>
+        <p>
+            Der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> genügt eine eindeutige Potenzreihe
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-4" number="yes">\left\{\begin{aligned} \amp F(\alpha_1, \alpha_2, \ldots \alpha_m;\ \varrho_1, \varrho_2, \cdots \varrho_{n-1};\ x)\\ \amp = 1 + \frac{\alpha_1\alpha_2\ldots\alpha_m}{1\,.\,\varrho_1\varrho_2\ldots\varrho_{n-1}}\, x + \frac{\alpha_1(\alpha_1+1)\,\alpha_2(\alpha_2+1)\ldots\alpha_m(\alpha_m+1)}{1\,.\,2\,.\,\varrho_1(\varrho_1+1)\,\varrho_2(\varrho_2+1)\ldots\varrho_{n-1}(\varrho_{n-1}+1)}\, x^2 + \cdots, \end{aligned}\right.</mrow>
+            </md>
+            deren Parameter <m>\alpha_1, \ldots \alpha_m</m>, <m>\varrho_1, \ldots \varrho_{n-1}</m> mit den Constanten <m>K_1, \ldots K_m</m>, <m>L_1, ., .\ L_{n-1}</m><!-- As printed: "L_1, . , . L_{n-1}", the dots of the ellipsis separated by a comma. --> durch algebraische Gleichungen verbunden sind<!-- Original: footnote **) on page 585 --><fn xml:id="pochhammer-1895-fn-4">Cfr. Bd. 38 dieser Annalen, pag. 588<ndash/>594.<!-- XREF: Mathematische Annalen Bd. 38, not in this book --></fn>. Die <m>n - 1</m> mehrdeutigen Hauptlösungen von <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> sind Producte aus je einer Potenz von <m>x</m> und einer Reihe von der Form <xref ref="pochhammer-1895-eq-4" text="custom">(4)</xref>. Die Constanten <m>\varrho_i</m>, <m>\varrho_i - \varrho_k</m> werden als nicht ganzzahlig vorausgesetzt.
+        </p>
+        <p>
+            Die bestimmten Doppelintegrale, welche hier als Lösungen der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> im Fall <m>n = 3</m> abgeleitet werden sollen, entstehen aus den soeben genannten Reihen durch Multiplication mit transcendenten Constanten. Als solche Constanten treten einerseits Euler'sche Integrale, andererseits die analog gebildeten Integrale mit complexem Integrationsweg auf. Mit Rücksicht auf das Folgende mögen zunächst einige Bemerkungen Platz finden, die sich auf die Integration gewisser Reihen beziehen.
+        </p>
+        <p>
+            Hat ein nach <m>t</m> genommenes bestimmtes Integral
+            <md>
+                <mrow>\int (t-x)^{q-p-1}\, t^{p-1}(l_0 + l_1 t + l_2 t^2 + \cdots + l_v t^v + \cdots)\, dt,</mrow>
+            </md>
+            in welchem <m>p, q, l_0, l_1, \ldots</m><!-- The comma after l_0 is printed raised, like an apostrophe. --> als constant, <m>x</m> als unabhängig von <m>t</m> und die Reihe <m>l_0 + l_1 t + \cdots</m> als convergent angenommen wird, zum Integrationsweg eine geschlossene Curve, welche im Nullpunkt beginnt und endigt und aus einem einmaligen positiven Umlauf um den Punkt <m>x</m> besteht, so liefert die Substitution
+            <md>
+                <mrow>t = xz, \qquad dt = x\, dz,</mrow>
+            </md>
+            als Weg der Variable <m>z</m> einen im Nullpunkt beginnenden Umlauf um den Punkt 1. Für die geschlossenen Integrationswege wird hier, wie in den früheren Arbeiten des Verfassers, die abgekürzte Bezeichnung angewendet, welche in § 1 der Abhandlung <articletitle>Ueber ein Integral mit doppeltem Umlauf</articletitle> (Bd. 35 dieser Annalen, pag. 472)<!-- XREF: Mathematische Annalen Bd. 35, not in this book --> angegeben ist.
+            <!-- page 586 (PDF 590) -->
+            Man erhält dann die Gleichung
+            <md>
+                <mrow>\barint_0^{(x)} (t-x)^{q-p-1}\, t^{p-1}(l_0 + l_1 t + \cdots + l_v t^v + \cdots)\, dt</mrow>
+                <mrow>= x^{q-1}\barint_0^{(1)} (z-1)^{q-p-1}\, z^{p-1}(l_0 + l_1 xz + \cdots + l_v x^v z^v + \cdots)\, dz,</mrow>
+            </md>
+            auf deren rechter Seite ausser den Constanten <m>l_v</m> auch die Potenzen von <m>x</m> vor die Integralzeichen treten. Nennt man nach Bd. 35 dieser Annalen, pag. 510, <m>\overline{E}(a, b)</m> das geschlossene Integral
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-5" number="yes">\overline{E}(a, b) = \barint_0^{(1)} z^{a-1}(z-1)^{b-1}\, dz,</mrow>
+            </md>
+            so ergiebt sich nach Anwendung der Reductionsformel
+            <md>
+                <mrow>\overline{E}(a+v, b) = \frac{a(a+1)\ldots(a+v-1)}{(a+b)(a+b+1)\ldots(a+b+v-1)}\, \overline{E}(a, b)</mrow>
+            </md>
+            (<m>v</m> positiv und ganzzahlig) die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-6" number="yes">\left\{\begin{aligned} \amp \barint_0^{(x)} (t-x)^{q-p-1}\, t^{p-1}(l_0 + l_1 t + l_2 t^2 + \cdots + l_v t^v + \cdots)\, dt\\ \amp = x^{q-1}\, \overline{E}(p, q-p) \left[\begin{aligned} \amp l_0 + \frac{p}{q}\, l_1 x + \frac{p(p+1)}{q(q+1)}\, l_2 x^2 + \cdots\\ \amp \qquad \cdots + \frac{p(p+1)\ldots(p+v-1)}{q(q+1)\ldots(q+v-1)}\, l_v x^v + \cdots \end{aligned}\right], \end{aligned}\right.</mrow>
+            </md>
+            in der, mit Rücksicht auf die Integralgrenze 0, der reelle Theil von <m>p</m> positiv sein muss.
+        </p>
+        <p>
+            Beschreibt die Variable <m>t</m> statt des in <xref ref="pochhammer-1895-eq-6" text="custom">(6)</xref> vorausgesetzten Weges einen Doppelumlauf um die Punkte <m>x</m> und 0, in der Art dass zuerst <m>x</m>, dann 0 im positiven Sinne, hierauf <m>x</m> im negativen und endlich 0 im negativen Sinne umkreist werden, so entsteht durch die Substitution <m>t = xz</m> die zu <xref ref="pochhammer-1895-eq-6" text="custom">(6)</xref> analoge Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-7" number="yes">\begin{aligned} \amp \barint_{\mathfrak{c}}^{(x, 0, x-, 0-)} (t-x)^{q-p-1}\, t^{p-1}(l_0 + l_1 t + \cdots + l_v t^v + \cdots)\, dt\\ \amp = e^{\pi i(p-1)} x^{q-1}\, \mathfrak{E}(p, q-p)\left[l_0 + \frac{p}{q}\, l_1 x + \cdots + \frac{p(p+1)\ldots(p+v-1)}{q(q+1)\ldots(q+v-1)}\, l_v x^v + \cdots\right], \end{aligned}</mrow>
+            </md>
+            woselbst die Integralgrenze <m>\mathfrak{c}</m> beliebig bleibt, und <m>\mathfrak{E}(a, b)</m> nach Band 35 dieser Annalen, pag. 499, das Integral
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-8" number="yes">\mathfrak{E}(a, b) = e^{-\pi i(a+b)}\barint_{\mathfrak{c}}^{(1, 0, 1-, 0-)} z^{a-1}(1-z)^{b-1}\, dz</mrow>
+            </md>
+            bedeutet. In <xref ref="pochhammer-1895-eq-7" text="custom">(7)</xref> kommt die Reductionsformel
+            <md>
+                <mrow>\mathfrak{E}(a+v, b) = (-1)^v\, \frac{a(a+1)\ldots(a+v-1)}{(a+b)(a+b+1)\ldots(a+b+v-1)}\, \mathfrak{E}(a, b)</mrow>
+            </md>
+            <!-- page 587 (PDF 591) -->
+            zur Anwendung. Für die Potenzen <m>z^{a-1}</m> und <m>(1-z)^{b-1}</m> werden die in Band 35, pag. 498 und 510, bezeichneten Zweige vorausgesetzt.
+        </p>
+        <p>
+            Für das entsprechende Integral mit geradlinigem, von 0 bis <m>x</m> erstrecktem Integrationswege gilt, wenn unter <m>E(a, b)</m> das Euler'sche Integral erster Art
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-9" number="yes">E(a, b) = \int_0^1 z^{a-1}(1-z)^{b-1}\, dz</mrow>
+            </md>
+            verstanden wird, die Formel
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-10" number="yes">\begin{aligned} \amp \int_0^x (t-x)^{q-p-1}\, t^{p-1}(l_0 + l_1 t + \cdots + l_v t^v + \cdots)\, dt =\\ \amp (-1)^{q-p-1} x^{q-1} E(p, q-p)\Bigl(l_0 + \frac{p}{q}\, l_1 x + \cdots + \frac{p(p+1)\ldots(p+v-1)}{q(q+1)\ldots(q+v-1)}\, l_v x^v + \cdots\Bigr), \end{aligned}</mrow>
+            </md>
+            in der die reellen Theile von <m>p</m> und <m>q - p</m> positiv sein sollen.
+        </p>
+        <figure xml:id="pochhammer-1895-fig-1">
+            <!-- Original: Fig. 1., PDF 591, set at the right of the paragraph that cites it -->
+            <caption/>
+            <image source="pochhammer-1895-figure-1" width="35%">
+                <description><p>A circle about the point 0 with arrows running counter-clockwise round it. A dotted line runs from 0 out through the circle to the point x at the upper right. From 0 a short segment runs in the opposite direction, towards the lower left, to the circle; arrows along it show the path going out to the circle and coming back. The point 0 and, just beside it, the label c x (a small Fraktur c) are marked at the centre.</p></description>
+            </image>
+        </figure>
+        <p>
+            Man nehme ferner an, dass die Variable <m>t</m> vom Nullpunkte in einer Richtung, welcher der zum Punkte <m>x</m> führenden entgegengesetzt ist, ausgeht, einen positiven Umlauf um den Nullpunkt macht und zu letzterem längs der zuerst durchlaufenen Strecke zurückkehrt (<xref ref="pochhammer-1895-fig-1"/>). Wird die Function
+            <md>
+                <mrow>e^{\frac{x}{t}}\, t^{p-1}(l_0 + l_1 t + \cdots l_v t^v + \cdots)</mrow>
+            </md>
+            nach <m>t</m> längs dieser Curve integrirt, so ergiebt nach Band 41 dieser Annalen, pag. 171, die Substitution <m>t = xz</m> die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-11" number="yes">\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{t}}\, t^{p-1}(l_0 + l_1 t + \cdots + l_v t^v + \cdots)\, dt\\ \amp \qquad = x^p\, \overline{\Gamma}(-p)\Bigl(l_0 + \frac{l_1 x}{p+1} + \cdots + \frac{l_v x^v}{(p+1)(p+2)\ldots(p+v)} + \cdots\Bigr). \end{aligned}</mrow>
+            </md>
+            In derselben wird durch <m>\mathfrak{c}</m> eine unendlich kleine positive reelle Constante, und durch <m>\overline{\Gamma}(a)</m> das Integral (Band 35, pag. 514)
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-12" number="yes">\overline{\Gamma}(a) = \barint_{-\infty}^{(0)} e^u u^{a-1}\, du,</mrow>
+            </md>
+            welches durch die Substitution <m>u = \frac{1}{z}</m> die Form
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-12a">\overline{\Gamma}(a) = \barint_{-\mathfrak{c}}^{(0)} e^{\frac{1}{z}}\, z^{-a-1}\, dz \tag{12a}</mrow>
+            </md>
+            annimmt (Band 41, pag. 158), bezeichnet.
+        </p>
+        <p>
+            <!-- page 588 (PDF 592) -->
+            Die Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> geht für <m>m = n = 2</m> in die Differentialgleichung der Gauss'schen hypergeometrischen Reihe
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-13" number="yes">x(x-1)\frac{d^2 y}{dx^2} + [(\alpha+\beta+1)x - \varrho]\, \frac{dy}{dx} + \alpha\beta y = 0</mrow>
+            </md>
+            über. Im Falle <m>n = 2</m>, <m>m = 1</m> entsteht aus <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-14" number="yes">x\frac{d^2 y}{dx^2} = (x - \varrho)\frac{dy}{dx} + \alpha y,</mrow>
+            </md>
+            der die Reihe
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-15" number="yes">F(\alpha; \varrho; x) = 1 + \frac{\alpha}{1\,.\,\varrho}\, x + \frac{\alpha(\alpha+1)}{1\,.\,2\,.\,\varrho(\varrho+1)}\, x^2 + \cdots \text{ inf.}</mrow>
+            </md>
+            und eine analoge mit <m>x^{1-\varrho}</m> multiplicirte Reihe genügen. Für die nachstehenden Rechnungen kommt ausserdem noch eine dritte Differentialgleichung <m>2^{\text{ter}}</m> Ordnung in Betracht, welche dem Falle <m>n = 2</m>, <m>m = 0</m> der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> entspricht, nämlich die Gleichung
+            <!-- As printed: the denominator of the first fraction reads "a x^2" (read at 600 dpi); the letter has no ascender, so it may be a d that did not print. -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-16" number="yes">x\frac{d^2 y}{a x^2} + \varrho\frac{dy}{dx} - y = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Um das Folgende übersichtlicher zu machen, wird es nothwendig, die bestimmten Integrale, welche die Lösungen der Differentialgleichungen <xref ref="pochhammer-1895-eq-13" text="custom">(13)</xref>, <xref ref="pochhammer-1895-eq-14" text="custom">(14)</xref>, <xref ref="pochhammer-1895-eq-16" text="custom">(16)</xref> darstellen, in Kürze anzugeben. Nennt man <m>\Phi</m> die Function
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-17" number="yes">\Phi = (u-x)^{-\beta}\, u^{\beta-\varrho}(u-1)^{\varrho-\alpha-1}</mrow>
+            </md>
+            und <m>C_1, \ldots C_6</m> die Constanten
+            <md>
+                <mrow>C_1 = e^{\pi i(1-\varrho)}\, \mathfrak{E}(1-\varrho,\ \varrho-\alpha),</mrow>
+                <mrow>C_2 = e^{\pi i(1-\alpha-\beta)}\, \mathfrak{E}(\beta-\varrho+1,\ 1-\beta),</mrow>
+                <mrow>C_3 = e^{\pi i(\beta-\varrho)}\, \mathfrak{E}(\beta-\varrho+1,\ \varrho-\alpha-\beta),</mrow>
+                <mrow>C_4 = e^{\pi i(1-\beta)}\, \mathfrak{E}(\varrho-\alpha,\ 1-\beta),</mrow>
+                <mrow>C_5 = e^{-\pi i\varrho}\, \mathfrak{E}(\beta-\varrho+1,\ \varrho-\alpha),</mrow>
+                <mrow>C_6 = e^{-\pi i(\alpha+\beta)}\, \mathfrak{E}(\beta-\alpha,\ 1-\beta),</mrow>
+            </md>
+            so sind die Hauptlösungen von <xref ref="pochhammer-1895-eq-13" text="custom">(13)</xref> im allgemeinen Falle gleich den Ausdrücken (Band 35 dieser Annalen, pag. 517<ndash/>526):
+            <!-- As printed: the first F of (18) has the parameter "a" (italic a with a stem, read at 600 dpi) where alpha is expected. -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-18" number="yes">\left\{\begin{aligned} \amp \barint_c^{(\mathfrak{A}, 1, \mathfrak{A}-, 1-)} \Phi\, du = C_1 F(a, \beta; \varrho; x),\\ \amp \barint_c^{(x, 0, x-, 0-)} \Phi\, du = C_2 x^{1-\varrho} F(\alpha-\varrho+1, \beta-\varrho+1; 2-\varrho; x), \end{aligned}\right.</mrow>
+            </md>
+            <!-- The upper index of the first integral of (19) is printed without its opening parenthesis, "B, 0, B-, 0-)" (read at 600 dpi); kept as printed, as a misprint for "(B, 0, B-, 0-)". -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-19" number="yes">\left\{\begin{aligned} \amp \barint_c^{\mathfrak{B}, 0, \mathfrak{B}-, 0-)} \Phi\, du = C_3 F(\alpha, \beta;\ \alpha+\beta-\varrho+1;\ 1-x),\\ \amp \barint_c^{(x, 1, x-, 1-)} \Phi\, du = C_4 (1-x)^{\varrho-\alpha-\beta} F(\varrho-\alpha, \varrho-\beta; \varrho-\alpha-\beta+1; 1-x), \end{aligned}\right.</mrow>
+            </md>
+            <!-- page 589 (PDF 593) -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-20" number="yes">\left\{\begin{aligned} \amp \barint_c^{(1, 0, 1-, 0-)} \Phi\, du = C_5 x^{-\beta} F\Bigl(\beta, \beta-\varrho+1; \beta-\alpha+1; \frac{1}{x}\Bigr),\\ \amp \barint_c^{(\mathfrak{C}, x, \mathfrak{C}-, x-)} \Phi\, du = C_6 x^{-\alpha} F\Bigl(\alpha, \alpha-\varrho+1; \alpha-\beta+1; \frac{1}{x}\Bigr). \end{aligned}\right.</mrow>
+            </md>
+            Unter <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> werden Linien verstanden, die von 0 zu <m>x</m>, resp. von 1 zu <m>x</m> und von 0 zu 1 gezogen sind; <m>c</m> ist ein beliebiger, jedoch von 0 und 1 verschiedener Punkt der <m>u</m>-Ebene. Die Umkreisung der Linien <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> wird in derselben Weise wie die der einzelnen singulären Punkte bezeichnet. Die Integrale <xref ref="pochhammer-1895-eq-18" text="custom">(18)</xref>, <xref ref="pochhammer-1895-eq-19" text="custom">(19)</xref>, <xref ref="pochhammer-1895-eq-20" text="custom">(20)</xref> behalten für beliebige Werthe der Constanten <m>\alpha</m>, <m>\beta</m>, <m>\varrho</m> einen bestimmten Sinn. In den speciellen Fällen, wo eins oder mehrere dieser Integrale identisch verschwinden, hat man statt des Doppelumlaufs eine einfache geschlossene Curve, resp. eine geradlinige Strecke als Integrationsweg zu wählen.
+        </p>
+        <p>
+            Die Differentialgleichung <xref ref="pochhammer-1895-eq-14" text="custom">(14)</xref> wird im allgemeinen Falle durch die bestimmten Integrale
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-21" number="yes">\left\{\begin{aligned} \amp \barint_{-\infty}^{(\mathfrak{A})} e^u (u-x)^{-\alpha}\, u^{\alpha-\varrho}\, du = \overline{\Gamma}(1-\varrho)\, F(\alpha; \varrho; x),\\ \amp \barint_c^{(x, 0, x-, 0-)} e^u (u-x)^{-\alpha}\, u^{\alpha-\varrho}\, du\\ \amp \qquad = e^{\pi i(\alpha-\varrho)}\, \mathfrak{E}(\alpha-\varrho+1, 1-\alpha)\, x^{1-\varrho} F(\alpha-\varrho+1; 2-\varrho; x) \end{aligned}\right.</mrow>
+            </md>
+            (Band 36 dieser Annalen, pag. 84<ndash/>96) befriedigt, wo <m>\mathfrak{A}</m>, wie in <xref ref="pochhammer-1895-eq-18" text="custom">(18)</xref>, die Verbindungslinie der Punkte 0 und <m>x</m> bezeichnet. Sind die Constanten <m>1 - \alpha</m> und <m>\alpha - \varrho + 1</m> (im reellen Theil) positiv, so kann man statt des letzteren Integrals das Integral mit geradlinigem Integrationsweg
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-22" number="yes">\begin{aligned} \amp \int_0^x e^u (u-x)^{-\alpha}\, u^{\alpha-\varrho}\, du\\ \amp \qquad = (-1)^\alpha E(\alpha-\varrho+1, 1-\alpha)\, x^{1-\varrho} F(\alpha-\varrho+1; 2-\varrho; x) \end{aligned}</mrow>
+            </md>
+            nehmen. Ist nur eine dieser Constanten positiv, so wird ein einfacher Umlauf als Integrationsweg angewendet.
+        </p>
+        <p>
+            Die Differentialgleichung <xref ref="pochhammer-1895-eq-16" text="custom">(16)</xref>, der die unendlichen Reihen
+            <!-- The page shows a speck like a comma between (2-rho) and (3-rho) in the last denominator; not taken as a sign. -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-23" number="yes">\left\{\begin{aligned} \mathfrak{F}(\varrho; x) \amp = 1 + \frac{x}{1\,.\,\varrho} + \frac{x^2}{1\,.\,2\,.\,\varrho(\varrho+1)} + \cdots,\\ x^{1-\varrho}\, \mathfrak{F}(2-\varrho; x) \amp = x^{1-\varrho}\Bigl\{1 + \frac{x}{1\,.\,(2-\varrho)} + \frac{x^2}{1\,.\,2\,.\,(2-\varrho)(3-\varrho)} + \cdots\Bigr\} \end{aligned}\right.</mrow>
+            </md>
+            genügen, gestattet zwei wesentlich von einander verschiedene Lösungen durch bestimmte Integrale. Einerseits hat man die Gleichungen (Band 38 dieser Annalen, pag. 228<ndash/>237)
+            <!-- page 590 (PDF 594) -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-24" number="yes">\barint_{\infty}^{(\mathfrak{A}, \mathfrak{A})} e^{-2\sqrt{u}}\, (u-x)^{\frac{1}{2}-\varrho}\, \frac{du}{\sqrt{u}} = 2^{2\varrho-1} e^{-2\pi i\varrho}\, \overline{\Gamma}(2-2\varrho)\, \mathfrak{F}(\varrho; x),</mrow>
+            </md>
+            woselbst die Variable <m>u</m> die Verbindungslinie <m>\mathfrak{A}</m> der Punkte 0 und <m>x</m> zweimal hintereinander im positiven Sinne umkreist, und
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-25" number="yes">\left\{\begin{aligned} \amp \barint_0^{(x)} (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (u-x)^{\frac{1}{2}-\varrho}\, \frac{du}{\sqrt{u}} =\\ \amp \barint_c^{(x, 0, x-, 0-)} e^{-2\sqrt{u}}\, (u-x)^{\frac{1}{2}-\varrho}\, \frac{du}{\sqrt{u}} = 2\, \overline{E}\Bigl(\frac{1}{2}, \frac{3}{2}-\varrho\Bigr)\, x^{1-\varrho}\, \mathfrak{F}(2-\varrho; x). \end{aligned}\right.</mrow>
+            </md>
+            Andererseits bestehen die Identitäten<!-- Original: footnote *) on page 590 --><fn xml:id="pochhammer-1895-fn-5">Cfr. <articletitle>Ueber eine specielle lineare Differentialgleichung zweiter Ordnung mit linearen Coefficienten</articletitle>, Band 41 dieser Annalen, pag. 174<ndash/>178.<!-- XREF: Mathematische Annalen Bd. 41, not in this book --> <!-- The footnote is printed as two paragraphs; PreTeXt's fn holds one, so they are joined here. --> Ich bin darauf aufmerksam gemacht worden, dass die Darstellung der Bessel'schen Function als geschlossenes Integral, welche sich am Schluss der ebengenannten Arbeit findet, bereits von Herrn N. Sonine in seiner Abhandlung <articletitle>Recherches sur les fonctions cylindriques et le développement des fonctions continues en séries</articletitle> im <m>16^{\text{ten}}</m> Bande dieser Annalen (Abschnitt II) angegeben worden ist, was zu erwähnen ich nicht unterlassen möchte.<!-- XREF: Mathematische Annalen Bd. 16, not in this book --></fn>
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-26" number="yes">\left\{\begin{aligned} \amp \barint_{-\infty}^{(0)} e^{\frac{x}{u}+u}\, u^{-\varrho}\, du = \overline{\Gamma}(1-\varrho)\, \mathfrak{F}(\varrho; x),\\ \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{u}+u}\, u^{-\varrho}\, du = \overline{\Gamma}(\varrho-1)\, x^{1-\varrho}\, \mathfrak{F}(2-\varrho; x). \end{aligned}\right.</mrow>
+            </md>
+            Unter <m>\mathfrak{c}</m> wird, wie in <xref ref="pochhammer-1895-eq-11" text="custom">(11)</xref> und <xref ref="pochhammer-1895-eq-12a" text="custom">(12a)</xref>, eine unendlich kleine positive reelle Constante verstanden. Statt des in <xref ref="pochhammer-1895-eq-25" text="custom">(25)</xref> angegebenen Integrals kann man, wenn der reelle Theil von <m>\frac{3}{2} - \varrho</m> positiv ist, das geradlinige Integral
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-27" number="yes">\int_0^x (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (x-u)^{\frac{1}{2}-\varrho}\, \frac{du}{\sqrt{u}} = 2\, E\Bigl(\frac{1}{2}, \frac{3}{2}-\varrho\Bigr)\, x^{1-\varrho}\, \mathfrak{F}(2-\varrho; x)</mrow>
+            </md>
+            anwenden.
+        </p>
+        <p>
+            In den nachstehenden <xref first="pochhammer-1895-s2" last="pochhammer-1895-s3" text="custom">§§ 2 und 3</xref> wird der <em>Fall</em> <m>n = 3</m>, <m>m = 1</m>, und in <xref ref="pochhammer-1895-s4" text="custom">§ 4</xref> der <em>Fall</em> <m>n = 3</m>, <m>m = 2</m> der Differentialgleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> behandelt. Auf den Fall <m>n = 3</m>, <m>m = 0</m> dieser Gleichung ist der Verfasser bereits in Band 41 dieser Annalen, pag. 199<ndash/>208, näher eingegangen.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="pochhammer-1895-s2">
+        <title/>
+        <p>
+            Für <m>n = 3</m>, <m>m = 1</m> entsteht aus <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> die Differentialgleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-28" number="yes">x^2\frac{d^3 y}{dx^3} + (\varrho+\sigma+1)\, x\frac{d^2 y}{dx^2} + (\varrho\sigma - x)\frac{dy}{dx} - \alpha y = 0,</mrow>
+            </md>
+            welche durch die eindeutige Reihe
+            <!-- page 591 (PDF 595) -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-29" number="yes">F(\alpha; \varrho, \sigma; x) = 1 + \frac{\alpha}{1\,.\,\varrho\sigma}\, x + \frac{\alpha(\alpha+1)}{1\,.\,2\,.\,\varrho(\varrho+1)\,\sigma(\sigma+1)}\, x^2 + \cdots</mrow>
+            </md>
+            und durch die Producte
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-30" number="yes">\left\{\begin{aligned} \amp x^{1-\varrho} F(\alpha-\varrho+1; 2-\varrho, \sigma-\varrho+1; x)\\ \amp \qquad = x^{1-\varrho}\Bigl(1 + \frac{\alpha-\varrho+1}{1\,.\,(2-\varrho)(\sigma-\varrho+1)}\, x + \cdots\Bigr),\\ \amp x^{1-\sigma} F(\alpha-\sigma+1; 2-\sigma, \varrho-\sigma+1; x)\\ \amp \qquad = x^{1-\sigma}\Bigl(1 + \frac{\alpha-\sigma+1}{1\,.\,(2-\sigma)(\varrho-\sigma+1)}\, x + \cdots\Bigr) \end{aligned}\right.</mrow>
+            </md>
+            befriedigt wird. Die Constanten <m>\varrho</m>, <m>\sigma</m>, <m>\varrho - \sigma</m> sind nach der Voraussetzung nicht ganzzahlig.
+        </p>
+        <p>
+            Indem man auf die Gleichung <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> nach einander eine Substitution von der Form <xref ref="pochhammer-1895-eq-2" text="custom">(2)</xref> und eine Substitution von der Form <xref ref="pochhammer-1895-eq-3" text="custom">(3)</xref> anwendet, findet man zwei verschiedene Systeme von bestimmten Doppelintegralen, welche die Hauptlösungen von <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> darstellen. Das erstere dieser Systeme enthält selbst noch wesentlich verschiedene Ausdrücke für die einzelnen Hauptlösungen, in Folge der (in <xref ref="pochhammer-1895-s1" text="custom">§ 1</xref> angegebenen) doppelten Auflösung der Gleichung <xref ref="pochhammer-1895-eq-16" text="custom">(16)</xref> durch bestimmte Integrale.
+        </p>
+        <p>
+            Man führt in <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> zunächst den Ausdruck
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-31" number="yes">y = \int_g^h (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, V\, dv</mrow>
+            </md>
+            ein, in welchem <m>V</m> nur von <m>v</m> abhängt, und die Grenzen <m>g</m>, <m>h</m> entweder constant oder gleich <m>x</m> sind. Dann wird <m>V</m> (cfr. <pubtitle>Crelle's Journal</pubtitle>, Band 112, pag. 65) ein particuläres Integral der Differentialgleichung
+            <md>
+                <mrow>v\frac{d^2 V}{dv^2} + (\varrho-\sigma+1)\frac{dV}{dv} - V = 0,</mrow>
+            </md>
+            die sich von <xref ref="pochhammer-1895-eq-16" text="custom">(16)</xref> nur dadurch unterscheidet, dass <m>v</m>, <m>V</m>, <m>\varrho - \sigma + 1</m> an die Stelle von <m>x</m>, <m>y</m>, <m>\varrho</m> getreten sind. Nach <xref ref="pochhammer-1895-s1" text="custom">§ 1</xref> kommen für <m>V</m> sowohl Integrale von der Form <xref ref="pochhammer-1895-eq-24" text="custom">(24)</xref> und <xref ref="pochhammer-1895-eq-25" text="custom">(25)</xref>, resp. <xref ref="pochhammer-1895-eq-27" text="custom">(27)</xref>, als auch Integrale von der Form <xref ref="pochhammer-1895-eq-26" text="custom">(26)</xref> in Betracht. Die Reihen, die der Gleichung für <m>V</m> genügen, sind
+            <md>
+                <mrow>\mathfrak{F}(\varrho-\sigma+1; v), \qquad v^{\sigma-\varrho}\, \mathfrak{F}(\sigma-\varrho+1; v).</mrow>
+            </md>
+        </p>
+        <p>
+            Um aus <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> die mehrdeutigen Hauptlösungen von <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> zu erhalten, wählt man als Weg der Variable <m>v</m> entweder die geradlinige Strecke von 0 bis <m>x</m> oder einen Doppelumlauf um die Punkte <m>x</m> und 0, resp. einen einfachen Umlauf um <m>x</m> oder 0. Nach <xref ref="pochhammer-1895-eq-24" text="custom">(24)</xref> ist
+            <md>
+                <mrow>\barint_{\infty}^{(\mathfrak{A}', \mathfrak{A}')} e^{-2\sqrt{u}}\, (u-v)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>
+                <mrow>= 2^{2\varrho-2\sigma+1} e^{2\pi i(\sigma-\varrho)}\, \overline{\Gamma}(2\sigma-2\varrho)\, \mathfrak{F}(\varrho-\sigma+1; v),</mrow>
+            </md>
+            <!-- page 592 (PDF 596) -->
+            wenn unter <m>\mathfrak{A}'</m> die Verbindungslinie der Punkte 0 und <m>v</m> verstanden wird. Man lasse hierin die <m>u</m>-Curve aus einem Kreise, der den ganzen Weg der Variable <m>v</m> (in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref>) umschliesst, und aus einem Abschnitte der positiven reellen Axe bestehen (<xref ref="pochhammer-1895-fig-2"/>). Die Anwendung der Formel <xref ref="pochhammer-1895-eq-10" text="custom">(10)</xref>, in welcher <m>t</m> durch <m>v</m>, und die Reihe <m>l_0 + l_1 t + \cdots</m> durch
+            <md>
+                <mrow>2^{2\varrho-2\sigma+1} e^{2\pi i(\sigma-\varrho)}\, \overline{\Gamma}(2\sigma-2\varrho)\Bigl\{1 + \frac{v}{1\,.\,(\varrho-\sigma+1)} + \frac{v^2}{1\,.\,2\,.\,(\varrho-\sigma+1)(\varrho-\sigma+2)} + \cdots\Bigr\}</mrow>
+            </md>
+            ersetzt wird, führt dann zu der Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-32" number="yes">\left\{\begin{aligned} \amp \int_0^x (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \barint_{\infty}^{(\mathfrak{A}', \mathfrak{A}')} e^{-2\sqrt{u}}\, (u-v)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}\\ \amp \qquad = \mathfrak{N}_1 x^{1-\sigma} F(\alpha-\sigma+1; 2-\sigma, \varrho-\sigma+1; x), \end{aligned}\right.</mrow>
+            </md>
+            woselbst <m>\mathfrak{N}_1</m> die Constante
+            <md>
+                <mrow>\mathfrak{N}_1 = 2^{2\varrho-2\sigma+1} e^{\pi i(2\sigma-2\varrho-\alpha)}\, \overline{\Gamma}(2\sigma-2\varrho)\, E(\alpha-\sigma+1, 1-\alpha)</mrow>
+            </md>
+            bedeutet.
+        </p>
+        <figure xml:id="pochhammer-1895-fig-2">
+            <!-- Original: Fig. 2., PDF 596, set in the middle of the paragraph that cites it -->
+            <caption/>
+            <image source="pochhammer-1895-figure-2" width="65%">
+                <description><p>A large circle labelled u-Curve above and below, with an arrow on its left side pointing downwards (counter-clockwise). Inside it, the point 0 is joined by a straight segment to the point x, with the point c (a small Fraktur c) marked on the segment; a dotted figure-eight curve labelled v-Curve loops round 0 and round x. From the right side of the large circle a straight line runs out along the positive real axis, labelled u-Curve, with two arrows above and below it pointing in opposite directions.</p></description>
+            </image>
+        </figure>
+        <p>
+            Zur Convergenz des Doppelintegrals <xref ref="pochhammer-1895-eq-32" text="custom">(32)</xref> ist erforderlich, dass die reellen Bestandtheile der Constanten <m>\alpha - \sigma + 1</m> und <m>1 - \alpha</m> positiv seien. Ist diese Bedingung nicht erfüllt, so wird statt der Formel <xref ref="pochhammer-1895-eq-10" text="custom">(10)</xref> die Formel <xref ref="pochhammer-1895-eq-7" text="custom">(7)</xref>, resp. <xref ref="pochhammer-1895-eq-6" text="custom">(6)</xref>, benutzt. Im allgemeinen Falle, wo die Formel <xref ref="pochhammer-1895-eq-7" text="custom">(7)</xref> zur Anwendung gelangt, findet man die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-33" number="yes">\left\{\begin{aligned} \amp \barint_{\mathfrak{c}}^{(x, 0, x-, 0-)} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \barint_{\infty}^{(\mathfrak{A}', \mathfrak{A}')} e^{-2\sqrt{u}}\, (u-v)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}\\ \amp \qquad = \mathfrak{N}_2 x^{1-\sigma} F(\alpha-\sigma+1; 2-\sigma, \varrho-\sigma+1; x), \end{aligned}\right.</mrow>
+            </md>
+            in der
+            <md>
+                <mrow>\mathfrak{N}_2 = 2^{2\varrho-2\sigma+1} e^{\pi i(\alpha+\sigma-2\varrho)}\, \overline{\Gamma}(2\sigma-2\varrho)\, \mathfrak{E}(\alpha-\sigma+1, 1-\alpha)</mrow>
+            </md>
+            gesetzt ist. Die analoge aus <xref ref="pochhammer-1895-eq-6" text="custom">(6)</xref> folgende Entwicklung soll hier nicht besonders angeführt werden.
+        </p>
+        <p>
+            <!-- page 593 (PDF 597) -->
+            Man substituire ferner, gemäss <xref ref="pochhammer-1895-eq-27" text="custom">(27)</xref>, für <m>V</m> den Ausdruck
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-34" number="yes">\left\{\begin{aligned} \amp \int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}\\ \amp = 2\, E\Bigl(\frac{1}{2}, \sigma-\varrho+\frac{1}{2}\Bigr)\, v^{\sigma-\varrho}\, \mathfrak{F}(\sigma-\varrho+1; v). \end{aligned}\right.</mrow>
+            </md>
+            Die Convergenz des links stehenden Integrals erfordert, dass der reelle Theil von <m>\sigma - \varrho + \frac{1}{2}</m> positiv sei. Aber die Differentialgleichung <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> ist nach <m>\varrho</m> und <m>\sigma</m> symmetrisch. Wird also <m>\sigma</m> als diejenige der zwei Constanten <m>\varrho</m>, <m>\sigma</m> definirt, die den grösseren reellen Bestandtheil hat, so ist der obigen Bedingung genügt. Indem man in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> den Doppelumlauf um die Punkte <m>x</m> und 0 als Integrationsweg von <m>v</m> nimmt und für <m>V</m> das bezeichnete Integral einsetzt, erhält man mit Hülfe von <xref ref="pochhammer-1895-eq-7" text="custom">(7)</xref> die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-35" number="yes">\left\{\begin{aligned} \amp \barint_{\mathfrak{c}}^{(x, 0, x-, 0-)} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}\\ \amp \qquad = \mathfrak{N}_3\, x^{1-\varrho} F(\alpha-\varrho+1;\ 2-\varrho,\ \sigma-\varrho+1;\ x), \end{aligned}\right.</mrow>
+            </md>
+            wo unter <m>\mathfrak{N}_3</m> die Constante
+            <md>
+                <mrow>\mathfrak{N}_3 = 2 e^{\pi i(\alpha-\varrho)}\, E\Bigl(\frac{1}{2}, \sigma-\varrho+\frac{1}{2}\Bigr)\, \mathfrak{E}(\alpha-\varrho+1, 1-\alpha)</mrow>
+            </md>
+            verstanden wird.
+        </p>
+        <p>
+            Es ist ferner nach <xref ref="pochhammer-1895-eq-26" text="custom">(26)</xref>
+            <md>
+                <mrow>\barint_{-\infty}^{(0)} e^{\frac{v}{u}+u}\, u^{\sigma-\varrho-1}\, du = \overline{\Gamma}(\sigma-\varrho)\, \mathfrak{F}(\varrho-\sigma+1; v),</mrow>
+                <mrow>\barint_{-\mathfrak{c} v}^{(0)} e^{\frac{v}{u}+u}\, u^{\sigma-\varrho-1}\, du = \overline{\Gamma}(\varrho-\sigma)\, v^{\sigma-\varrho}\, \mathfrak{F}(\sigma-\varrho+1; v).</mrow>
+            </md>
+            Werden diese Functionen nach einander an Stelle von <m>V</m> in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> eingeführt, so liefert die Formel <xref ref="pochhammer-1895-eq-7" text="custom">(7)</xref> die Gleichungen
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-36" number="yes">\begin{aligned} \amp \barint_{\mathfrak{c}}^{(x, 0, x-, 0-)} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \barint_{-\infty}^{(0)} e^{\frac{v}{u}+u}\, u^{\sigma-\varrho-1}\, du\\ \amp = e^{\pi i(\alpha-\sigma)}\, \overline{\Gamma}(\sigma-\varrho)\, \mathfrak{E}(\alpha-\sigma+1, 1-\alpha)\, x^{1-\sigma} F(\alpha-\sigma+1; 2-\sigma, \varrho-\sigma+1; x), \end{aligned}</mrow>
+            </md>
+            und
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-37" number="yes">\begin{aligned} \amp \barint_{\mathfrak{c}}^{(x, 0, x-, 0-)} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \barint_{-\mathfrak{c} v}^{(0)} e^{\frac{v}{u}+u}\, u^{\sigma-\varrho-1}\, du\\ \amp = e^{\pi i(\alpha-\varrho)}\, \overline{\Gamma}(\varrho-\sigma)\, \mathfrak{E}(\alpha-\varrho+1, 1-\alpha)\, x^{1-\varrho} F(\alpha-\varrho+1; 2-\varrho, \sigma-\varrho+1; x). \end{aligned}</mrow>
+            </md>
+            Die Doppelintegrale <xref ref="pochhammer-1895-eq-33" text="custom">(33)</xref> und <xref ref="pochhammer-1895-eq-36" text="custom">(36)</xref> stellen die eine, die Integrale <xref ref="pochhammer-1895-eq-35" text="custom">(35)</xref> und <xref ref="pochhammer-1895-eq-37" text="custom">(37)</xref> die andere mehrdeutige Hauptlösung der Differentialgleichung
+            <!-- page 594 (PDF 598) -->
+            <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> für beliebige Werthe der Constanten <m>\alpha</m>, <m>\varrho</m>, <m>\sigma</m> dar. Auszunehmen sind nur die speciellen Werthe dieser Constanten, für welche die Grössen <m>\mathfrak{E}(\alpha-\varrho+1, 1-\alpha)</m>, <m>\mathfrak{E}(\alpha-\sigma+1, 1-\alpha)</m> verschwinden. In letzteren Fällen wird statt des Doppelumlaufs ein einfacher Umlauf um <m>x</m> oder 0, resp. die geradlinige Strecke von 0 bis <m>x</m> als Weg von <m>v</m> genommen.
+        </p>
+        <p>
+            Man lasse sodann in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> die Variable <m>v</m> einen geschlossenen Integrationsweg durchlaufen, der im unendlich entfernten Punkte der negativen reellen Axe beginnt und endigt und sowohl den Nullpunkt als auch den Punkt <m>x</m> umschliesst, und zwar möge dieser Weg aus einem (in beiden Richtungen durchlaufenen) Abschnitte der negativen reellen Axe und aus einem um den Nullpunkt beschriebenen Kreise, innerhalb dessen der Punkt <m>x</m> liegt, bestehen. Da mod. <m>v</m> hiernach stets grösser als mod. <m>x</m> ist, so kann die Potenz <m>(v-x)^{-\alpha}</m> in die convergente Reihe
+            <!-- As printed: the third term has u^2 in its numerator (read at 600 dpi), where x^2 is expected. -->
+            <md>
+                <mrow>v^{-\alpha}\Bigl(1 - \frac{x}{v}\Bigr)^{-\alpha} = v^{-\alpha}\Bigl\{1 + \frac{\alpha}{1}\, \frac{x}{v} + \frac{\alpha(\alpha+1)}{1\,.\,2}\, \frac{u^2}{v^2} + \cdots\Bigr\}</mrow>
+            </md>
+            entwickelt werden. Also ist für den genannten Integrationsweg
+            <!-- The upper index is printed ")A)", with the first parenthesis turned (read at 600 dpi); kept as printed, as a misprint for "(A)". -->
+            <md>
+                <mrow>\barint_{-\infty}^{)\mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, V\, dv</mrow>
+                <mrow>= \mathfrak{G}_0 + \frac{\alpha}{1}\, \mathfrak{G}_1 x + \cdots + \frac{\alpha(\alpha+1)\ldots(\alpha+v-1)}{1\,.\,2\ldots v}\, \mathfrak{G}_v x^v + \cdots,</mrow>
+            </md>
+            wo durch <m>\mathfrak{A}</m> die Verbindungslinie der Punkte 0 und <m>x</m>, und durch <m>\mathfrak{G}_v</m> (für <m>v = 0, 1, 2, \ldots</m>) das constante Integral
+            <md>
+                <mrow>\mathfrak{G}_v = \barint_{-\infty}^{(0)} v^{-\sigma-v}\, V\, dv</mrow>
+            </md>
+            bezeichnet wird. Man setze nun für <m>V</m> das in <xref ref="pochhammer-1895-eq-34" text="custom">(34)</xref> genannte Integral
+            <!-- As printed: this integral has the upper limit v and no lower limit. -->
+            <md>
+                <mrow>\int^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>
+            </md>
+            ein, welches durch die Substitution <m>u = v u_1^2</m>, <m>du = 2 v u_1\, du_1</m>, die Gestalt
+            <md>
+                <mrow>2 v^{\sigma-\varrho} \int_0^1 (e^{2 u_1\sqrt{v}} + e^{-2 u_1\sqrt{v}})\, (1-u_1^2)^{\sigma-\varrho-\frac{1}{2}}\, du_1</mrow>
+            </md>
+            annimmt. Dann wird
+            <md>
+                <mrow>\mathfrak{G}_v = 2\barint_{-\infty}^{(0)} v^{-\varrho-v}\, dv \int_0^1 (e^{2 u_1\sqrt{v}} + e^{-2 u_1\sqrt{v}})\, (1-u_1^2)^{\sigma-\varrho-\frac{1}{2}}\, du_1.</mrow>
+            </md>
+            Dieses Doppelintegral ist aber, wenn die reellen Theile von <m>\varrho - 1</m> und <m>\sigma - \varrho + \frac{1}{2}</m> als positiv vorausgesetzt werden, nach § 3 (Formel (24))<!-- XREF: Mathematische Annalen Bd. 41, "Ueber fünf Doppelintegrale", § 3, Formel (24), not in this book -->
+            <!-- page 595 (PDF 599) -->
+            des Aufsatzes des Verfassers <articletitle>Ueber fünf Doppelintegrale</articletitle><!-- Original: footnote *) on page 595 --><fn xml:id="pochhammer-1895-fn-6">Band 41 dieser Annalen, pag. 191.<!-- XREF: Mathematische Annalen Bd. 41, not in this book --></fn> gleich dem Ausdruck
+            <md>
+                <mrow>2^{2\varrho+2v-1} E\Bigl(\varrho - \frac{1}{2} + v,\ \sigma - \varrho + \frac{1}{2}\Bigr)\, \overline{\Gamma}(2-2\varrho-2v),</mrow>
+            </md>
+            wofür, wegen der Reductionsformeln der Integrale <m>E</m> und <m>\overline{\Gamma}</m>,
+            <!-- As printed: the first argument of E in the numerator reads rho - 1/1 (read at 600 dpi), where rho - 1/2 is expected. -->
+            <md>
+                <mrow>\frac{2^{2\varrho-1} E\bigl(\varrho - \frac{1}{1},\ \sigma - \varrho + \frac{1}{2}\bigr)\, \overline{\Gamma}(2-2\varrho)}{\varrho(\varrho+1)\ldots(\varrho+v-1)\ \sigma(\sigma+1)\ldots(\sigma+v-1)}</mrow>
+            </md>
+            geschrieben werden kann. Man gelangt somit zu der Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-38" number="yes">\left\{\begin{aligned} \amp \barint_{-\infty}^{(\mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}\\ \amp \qquad = 2^{2\varrho-1} E\Bigl(\varrho - \frac{1}{2}, \sigma-\varrho+\frac{1}{2}\Bigr)\, \overline{\Gamma}(2-2\varrho)\, F(\alpha; \varrho, \sigma; x), \end{aligned}\right.</mrow>
+            </md>
+            deren rechte Seite gleich dem Producte aus der Reihe <xref ref="pochhammer-1895-eq-29" text="custom">(29)</xref> und einer Constanten ist.<!-- Original: footnote **) on page 595, continued on page 596; it holds the displays (38a), (38b), (38c), set here as inline displaystyle mathematics because PreTeXt allows no display in a footnote. --><fn xml:id="pochhammer-1895-fn-7">Die obige (zur Gleichung <xref ref="pochhammer-1895-eq-38" text="custom">(38)</xref> führende) Rechnung ist derjenigen analog, welche am Schluss des § 5 der Abhandlung des Verfassers <articletitle>Ueber die Differentialgleichungen der Reihen <m>\mathfrak{F}(\varrho, \sigma; x)</m> und <m>\mathfrak{F}(\varrho, \sigma, \tau; x)</m></articletitle>, Band 41 dieser Annalen, pag. 204, angestellt wird.<!-- XREF: Mathematische Annalen Bd. 41, not in this book --> Auch die übrigen in §§ 5 und 6 der genannten Arbeit enthaltenen Entwickelungen übertragen sich auf die hier behandelte Differentialgleichung <m>3^{\text{ter}}</m> Ordnung. Man bemerke, dass auf diese Weise noch die Formeln (38a) <m>\displaystyle \barint_{-\infty}^{(\mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \int_{-\infty i}^{+\infty i} e^{\frac{v}{u}+u}\, u^{\sigma-\varrho-1}\, du = \overline{\Gamma}(1-\varrho)\, \overline{\Gamma}(1-\sigma)\, F(\alpha; \varrho, \sigma; x),</m> (38b) <m>\displaystyle \barint_{\infty}^{(\mathfrak{A}, \mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \int_0^v e^{-2\sqrt{u}}\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}} = 2^{2\varrho-1} e^{-2\pi i\varrho} E\Bigl(\varrho-\frac{1}{2}, \sigma-\varrho+\frac{1}{2}\Bigr)\, \overline{\Gamma}(2-2\varrho)\, F(\alpha; \varrho, \sigma; x),</m> (38c) <m>\displaystyle \barint_{\infty}^{(\mathfrak{A}, \mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, dv \barint_0^{(v)} e^{-2\sqrt{u}}\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}} = 2^{2\varrho-1} e^{\pi i\left(\sigma-3\varrho-\frac{1}{2}\right)}\, \overline{E}\Bigl(\varrho-\frac{1}{2}, \sigma-\varrho+\frac{1}{2}\Bigr)\, \overline{\Gamma}(2-2\varrho)\, F(\alpha; \varrho, \sigma; x)</m><!-- A speck under the v of v^{alpha-sigma} in (38c) is not a sign. --> erhalten werden. Hierbei ist vorausgesetzt, dass der reelle Theil von <m>\varrho - 1</m> positiv sei; ausserdem werden in (38a) die reellen Theile von <m>\sigma - 1</m> und <m>\varrho - \sigma</m>, in (38b) der reelle Theil von <m>\sigma - \varrho + \frac{1}{2}</m> als positiv angenommen. Die Variable <m>v</m> geht in den Integralen (38b) und (38c) vom unendlich entfernten Punkte der positiven reellen Axe aus und umkreist die Linie <m>\mathfrak{A}</m> (welche die Punkte 0 und <m>x</m> verbindet) zweimal <!-- page 596 (PDF 600), footnote continued --> hinter einander in positiver Drehungsrichtung. Bei dem Integral (38a), wo der Weg von <m>v</m> der nämliche wie <xref ref="pochhammer-1895-eq-38" text="custom">(38)</xref> ist, durchläuft die Variable <m>u</m> im Uebrigen die imaginäre Axe, umgeht aber den Nullpunkt auf der Seite der positiven reellen Werthe.</fn>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="pochhammer-1895-s3">
+        <title/>
+        <p>
+            <!-- page 596 (PDF 600) -->
+            Die zweite Substitution, die auf die Gleichung <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> angewendet wird, ist
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-39" number="yes">y = \int_g^h e^{\frac{x}{v}}\, v^{-\sigma}\, V_1\, dv.</mrow>
+            </md>
+            Die Function <m>V_1</m> befriedigt in diesem Falle (cfr. <pubtitle>Crelle's Journal</pubtitle>, Band 112, pag. 79) die Differentialgleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-40" number="yes">v\frac{d^2 V_1}{dv^2} = \{v - (\varrho-\sigma+1)\}\, \frac{dV_1}{dv} + (\alpha-\sigma+1)\, V_1,</mrow>
+            </md>
+            die aus der Gleichung <xref ref="pochhammer-1895-eq-14" text="custom">(14)</xref> entsteht, wenn die Grössen <m>x</m>, <m>y</m>, <m>\alpha</m>, <m>\varrho</m> durch <m>v</m>, <m>V_1</m>, <m>\alpha - \sigma + 1</m>, <m>\varrho - \sigma + 1</m> ersetzt werden. Gemäss <xref ref="pochhammer-1895-eq-21" text="custom">(21)</xref> nimmt man für <m>V_1</m>, indem man durch <m>\mathfrak{A}'</m> wiederum die Verbindungslinie der Punkte 0 und <m>v</m> bezeichnet, nach einander die Integrale
+            <md>
+                <mrow>\barint_{-\infty}^{(\mathfrak{A}')} e^u (u-v)^{\sigma-\alpha-1}\, u^{\alpha-\varrho}\, du = \overline{\Gamma}(\sigma-\varrho)\, F(\alpha-\sigma+1; \varrho-\sigma+1; v),</mrow>
+            </md>
+            <md>
+                <mrow>\barint_c^{(v, 0, v-, 0-)} e^u (u-v)^{\sigma-\alpha-1}\, u^{\alpha-\varrho}\, du</mrow>
+                <mrow>= e^{\pi i(\alpha-\varrho)}\, \mathfrak{E}(\alpha-\varrho+1, \sigma-\alpha)\, v^{\sigma-\varrho} F(\alpha-\varrho+1;\ \sigma-\varrho+1;\ v).</mrow>
+            </md>
+            Dann ergeben sich aus der Formel <xref ref="pochhammer-1895-eq-11" text="custom">(11)</xref>, in der <m>l_v</m> den Werth
+            <md>
+                <mrow>\overline{\Gamma}(\sigma-\varrho)\, \frac{(\alpha-\sigma+1)(\alpha-\sigma+2)\ldots(\alpha-\sigma+v)}{1\,.\,2\ldots v\,.\,(\varrho-\sigma+1)(\varrho-\sigma+2)\ldots(\varrho-\sigma+v)},</mrow>
+            </md>
+            resp.
+            <md>
+                <mrow>e^{\pi i(\alpha-\varrho)}\, \mathfrak{E}(\alpha-\varrho+1, \sigma-\alpha)\, \frac{(\alpha-\varrho+1)(\alpha-\varrho+2)\ldots(\alpha-\varrho+v)}{1\,.\,2\ldots v\,.\,(\sigma-\varrho+1)(\sigma-\varrho+2)\ldots(\sigma-\varrho+v)},</mrow>
+            </md>
+            und <m>p</m> den Werth <m>1 - \sigma</m>, resp. <m>1 - \varrho</m> erhält, die für beliebige Werthe von <m>\alpha</m>, <m>\varrho</m>, <m>\sigma</m> gültigen Gleichungen
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-41" number="yes">\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_{-\infty}^{(\mathfrak{A}')} e^u (u-v)^{\sigma-\alpha-1}\, u^{\alpha-\varrho}\, du\\ \amp \qquad = \overline{\Gamma}(\sigma-\varrho)\, \overline{\Gamma}(\sigma-1)\, x^{1-\sigma} F(\alpha-\sigma+1; 2-\sigma, \varrho-\sigma+1; x), \end{aligned}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-42" number="yes">\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_c^{(v, 0, v-, 0-)} e^u (u-v)^{\sigma-\alpha-1}\, u^{\alpha-\varrho}\, du\\ \amp = e^{\pi i(\alpha-\varrho)}\, \mathfrak{E}(\alpha-\varrho+1, \sigma-\alpha)\, \overline{\Gamma}(\varrho-1)\, x^{1-\varrho} F(\alpha-\varrho+1; 2-\varrho, \sigma-\varrho+1; x). \end{aligned}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 597 (PDF 601) -->
+            Die Gleichung <xref ref="pochhammer-1895-eq-41" text="custom">(41)</xref> wird niemals illusorisch. Denn da <m>\overline{\Gamma}(a)</m> nur für ein positives ganzzahliges <m>a</m> verschwindet, und <m>\varrho</m>, <m>\sigma</m>, <m>\varrho - \sigma</m> hier als nicht ganzzahlig vorausgesetzt werden, so sind <m>\overline{\Gamma}(\sigma-\varrho)</m> und <m>\overline{\Gamma}(\sigma-1)</m>, wie auch <m>\overline{\Gamma}(\varrho-1)</m>, von Null verschieden. Das auf der rechten Seite der Gleichung <xref ref="pochhammer-1895-eq-42" text="custom">(42)</xref> stehende Integral <m>\mathfrak{E}(\alpha-\varrho+1, \sigma-\alpha)</m> nimmt den Werth Null an, wenn <m>\alpha - \varrho + 1</m> oder <m>\sigma - \alpha</m> eine positive ganze Zahl ist; zugleich verschwindet dann das auf der linken Seite von <xref ref="pochhammer-1895-eq-42" text="custom">(42)</xref> befindliche Doppelintegral. In diesen speciellen Fällen hat man die Gleichung <xref ref="pochhammer-1895-eq-42" text="custom">(42)</xref> durch die einfachere analoge Gleichung zu ersetzen, auf deren linker Seite die Variable <m>u</m> (statt des Doppelumlaufs) einen einmaligen Umlauf um <m>v</m>, resp. 0 (bei 0, resp. <m>v</m> beginnend) ausführt oder die Verbindungslinie der Punkte 0 und <m>v</m> durchläuft (cfr. <xref ref="pochhammer-1895-eq-22" text="custom">(22)</xref>).
+        </p>
+        <p>
+            Ist der reelle Theil von <m>\alpha - \varrho + 1</m> positiv, so genügt der Differentialgleichung <xref ref="pochhammer-1895-eq-40" text="custom">(40)</xref> das particuläre Integral
+            <md>
+                <mrow>\barint_0^{(v)} e^u (u-v)^{\sigma-\alpha-1}\, u^{\alpha-\varrho}\, du,</mrow>
+            </md>
+            das durch die Substitution <m>u = v u_1</m>, <m>du = v\, du_1</m>, die Gestalt
+            <md>
+                <mrow>v^{\sigma-\varrho} \barint_0^{(1)} e^{u_1 v}\, (u_1-1)^{\sigma-\alpha-1}\, u_1^{\alpha-\varrho}\, du_1</mrow>
+            </md>
+            annimmt. Man setze den letzteren Ausdruck an Stelle von <m>V_1</m> in <xref ref="pochhammer-1895-eq-39" text="custom">(39)</xref> ein und lasse die Variable <m>v</m> von <m>-\infty</m> aus einen positiven Umlauf um den Nullpunkt machen. Das hierdurch entstehende Doppelintegral
+            <md>
+                <mrow>\barint_{-\infty}^{(0)} e^{\frac{x}{v}}\, v^{-\varrho}\, dv \barint_0^{(1)} e^{u_1 v}\, (u_1-1)^{\sigma-\alpha-1}\, u_1^{\alpha-\varrho}\, du_1</mrow>
+            </md>
+            ergiebt, wenn <m>e^{\frac{x}{v}}</m> in <m>1 + \frac{1}{v}\, \frac{x}{1} + \frac{1}{v^2}\, \frac{x^2}{1\,.\,2} + \cdots</m> entwickelt wird, die Reihe
+            <md>
+                <mrow>\mathfrak{H}_0 + \mathfrak{H}_1\, \frac{x}{1} + \mathfrak{H}_2\, \frac{x^2}{1\,.\,2} + \cdots + \mathfrak{H}_v\, \frac{x^v}{1\,.\,2\ldots v} + \cdots,</mrow>
+            </md>
+            wo <m>\mathfrak{H}_v</m> das constante Doppelintegral
+            <md>
+                <mrow>\mathfrak{H}_v = \barint_{-\infty}^{(0)} v^{-\varrho-v}\, dv \barint_0^{(1)} e^{u_1 v}\, (u_1-1)^{\sigma-\alpha-1}\, u_1^{\alpha-\varrho}\, du_1</mrow>
+            </md>
+            bezeichnet. Für <m>\mathfrak{H}_v</m> gilt aber, wenn angenommen wird, dass der reelle Theil von <m>\alpha</m> positiv sei, die Gleichung<!-- Original: footnote *) on page 597, continued on page 598; its displays are set as inline displaystyle mathematics because PreTeXt allows no display in a footnote. --><fn xml:id="pochhammer-1895-fn-8">Cfr. § 3 des Aufsatzes des Verfassers <articletitle>Ueber ein vielfaches, auf Euler'sche Integrale reducirbares Integral</articletitle> im <m>107^{\text{ten}}</m> Bande des Crelle'schen Journals, p. 246. Die dort abgeleitete Formel: <!-- page 598 (PDF 602), footnote continued --> <m>\displaystyle \barint_{-\infty}^{(0)} s^{-a}\, ds \int_0^1 e^{st}\, t^b\, (1-t)^{c-1}\, dt = \overline{\Gamma}(1-a)\, E(a+b, c)</m> lässt sich leicht auf den Fall ausdehnen, wo die Variable <m>t</m> vom Nullpunkte aus den Punkt 1 umkreist. Giebt man dem Doppelintegral <m>\displaystyle H = \barint_{-\infty}^{(0)} s^{-a}\, ds \barint_0^{(1)} e^{st}\, t^b\, (t-1)^{c-1}\, dt</m> die Form <m>\displaystyle H = \barint_{-\infty}^{(0)} e^s s^{-a}\, ds \barint_0^{(1)} e^{s(t-1)}\, t^b\, (t-1)^{c-1}\, dt</m><!-- The closing parenthesis of the upper index (1) of the last integral is broken in the print. --> und setzt für <m>e^{s(t-1)}</m> die Reihe <m>1 + \frac{s(t-1)}{1} + \cdots</m> ein, so entsteht für <m>H</m> eine Reihenentwickelung, in welcher der allgemeine Term <m>\displaystyle \overline{\Gamma}(1-a-v)\, \overline{E}(b+1, c+v),</m> lautet. Eine Rechnung von derselben Art, wie sie in dem genannten Aufsatze enthalten ist, führt dann zu der Gleichung <m>\displaystyle H = \overline{\Gamma}(1-a)\, \overline{E}(a+b, c),</m> durch welche das obige Integral <m>\mathfrak{H}_v</m> bestimmt wird.</fn>
+            <md>
+                <mrow>\mathfrak{H}_v = \overline{\Gamma}(1-\varrho-v)\, \overline{E}(\alpha+v, \sigma-\alpha).</mrow>
+            </md>
+            <!-- page 598 (PDF 602) -->
+            Indem man dann mittelst der für die Integrale <m>\overline{E}</m> und <m>\overline{\Gamma}</m> geltenden Reductionsformeln die Grösse <m>\mathfrak{H}_v</m> in den Quotienten
+            <md>
+                <mrow>\mathfrak{H}_v = \frac{\alpha(\alpha+1)\ldots(\alpha+v-1)}{\varrho(\varrho+1)\ldots(\varrho+v-1)\, \sigma(\sigma+1)\ldots(\sigma+v-1)}\, \overline{\Gamma}(1-\varrho)\, \overline{E}(\alpha, \sigma-\alpha)</mrow>
+            </md>
+            umformt, findet man
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-43" number="yes">\left\{\begin{aligned} \amp \barint_{-\infty}^{(0)} e^{\frac{x}{v}}\, v^{-\varrho}\, dv \barint_0^{(1)} e^{u_1 v}\, (u_1-1)^{\sigma-\alpha-1}\, u_1^{\alpha-\varrho}\, du_1\\ \amp \qquad = \overline{\Gamma}(1-\varrho)\, \overline{E}(\alpha, \sigma-\alpha)\, F(\alpha; \varrho, \sigma; x). \end{aligned}\right.</mrow>
+            </md>
+            Das betrachtete Doppelintegral stellt also, wie das Doppelintegral <xref ref="pochhammer-1895-eq-38" text="custom">(38)</xref>, resp. <xref ref="pochhammer-1895-fn-7" text="custom">(38a)</xref>, <xref ref="pochhammer-1895-fn-7" text="custom">(38b)</xref>, <xref ref="pochhammer-1895-fn-7" text="custom">(38c)</xref>, die eindeutige particuläre Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> dar.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="pochhammer-1895-s4">
+        <title/>
+        <p>
+            Die Differentialgleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-44" number="yes">\left\{\begin{aligned} \amp x^2\frac{d^3 y}{dx^3} + (\varrho+\sigma+1)\, x\frac{d^2 y}{dx^2} + \varrho\sigma\frac{dy}{dx}\\ \amp = x^2\frac{d^2 y}{dx^2} + (\alpha+\beta+1)\, x\frac{dy}{dx} + \alpha\beta y, \end{aligned}\right.</mrow>
+            </md>
+            <!-- page 599 (PDF 603) -->
+            die sich aus <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> im Falle <m>n = 3</m>, <m>m = 2</m> ergiebt, und deren Hauptlösungen in Reihenform
+            <!-- The comma before the equals sign in the first line is printed. -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-45" number="yes">\left\{\begin{aligned} \amp F(\alpha, \beta; \varrho, \sigma; x), = 1 + \frac{\alpha\beta}{1\,.\,\varrho\sigma}\, x + \cdots,\\ \amp x^{1-\varrho} F(\alpha-\varrho+1, \beta-\varrho+1; 2-\varrho, \sigma-\varrho+1; x),\\ \amp x^{1-\sigma} F(\alpha-\sigma+1, \beta-\sigma+1; 2-\sigma, \varrho-\sigma+1; x) \end{aligned}\right.</mrow>
+            </md>
+            lauten, ist vom Verfasser bereits in § 1 und § 2 der Abhandlung <articletitle>Ueber eine lineare Differentialgleichung <m>n^{\text{ter}}</m> Ordnung mit einem endlichen singulären Punkte</articletitle> (<pubtitle>Crelle's Journal</pubtitle>, Band 108, pag. 50) behandelt worden. Die Gleichung wird daselbst durch Doppelintegrale gelöst, zu denen man durch eine Substitution von der Form <xref ref="pochhammer-1895-eq-2" text="custom">(2)</xref> gelangt. Im Folgenden soll, als Ergänzung dieser Rechnung, die Substitution (cfr. <xref ref="pochhammer-1895-eq-3" text="custom">3</xref>)<!-- Printed "(cfr. 3)", the equation number without its parentheses. -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-46" number="yes">y = \int_g^h e^{\frac{x}{v}}\, v^{-\sigma}\, V_2\, dv</mrow>
+            </md>
+            auf die Gleichung <xref ref="pochhammer-1895-eq-44" text="custom">(44)</xref> angewendet werden. Man erhält hierdurch (nach zweimaliger theilweiser Integration) für die Function <m>V_2</m> die Differentialgleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-47" number="yes">\begin{aligned} \amp v(v-1)\frac{d^2 V_2}{dv^2} + \{(\alpha+\beta-2\sigma+3)\, v - (\varrho-\sigma+1)\}\, \frac{dV_2}{dv}\\ \amp \qquad + (\alpha-\sigma+1)(\beta-\sigma+1)\, V_2 = 0, \end{aligned}</mrow>
+            </md>
+            die aus <xref ref="pochhammer-1895-eq-13" text="custom">(13)</xref> entsteht, wenn die Grössen <m>v</m>, <m>V_2</m>, <m>\alpha - \sigma + 1</m>, <m>\beta - \sigma + 1</m>, <m>\varrho - \sigma + 1</m> statt <m>x</m>, <m>y</m>, <m>\alpha</m>, <m>\beta</m>, <m>\varrho</m> gesetzt werden.
+        </p>
+        <p>
+            Um die mehrdeutigen Hauptlösungen der Gleichung <xref ref="pochhammer-1895-eq-44" text="custom">(44)</xref> aus dem Integral <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> abzuleiten, nimmt man <m>g = h = -\mathfrak{c} x</m> und lässt (wie in <xref ref="pochhammer-1895-eq-41" text="custom">(41)</xref> und <xref ref="pochhammer-1895-eq-42" text="custom">(42)</xref>) die Variable <m>v</m> den in <xref ref="pochhammer-1895-eq-11" text="custom">(11)</xref> für die Variable <m>t</m> angegebenen Weg durchlaufen. Sind die reellen Bestandtheile der Constanten <m>\beta - \varrho + 1</m> und <m>\sigma - \beta</m> positiv, so kann für <m>V_2</m> zunächst das Integral
+            <md>
+                <mrow>\int_0^v (v-u)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du</mrow>
+            </md>
+            gewählt werden, das durch die Substitution <m>u = v u_1</m>, <m>du = v\, du_1</m>, in das Product
+            <md>
+                <mrow>v^{\sigma-\varrho} \int_0^1 u_1^{\beta-\varrho}\, (1-u_1)^{\sigma-\beta-1} (1-u_1 v)^{\varrho-\alpha-1}\, du_1</mrow>
+            </md>
+            übergeht. Das auf diese Weise erhaltene Doppelintegral
+            <!-- page 600 (PDF 604) -->
+            <md>
+                <mrow>\barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\varrho}\, dv \int_0^1 u_1^{\beta-\varrho} (1-u_1)^{\sigma-\beta-1} (1-u_1 v)^{\varrho-\alpha-1}\, du_1</mrow>
+            </md>
+            verwandelt sich durch die Substitution <m>v = x v_1</m>, <m>dv = x\, dv_1</m>, in den Ausdruck
+            <md>
+                <mrow>x^{1-\varrho} \barint_{-\mathfrak{c}}^{(0)} e^{\frac{1}{v_1}}\, v_1^{-\varrho}\, dv_1 \int_0^1 u_1^{\beta-\varrho} (1-u_1)^{\sigma-\beta-1} (1-u_1 v_1 x)^{\varrho-\alpha-1}\, du_1,</mrow>
+            </md>
+            in welchem die Potenz <m>(1 - u_1 v_1 x)^{\varrho-\alpha-1}</m> nach dem binomischen Satze in die Reihe
+            <md>
+                <mrow>1 + \frac{\alpha-\varrho+1}{1}\, u_1 v_1 x + \cdots + \frac{(\alpha-\varrho+1)(\alpha-\varrho+2)\ldots(\alpha-\varrho+v)}{1\,.\,2\ldots v}\, u_1^v v_1^v x^v + \cdots</mrow>
+            </md>
+            entwickelt wird. Diese Reihe ist im vorliegenden Falle für einen beliebigen Werth von <m>x</m> anwendbar; denn die <m>v</m>-Curve, welche in ihren Dimensionen beliebig bleibt, kann so klein genommen werden, dass mod. <m>(u_1 v_1 x)</m>, d. h. mod. <m>(u_1 v)</m> die Einheit nicht erreicht. Somit gewinnt man, nach Berücksichtigung von <xref ref="pochhammer-1895-eq-9" text="custom">(9)</xref> und <xref ref="pochhammer-1895-eq-12a" text="custom">(12a)</xref>, für das genannte Doppelintegral die Entwickelung
+            <md>
+                <mrow>x^{1-\varrho} \sum_{v=0}^{v=\infty} \frac{(\alpha-\varrho+1)\ldots(\alpha-\varrho+v)}{1\,.\,2\ldots v}\, \overline{\Gamma}(\varrho-1-v)\, E(\beta-\varrho+1+v, \sigma-\beta).</mrow>
+            </md>
+            Da nun
+            <md>
+                <mrow>E(\beta-\varrho+1+v, \sigma-\beta) = \frac{(\beta-\varrho+1)\ldots(\beta-\varrho+v)}{(\sigma-\varrho+1)\ldots(\sigma-\varrho+v)}\, E(\beta-\varrho+1, \sigma-\beta).</mrow>
+            </md>
+            und (cfr. Band 35 dieser Annalen, pag. 515)
+            <md>
+                <mrow>\overline{\Gamma}(\varrho-1-v) = \frac{\overline{\Gamma}(\varrho-1)}{(2-\varrho)(3-\varrho)\ldots(v+1-\varrho)}</mrow>
+            </md>
+            ist, so entsteht die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-48" number="yes">\left\{\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \int_0^v (v-u)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du\\ \amp = \overline{\Gamma}(\varrho-1)\, E(\beta-\varrho+1, \sigma-\beta)\, x^{1-\varrho} F(\alpha-\varrho+1, \beta-\varrho+1; 2-\varrho,\\ \amp \hspace{18em} \sigma-\varrho+1; x). \end{aligned}\right.</mrow>
+            </md>
+        </p>
+        <p>
+            Erfüllen die Constanten <m>\beta</m>, <m>\varrho</m>, <m>\sigma</m> die oben erwähnte Bedingung (<m>\beta - \varrho + 1 \gt 0</m>, <m>\sigma - \beta \gt 0</m>) nicht, so wird die vorstehende Rechnung in
+            <!-- page 601 (PDF 605) -->
+            der Art modificirt, dass ein Doppelumlauf (cfr. das zweite Integral <xref ref="pochhammer-1895-eq-18" text="custom">(18)</xref>), resp. ein einfacher Umlauf um 0 oder <m>v</m> den Weg der Variable <m>u</m> bildet. Im allgemeinen Falle findet man die zu <xref ref="pochhammer-1895-eq-48" text="custom">(48)</xref> analoge Gleichung
+            <!-- The sigma of the first exponent of the second integral is broken in the print (its bowl did not print). -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-49" number="yes">\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_c^{(v, 0, v-, 0-)} (v-u)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du\\ \amp \qquad = \mathfrak{N}' x^{1-\varrho} F(\alpha-\varrho+1, \beta-\varrho+1;\ 2-\varrho, \sigma-\varrho+1;\ x), \end{aligned}</mrow>
+            </md>
+            in der die Constante <m>\mathfrak{N}'</m> den Werth
+            <md>
+                <mrow>\mathfrak{N}' = e^{\pi i(\sigma-\varrho+1)}\, \overline{\Gamma}(\varrho-1)\, \mathfrak{E}(\beta-\varrho+1, \sigma-\beta)</mrow>
+            </md>
+            hat.
+        </p>
+        <p>
+            Für <m>V_2</m> soll ferner der Ausdruck
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-50" number="yes">\barint_c^{(1, \mathfrak{A}', 1-, \mathfrak{A}'-)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du,</mrow>
+            </md>
+            der dem ersten Integral <xref ref="pochhammer-1895-eq-18" text="custom">(18)</xref> entspricht, in <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> substituirt werden, während <m>v</m> einen Integrationsweg von derselben Art, wie in <xref ref="pochhammer-1895-eq-48" text="custom">(48)</xref>, <xref ref="pochhammer-1895-eq-49" text="custom">(49)</xref> durchläuft. Unter <m>\mathfrak{A}'</m> wird wiederum die Verbindungslinie der Punkte 0 und <m>v</m> verstanden. Um die Wege von <m>u</m> und <m>v</m> näher zu bestimmen, schlägt man um den Nullpunkt als Mittelpunkt zwei Kreise <m>\mathfrak{K}</m> und <m>\mathfrak{K}'</m>, von denen der grössere <m>\mathfrak{K}</m> die positive reelle Axe im Punkte <m>c</m> schneiden möge. Die Radien beider Kreise werden kleiner als 1 vorausgesetzt. Man construirt ausserdem um den Punkt 1 als Mittelpunkt einen durch den Punkt <m>c</m> gehenden Kreis <m>\mathfrak{L}</m>. Der Kreis <m>\mathfrak{K}'</m> möge zusammen mit der vom Punkte <m>-\mathfrak{c} x</m> zum Punkte <m>d</m> (<xref ref="pochhammer-1895-fig-3"/>) gezogenen Geraden für den Weg der Variable <m>v</m> angewendet werden. Die Variable <m>u</m> soll vom Punkte <m>c</m> ausgehen und die Kreise <m>\mathfrak{L}</m> und <m>\mathfrak{K}</m> zuerst in positiver, dann (in der nämlichen Reihenfolge) in negativer Drehungsrichtung durchlaufen. Da nach diesen Festsetzungen mod. <m>u</m> stets grösser als mod. <m>v</m> ist, so besteht für die Potenz <m>(u-v)^{\sigma-\beta-1}</m> die convergente Entwickelung
+            <!-- page 602 (PDF 606) -->
+            <md>
+                <mrow>(u-v)^{\sigma-\beta-1} = u^{\sigma-\beta-1}\Bigl(1 - \frac{v}{u}\Bigr)^{\sigma-\beta-1}</mrow>
+                <mrow>= u^{\sigma-\beta-1}\Bigl\{1 + \frac{\beta-\sigma+1}{1}\, \frac{v}{u} + \cdots + \frac{(\beta-\sigma+1)\ldots(\beta-\sigma+v)}{1\,.\,2\ldots v}\, \frac{v^v}{u^v} + \cdots\Bigr\}.</mrow>
+            </md>
+            Das Doppelintegral
+            <md>
+                <mrow>\barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_c^{(1, \mathfrak{A}', 1-, \mathfrak{A}'-)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du</mrow>
+            </md>
+            geht, wenn für <m>(u-v)^{\sigma-\beta-1}</m> die obige Reihe gesetzt, und zugleich <m>v = x v_1</m>, <m>dv = x\, dv_1</m> substituirt wird, in die Summe
+            <md>
+                <mrow>x^{1-\sigma}\Bigl\{\mathfrak{M}_0 + \frac{\beta-\sigma+1}{1}\, \mathfrak{M}_1 x + \cdots + \frac{(\beta-\sigma+1)\ldots(\beta-\sigma+v)}{1\,.\,2\ldots v}\, \mathfrak{M}_v x^v + \cdots\Bigr\}</mrow>
+            </md>
+            über, in der <m>\mathfrak{M}_v</m> (für <m>v = 0, 1, 2, \ldots</m>) das Product
+            <md>
+                <mrow>\mathfrak{M}_v = \barint_{-\mathfrak{c}}^{(0)} e^{\frac{1}{v_1}}\, v_1^{-\sigma+v}\, dv_1 \barint_c^{(1, 0, 1-, 0-)} u^{\sigma-\varrho-v-1} (1-u)^{\varrho-\alpha-1}\, du</mrow>
+            </md>
+            bedeutet. Nach <xref ref="pochhammer-1895-eq-8" text="custom">(8)</xref> und <xref ref="pochhammer-1895-eq-12a" text="custom">(12a)</xref> ist
+            <md>
+                <mrow>\mathfrak{M}_v = \overline{\Gamma}(\sigma-1-v)\, e^{\pi i(\sigma-\alpha-v)}\, \mathfrak{E}(\sigma-\varrho-v, \varrho-\alpha)</mrow>
+                <mrow>= e^{\pi i(\sigma-\alpha)}\, \overline{\Gamma}(\sigma-1)\, \mathfrak{E}(\sigma-\varrho, \varrho-\alpha)\, \frac{(\alpha-\sigma+1)(\alpha-\sigma+2)\ldots(\alpha-\sigma+v)}{(2-\sigma)\ldots(v-\sigma)\, (\varrho-\sigma+1)\ldots(\varrho-\sigma+v)}.</mrow>
+            </md>
+            Also gilt, wenn man <m>\mathfrak{N}''</m> die Constante
+            <md>
+                <mrow>\mathfrak{N}'' = e^{\pi i(\sigma-\alpha)}\, \overline{\Gamma}(\sigma-1)\, \mathfrak{E}(\sigma-\varrho, \varrho-\alpha)</mrow>
+            </md>
+            nennt, die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-51" number="yes">\begin{aligned} \amp \barint_{-\mathfrak{c} x}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_c^{(1, \mathfrak{A}', 1-, \mathfrak{A}'-)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (1-u)^{\varrho-\alpha-1}\, du\\ \amp \qquad = \mathfrak{N}'' x^{1-\sigma} F(\alpha-\sigma+1, \beta-\sigma+1; 2-\sigma, \varrho-\sigma+1;\ x). \end{aligned}</mrow>
+            </md>
+        </p>
+        <figure xml:id="pochhammer-1895-fig-3">
+            <!-- Original: Fig. 3., PDF 605, set in the middle of the paragraph that cites it -->
+            <caption/>
+            <image source="pochhammer-1895-figure-3" width="45%">
+                <description><p>Two circles side by side, their centres on a dotted horizontal line (the real axis). The left circle, labelled u-Curve at the top and K (Fraktur) at the bottom, has its centre at the point 0; inside it a smaller circle about 0, labelled v-Curve and K' (Fraktur), carries an arrow running counter-clockwise. A dotted line runs from 0 up to the right to the point x, outside both circles. A short segment runs from near 0, labelled minus c x (a small Fraktur c), down to the left to the point d on the small circle, with arrows along it. The right circle, labelled u-Curve at the top and L (Fraktur) at the bottom, has its centre at the point 1 and touches the left circle at the point c on the axis.</p></description>
+            </image>
+        </figure>
+        <p>
+            Endlich lässt sich auch die eindeutige particuläre Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-43" text="custom">(43)</xref><!-- As printed: (43), where the differential equation is (44). -->
+            <md>
+                <mrow>F(\alpha, \beta; \varrho, \sigma; x)</mrow>
+            </md>
+            durch ein Integral von der Form <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> darstellen. Als Integrationsweg von <m>v</m> dient dann (wie in <xref ref="pochhammer-1895-eq-43" text="custom">(43)</xref>) eine von <m>-\infty</m> ausgehende geschlossene Curve, die den Nullpunkt umkreist. Die reellen Theile der Constanten <m>\alpha</m> und <m>\beta</m> werden hierbei als positiv vorausgesetzt. Für die Durchführung der Rechnung benutzt man eine auf ein Doppelintegral bezügliche Formel. Der Verfasser hat in § 3 der bereits erwähnten Abhandlung
+            <!-- page 603 (PDF 607) -->
+            <articletitle>Ueber die Differentialgleichung der allgemeineren hypergeometrischen Reihe etc.</articletitle> (Band 102 des Crelle'schen Journals, pag. 91) die Gleichung
+            <md>
+                <mrow>\int_0^1 v^{k_1+k_2-1} (1-v)^{l_1-1}\, dv \int_0^1 u^{k_2-1} (1-u)^{k_1-1} (1-uv)^{l_2}\, du</mrow>
+                <mrow>= E(k_1, l_1)\, E(k_2, k_1+l_1+l_2)</mrow>
+            </md>
+            abgeleitet. Eine ähnliche Formel besteht auch für den Fall, dass die Variablen <m>u</m> und <m>v</m>, statt die Verbindungslinie der Punkte 0 und 1 zu durchlaufen, vom Punkte 1 aus einen Umlauf um den Nullpunkt machen. Man findet bei Anwendung dieser Integrationswege, indem man das Integral <xref ref="pochhammer-1895-eq-5" text="custom">(5)</xref> durch die Substitution <m>z = 1 - w</m> in
+            <md>
+                <mrow>\overline{E}(a, b) = e^{-\pi i b} \barint_1^{(0)} w^{b-1} (1-w)^{a-1}\, dw</mrow>
+            </md>
+            (Band 35 dieser Annalen, pag. 513) umformt, die Gleichung<!-- Original: footnote *) on page 603; its displays are set as inline displaystyle mathematics because PreTeXt allows no display in a footnote. --><fn xml:id="pochhammer-1895-fn-9">Für die Potenz <m>(1-uv)^{-a-b}</m> gilt, da die Wege der Variablen <m>u</m> und <m>v</m> aus einem kleinen Kreise um den Nullpunkt und aus einem zwischen 0 und 1 liegenden Stücke der reellen Axe zusammengesetzt werden können (so dass mod. <m>(uv) \lt 1</m> ist), die convergente Entwickelung <m>\displaystyle (1-uv)^{-a-b} = 1 + \frac{a+b}{1}\, uv + \cdots + \frac{(a+b)\ldots(a+b+p-1)}{1\,.\,2\ldots p}\, u^p v^p + \cdots.</m> Daher ist das in <xref ref="pochhammer-1895-eq-52" text="custom">(52)</xref> genannte Doppelintegral gleich der Summe <m>\displaystyle \sum_{p=0}^{p=\infty} \frac{(a+b)\ldots(a+b+p-1)}{1\,.\,2\ldots p} \barint_1^{(0)} v^{b+p-1} (1-v)^{a-1}\, dv \barint_1^{(0)} u^{l+p-1} (1-u)^{k-1}\, du,</m> <m>\displaystyle = \sum_{p=0}^{p=\infty} \frac{(a+b)\ldots(a+b+p-1)}{1\,.\,2\ldots p}\, e^{\pi i(b+l)}\, \overline{E}(a, b+p)\, \overline{E}(k, l+p)</m> die, wenn man für <m>\overline{E}(a, b+p)</m>, <m>\overline{E}(k, l+p)</m> das Product <m>\displaystyle \frac{b(b+1)\ldots(b+p-1)}{(a+b)\ldots(a+b+p-1)}\, \frac{l(l+1)\ldots(l+p-1)}{(k+l)\ldots(k+l+p-1)}\, \overline{E}(a, b)\, \overline{E}(k, l)</m> einsetzt, die Form <m>\displaystyle e^{\pi i(b+l)}\, \overline{E}(a, b)\, \overline{E}(k, l)\Bigl\{1 + \frac{bl}{1\,.\,(k+l)} + \frac{b(b+1)\, l(l+1)}{1\,.\,2\,.\,(k+l)(k+l+1)} + \cdots\Bigr\}</m> annimmt. Der in der Klammer befindliche Ausdruck stellt aber eine Gauss'sche hypergeometrische Reihe mit dem vierten Argument 1 dar, welche den Werth <m>\frac{\Gamma(k+l)\, \Gamma(k-b)}{\Gamma(k)\, \Gamma(k+l-b)}</m> hat. Da nun <m>\overline{E}(k, l)</m> gleich dem Quotienten <m>\frac{\Gamma(k)\, \overline{\Gamma}(l)}{\Gamma(k+l)}</m> ist, so ergiebt sich das Doppelintegral <xref ref="pochhammer-1895-eq-52" text="custom">(52)</xref> in der That als identisch mit dem Producte <m>\displaystyle e^{\pi i(b+l)}\, \overline{E}(a, b)\, \frac{\Gamma(k-b)\, \overline{\Gamma}(l)}{\Gamma(k-b+l)} = e^{\pi i(b+l)}\, \overline{E}(a, b)\, \overline{E}(k-b, l).</m></fn>
+            <!-- page 604 (PDF 608) -->
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-52" number="yes">\left\{\begin{aligned} \amp \barint_1^{(0)} v^{b-1} (1-v)^{a-1}\, dv \barint_1^{(0)} u^{l-1} (1-u)^{k-1} (1-uv)^{-a-b}\, du\\ \amp \qquad = e^{\pi i(b+l)}\, \overline{E}(a, b)\, \overline{E}(k-b, l). \end{aligned}\right.</mrow>
+            </md>
+        </p>
+        <p>
+            Man bilde, indem man in <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> an Stelle von <m>V_2</m> das Integral
+            <!-- As printed: the power of u in this integral is u^{beta-sigma} (read at 600 dpi), against u^{beta-rho} in (53). -->
+            <md>
+                <mrow>\barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\sigma} (u-1)^{\varrho-\alpha-1}\, du</mrow>
+            </md>
+            nimmt, das Doppelintegral
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-53" number="yes">\barint_{-\infty}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (u-1)^{\varrho-\alpha-1}\, du.</mrow>
+            </md>
+            Dasselbe liefert, wenn <m>e^{\frac{x}{v}}</m> nach Potenzen von <m>x</m> entwickelt wird, die Reihe
+            <md>
+                <mrow>\mathfrak{P}_0 + \mathfrak{P}_1\, \frac{x}{1} + \mathfrak{P}_2\, \frac{x^2}{1\,.\,2} + \cdots + \mathfrak{P}_v\, \frac{x^v}{1\,.\,2\ldots v} + \cdots,</mrow>
+            </md>
+            in der <m>\mathfrak{P}_v</m> die Constante
+            <md>
+                <mrow>\barint_{-\infty}^{(0)} v^{-\sigma-v}\, dv \barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (u-1)^{\varrho-\alpha-1}\, du</mrow>
+            </md>
+            bedeutet. Man substituirt
+            <md>
+                <mrow>u = \frac{1}{1-u_1}, \quad v = \frac{v_1}{v_1-1},</mrow>
+            </md>
+            so dass <m>u_1 = \frac{u-1}{u}</m>, <m>v_1 = \frac{v}{v-1}</m> ist. Der Weg der Variable <m>u</m> möge aus einem (in beiden Richtungen durchlaufenen) Abschnitte der positiven reellen Axe und einem kleinen Kreise um den Punkt 1 bestehen, der Weg der Variable <m>v</m> aus einem Abschnitt der negativen reellen Axe und einem kleinen Kreise um den Nullpunkt. Dann ergiebt sich sowohl für <m>u_1</m> als für <m>v_1</m> ein Weg, der vom Punkte 1 ausgeht und den Nullpunkt in positiver Drehungsrichtung umkreist. Es entsteht auf diese Weise für <m>\mathfrak{P}_v</m> die Gleichung
+            <md>
+                <mrow>\mathfrak{P}_v = (-1)^{\sigma+v-1} \barint_1^{(0)} v_1^{-\sigma-v} (1-v_1)^{\beta+v-1}\, dv_1 \barint_1^{(0)} u_1^{\varrho-\alpha-1} (1-u_1)^{\alpha-\sigma} (1-u_1 v_1)^{\sigma-\beta-1}\, du_1.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Anwendung der Formel <xref ref="pochhammer-1895-eq-52" text="custom">(52)</xref> giebt nun
+            <md>
+                <mrow>\mathfrak{P}_v = e^{\pi i(\varrho-\alpha)}\, \overline{E}(\beta+v, 1-\sigma-v)\, \overline{E}(\alpha+v, \varrho-\alpha),</mrow>
+            </md>
+            so dass, nach Berücksichtigung der Reductionsformel
+            <md>
+                <mrow>\overline{E}(a, b-v) = (-1)^v\, \frac{(a+b-1)(a+b-2)\ldots(a+b-v)}{(b-1)(b-2)\ldots(b-v)}\, \overline{E}(a, b)</mrow>
+            </md>
+            <!-- page 605 (PDF 609) -->
+            und der analogen in <xref ref="pochhammer-1895-s1" text="custom">§ 1</xref> angegebenen Formel für <m>\overline{E}(a+v, b)</m>, die Grösse <m>\mathfrak{P}_v</m> in den Ausdruck
+            <md>
+                <mrow>e^{\pi i(\varrho-\alpha)}\, \frac{\alpha(\alpha+1)\ldots(\alpha+v-1)\, \beta(\beta+1)\ldots(\beta+v-1)}{\varrho(\varrho+1)\ldots(\varrho+v-1)\, \sigma(\sigma+1)\ldots(\sigma+v-1)}\, \overline{E}(\beta, 1-\sigma)\, \overline{E}(\alpha, \varrho-\alpha)</mrow>
+            </md>
+            übergeht. Somit wird für das Doppelintegral <xref ref="pochhammer-1895-eq-53" text="custom">(53)</xref> die Gleichung
+            <md>
+                <mrow xml:id="pochhammer-1895-eq-54" number="yes">\left\{\begin{aligned} \amp \barint_{-\infty}^{(0)} e^{\frac{x}{v}}\, v^{-\sigma}\, dv \barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (u-1)^{\varrho-\alpha-1}\, du\\ \amp = e^{\pi i(\varrho-\alpha)}\, \overline{E}(\alpha, \varrho-\alpha)\, \overline{E}(\beta, 1-\sigma)\, F(\alpha, \beta; \varrho, \sigma; x) \end{aligned}\right.</mrow>
+            </md>
+            erhalten.
+        </p>
+    </section>
 </chapter>

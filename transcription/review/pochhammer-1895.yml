@@ -1,0 +1,17 @@
+entry: pochhammer-1895
+decisions:
+  - pdf_page: 592
+    where: "§ 1, display (19), first row, upper index of the integral"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the index without its opening parenthesis, 'B, 0, B-, 0-)' (seen in the zoom). The transcription had added the parenthesis. It is now kept as printed, with a comment marking it as a misprint."
+  - pdf_page: 598
+    where: "§ 2, display after 'Also ist für den genannten Integrationsweg', upper index of the integral"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints ')A)' with the first parenthesis turned (seen in the zoom). The transcription had set it right as (A). It is now kept as printed, with a comment marking it as a misprint."
+summary: "Both findings were real: two parenthesis misprints in integration-path indices (PDF 592, 598) had been quietly corrected. Both are now kept as printed, each with a comment. Nothing else was changed."
