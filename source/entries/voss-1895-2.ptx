@@ -1,8 +1,361 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="voss-1895-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 133 (PDF 137) -->
     <title>Ueber conforme Abbildung</title>
+    <!-- Byline as printed: "Von A. Voss in Würzburg." -->
     <author>A. Voss</author>
-    <p>
-        Not yet transcribed (printed pages 133-143).
-    </p>
+
+    <!-- Equations are numbered afresh in each section (§ I: (1)-(6), (4a)-(6a); § II: (1)-(5); § III: (1), (1)), so every printed label is written by hand with \tag. -->
+    <!-- The quantities belonging to the second direction delta are printed in an upright sans-serif face (A, B; and Gamma, Pi for C, R).  They are written \mathsf{A}, \mathsf{B}, \Gamma, \Pi. -->
+    <introduction>
+        <p>
+            Wenn eine Fläche <m>F</m> Punkt für Punkt auf eine zweite Fläche <m>F'</m> analytisch bezogen ist, so bleibt das Doppelverhältniss der Tangenten von irgend vier durch einen Punkt <m>P</m> von <m>F</m> verlaufenden analytischen Curven ungeändert. Bei conformer Abbildung insbesondere, wo auch die Richtungen der Minimalcurven erhalten bleiben, bleiben daher die Winkel zwischen den Tangenten irgend zweier durch <m>P</m> gehenden Curven ebenfalls erhalten. Man pflegt hiernach die conforme Abbildung als eine solche zu bezeichnen, bei der unendlich kleine Dreiecke auf <m>F</m> in ähnliche auf <m>F'</m> übergeführt werden.
+        </p>
+        <p>
+            Hierbei handelt es sich offenbar um Beziehungen zwischen den von <m>P</m> und dem correspondirenden Punkte <m>P'</m> auf der zweiten Fläche auslaufenden entsprechenden <em>Tangentenbüscheln</em>.
+        </p>
+        <p>
+            Auf einer anderen Auffassung scheint es mir zu beruhen, wenn man, wie es vielfach geschieht, die conforme Punkttransformation als eine Aehnlichkeitstransformation im unendlich Kleinen bezeichnet, bei welcher also die Anordnung der zu <m>P</m> benachbarten Punkte ähnlich derjenigen der zu <m>P'</m> benachbarten gedacht wird. Hier handelt es sich nicht um ein Tangentenbüschel, sondern um die Gesammtheit der <em>Halbstrahlen</em>, welche von einem Punkte <m>P</m> und dem correspondirenden <m>P'</m> in den Tangentenebenen gezogen werden. Denn unter einer Aehnlichkeit in den kleinsten Theilen wird man zunächst nur verstehen können, dass zwischen den correspondirenden Paaren von Längenelementen
+            <md>
+                ds,\ ds_1;\ \delta s,\ \delta s_1
+            </md>
+            die Proportion
+            <md>
+                \frac{ds}{\delta s} = \frac{ds_1}{\delta s_1}
+            </md>
+            besteht, und dass die Winkel zwischen den Elementen
+            <md>
+                (ds,\ \delta s),\ (ds_1,\ \delta s_1)
+            </md>
+            gleich sind.
+        </p>
+        <!-- page 134 (PDF 138) -->
+        <p>
+            Eine Aehnlichkeit in diesem strengen Sinne kann aber auch im unendlich Kleinen nur dann<!-- A speck before "dann" is not a mark of the text. --> bestehen, wenn sie auch für endliche Gebiete stattfindet. Denn wenn z. B. zwei Ebenen so auf einander bezogen sind, dass die um correspondirende Punkte herumliegenden Winkel <em>sensu rigoroso</em> gleich sind, so ist die Beziehung keine andere als die der Aehnlichkeit überhaupt. Unter jener Voraussetzung müssen nämlich auch zwei Elemente <m>ds;\ \delta s</m>, von denen das eine die Rückwärtsverlängerung des anderen bildet, in zwei ebenso beschaffene Elemente <m>ds_1</m>, <m>\delta s_1</m>, also gerade Linien der ersten Ebene in gerade Linien der zweiten übergehen. Und ebenso zieht die Voraussetzung der strengen Proportionalität der von correspondirenden Punkten auslaufenden Längenelemente wieder schon für sich die Aehnlichkeit überhaupt nach sich, wie man sofort erkennt, wenn man sich ein unendlich kleines reguläres Sechseck mit dem Mittelpunkte <m>P</m> transformirt denkt, dessen Diagonalen dann in die des entsprechenden regulären Sechsecks übergehen, womit man auf die frühere Voraussetzung zurückgeführt wird.
+        </p>
+        <p>
+            Die Vorstellung, dass bei conformer Beziehung in unmittelbarer Nähe der Punkte <m>P</m> und <m>P'</m> eine ähnliche Vertheilung der entsprechenden Punkte im strengen Sinne stattfinde, ist daher nicht zutreffend. Hierüber wird freilich kein Zweifel bestehen; auch liegt die analytische Erklärung auf der Hand: die Krümmungen correspondirender Curven, als abhängig von Elementen zweiter Ordnung, bleiben eben nicht erhalten.
+        </p>
+        <p>
+            Aber damit wird die geometrische Auffassung auf die ganz allgemeine Vorstellung reducirt, dass, je kleiner die verglichenen Bereiche angenommen werden, um so mehr eine Aehnlichkeit hervortrete, während der <em>Grad</em> dieser Annäherung unentschieden bleibt. Auch würde man zwei infinitesimale Bereiche schon dann ähnlich nennen müssen, wenn <em>nur an den correspondirenden Stellen</em> <m>P</m> und <m>P'</m> Proportionalität der Coefficienten <m>e</m>, <m>f</m>, <m>g</m> des Längenelementes der ersten Fläche mit den <m>e'</m>, <m>f'</m>, <m>g'</m> der zweiten stattfindet. Ist nun dieser Fall völlig <em>gleichwerthig</em> mit dem der conformen Beziehung,<!-- The comma is printed low and broken. --> wo die eben erwähnte Proportionalität durchweg stattfindet, also nicht allein <m>e' = ke</m> u. s. w. sondern namentlich auch <m>de' = k\,de + e\,dk</m> u. s. w. ist? Ferner wird man den Fall <m>k = 1</m> als Congruenz der genannten Bereiche zu bezeichnen haben. Aber wie unterscheidet sich derselbe von der isometrischen Beziehung <m>e' = e</m> u. s. w., wo <m>k</m> durchweg den Werth Eins hat?
+        </p>
+        <p>
+            Da die sich hieran schliessenden <mdash/> wenn auch sehr elementaren <mdash/> Fragen bisher nicht behandelt zu sein scheinen, hielt ich es nicht für überflüssig, eine genauere Discussion der Verhältnisse in der unmittelbaren Nähe eines Paares correspondirender Punkte zweier analytisch auf einander bezogenen Flächenstücke zu geben, bei welcher festgestellt wird, <em>wie sich dieselben modificiren, wenn man von dem allgemeinen
+            <!-- page 135 (PDF 139) -->
+            Falle, wo nur an diesen beiden Stellen Proportionalität der Coefficienten der Längenelemente stattfindet, zu dem der Isometrie beider Flächen übergeht.</em> Ohne eine solche genauere Erörterung dürfte die vielfach benutzte Ausdrucksweise, nach welcher bei jeder analytischen Beziehung im unendlich Kleinen zufolge des linearen Charakters der infinitesimalen Transformationen einfach die Verhältnisse der linearen Transformationen mit constanten Coefficienten vorliegen, nur eine sehr unbestimmte sein.
+        </p>
+        <p>
+            Den Fall der allgemeinen Punkttransformation hier mit hineinzuziehen, habe ich unterlassen, um nicht diesen an und für sich elementaren Gegenstand durch Betrachtung von Doppelverhältnissen noch weitläufiger erscheinen zu lassen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. (printed with an Arabic 1 in the heading; the text cites this section as "§ I", once as "§ 1") -->
+    <section xml:id="voss-1895-2-s1">
+        <title/>
+        <p>
+            Durch den Punkt <m>P</m> sei auf der Fläche eine beliebige (analytische) Curve gezogen, auf der ein weiterer Punkt <m>Q</m> heisse. Alsdann verstehe ich unter der <em>Entfernung <m>PQ</m> die Länge der Sehne <m>PQ</m></em> und ebenso unter <m>\Theta</m> <em>den Winkel <m>QPR</m> des geradlinigen Dreiecks <m>QPR</m></em>, welches von den auf zwei solchen Curven gelegenen Punkten <m>Q</m> und <m>R</m> mit <m>P</m> gebildet wird. Zuwachse, welche sich auf Punkte der ersten Curve beziehen, sollen durch <m>d</m>; solche, welche der zweiten angehören, durch <m>\delta</m> bezeichnet werden. Im Folgenden wird es sich um eine Entwickelung der Grössen <m>PQ</m> und <m>\cos\Theta</m> nach den unabhängigen Variabeln <m>u</m> und <m>v</m> handeln, auf welche die Fläche bezogen ist. Dabei haben dann die Fundamentalgrössen <m>e</m>, <m>f</m>, <m>g</m>; <m>E</m>, <m>F</m>, <m>G</m> erster und zweiter Ordnung in Betracht zu kommen, sowie die folgende Gruppe von Formeln, in denen die beigefügten Indices <m>u</m>, <m>uu</m>, <m>v \ldots</m> Differentialquotienten nach den betreffenden Variabeln anzeigen und das Summationszeichen sich auf die Vereinigung der drei gleichartigen Ausdrücke für <m>x</m>, <m>y</m> und <m>z</m> bezieht:
+            <!-- The label (1) is printed beside the fourth line of the group. -->
+            <md>
+                <mrow>\sum x_u^2 = e, \quad \sum x_u x_v = f, \quad \sum x_v^2 = g,</mrow>
+                <mrow>\sum x_u x_{uu} = \frac{1}{2}\, e_u, \quad \sum x_v x_{uv} = \frac{1}{2}\, g_u,</mrow>
+                <mrow>\sum x_u x_{uv} = \frac{1}{2}\, e_v, \quad \sum x_v x_{vv} = \frac{1}{2}\, g_v,</mrow>
+                <mrow xml:id="voss-1895-2-s1-eq-1">\sum x_u x_{vv} = f_v - \frac{1}{2}\, g_u, \quad \sum x_v x_{uu} = f_u - \frac{1}{2}\, e_v, \tag{1}</mrow>
+                <mrow>\sum x_u x_{uuu} = \frac{1}{2}\, e_{uu} - \sum x_{uu}^2,</mrow>
+                <mrow>\sum x_v x_{uuu} = f_{uu} - \frac{1}{2}\, e_{uv} - \sum x_{uu} x_{uv},</mrow>
+                <mrow>\sum x_u x_{uuv} = \frac{1}{2}\, e_{uv} - \sum x_{uv} x_{uu},</mrow>
+                <!-- page 136 (PDF 140) -->
+                <mrow>\sum x_v x_{uuv} = f_{uv} - \frac{1}{2}\, e_{vv} - \sum x_{uu} x_{vv} = \frac{1}{2}\, g_{uu} - \sum x_{uv}^2,</mrow>
+                <!-- As printed: the second "=" of this line (before the last sum) is "=", not "-" (read at 600 dpi). -->
+                <mrow>\sum x_u x_{uvv} = f_{uv} - \frac{1}{2}\, g_{uu} - \sum x_{uu} x_{vv} = \frac{1}{2}\, e_{vv} = \sum x_{uv}^2,</mrow>
+                <mrow>\sum x_v x_{uvv} = \frac{1}{2}\, g_{uv} - \sum x_{uv} x_{vv},</mrow>
+                <mrow>\sum x_u x_{vvv} = f_{vv} - \frac{1}{2}\, g_{uv} - \sum x_{uv} x_{vv},</mrow>
+                <mrow>\sum x_v x_{vvv} = \frac{1}{2}\, g_{vv} - \sum x_{vv}^2.</mrow>
+            </md>
+            Unter <m>\Theta_0</m> soll der <em>Grenzwerth von</em> <m>\Theta</m> verstanden werden, so dass
+            <md>
+                <mrow>\cos\Theta_0 \amp = \frac{e\,du\,\delta u + f(du\,\delta v + dv\,\delta u) + g\,dv\,\delta v}{ds\,\delta s},</mrow>
+                <mrow>\sin\Theta_0 \amp = \frac{\sqrt{eg - f^2}\,(du\,\delta v - dv\,\delta u)}{ds\,\delta s}</mrow>
+            </md>
+            zu nehmen ist.
+        </p>
+        <p>
+            Man erhält dann <em>inclusive der Grössen dritter Ordnung</em> aus <xref ref="voss-1895-2-s1-eq-1" text="custom">(1)</xref> die Formel
+            <md>
+                <mrow xml:id="voss-1895-2-s1-eq-2">dx\,\delta x + dy\,\delta y + dz\,\delta z \amp = e\,du\,\delta u + f(du\,\delta v + dv\,\delta u) + g\,dv\,\delta v \tag{2}</mrow>
+                <mrow>\amp \quad + \frac{1}{4}[du\,\delta u\,(de + \delta e) + (dv\,\delta u + du\,\delta v)(df + \delta f)</mrow>
+                <mrow>\amp \qquad + dv\,\delta v\,(dg + \delta g)]</mrow>
+                <mrow>\amp \quad + \frac{1}{2}[e(\delta u\,d^2u + du\,\delta^2u)</mrow>
+                <mrow>\amp \qquad + f(du\,\delta^2v + \delta u\,d^2v + \delta v\,d^2u + dv\,\delta^2u)</mrow>
+                <mrow>\amp \qquad + g(dv\,\delta^2v + \delta v\,d^2v)]</mrow>
+                <!-- As printed: "[e_v - f_u)" with no opening round bracket, and "(du δu - dv δu)" (both read at 600 dpi). -->
+                <mrow>\amp \quad + \frac{1}{4}[e_v - f_u)(\delta u - du) + (f_v - g_u)(\delta v - dv)]</mrow>
+                <mrow>\amp \qquad (du\,\delta u - dv\,\delta u)</mrow>
+                <mrow>\amp \quad + \cdots</mrow>
+            </md>
+            und insbesondere für <m>\delta = d</m>
+            <md>
+                <mrow>dx^2 + dy^2 + dz^2 \amp = ds^2 + \frac{1}{2}[du^2 de + 2du\,dv\,df + dv^2 dg]</mrow>
+                <mrow>\amp \quad + e\,du\,d^2u + f(du\,d^2v + dv\,d^2u) + g(dv\,d^2v) + \cdots</mrow>
+            </md>
+            oder, wenn zur Abkürzung
+            <md>
+                <mrow>A \amp = du^2 de + 2du\,dv\,df + dv^2 dg,</mrow>
+                <mrow>B \amp = e\,du\,d^2u + f(du\,d^2v + dv\,d^2u) + g\,dv\,d^2v</mrow>
+            </md>
+            gesetzt wird und die den <m>\delta</m> entsprechenden Grössen durch <m>\mathsf{A}</m> und <m>\mathsf{B}</m> bezeichnet werden
+            <md xml:id="voss-1895-2-s1-eq-3">
+                PQ^2 = ds^2 + \frac{1}{2} A + B + \cdots \tag{3}
+            </md>
+            <!-- page 137 (PDF 141) -->
+            also:
+            <!-- As printed: no "+" before the dots. -->
+            <md>
+                PQ = ds\left[1 + \frac{1}{4}\,\frac{A}{ds^2} + \frac{1}{2}\,\frac{B}{ds^2} \cdots\right]
+            </md>
+            und
+            <!-- As printed: the opening square bracket is not closed, and the last fraction is B over ds^2 (sans-serif B over d s^2, read at 600 dpi). -->
+            <md>
+                \frac{PQ}{PR} = \frac{ds}{\delta s}\Bigl[1 + \frac{1}{4}\Bigl(\frac{A}{ds^2} - \frac{\mathsf{A}}{\delta s^2}\Bigr) + \frac{1}{2}\Bigl(\frac{B}{ds^2} - \frac{\mathsf{B}}{ds^2}\Bigr) + \cdots.
+            </md>
+            Wird nun vorausgesetzt, dass an der correspondirenden Stelle <m>P'</m> einer zweiten Fläche die Bedingungen
+            <md xml:id="voss-1895-2-s1-eq-4">
+                e' = ke, \quad f' = kf, \quad g' = kg \tag{4}
+            </md>
+            bestehen, so folgt, wenn die entsprechenden Grössen wie bisher durch den beigefügten Index 1 angedeutet werden,
+            <md xml:id="voss-1895-2-s1-eq-5">
+                P'Q' - \sqrt{k}\, PQ = \frac{\sqrt{k}}{4\,ds}\Bigl(\frac{A_1}{k} - A\Bigr) + \cdots, \tag{5}
+            </md>
+            <md xml:id="voss-1895-2-s1-eq-6">
+                \frac{P'Q'}{P'R'} - \frac{PQ}{PR} = \frac{ds}{4\,\delta s}\Bigl(\frac{A_1}{ds_1^2} - \frac{\mathsf{A}_1}{\delta s_1^2} - \Bigl(\frac{A}{ds^2} - \frac{\mathsf{A}}{\delta s^2}\Bigr)\Bigr) + \cdots \tag{6}
+            </md>
+            und insbesondere, wenn mit den Bedingungen <xref ref="voss-1895-2-s1-eq-4" text="custom">(4)</xref> zugleich noch die folgenden
+            <md xml:id="voss-1895-2-s1-eq-4a">
+                de' = k\,de + e\,dk, \quad df' = k\,df + f\,dk, \quad dg' = k\,dg + g\,dk \tag{4a}
+            </md>
+            erfüllt sind,
+            <md xml:id="voss-1895-2-s1-eq-5a">
+                P'Q' - \sqrt{k}\, PQ = \frac{ds\,dk}{4\sqrt{k}} + \cdots, \tag{5a}
+            </md>
+            <md xml:id="voss-1895-2-s1-eq-6a">
+                \frac{P'Q'}{P'R'} - \frac{PQ}{PR} = \frac{ds}{4\,\delta s}\,\frac{dk - \delta k}{k} + \cdots. \tag{6a}
+            </md>
+            Hieraus folgt: <em>Im allgemeinen, d. h. unter Voraussetzung der Bedingungen <xref ref="voss-1895-2-s1-eq-4" text="custom">(4)</xref> wird die Differenz <m>P'Q' - \sqrt{k}\, PQ</m> von der zweiten Ordnung, für drei durch die Gleichung</em>
+            <md>
+                \frac{A_1}{k} - A = 0
+            </md>
+            <em>bestimmte Fortschreitungsrichtungen aber von höherer als zweiter Ordnung unendlich klein, während die Differenz correspondirender Längenverhältnisse ein unendlich kleines erster Ordnung wird.</em>
+        </p>
+        <p>
+            Finden auch noch die Bedingungen <xref ref="voss-1895-2-s1-eq-4a" text="custom">(4a)</xref> statt, <em>so fallen zwei von den genannten drei Fortschreitungsrichtungen mit den der Minimalcurven, welche sich an der Stelle <m>P</m>, <m>P'</m> auf beiden Flächen entsprechen, zusammen, während die dritte durch <m>dk = 0</m> gegeben ist.</em>
+        </p>
+        <p>
+            Nur dann, wenn das Differential von <m>k</m> an der Stelle <m>P</m> verschwindet, also allgemein zu reden, <m>k</m> ein Maximum oder Minimum ist, wird die Differenz der Verhältnisse correspondirender Längenelemente für <em>jede</em> Richtung von höherer als der ersten Ordnung unendlich klein.
+        </p>
+        <p>
+            <!-- As printed: "Formelu" (a turned n, read at 600 dpi). -->
+            Um den Formelu <xref ref="voss-1895-2-s1-eq-5a" text="custom">(5a)</xref>, <xref ref="voss-1895-2-s1-eq-6a" text="custom">(6a)</xref> eine geometrische Bedeutung zu geben, bezeichne man den Winkel, den die Richtung <m>du</m>, <m>dv</m> mit der ausgezeichneten
+            <!-- page 138 (PDF 142) -->
+            Richtung <m>dk = 0</m> macht, durch <m>a</m> und entsprechend für <m>\delta u</m>, <m>\delta v</m> durch <m>\alpha</m>. Versteht man wie üblich unter <m>\Delta_1(k)</m> den ersten Differentialparameter von <m>k</m>, so ist
+            <md>
+                dk = \sin a\; ds \sqrt{\Delta_1(k)}
+            </md>
+            also
+            <!-- The labels (5a), (6a) are printed a second time here, for the new forms of the same two formulas. -->
+            <md xml:id="voss-1895-2-s1-eq-5a-2">
+                P'Q' - \sqrt{k}\, PQ = \frac{ds^2}{4\sqrt{k}}\sqrt{\Delta_1(k)}\, \sin a, \tag{5a}
+            </md>
+            <md xml:id="voss-1895-2-s1-eq-6a-2">
+                \frac{P'Q'}{P'R'} - \frac{PQ}{PR} = \frac{\sqrt{\Delta_1(k)}}{4k}(\sin a\, ds - \sin\alpha\, \delta s)\cdot\frac{ds}{\delta s} \tag{6a}
+            </md>
+            also, wenn man festsetzt, dass die Längenelemente <m>ds</m> und <m>\delta s</m> als gleich betrachtet werden sollen,
+            <md>
+                \frac{P'Q'}{P'R'} - \frac{PQ}{PR} = \frac{\sqrt{\Delta_1(k)}}{2k}\, ds \sin\frac{\Theta_0}{2} \cos\Bigl(\frac{a + \alpha}{2}\Bigr).
+            </md>
+            Unter dieser Voraussetzung <em>wird also die Differenz der Verhältnisse correspondirender Längenelemente für solche Richtungen, die symmetrisch zur Normalen von <m>dk = 0</m> liegen, von höherer als der ersten Ordnung unendlich klein.</em>
+        </p>
+    </section>
+
+    <!-- Original: § II. -->
+    <section xml:id="voss-1895-2-s2">
+        <title/>
+        <p>
+            Um nun auch die Beziehungen für correspondirende Winkel <m>\Theta</m> und <m>\Theta_1</m> zwischen den Längenelementen <m>PQ</m>, <m>PR</m>; <m>P'Q'</m>, <m>P'R'</m> zu erhalten, multiplicire man die Formel für die geodätische Krümmung <m>\frac{1}{R}</m> einer durch den Punkt <m>P</m> gehenden Curve
+            <!-- The determinant is printed with each row on two lines: the first entry above, the second below it. -->
+            <md>
+                <mrow xml:id="voss-1895-2-s2-eq-1">\sqrt{eg - f^2}\;\frac{ds^3}{R} - (eg - f^2)(du\,d^2v - dv\,d^2u) \tag{1}</mrow>
+                <mrow>= \begin{vmatrix} e\,du + f\,dv \amp du^2 \sum x_u x_{uu} + 2du\,dv \sum x_u x_{uv} + dv^2 \sum x_u x_{vv} \\ f\,du + g\,dv \amp du^2 \sum x_v x_{uu} + 2du\,dv \sum x_v x_{uv} + dv^2 \sum x_v x_{vv} \end{vmatrix}</mrow>
+            </md>
+            mit der Determinante <m>(du\,\delta v - dv\,\delta u)</m>. Alsdann entsteht, wenn die linke Seite von <xref ref="voss-1895-2-s2-eq-1" text="custom">(1)</xref> durch <m>C</m> bezeichnet wird, die Formel
+            <!-- As printed: the bracket after cos Theta_0 opens "[" and closes ")". -->
+            <md>
+                <mrow>C(du\,\delta v - dv\,\delta u) \amp = \frac{ds^2}{2}[du\,\delta u\,de + df(du\,\delta v + dv\,\delta u) + dv\,\delta v\,dg]</mrow>
+                <mrow>\amp \quad - \frac{ds\,\delta s}{2}\cos\Theta_0 [du^2 de + 2du\,dv\,df + dv^2 dg)</mrow>
+                <mrow>\amp \quad - \frac{ds^2}{2}[du\,\delta v - dv\,\delta u][(e_v - f_u)\,du + (f_v - g_u)\,dv].</mrow>
+            </md>
+        </p>
+        <p>
+            Verwendet man diese, so wie die analoge Formel für <m>\Gamma</m>, welche zu der geodätischen Krümmung <m>\frac{1}{\Pi}</m> nach der Richtung <m>\delta</m> gehört, zur
+            <!-- page 139 (PDF 143) -->
+            Vereinfachung des in <xref ref="voss-1895-2-s1" text="custom">§ 1</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> gegebenen Ausdruckes für <m>dx\,\delta x + dy\,\delta y + dz\,\delta z</m>, so ergiebt sich, wenn man noch berücksichtigt, dass
+            <!-- As printed: "q δv d²v" with an italic q, not g (read at 600 dpi). -->
+            <md>
+                <mrow>\amp (eg - f^2)(du\,d^2v - dv\,d^2u)(du\,\delta v - dv\,\delta u)</mrow>
+                <mrow>\amp = ds^2 \bigl(e\,\delta u\,d^2u + f(\delta u\,d^2v + \delta v\,d^2u) + q\,\delta v\,d^2v\bigr)</mrow>
+                <mrow>\amp - ds\,\delta s \cos\Theta_0 \bigl(e\,du\,d^2u + f(dv\,d^2u + du\,d^2v) + g\,dv\,d^2v\bigr)</mrow>
+            </md>
+            ist, durch Entwickelung von
+            <md>
+                \cos\Theta = \frac{dx\,\delta x + dy\,\delta y + dz\,\delta z}{PQ\,.\,PR}
+            </md>
+            nach gehöriger Reduction die Formel
+            <md xml:id="voss-1895-2-s2-eq-2">
+                \cos\Theta = \cos\Theta_0 + \frac{1}{2}\sin\Theta_0 \Bigl(\frac{ds}{R} - \frac{\delta s}{\Pi}\Bigr) + \cdots \tag{2}
+            </md>
+            in welcher das zweite Glied als Factor die Differenz der geodätischen Contingenzwinkel der beiden durch <m>P</m> und <m>Q</m> gelegten Curven enthält.
+        </p>
+        <p>
+            Man kann diese auf etwas weitläufigem Wege gewonnene Formel leicht geometrisch veranschaulichen. Projicirt man nämlich die beiden Sehnen <m>PQ</m>, <m>PR</m> sowie die zugehörigen Curvenelemente auf die Tangentialebene in <m>P</m>, so entstehen <mdash/> man vergleiche die beistehende Figur, in der die Projectionen der Punkte <m>Q</m>, <m>R</m> durch <m>q</m>, <m>r</m> bezeichnet sind <mdash/>
+        </p>
+        <!-- The figure is printed in the middle of the sentence, which goes on after it; the paragraph is divided around it. -->
+        <figure xml:id="voss-1895-2-fig-1">
+            <caption/>
+            <image source="voss-1895-2-figure-1" width="50%">
+                <description><p>Projection auf die Tangentialebene im Punkte P, der links liegt. Von P gehen nach rechts oben zwei Geraden und eine gekrümmte Linie aus: die obere Gerade, die Projection der Sehne Pr, endet im Punkte r; die untere ist die Tangente in P und geht durch den Punkt r'; das Curvenelement Pr'r ist ein Bogen, der von P durch r' nach r führt, und von r' aus ist eine Gerade nach r gezogen, die mit der Tangente in r' den Winkel η bildet. Ebenso gehen von P nach rechts unten die Projection der Sehne Pq bis zum Punkte q, die Tangente durch q' und der Bogen Pq'q; zwischen der Geraden q'q und der Tangente in q' ist der Winkel ε eingezeichnet. Bei P ist der Winkel Θ zwischen den beiden Sehnen und der kleinere Winkel Θ₀ zwischen den beiden Tangenten durch Bogen mit Pfeilspitzen bezeichnet.</p></description>
+            </image>
+        </figure>
+        <p>
+            die Curvenelemente <m>Pq'q</m>, <m>Pr'r</m>, welche mit den Projectionen der Sehnen <m>Pq</m>, <m>Pr</m> die halben geodätischen Contingenzwinkel <m>\frac{\varepsilon}{2}</m>, <m>\frac{\eta}{2}</m> bilden, falls man die Elemente <m>Pq' = q'q</m>, <m>Pr' = r'r</m> annimmt. Alsdann folgt unmittelbar
+            <md>
+                \Theta = \Theta_0 - \frac{1}{2}(\varepsilon - \eta)
+            </md>
+            was mit der Formel <xref ref="voss-1895-2-s2-eq-2" text="custom">(2)</xref> übereinstimmt.
+        </p>
+        <p>
+            Man erhält demnach aus <xref ref="voss-1895-2-s2-eq-2" text="custom">(2)</xref> für die Differenz correspondirender Winkel <m>\Theta</m> und <m>\Theta_1</m> die Formel
+            <!-- page 140 (PDF 144) -->
+            <md xml:id="voss-1895-2-s2-eq-3">
+                \Theta_1 - \Theta = \frac{1}{2}\Bigl[\Bigl(\frac{ds}{R} - \frac{\delta s}{\Pi}\Bigr) - \Bigl(\frac{ds_1}{R_1} - \frac{\delta s_1}{\Pi_1}\Bigr)\Bigr] \tag{3}
+            </md>
+            falls man den beiderseitig auftretenden Factor <m>\sin\Theta_0</m> beseitigt.
+        </p>
+        <p>
+            <em>Dieselbe drückt die unendlich kleine Differenz dieser Winkel, welche beide in erster Annäherung durch <m>\Theta_0</m> gemessen werden, durch die geodätischen Contingenzwinkel ihrer Schenkel aus.</em>
+        </p>
+        <p>
+            Hierbei ist freilich zunächst vorauszusetzen, dass <m>\Theta_0</m> ein von 0 oder <m>\pi</m> verschiedener Winkel ist. Denn, wenn z. B. die Incremente <m>du</m>, <m>dv</m>, <m>d^2u</m>, <m>d^2v</m>; <m>\delta u</m>, <m>\delta v</m>, <m>\delta^2u</m>, <m>\delta^2v</m> ein und derselben analytischen Curve durch den Punkt <m>P</m> angehören, also
+            <!-- As printed: "dv =" in the second line, where d²v would be expected. -->
+            <md>
+                <mrow>du = -\delta u, \quad dv = -\delta v,</mrow>
+                <mrow>d^2u = \delta^2u, \quad dv = \delta^2v</mrow>
+            </md>
+            ist, so fällt das Glied dritter Ordnung in <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> fort, und man erhält aus <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> durch Uebergang zu den Gliedern höherer Ordnung einfach die Formel für den Halbmesser der Krümmung der Curve im Punkte <m>P</m>.
+        </p>
+        <p>
+            Andererseits folgt aus der Formel <xref ref="voss-1895-2-s2-eq-3" text="custom">(3)</xref>, dass die Differenz für die Summe zweier Winkel gleich der Summe der Differenzen für die einzelnen Summanden ist. Alsdann ergiebt sich aber für die Differenz zweier Winkel, die beide in erster Annäherung gleich <m>\pi</m> sind, und deren Schenkel den Fortschreitungsrichtungen <m>\delta u = -du</m>, <m>\delta v = -dv</m> entsprechen, der Werth:
+            <md xml:id="voss-1895-2-s2-eq-4">
+                \frac{ds}{R} - \frac{ds_1}{R_1} \tag{4}
+            </md>
+            weil nach der zu Anfang dieses Paragraphen benutzten Formel <xref ref="voss-1895-2-s2-eq-1" text="custom">(1)</xref> für die geodätische Krümmung der Werth von <m>\Pi</m> dem von <m>R</m> entgegengesetzt gleich ist.
+        </p>
+        <p>
+            Um dies anscheinend paradoxe Verhalten zu erklären, muss man bedenken, <em>dass die Gesammtheit der Halbstrahlen <m>PQ</m>, <m>PR, \ldots</m> einen unendlich flachen Kegelmantel bildet.</em> Nun kann man die Winkel zwischen den Erzeugenden eines Kegels in <em>zweierlei</em> Sinn messen, einerseits <em>im dreidimensionalen Raume</em>, andererseits <em>in der Mantelfläche des Kegels.</em>
+        </p>
+        <p>
+            Im <em>ersten</em> Fall gelangt man, wenn man zwei <q>diametral gegenüberliegende</q> Kanten des Kegels als Elemente ein und derselben Curve auffasst, zu dem gewöhnlichen Contingenzwinkel, im <em>zweiten</em> dagegen gelangt man an der Gränze zu demjenigen Winkel, dessen Differenz von den ihm correspondirenden durch den Ausdruck <xref ref="voss-1895-2-s2-eq-4" text="custom">(4)</xref> gegeben ist. Für den Fall, dass die beiden aufeinander bezogenen Flächen Ebenen sind, fällt die eine Auffassung mit der anderen zusammen; in der That geht ja auch hier die geodätische Krümmung in die totale über.
+        </p>
+        <!-- page 141 (PDF 145) -->
+        <p>
+            Nach der zu Anfang dieses Paragraphen angeführten Formel für <m>\frac{ds}{R}</m> ist nun aber, unter Voraussetzung der Bedingungen <xref ref="voss-1895-2-s1-eq-4" text="custom">(4)</xref> des <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, der Ausdruck <xref ref="voss-1895-2-s2-eq-4" text="custom">(4)</xref> <em>nur abhängig von der Richtung <m>du</m>, <m>dv</m>,</em> nicht etwa von den <em>zweiten Incrementen</em> <m>d^2u</m>, <m>d^2v</m>. Das heisst: <em>die Differenz der geodätischen Contingenzwinkel zweier entsprechender Curven ist nur von der Richtung der Tangente dieser Curven abhängig. Diese für jede Richtung charakteristische Grösse mag daher als die ihr zugehörige geodätische Abweichung bezeichnet werden.</em> Alsdann hat man den Satz:
+        </p>
+        <!-- Original: unheaded italic statement introduced by "den Satz:"; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="voss-1895-2-satz-abweichung">
+            <statement>
+                <p>
+                    Die Differenz zweier correspondirender Winkel ist gleich der halben Differenz der geodätischen Abweichungen ihrer Schenkel.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dabei giebt es im allgemeinen wieder <em>drei</em> Richtungen, deren geodätische Abweichungen gleich Null sind. Sind aber auch noch die Bedingungen <xref ref="voss-1895-2-s1-eq-4a" text="custom">(4a)</xref> des <xref ref="voss-1895-2-s1" text="custom">§ I</xref> erfüllt, <em>so fallen zwei derselben mit den Richtungen der Minimalcurven durch <m>P</m> zusammen.</em> Man erhält nämlich jetzt durch Einsetzen von <m>de' = k\,de + e\,dk</m> u. s. w. in den Ausdruck für die geodätische Krümmung aus <xref ref="voss-1895-2-s2-eq-3" text="custom">(3)</xref>
+            <md xml:id="voss-1895-2-s2-eq-5">
+                \Theta_1 - \Theta = \frac{1}{4k}\sqrt{(eg - f^2)}\,[(ek_v - fk_u)(du - \delta u) + (fk_v - gk_u)(dv - \delta v)], \tag{5}
+            </md>
+            mithin für die geodätische Abweichung, welche zur Richtung <m>du</m>, <m>dv</m> gehört,
+            <md>
+                \omega = \frac{1}{2k}\sqrt{(eg - f^2)}\,[(ek_v - fk_u)\,du + (fk_v - gk_u)\,dv].
+            </md>
+            Bezeichnet man, wie früher, den Winkel, den die Richtung <m>du</m>, <m>dv</m> mit der von <m>dk = 0</m> bildet, durch <m>a</m>, so wird
+            <md>
+                \omega = \frac{ds}{2k}\sqrt{\Delta_1(k)}\,\cos a.
+            </md>
+            <em>Das Maximum <m>\omega_0</m> der geodätischen Abweichung entspricht daher der Richtung <m>dk = 0</m>, während für die dazu senkrechte <m>\omega</m> gleich Null wird.</em>
+        </p>
+        <p>
+            Endlich hat man aus <xref ref="voss-1895-2-s2-eq-5" text="custom">(5)</xref>
+            <md>
+                \Theta_1 - \Theta = \frac{\omega_0}{2}(\cos a - \cos\alpha) = -\omega_0 \sin\frac{\Theta_0}{2} \sin\Bigl(\frac{a + \alpha}{2}\Bigr),
+            </md>
+            falls wieder <m>\alpha</m> den der Richtung <m>\delta</m> entsprechenden Winkel bedeutet und <m>ds = \delta s</m> genommen wird. <em>Demnach wird für Winkel, deren Schenkel symmetrisch zu der Richtung <m>dk = 0</m> liegen, die Differenz von höherer als der ersten Ordnung unendlich klein</em>, während das analoge für die Differenz solcher Längenelementsverhältnisse stattfindet, deren Richtungen symmetrisch zu der auf <m>dk = 0</m> senkrechten Richtung liegen.
+        </p>
+        <p>
+            Man veranschauliche sich diese Verhältnisse z. B. bei der Transformation durch reciproke Radien in der Ebene. Die Richtung <m>dk = 0</m>
+            <!-- page 142 (PDF 146) -->
+            ist hier die der Orthogonalkreise zu den Geraden durch das Centrum der Inversion. Jeder Kreis durch zwei in Bezug auf den Inversionskreis conjugirte Punkte geht dabei als Totalfigur in sich über, d. h. die Winkel correspondirender Curvenpaare durch einen Punkt bleiben ungeändert, aber die <em>Anordnung</em> der correspondirenden Punkte auf diesen Curven ist eine ganz andere und befolgt die im Vorstehenden entwickelten Gesetze.
+        </p>
+    </section>
+
+    <!-- Original: § III. -->
+    <section xml:id="voss-1895-2-s3">
+        <title/>
+        <p>
+            Unter Voraussetzung der Bedingungen <xref ref="voss-1895-2-s1-eq-4" text="custom">(4)</xref> oder <xref ref="voss-1895-2-s1-eq-4a" text="custom">(4a)</xref> des <xref ref="voss-1895-2-s1" text="custom">§ I</xref> kann man also zwei infinitesimalen correspondirenden Bereichen Aehnlichkeit zuschreiben, falls Grössen von der Ordnung der linearen Ausdehnung dieser Bereiche als solche erster Ordnung gegen endliche vernachlässigt werden. Eine wesentliche Aenderung findet hierin nicht statt, wenn der Modul <m>k = 1</m> genommen wird. Nur dann, wenn für die betreffende Stelle auch noch das Differential von <m>k</m> verschwindet, wird die Differenz correspondirender Winkel und Längenverhältnisse eine Grösse zweiter Ordnung. Aber auch in diesem Falle liegen noch <em>nicht</em> diejenigen Verhältnisse vor, wie sie bei zwei isometrischen oder ähnlichen Flächen bestehen, wo <m>k</m> durchweg gleich Eins oder constant ist.
+        </p>
+        <p>
+            Zu einer genaueren Untersuchung derselben ist die weitere Entwickelung der Formel <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> des <xref ref="voss-1895-2-s1" text="custom">§ I</xref> erforderlich. In der That finden sich in den Gliedern vierter Ordnung noch die zweiten Differentialquotienten von <m>k</m> vor, so dass selbst, wenn <m>dk</m> gleich Null ist, noch nicht dieselben Umstände vorliegen, als wenn <m>k</m> überhaupt constant ist. Von der Ausführung dieser Entwickelung muss hier abgesehen werden, da für das Folgende nur der Fall, wo <m>k</m> durchweg gleich Eins ist, in Betracht kommen soll.
+        </p>
+        <p>
+            Entwickelt man zunächst das Quadrat der Sehne <m>PQ</m>, so ergiebt sich, mit Weglassung aller derjenigen Glieder, welche nur von den ersten und zweiten Differentialquotienten der Coefficienten des Längenelementes abhängig sind, nach den Formeln <xref ref="voss-1895-2-s1-eq-1" text="custom">(1)</xref> des <xref ref="voss-1895-2-s1" text="custom">§ I</xref> bis zu den Grössen <em>vierter</em> Ordnung inclusive:
+            <md>
+                <mrow xml:id="voss-1895-2-s3-eq-1">PQ^2 = dx^2 + dy^2 + dz^2 \amp = e\,du^2 + 2f\,du\,dv + g\,dv^2 + \cdots \tag{1}</mrow>
+                <mrow>\amp \quad - \frac{1}{12}[E\,du^2 + 2F\,du\,dv + G\,dv^2]^2.</mrow>
+            </md>
+            Man erhält also für zwei isometrische Flächen, wenn man die Krümmungshalbmesser der Normalkrümmung nach der Richtung <m>du</m>, <m>dv</m> durch <m>\varrho</m> und <m>\varrho'</m> bezeichnet
+            <!-- As printed: this display is labelled (1) as well. -->
+            <md xml:id="voss-1895-2-s3-eq-1-2">
+                P'Q' - PQ = -\frac{1}{24}\Bigl(\frac{1}{\varrho'^2} - \frac{1}{\varrho^2}\Bigr) ds^3, \tag{1}
+            </md>
+            in welcher man hier wegen der Gleichheit der geodätischen Krümmungen
+            <!-- page 143 (PDF 147) -->
+            unter <m>\varrho</m> und <m>\varrho'</m> auch die totalen Krümmungen der correspondirenden Curven verstehen kann. <em>Die Differenz correspondirender Entfernungen ist hier also immer eine Grösse dritter Ordnung. Nur für die Richtungspaare der charakteristischen Curven der beiden isometrischen Flächen,</em> deren Realität in der <xref ref="voss-1895" text="custom">vorhergehenden Note über isometrische Flächen</xref> genau untersucht ist, <em>erhöht sich diese Ordnung auf die vierte.</em>
+        </p>
+        <p>
+            Ich entwickele endlich noch die Formel, welche der des <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> entspricht. Da auch <m>EG - F^2</m> nur von den ersten und zweiten Differentialquotienten der <m>e</m>, <m>f</m>, <m>g</m> abhängt, so ergiebt sich, falls wieder alle Glieder fortgelassen werden, die nicht von Einfluss sind, bis inclusive der Grössen <em>vierter</em> Ordnung:
+            <!-- As printed: "q dv δv" with an italic q in the first line, as on PDF 143. -->
+            <md>
+                <mrow>dx\,\delta x + dy\,\delta y + dz\,\delta z \amp = e\,du\,\delta u + f(du\,\delta v + dv\,\delta u) + q\,dv\,\delta v</mrow>
+                <mrow>\amp \quad + \frac{1}{4}[E\,du^2 + 2F\,du\,dv + G\,dv^2]\,[E\,\delta u^2 + 2F\,\delta u\,\delta v</mrow>
+                <mrow>\amp \qquad + G\,\delta v^2]</mrow>
+                <mrow>\amp \quad - \frac{1}{6}[E\,du\,\delta u + F(du\,\delta v + dv\,\delta u) + G\,dv\,\delta v]</mrow>
+                <mrow>\amp \qquad [E(du^2 + \delta u^2) + 2F(du\,dv + \delta u\,\delta v)</mrow>
+                <mrow>\amp \qquad + G(dv^2 + \delta v^2)].</mrow>
+            </md>
+            Und hieraus folgt unter der Voraussetzung <m>ds = \delta s</m>
+            <md>
+                <mrow>\cos\Theta_1 - \cos\Theta \amp = ds\cdot\delta s\Bigl[\frac{1}{4r'\varrho'} - \frac{1}{6}\Bigl(\frac{1}{r'} + \frac{1}{\varrho'}\Bigr)A_1 + \frac{\cos\Theta_0}{24}\Bigl(\frac{1}{r'^2} + \frac{1}{\varrho'^2}\Bigr)\Bigr]</mrow>
+                <mrow>\amp \quad - ds\,\delta s\Bigl[\frac{1}{4r\varrho} - \frac{1}{6}\Bigl(\frac{1}{r} + \frac{1}{\varrho}\Bigr)A + \frac{\cos\Theta_0}{24}\Bigl(\frac{1}{r^2} + \frac{1}{\varrho^2}\Bigr)\Bigr]</mrow>
+            </md>
+            in welcher Formel <m>r</m>, <m>\varrho</m> die auf der ersten Fläche zu den Richtungen <m>d</m>, <m>\delta</m> gehörigen Normalkrümmungen bedeuten, und
+            <md>
+                A = \frac{E\,du\,\delta u + F(du\,\delta v + dv\,\delta u) + G\,dv\,\delta v}{ds\,\delta s}
+            </md>
+            zu nehmen ist. Im allgemeinen wird also hier die Differenz correspondirender Winkel eine Grösse <em>zweiter</em> Ordnung. Hierbei ist natürlich <m>\Theta_0</m> als ein von 0 und <m>\pi</m> verschiedener Winkel vorauszusetzen.
+        </p>
+        <p>
+            Für zwei isometrisch aufeinander bezogene infinitesimale Bereiche findet demnach <em>Congruenz</em> in dem besonderen Sinne statt, dass die Abweichung in den Winkeln und Längenelementsverhältnissen unendlich klein erster Ordnung gegen die lineare Ausdehnung dieser Bereiche wird, während bei conformer Beziehung an denjenigen Stellen, wo der Modul <m>k</m> gleich Eins ist, diese Abweichungen (im allgemeinen) von derselben Ordnung bleiben, wie jene Bereiche selbst.
+        </p>
+        <!-- Original: dateline, set with letterspaced "Würzburg"; a speck over the "i" of "Juli". -->
+        <p>
+            Würzburg im Juli 1894.
+        </p>
+    </section>
 </chapter>

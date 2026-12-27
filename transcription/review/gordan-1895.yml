@@ -1,0 +1,24 @@
+entry: gordan-1895
+decisions:
+  - pdf_page: 610
+    where: "Byline beneath the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book gives only the name in <author> and keeps the full printed byline, place included, in a comment (weber-1895 does the same with 'in München'). The comment here already reads 'Von Paul Gordan in Erlangen.'"
+  - pdf_page: 611
+    where: "Display for d_2 Pi, subscript of p before p_3"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "At 150 dpi the subscript looks like an r. The other reviewer zoomed it at 300 dpi and saw a damaged italic x, and the computation calls for p_x: it is the derivative of p_x^{-1/2}, and no r appears anywhere in the letter. The file reads x and already has a comment saying what the page shows. I could not zoom it myself because Bash (./scan zoom) was denied in this session."
+  - pdf_page: 611
+    where: "Final display, first line, exponent of the last factor p_x"
+    reviewers: [codex]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "Settled on the archive's full-size photograph (zooms g611-final-exp5, g611-final-fives). The numerator is plainly a 3. It has the same rounded top and lower bowl as the 3s of the two -3/2 exponents in line 2 and the 3 of 3/f_3^3. The 5s of the -5/2 exponents in lines 1 and 3, and the 5 of 5/f_3^2, all have a flat top bar and an upright stroke, which this glyph lacks. So the page prints -3/2, and the entry already read it that way. The computation gives -5/2 (this term comes from the p_z^2 part of d_2 Pi), so this is a misprint. Following the standing rule, it is kept as printed, and a misprint comment now stands before the display. The READING 1 mark and the reader note are removed."
+summary: "Three findings from codex, none from the Claude reviewer. The byline is settled by the book's practice and the d_2 Pi subscript is already read as x, with a comment. The archive photograph settles the exponent in the final display as a printed -3/2. The computation gives -5/2, so it is kept as a misprint with a comment, and the reader note is gone."

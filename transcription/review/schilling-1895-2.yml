@@ -1,0 +1,17 @@
+entry: schilling-1895-2
+decisions:
+  - pdf_page: 535
+    where: "§ 5, italic sentence \"Das neue Kreisbogenviereck, welches in Fig. 2 ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the misprint \"welchcs\" (the transcriber's own comment and the reviewer at 300 dpi agree); the text had silently corrected it to \"welches\". It is now kept as printed, with a comment."
+  - pdf_page: 542
+    where: "§ 7, \"Des Näheren sehe man, was bereits im § 17 der Beiträge ...\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "\"sehe man\" is the subjunctive of sehen (\"see ...\"), which the page prints; it is not a misreading of \"sche\"."
+summary: "One reviewer finding was fixed: a printed misprint (\"welchcs\") that had been silently corrected is now kept as printed, with a comment. The automatic check on \"sehe\" was rejected because the word is correct German as printed."

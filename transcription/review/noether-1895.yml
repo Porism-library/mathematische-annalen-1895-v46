@@ -1,0 +1,39 @@
+entry: noether-1895
+decisions:
+  - pdf_page: 466
+    where: "footnote *) (noether-1895-fn-sources), second paragraph: \"Proc. of the R. Soc , Bd. 58\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the page prints \"Soc ,\" with no full stop. The full stop the transcription supplied is removed, and a sic comment now says what is printed."
+  - pdf_page: 475
+    pdf_pages: [475, 476, 477]
+    where: "\"Raumcurven\" (PDF 475, 476, 477)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Raumcurven\". The OCR reads c as e, and once it reads \"Raumcurven\" itself (PDF 475)."
+  - pdf_page: 476
+    where: "\"Raumcurve\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Raumcurve\", and the OCR also reads it so on PDF 476. \"Raumeurve\" is OCR damage."
+  - pdf_page: 477
+    where: "\"dieses Princips\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Princips\", the period's genitive of Princip. \"Prineips\" is the OCR reading c as e."
+  - pdf_page: 483
+    where: "footnote *) (noether-1895-fn-brandes): \"Essay über F. Nietzsche\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the letter after the z has the same shape as the e that follows it, not the round s of \"Essay\" on the same line. The page prints the misprint \"Nietzeche\", which is now kept as printed with a sic comment."
+summary: "Two silent corrections in footnotes are undone. \"Soc\" without a full stop (PDF 466) and the misprint \"Nietzeche\" (PDF 483) are now kept as printed, each with a sic comment. The three OCR-check findings (Raumcurve(n), Princips) were false alarms: in each case the OCR read c as e."

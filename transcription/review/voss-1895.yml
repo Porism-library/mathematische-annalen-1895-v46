@@ -1,0 +1,18 @@
+entry: voss-1895
+decisions:
+  - pdf_page: 103
+    pdf_pages: [103, 104, 105, 128]
+    where: "the word \"Discriminanten\" (also PDF 104, 105, 128)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page plainly prints \"Discriminanten\" (PDF 103, § 1, first line and \"eine der Discriminanten positiv\"). The \"diseriminanten\" form is a misreading in the OCR layer, not in the transcription."
+  - pdf_page: 122
+    where: "§ 3, Nr. 3, first paragraph: \"auf der Gauss'schen Kugel identisch sein\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "On the page \"Gauss'schen\" is in ordinary roman type, not spaced. The entry's rule (line 8) makes only italic words and spaced names em, so the em was taken out."
+summary: "Two findings. One was fixed: an unspaced name (Gauss'schen, PDF 122) had been marked em, and the em was taken out. The checks finding on \"Discriminanten\" was rejected, because the page prints that word and the transcription matches it."

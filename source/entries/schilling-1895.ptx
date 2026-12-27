@@ -1,8 +1,357 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schilling-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten (Erste Abhandlung)</title>
+    <!-- Title as printed: "Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten." with "(Erste Abhandlung.*))" set on a line below it; the footnote mark *) is on "Abhandlung" and the footnote is hung on the first words of the Einleitung. -->
+    <title>Die geometrische Theorie der Schwarz'schen <m>s</m>-Function für complexe Exponenten (Erste Abhandlung)</title>
+    <shorttitle>Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten (Erste Abhandlung)</shorttitle>
+    <!-- Byline as printed: "Von Fritz Schilling in Wilhelmshaven." (name in small capitals). -->
     <author>Fritz Schilling</author>
-    <p>
-        Not yet transcribed (printed pages 62-76).
-    </p>
+    <!-- The article has an introduction headed "Einleitung." and four sections headed "§ 1." to "§ 4." with titles; they are sections 1 to 4.  Figures are labelled "Fig. 1." to "Fig. 10b." with no caption; Fig. 10a and 10b are one figure with two subfigures.  The fundamental substitutions A, B, Γ are printed in sans serif: \mathsf{A}, \mathsf{B}, and plain upright \Gamma.  The signs ≦ and ≧ are printed with two bars throughout. -->
+
+    <!-- page 62 (PDF 66) -->
+    <!-- Original: centred heading "Einleitung." over the introduction; PreTeXt allows no title on an introduction, so the heading is kept only here. -->
+    <introduction>
+        <p>
+            Die vorliegende Arbeit<!-- Original: footnote *) on page 62, attached to "(Erste Abhandlung.*))" in the title; moved here, since PreTeXt allows no footnote in a title. --><fn xml:id="schilling-1895-fn-1">Vergl. eine vorläufige Mittheilung in den <pubtitle>Göttinger Nachrichten</pubtitle> vom August 1894.</fn> schliesst sich eng an die in diesen <pubtitle>Annalen</pubtitle> Bd. 44, pag. 161 ff.<!-- XREF: Schilling, "Beiträge zur geometrischen Theorie der Schwarz'schen s-Function", Math. Annalen 44, p. 161; not in this book --> veröffentlichte Abhandlung an: <!-- Printed in italics, in quotation marks, with "Schwarz'schen" letterspaced. --><articletitle>Beiträge zur geometrischen Theorie der Schwarz'schen <m>s</m>-Function</articletitle> und stellt sich als wesentliche Aufgabe die Lösung des dort noch unerledigt gebliebenen Problems, <em>den Fundamentalbereich der genannten Function auch für complexe Exponenten geometrisch in voller Allgemeinheit zu construiren.</em> Die erwähnte Abhandlung werde ich in der Folge kurz als <q>Beiträge</q> citiren. Die allgemeinen Gedanken, die hier in Betracht kommen, sind insbesondere im § 2<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 2; not in this book -->, sowie in den §§ 21 und 22<!-- XREF: Schilling, Beiträge, Math. Annalen 44, §§ 21, 22; not in this book --> daselbst angegeben worden. Es sei sogleich vorweg bemerkt, dass wir in der That, wie in den <q>Beiträgen</q> angenommen ist, dem Fundamentalbereich die Gestalt eines <em>Kreisbogenvierecks</em> geben wollen. Die im Folgenden gebrauchten Bezeichnungen sind genau dieselben wie in den <q>Beiträgen</q>.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="schilling-1895-s1">
+        <title>Aufstellung zweier Hülfssätze</title>
+        <p>
+            Ehe wir uns zu der Construction der Fundamentalbereiche wenden, wollen wir <em>zwei Hülfssätze</em> vorausschicken, die uns hierbei wesentliche Dienste leisten werden.
+        </p>
+        <p>
+            Der erste knüpft direct an den Kern der drei Fundamentalsubstitutionen an. <em>Wir wünschen den Werth des Doppelverhältnisses der 4 Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> durch die Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> auszudrücken.</em>
+        </p>
+        <!-- page 63 (PDF 67) -->
+        <p>
+            Diese 4 Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> haben bekanntlich gerade deswegen für uns besonderes Interesse, weil sie allgemein die vier Eckpunkte unseres gesuchten Kreisbogenvierecks bilden werden. Es sei daran erinnert, dass der Punkt <m>c_2'</m> <mdash/> derselbe ist natürlich willkürlich bevorzugt; das Analoge gilt auch für die Punkte <m>a_2'</m> und <m>b_2'</m> <mdash/> aus dem Fixpunkt <m>c_2</m> des Kernes entsteht, indem wir um die Gerade 3 desselben, d. h. um den inneren kürzesten Abstand der Axen I und II eine halbe Umdrehung ausführen.
+        </p>
+        <p>
+            Wir gehen aus von der identischen Relation:
+            <md>
+                DV(a_1 b_1 c_1 c_2') = \frac{DV(a_1 a_2 c_1 b_1)}{DV(a_1 a_2 c_2' b_1)} \cdot \frac{1 - DV(a_1 a_2 c_2' b_1)}{1 - DV(a_1 a_2 c_1 b_1)},
+            </md>
+            deren Richtigkeit sich sofort ergiebt, sobald wir für einen Augenblick
+            <md>
+                a_1 = 0, \quad a_2 = \infty, \quad b_1 = 1
+            </md>
+            annehmen. Nun ist
+            <md>
+                DV(a_1 a_2 c_2' b_1) = DV(a_2 a_1 c_2 b_2) = \frac{1}{DV(a_1 a_2 c_2 b_2)},
+            </md>
+            da die 4 Punkte <m>a_1</m>, <m>a_2</m>, <m>c_2'</m>, <m>b_1</m> durch eine halbe Umdrehung um die Gerade 3 des Kernes entsprechend in die 4 Punkte <m>a_2</m>, <m>a_1</m>, <m>c_2</m>, <m>b_2</m> übergehen. Setzen wir nun für die Doppelverhältnisse <m>(a_1 a_2 c_1 b_1)</m> und <m>(a_1 a_2 c_2 b_2)</m> ihre Werthe aus den Cosinusformeln der Formelgruppe I des § 10<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 10, Formelgruppe I; not in this book --> der <q>Beiträge</q> ein, so ergiebt sich:
+            <md>
+                <mrow>DV(a_1 b_1 c_1 c_2') \amp = \frac{DV(a_1 a_2 c_2 b_2) - 1}{\dfrac{1}{DV(a_1 a_2 c_1 b_1)} - 1}</mrow>
+                <mrow>\amp = \frac{\dfrac{e^{-i\pi\lambda} + e^{i\pi(\mu - \nu)}}{e^{i\pi\lambda} + e^{i\pi(\mu - \nu)}} - 1}{\dfrac{e^{i\pi\lambda} + e^{i\pi(\nu - \mu)}}{e^{-i\pi\lambda} + e^{i\pi(\nu - \mu)}} - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nach leichter Vereinfachung des Ausdrucks der rechten Seite, wobei wir an Stelle des dort auftretenden negativen Vorzeichens in dem Exponenten <m>i\pi</m> hinzugefügt haben, nimmt diese Gleichung die einfache Form an:
+            <md>
+                DV(a_1 b_1 c_1 c_2') = e^{i\pi(\nu - \mu - \lambda + 1)}.
+            </md>
+            Es sei noch ausdrücklich bemerkt, wie ein Rückblick auf die Ableitung dieser Formel zeigt, dass letztere sich als eine unmittelbare Folge der symbolischen Gleichung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> erweist. Wenn wir nun noch
+            <md>
+                DV(a_1 b_1 c_1 c_2') = \varrho \cdot e^{i\varphi\pi}
+            </md>
+            setzen, wo <m>-1 \leqq \varphi \leqq +1</m> sein möge, so zerfällt die letzte Gleichung in die beiden Theile
+            <md>
+                <mrow>e^{-\pi(\nu'' - \mu'' - \lambda'')} \amp = \varrho,</mrow>
+                <mrow>\nu' - \mu' - \lambda' + 1 \amp = \varphi \pm 2n,</mrow>
+            </md>
+            <!-- page 64 (PDF 68) -->
+            wo <m>n</m> eine beliebige ganze Zahl bezeichnet. Besonders <em>die zweite Gleichung</em> ist für unsere spätere Betrachtung von grosser Wichtigkeit. In Worten besagt sie: <em>Der reelle Theil <m>\nu'</m> des den verdoppelten Ecken <m>c_1</m>, <m>c_2'</m> entsprechenden Exponenten vermindert um die reellen Theile der beiden anderen Exponenten ist bei gegebenem Doppelverhältniss der 4 Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> nothwendig gleich einer bestimmten Constanten, abgesehen von einer positiven oder negativen geraden Zahl.</em>
+        </p>
+        <p>
+            Wir wollen dieses Resultat noch durch eine <em>geometrische Betrachtung</em> ergänzen und uns damit anschaulich vor Augen führen. Wir denken die vier Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> irgendwie in der Ebene gegeben und dann durch vier beliebige (sich nicht durchkreuzende) Kreisbogen so verbunden, dass ein schlichtes Kreisbogenviereck entsteht (<xref ref="schilling-1895-fig-1" text="custom">Fig. 1</xref>). Dies ist allemal möglich, wie auch die spätere Betrachtung unmittelbar erkennen lässt. Wir setzen nun die Summe der Winkel an den Ecken <m>c_1</m> und <m>c_2'</m> gleich <m>2\nu'\pi</m>, den Winkel der Ecke <m>a_1</m> gleich <m>2\lambda'\pi</m>, den der Ecke <m>b_1</m> gleich <m>2\mu'\pi</m>. Lassen wir dann, von der <xref ref="schilling-1895-fig-1" text="custom">Figur 1</xref> ausgehend, z. B. den Kreisbogen <m>a_1 c_2'</m> beliebig nach aussen oder auch innerhalb gewisser Grenzen nach innen sich drehen unter Festhaltung seiner Endpunkte <m>a_1</m>, <m>c_2'</m>, genau wie es bei dem geometrischen Processe I im § 14<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 14, Process I; not in this book --> der <q>Beiträge</q> geschieht, so nehmen die Winkel <m>2\nu'\pi</m> und <m>2\lambda'\pi</m> je um denselben Betrag zu oder ab. Das Analoge ist der Fall, wenn wir einen der drei anderen Kreisbogen in derselben Weise nach aussen oder innen drehen. Diese Betrachtung lässt unmittelbar erkennen, <em>dass eben der Ausdruck <m>\nu' - \mu' - \lambda'</m> für alle in solcher Weise aus einem vorliegenden Kreisbogenviereck entstehenden neuen Vierecke mit denselben Ecken <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> gleich einer Constanten ist und zwar gleich derjenigen Constanten <m>\varphi</m>, abgesehen von <m>\pm 2n</m>, die sich aus der obigen Doppelverhältnissgleichung ergiebt.</em> Dies letztere ist der Fall, weil alle die einzelnen Kreisbogenvierecke unmittelbar auch functionentheoretisch als Fundamentalbereiche brauchbar sind und damit für sie die Bedingung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> in bekannter Weise gilt. Wie sich andererseits die Constante <m>\varphi</m> für die zu zeichnenden Vierecke beliebig um <m>2n</m> vermehren oder vermindern lässt, wird die spätere Betrachtung zeigen.
+        </p>
+        <!-- Original: Fig. 1., no caption, set at the left inside the paragraph above (page 64); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-1">
+            <caption/>
+            <image source="schilling-1895-figure-1" width="30%">
+                <description><p>Ein schraffiertes Kreisbogenviereck mit den Ecken a1 (links), c2' (oben), b1 (rechts) und c1 (unten). Der Winkel an der Ecke a1 ist mit 2λ'π, der Winkel an der Ecke b1 mit 2μ'π bezeichnet. Im Inneren deuten Pfeile das Drehen der Kreisbogenseiten an.</p></description>
+            </image>
+        </figure>
+        <p>
+            <em>Der zweite in Aussicht genommene Hülfssatz</em> steht in naher Beziehung zu der obigen Gleichung <m>e^{-\pi(\nu'' - \mu'' - \lambda'')} = \varrho</m> des ersten Hülfssatzes. Er ist bereits in § 21<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 21; not in this book --> der <q>Beiträge</q> angegeben worden: <em>Jedes als Fundamentalbereich seiner geometrischen Gestalt nach brauchbare Kreisbogenviereck stellt uns eine zweifach unendliche Mannigfaltigkeit verschiedener Fundamentalbereiche vor</em>, <em>die durch die verschieden mögliche Zuordnung jedes Seitenpaares sich unterscheiden.</em> Bei dieser verschiedenen
+            <!-- page 65 (PDF 69) -->
+            Zuordnung ändern sich nur die imaginären Theile der zugehörigen Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, da ja die Winkel des Vierecks unverändert bleiben, <em>und zwar wird durch die Gesammtheit aller möglichen Zuordnungen auch die Gesammtheit aller Werthecombinationen der imaginären Theile <m>i\lambda''</m>, <m>i\mu''</m>, <m>i\nu''</m> erschöpft, welche der Relation <m>e^{-\pi(\nu'' - \mu' - \lambda'')} = \varrho</m><!-- As printed: the μ seems to carry a single prime here (μ'), where the same relation on page 64 has μ''. --> genügen.</em> Denn sei irgend ein die letzte Gleichung erfüllendes Werthetripel <m>i\lambda''</m>, <m>i\mu''</m>, <m>i\nu''</m> den reellen Theilen <m>\lambda'</m>, <m>\mu'</m>, <m>\nu'</m> der Exponenten, wie sie die geometrische Gestalt des Vierecks liefert, zugeordnet. Damit sind dann zugleich drei Fundamentalsubstitutionen <m>\mathsf{A}</m>, <m>\mathsf{B}</m>, <m>\Gamma</m> mit der Bedingung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> festgelegt. Für diese müssen die Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> ihre charakteristische Bedeutung haben, da ja die Gleichung <m>DV(a_1 b_1 c_1 c_2') = e^{i\pi(\nu - \mu - \lambda + 1)}</m> nur ein Ausfluss der Bedingung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> ist. Durch Anwendung der Substitution <m>\mathsf{A}</m> geht also der Kreisbogen <m>a_1 c_1</m> in den Kreisbogen <m>a_1 c_2'</m> über, wobei der Punkt <m>a_1</m> sich selbst, der Punkt <m>c_1</m> dem Punkte <m>c_2'</m> entspricht. Demgemäss muss umgekehrt diese Substitution <m>\mathsf{A}</m> auch durch eine bestimmte Zuordnung eines dritten Punktepaares der beiden Kreisbogen herauskommen. Das Analoge gilt für die Substitution <m>\mathsf{B}</m> in Bezug auf die Kreisbogen <m>b_1 c_1</m> und <m>b_1 c_2'</m> und, da die Substitution <m>\Gamma</m> durch die Substitutionen <m>\mathsf{A}</m> und <m>\mathsf{B}</m> eindeutig bestimmt ist, so ist hiermit unsere obige Behauptung erwiesen. Unser zweiter Hülfssatz ergiebt hiernach das wichtige Schlussresultat: <em>Gilt es den Fundamentalbereich für ein gegebenes Werthetripel <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> zu construiren, so genügt es ein brauchbares Kreisbogenviereck zu zeichnen, welches einmal das den Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> entsprechende Doppelverhältniss der vier Eckpunkte und überdies den reellen Theilen der Grössen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> entsprechende Winkel darbietet.</em> Denn durch richtige Zuordnung der einander entsprechenden Seitenpaare, ohne dass die geometrische Gestalt des Vierecks zu ändern ist, lässt sich dieses Kreisbogenviereck allemal zu dem Fundamentalbereich erheben, welcher auch den imaginären Theilen der Grössen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> richtig entspricht. Mit anderen Worten: <em>Auf die imaginären Theile <m>i\lambda''</m>, <m>i\mu''</m>, <m>i\nu''</m> der Exponenten brauchen wir bei der Construction der Fundamentalbereiche nur noch insofern Rücksicht zu nehmen, als sie das Doppelverhältniss <m>(a_1 b_1 c_1 c_2')</m> bedingen.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="schilling-1895-s2">
+        <title>Vorbemerkungen allgemeiner Natur</title>
+        <p>
+            Wir denken uns eine beliebige Auswahl complexer Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> gegeben. Es wird verlangt, den Fundamentalbereich der zugehörigen <m>s</m>-Function zu zeichnen. Wir wollen die Fälle, dass einer oder mehrere der Grössen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> rein imaginär sind, oder dass dieselben der Gleichung <m>\pm\lambda \pm \mu \pm \nu = 2n + 1</m> genügen, für das
+            <!-- page 66 (PDF 70) -->
+            Folgende ausschliessen. Dem ersten Vorkommniss werden wir später noch eine besondere Betrachtung widmen; das zweite ist in den <q>Beiträgen</q> § 24 ff.<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 24 ff.; not in this book --> ohnehin bereits erledigt. Hierbei ist dann insbesondere auch ein Zusammenfallen zweier der Ecken <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> ausgeschlossen.
+        </p>
+        <p>
+            Gemäss § 12<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 12; not in this book --> der <q>Beiträge</q> werden wir bei gegebenen Werthen <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> zunächst den functionentheoretisch in Betracht kommenden <q>Kern</q>, d. h. die 3 Axen der zugehörigen Fundamentalsubstitutionen <m>\mathsf{A}</m>, <m>\mathsf{B}</m>, <m>\Gamma</m> construiren. (Von den beiden bei der Construction sich ergebenden Kernen wird gerade derjenige auszuwählen sein, für dessen Fixpunkte die Cosinusformeln I der <q>Beiträge</q> § 10<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 10, Cosinusformeln I; not in this book --> gelten). In diesem Kern seien mit <m>a_1</m>, <m>b_1</m>, <m>c_1</m> diejenigen drei Fixpunkte bezeichnet, welche als Ecken des Fundamentalbereiches aufzutreten haben. Wir denken die Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m> nun durch lineare Transformation der <m>s</m>-Ebene entsprechend in die Punkte <m>-1</m>, <m>+1</m>, <m>0</m> verlegt, was stets möglich ist. Der Punkt <m>c_2'</m>, den wir als vierten Eckpunkt des zu zeichnenden Fundamentalbereiches auswählen, wird dann irgendwo in der Ebene gelegen sein, wie er eben durch das bekannte Doppelverhältniss <m>(a_1 b_1 c_1 c_2')</m> bestimmt ist. Von dieser Lage des Punktes <m>c_2'</m> wollen wir sogleich noch sprechen. Bei der speciellen Annahme der Punkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m> wird
+            <md>
+                DV(a_1 b_1 c_1 c_2') = \frac{1 - c_2'}{1 + c_2'}
+            </md>
+            oder, wenn wir hierin <m>c_2' = p + qi</m> setzen,
+            <md>
+                DV(a_1 b_1 c_1 c_2') = \frac{1 - p^2 - q^2}{(1 + p)^2 + q^2} - \frac{2q}{(1 + p)^2 + q^2} \cdot i.
+            </md>
+            Je nachdem nun die Grösse <m>q</m> positiv oder negativ ist, ergeben sich die folgenden beiden Sätze:
+        </p>
+        <!-- Original: unnumbered Satz, set in italics as a paragraph of its own, page 66. -->
+        <theorem xml:id="schilling-1895-thm-oberhalb">
+            <statement>
+                <p>
+                    Liegt der vierte Eckpunkt <m>c_2'</m> oberhalb der Axe des Reellen, dann gilt <m>-1 \lt \varphi \lt 0</m> und die Grösse <m>\nu' - \mu' - \lambda' = \varphi - 1 \pm 2n</m>, die wir abkürzend mit <m>\psi</m> bezeichnen wollen, und die wir uns in eine reelle Zahlenreihe eingetragen denken können, liegt in einem der Intervalle von <m>2n</m> bis <m>2n + 1</m>, woselbst <m>n</m> eine beliebige positive oder negative ganze Zahl bezeichnet.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Diese Intervalle sind in der <xref ref="schilling-1895-fig-2" text="custom">Figur 2</xref> stark ausgezogen.
+        </p>
+        <!-- Original: Fig. 2., no caption, set between the paragraphs on page 66. -->
+        <figure xml:id="schilling-1895-fig-2">
+            <caption/>
+            <image source="schilling-1895-figure-2" width="72%">
+                <description><p>Eine Zahlengerade mit den Marken −4, −3, −2, −1, 0, 1, 2, 3. Die Intervalle von −4 bis −3, von −2 bis −1, von 0 bis 1 und von 2 bis 3 sind stark ausgezogen, die übrigen dünn.</p></description>
+            </image>
+        </figure>
+        <!-- Original: unnumbered Satz, set in italics as a paragraph of its own, page 66; the closing "(Fig. 2.)" is upright. -->
+        <theorem xml:id="schilling-1895-thm-unterhalb">
+            <statement>
+                <p>
+                    Liegt aber <m>c_2'</m> unterhalb der Axe des<!-- The page shows a speck over the e of "des", like an accent. --> Reellen, dann gilt <m>0 \lt \varphi \lt +1</m>, und die Grösse <m>\psi</m> liegt in einem der übrig bleibenden Intervalle von <m>2n - 1</m> bis <m>2n</m>. (<xref ref="schilling-1895-fig-2" text="custom">Fig. 2</xref>.)
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dem <em>Uebergangsfall</em>, woselbst <m>c_2'</m> in der Axe des Reellen selbst liegt, entspricht, dass <m>\varphi</m> gleich <m>\pm 1</m> resp. <m>= 0</m> ist, und dass die
+            <!-- page 67 (PDF 71) -->
+            Grösse <m>\psi</m> gerade in den Grenzpunkt zweier der angegebenen Intervalle fällt.
+        </p>
+        <p>
+            Alle diese Sätze gestatten überdies die unbeschränkte Umkehrung.
+        </p>
+        <p>
+            Wir unterscheiden nun weiter, genau wie in der Dreieckstheorie, zwischen <em>Vierecken erster Art und Vierecken zweiter Art</em>, und zwar werden wir von einem Viereck erster Art sprechen, wenn der reelle Theil jedes Exponenten kleiner oder gleich ist der Summe der reellen Theile der beiden anderen Exponenten, und von einem Viereck zweiter Art, wenn der reelle Theil des grössten Exponenten grösser ist als die Summe der reellen Theile der beiden übrigen Exponenten.
+        </p>
+        <p>
+            Nach diesen Vorbemerkungen gehen wir zur Construction der gesuchten Fundamentalbereiche selbst über.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="schilling-1895-s3">
+        <title>Construction der reducirten Fundamentalbereiche</title>
+        <p>
+            Wir beschränken uns zunächst auf die <em>Construction der reducirten Fundamentalbereiche.</em> Gemäss § 22<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 22; not in this book --> der <q>Beiträge</q> sind dieselben dadurch definirt, dass von den reellen Theilen <m>\lambda'</m>, <m>\mu'</m>, <m>\nu'</m> der Exponenten keiner grösser als 2 und keine zwei grösser als 1 sind. Es sei weiter vorausgesetzt, dass die Beziehung <m>\nu' \geqq \mu' \geqq \lambda'</m> gilt, was keine Beschränkung bedeutet, d. h. in den Fundamentalvierecken wollen wir stets diejenige Ecke (bei unserer Annahme der Bezeichnung also die dem Exponenten <m>\nu</m> entsprechende Ecke) verdoppelt annehmen, welche dem in seinem reellen Theile grössten Exponenten entspricht. Für ein reducirtes Viereck erster Art ist dann überdies der Ausdruck <m>\psi = \nu' - \mu' - \lambda'</m> negativ oder gleich 0, für ein Viereck zweiter Art dagegen positiv. Für die reducirten Vierecke können wir ferner sogleich die Intervalle der <xref ref="schilling-1895-fig-2" text="custom">Fig. 2</xref> angeben, in denen der Werth von <m>\psi</m> gelegen sein kann. Wie eine leichte Ueberlegung zeigt, ergeben sich als Grenzen <m>+2</m> und <m>-1</m>, d. h. <em>die Grösse <m>\psi</m> kann nur den Intervallen von <m>-1</m> bis <m>0</m>, von <m>0</m> bis <m>+1</m> und von <m>+1</m> bis <m>+2</m> angehören.</em> Diese drei Intervalle werden wir jetzt nach einander behandeln und sodann noch eine Specialbetrachtung für die Grenzen derselben hinzufügen.
+        </p>
+        <!-- Original: Fig. 3., no caption, set at the right inside the next paragraph (page 67); moved here, before it. -->
+        <figure xml:id="schilling-1895-fig-3">
+            <caption/>
+            <image source="schilling-1895-figure-3" width="36%">
+                <description><p>Eine waagerechte Gerade, die Axe des Reellen, mit den Punkten a1, c1 und b1 von links nach rechts; bei c1 ein kleiner Halbkreis. Rechts oberhalb der Axe liegt c2'. Das geradlinige Viereck a1, c1, b1, c2' (ein Dreieck mit dem gestreckten Winkel bei c1) ist schraffiert.</p></description>
+            </image>
+        </figure>
+        <p>
+            <em>Es sei erstens</em> <m>0 \lt \psi \lt 1</m>. Es liegt dann ein Viereck 2. Art vor und der Punkt <m>c_2'</m> ist oberhalb der Axe des Reellen gelegen. Um unsere Betrachtung allgemeiner durchzuführen, nehmen wir daselbst eine beliebige Lage des Punktes <m>c_2'</m> an und verbinden ihn mit <m>a_1</m> und <m>b_1</m>. Dann entsteht allemal ein geradliniges Viereck mit den Ecken <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m>, wie es in <xref ref="schilling-1895-fig-3" text="custom">Fig. 3</xref> durch Schraffirung hervorgehoben ist. Da in demselben
+            <!-- page 68 (PDF 72) -->
+            <md>
+                \sphericalangle c_1 + \sphericalangle c_2' - \sphericalangle a_1 - \sphericalangle b_1 = 2\pi(\nu' - \mu' - \lambda')
+            </md>
+            positiv und kleiner als <m>2\pi</m> ist, so ist die Beziehung <m>0 \lt \psi \lt 1</m> gewiss erfüllt. Doch ist dieses Viereck im Allgemeinen keineswegs der gesuchte Bereich. Es kommt eben noch darauf an, demselben durch Hinaus- oder Hineindrehen der begrenzenden Seiten unter Festhaltung der Ecken auch noch die richtigen Winkel zu geben, wie sie den vorgeschriebenen Grössen <m>\lambda'</m>, <m>\mu'</m>, <m>\nu'</m> entsprechen. Um den Nachweis zu führen, dass dies allgemein möglich ist, setzen wir:
+            <md>
+                <mrow>\nu' \amp = \psi + \mu' + \lambda',</mrow>
+                <mrow>\mu' \amp = 0 + \mu',</mrow>
+                <mrow>\lambda' \amp = 0 + \lambda'</mrow>
+            </md>
+            und zeigen, dass es allemal ein brauchbares <em>reducirtes Hülfsviereck</em> giebt mit denselben Ecken <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> und Winkeln, wie sie Exponenten mit den reellen Theilen <m>\nu_0' = \psi</m>, <m>\mu_0' = 0</m>, <m>\lambda_0' = 0</m> entsprechen, d. h. die Winkel an den Ecken <m>a_1</m> und <m>b_1</m> des Hülfsvierecks müssen gleich 0 sein, die Summe der Winkel an den Ecken <m>c_1</m> und <m>c_2'</m> aber gleich <m>2\psi\pi</m>. Wie wir von diesem Hülfsviereck dann zu dem gewünschten Viereck für die reellen Theile <m>\lambda'</m>, <m>\mu'</m>, <m>\nu'</m> der Exponenten aufsteigen, ist leicht zu erkennen. Wir drehen einfach die Kreisbogenseiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> zusammen um den Winkel <m>2\lambda'\pi</m> nach aussen und analog die Kreisbogenseiten <m>b_1 c_1</m> und <m>b_1 c_2'</m> zusammen um den Winkel <m>2\mu'\pi</m>. (Es ist hierbei gleichgültig, wie wir z. B. den Winkel <m>2\lambda'\pi</m> auf die beiden Kreisbogenseiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> vertheilen; man kann etwa allein <m>a_1 c_1</m> um den Winkel <m>2\lambda'\pi</m> nach aussen drehen und <m>a_1 c_2'</m> gar nicht oder umgekehrt, oder man kann auch beide nach aussen drehen, doch so, dass sie zusammen um den Winkel <m>2\lambda'\pi</m> gedreht sind. Alle die verschiedenen Vierecke sind functionentheoretisch äquivalent.) Das in solcher Weise entstehende Viereck besitzt dann in der That an der Ecke <m>a_1</m> den Winkel <m>2\lambda'\pi</m>, an der Ecke <m>b_1</m> den<!-- A stray vertical mark is printed between "den" and "Winkel". --> Winkel <m>2\mu'\pi</m> und an den Ecken <m>c_1</m> und <m>c_2'</m> die Winkelsumme <m>2\nu'\pi</m>.
+        </p>
+        <p>
+            <em>Doch wie finden wir nun unser Hülfsviereck?</em> Bei der Construction desselben werden wir vor allem darauf unser Augenmerk zu richten haben <mdash/> und dies gilt in analoger Weise auch für alles folgende <mdash/> dass jeder einzelne geometrische Process, den wir anwenden, sich auch allgemein ausführbar zeigt, ohne dass das entstehende Hülfsviereck irgendwie unbrauchbar wird, wo immer auch der Punkt <m>c_2'</m> oberhalb der Axe des Reellen gelegen sein mag. Wir nehmen jetzt an, es sei <m>c_2'</m> rechts von der Axe des Imaginären oder auf derselben gelegen. Es bedeutet dies keine Beschränkung, indem im anderen Fall in unserer folgenden Betrachtung nur die Bezeichnungen <m>a_1</m> und <m>b_1</m> zu vertauschen wären. Man drehe dann zunächst die Seite <m>a_1 c_1</m> um den Winkel <m>a_1</m> nach innen; dieses kann niemals einer Schwierigkeit
+            <!-- page 69 (PDF 73) -->
+            begegnen, da das Dreieck <m>a_1 c_2' c_1</m>, welches durch geradlinige Verbindung von <m>c_2'</m> mit <m>c_1</m> entsteht, bei <m>a_1</m> spitzwinklig und bei <m>c_1</m> stumpfwinklig oder rechtwinklig ist. Dann drehe man die Seite <m>b_1 c_1</m> um den Winkel <m>b_1</m> nach innen. In wie weit auch dieses ohne Weiteres möglich ist, ergiebt eine einfache Ueberlegung. Eine bei nur geringer Drehung der Seite <m>b_1 c_1</m> sich zunächst darbietende Configuration giebt <xref ref="schilling-1895-fig-4" text="custom">Figur 4</xref>. Bei weiterem Drehen der Kreisbogenseite <m>b_1 c_1</m> wandern die Schnittpunkte <m>x</m> und <m>y</m> auf dem Kreise (oder der Geraden) der Seite <m>a_1 c_1</m> resp. der Seite <m>b_1 c_2'</m>, wie die Pfeile es andeuten. Nun ist der Winkel der Ecke <m>b_1</m> gewiss kleiner als der Winkel <m>c_1</m> in <xref ref="schilling-1895-fig-4" text="custom">Fig. 4</xref>, da ja in der ursprünglichen <xref ref="schilling-1895-fig-3" text="custom">Figur 3</xref> der Winkel <m>c_1</m> gleich <m>\pi</m>, die Summe der Winkel <m>a_1</m> und <m>b_1</m> aber kleiner als <m>\pi</m> war. Es muss daher bei dem Hineindrehen der Seite <m>b_1 c_1</m> nothwendig der Punkt <m>y</m> eher nach <m>b_1</m> gelangen als <m>x</m> nach <m>c_1</m>. Was kann nun Singuläres bei diesem geometrischen Process eintreten? Die Kreisbogenseite <m>b_1 c_1</m> kann höchstens an der Gegenseite <m>a_1 c_2'</m> ein Zweieck abschneiden, wie es <xref ref="schilling-1895-fig-5" text="custom">Fig. 5</xref> zeigt. Dieses Zweieck hätten wir dann als negativ anzusehen, so dass der vorher rein positive Bereich in zwei positive Dreiecke und ein negatives Zweieck zerfallen wäre. Doch wollen wir ausdrücklich nachweisen, dass dieses Zweieck nicht an die Punkte <m>a_1</m> und <m>c_2'</m> heranreichen kann. Denn sollte dasselbe etwa an den Punkt <m>a_1</m> heranreichen, so müsste ja der zweite Schnittpunkt <m>x</m> des Kreises der Seite <m>c_1 b_1</m> mit dem Kreise der Seite <m>a_1 c_1</m> über <m>c_1</m> nach <m>a_1</m> gewandert sein, was nicht möglich ist, da er nicht einmal bis <m>c_1</m> gelangt. In analoger Weise ist zu zeigen, dass das Zweieck auch nicht an den Punkt <m>c_2'</m> heranreichen kann, da sonst der Punkt <m>y</m> über <m>b_1</m> nach <m>c_2'</m> gelangt sein müsste, was wieder nicht möglich ist. Wir wollen nun nicht weiter erörtern, ob ein solcher ausgearteter Bereich unmittelbar auch functionentheoretisch als Fundamentalbereich brauchbar ist oder nicht; vielmehr wollen wir in solchem Falle das Viereck der <xref ref="schilling-1895-fig-5" text="custom">Fig. 5</xref> so umändern, dass der negative Theil ganz fortfällt. Zu dem Zwecke brauchen wir nur die Seite <m>a_1 c_2'</m> und <m>b_1 c_1</m> je um denselben Winkel nach aussen zu drehen, bis sie sich gerade berühren, und dann die beiden anderen Kreisbogen <m>a_1 c_1</m> und <m>b_1 c_2'</m> je um denselben Winkel nach innen, was niemals irgend welche Schwierigkeit bieten kann. Hiermit ist gezeigt, dass wir allemal ein
+            <!-- page 70 (PDF 74) -->
+            brauchbares<!-- A stray mark is printed between "brauchbares" and "reducirtes". --> reducirtes Hülfsviereck erhalten, welches an den Ecken <m>a_1</m> und <m>b_1</m> die Winkel 0, an den Ecken <m>c_1</m> und <m>c_2'</m> die Winkelsumme <m>\psi</m> darbietet.
+        </p>
+        <!-- Original: Fig. 4., no caption, set at the right inside the paragraph above (page 69); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-4">
+            <caption/>
+            <image source="schilling-1895-figure-4" width="41%">
+                <description><p>Die Punkte a1, c1, b1 auf einer gestrichelten waagerechten Strecke, darüber rechts der Punkt c2'. Das schraffierte Viereck hat die gerade Seite a1c2', die gerade Seite c2'b1 und unten zwei nach innen gedrehte Kreisbogen von a1 nach c1 und von c1 nach b1. Gestrichelt sind die beiden vollen Kreise dieser Bogen und die Verlängerung der Seite c2'b1 nach unten gezeichnet. Unten schneiden sich die Kreise im Punkt x, und die verlängerte Gerade trifft den Kreis von c1 nach b1 im Punkt y; Pfeile bei x und y zeigen, wohin diese Punkte beim weiteren Drehen wandern.</p></description>
+            </image>
+        </figure>
+        <!-- Original: Fig. 5., no caption, set at the right inside the same paragraph (page 69); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-5">
+            <caption/>
+            <image source="schilling-1895-figure-5" width="36%">
+                <description><p>Die Punkte a1, c1, b1 auf einer gestrichelten waagerechten Strecke, rechts oben der Punkt c2'. Die gerade Seite a1c2' und die Seite b1c2' begrenzen das Viereck oben und rechts. Der Kreisbogen der Seite b1c1 ist so weit nach innen gedreht, dass er als Halbkreis über c1b1 die Gegenseite a1c2' zweimal schneidet und von ihr ein Zweieck abschneidet. Die beiden positiven Dreiecke, links bei a1 und rechts bei c2', sind schraffiert, das Zweieck nicht.</p></description>
+            </image>
+        </figure>
+        <p>
+            Wir gehen jetzt weiter zu dem Fall über, <em>dass für den Ausdruck <m>\psi</m> die Bedingung <m>-1 \lt \psi \lt 0</m> gilt.</em> Der gesuchte Fundamentalbereich stellt dann ein Viereck erster Art vor, und der Punkt <m>c_2'</m> ist unterhalb der Axe des Reellen gelegen. Wir nehmen dort wieder eine beliebige Lage des Punktes <m>c_2'</m> an und verbinden ihn mit <m>a_1</m> und <m>b_1</m> (<xref ref="schilling-1895-fig-6" text="custom">Fig. 6</xref>). Fassen wir dann den Aussenbereich des geradlinigen Linienzuges in's Auge, so stellt derselbe uns ein Viereck dar, für dessen Winkel in der That die Bedingung <m>-1 \lt \psi \lt 0</m> erfüllt ist, wo immer auch <m>c_2'</m> gewählt sein mag. Denn für dieses Viereck ist stets <m>\sphericalangle a_1 + \sphericalangle b_1 \gt \sphericalangle c_1 + \sphericalangle c_2'</m>. Doch besitzt dasselbe im Allgemeinen noch nicht die richtigen Winkel, wie sie den reellen Theilen <m>\lambda'</m>, <m>\mu'</m>, <m>\nu'</m> der gegebenen Exponenten entsprechen. Um den Nachweis zu führen, dass wir von dem Viereck <xref ref="schilling-1895-fig-6" text="custom">Fig. 6</xref> ausgehend durch Hinein- oder Hinausdrehen der Seiten stets auch ein Viereck mit den richtigen Winkeln construiren können, gehen wir wieder auf ein brauchbares <em>reducirtes Hülfsviereck</em> zurück. Wir bemerken zunächst, dass gemäss der Bedingung <m>\nu' \geqq \mu' \geqq \lambda'</m> nothwendig die kleinste Grösse <m>\lambda'</m> gleich oder grösser als <m>-\psi</m> sein muss. Wir setzen daher:
+            <md>
+                <mrow>\nu' \amp = 0 + \alpha + \beta,</mrow>
+                <mrow>\mu' \amp = \mu_0' + \beta,</mrow>
+                <mrow>\lambda' \amp = \lambda_0' + \alpha,</mrow>
+            </md>
+            woselbst <m>\mu_0' + \lambda_0' = -\psi</m> und <m>\alpha \geqq 0</m>, <m>\beta \geqq 0</m> ist, und bezeichnen als Hülfsviereck das zu Exponenten mit den reellen Theilen <m>\nu_0' = 0</m>, <m>\mu_0'</m>, <m>\lambda_0'</m> gehörige Viereck, welches ausserdem natürlich wieder dieselben Ecken <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> besitzen muss. Die Grössen <m>\mu_0'</m> und <m>\lambda_0'</m> sind nicht völlig bestimmt, nur ist ihre Summe gleich <m>-\psi</m>, also jede einzelne gewiss kleiner oder höchstens gleich <m>-\psi</m>. Wie wir von dem Hülfsviereck zu dem gesuchten Viereck für die reellen Theile <m>\nu'</m>, <m>\mu'</m>, <m>\lambda'</m> der Exponenten gelangen, ist leicht zu übersehen. Man hat einfach wieder die Seiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> zusammen um den Winkel <m>2\alpha\pi</m>, die Seiten <m>b_1 c_1</m> und <m>b_1 c_2'</m> zusammen um den Winkel <m>2\beta\pi</m> nach aussen zu drehen. Die Construction des Hülfsvierecks aber läuft einfach darauf hinaus, durch Hineindrehen der Seiten des geradlinigen Ausgangsvierecks die Winkel <m>c_1</m> und <m>c_2'</m> verschwinden zu lassen. Wir wollen uns jetzt davon überzeugen, dass die hierzu nöthigen geometrischen Processe stets in leichter Weise ausführbar sind. Wir nehmen an, es
+            <!-- page 71 (PDF 75) -->
+            sei <m>c_2'</m> wieder rechts von der Axe der Imaginären oder auf derselben gelegen, was keine Beschränkung bedeutet. Wir denken ferner durch die Punkte <m>a_1</m> und <m>b_1</m> den zur Axe des Reellen senkrechten Kreis als Hülfslinie gezogen. Dann wollen wir die beiden Unterfälle neben einander betrachten, dass <m>c_2'</m> einerseits innerhalb dieses Kreises oder auf demselben, andererseits ausserhalb dieses Kreises gelegen ist.
+        </p>
+        <!-- Original: Fig. 6., no caption, set at the left inside the paragraph above (page 70); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-6">
+            <caption/>
+            <image source="schilling-1895-figure-6" width="39%">
+                <description><p>Ein geradliniges Dreieck mit der waagerechten oberen Seite von a1 nach b1, auf der c1 mit einem kleinen Halbkreis liegt, und der unteren Ecke c2'. Der ganze Aussenbereich des Linienzuges ist schraffiert, angedeutet durch einen unregelmässig begrenzten schraffierten Ring um das Dreieck.</p></description>
+            </image>
+        </figure>
+        <p>
+            Im ersten Unterfalle drehe man zunächst die Seiten <m>a_1 c_1</m> und <m>b_1 c_1</m> um den Winkel <m>\frac{\pi}{2}</m> nach innen, darauf ebenso die Seite <m>a_1 c_2'</m> um den Winkel <m>\pi</m>. Man erhält ein Viereck, wie es <xref ref="schilling-1895-fig-7" text="custom">Fig. 7</xref> darstellt, in dem der Winkel <m>c_1</m> bereits zu 0 geworden ist. Es ist nun leicht zu erkennen, dass wir schliesslich in <xref ref="schilling-1895-fig-7" text="custom">Fig. 7</xref> noch die Seite <m>b_1 c_2'</m> ohne Schwierigkeit um den Winkel <m>c_2'</m> nach innen drehen können, wo immer auch der Punkt <m>c_2'</m> in dem für ihn umgrenzten Bereich liegen mag. Damit ist das Hülfsviereck im ersten Unterfalle construirt.
+        </p>
+        <!-- Original: Fig. 7., no caption, set at the right inside the paragraph above (page 71); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-7">
+            <caption/>
+            <image source="schilling-1895-figure-7" width="44%">
+                <description><p>Die Punkte a1, c1, b1 auf einer gestrichelten waagerechten Strecke; über a1c1 und über c1b1 je ein Halbkreis, die sich in c1 berühren. Unten rechts liegt c2'; die Seite a1c2' ist gestrichelt, die Seite b1c2' gerade gezeichnet. Ein schraffierter Bereich mit unregelmässigem Rand umgibt die Figur oben und rechts; links läuft er in eine Spitze aus.</p></description>
+            </image>
+        </figure>
+        <p>
+            Im zweiten Unterfalle drehen wir<!-- The r of "wir" is broken in the print. --> zunächst wieder die Seiten <m>a_1 c_1</m> und <m>b_1 c_1</m> je um den Winkel <m>\frac{\pi}{2}</m> nach innen, darauf ebenso die Seite <m>a_1 c_2'</m>, bis Winkel <m>a_1</m> zu 0 wird. Der neue Kreisbogen <m>a_1 c_2'</m> wird dann gewiss ausserhalb des Hülfskreises, den wir durch die Punkte <m>a_1</m> und <m>b_1</m> senkrecht zur Axe des Reellen gelegt haben, verlaufen, so dass nichts Singuläres eintreten kann (<xref ref="schilling-1895-fig-8" text="custom">Fig. 8</xref>). Nun drehe man noch die Seite <m>b_1 c_2'</m> um den Winkel <m>c_2'</m> nach innen, was gleichfalls allemal ohne Schwierigkeit möglich ist. Hiermit haben wir wieder das gesuchte Hülfsviereck erhalten.
+        </p>
+        <!-- Original: Fig. 8., no caption, set at the right inside the paragraph above and the next one (page 71); moved here.  The crop takes in the printed label "Fig. 8.", which stands level with the label c2' of the drawing. -->
+        <figure xml:id="schilling-1895-fig-8">
+            <caption/>
+            <image source="schilling-1895-figure-8" width="38%">
+                <description><p>Die Punkte a1, c1, b1 auf einer gestrichelten waagerechten Strecke; über a1c1 und über c1b1 je ein Halbkreis. Ein grosser Kreisbogen von a1 über die Figur hinweg nach rechts unten bis c2' und eine gerade Seite von b1 nach c2' begrenzen zusammen mit den beiden Halbkreisen den schraffierten Bereich.</p></description>
+            </image>
+        </figure>
+        <p>
+            Es bleibt schliesslich noch der Fall übrig, <em>dass der Ausdruck <m>\psi</m> dem Intervall <m>1 \lt \psi \lt 2</m> angehört.</em> Der Punkt <m>c_2'</m> ist jetzt wieder unterhalb der Axe des Reellen zu wählen; doch haben wir ein Viereck 2. Art. Die Betrachtung wird demgemäss ganz analog verlaufen, wie im ersten Falle. Um zunächst ein Ausgangsviereck zu erhalten, für welches die Bedingung <m>1 \lt \psi \lt 2</m> erfüllt ist, ohne dass es auch schon die richtigen Winkel zu besitzen braucht, hängen wir einfach längs eines Verzweigungsschnittes von <m>c_1</m> nach <m>c_2'</m> in dem Viereck der Figuren <xref ref="schilling-1895-fig-7" text="custom">7</xref> und <xref ref="schilling-1895-fig-8" text="custom">8</xref> des vorigen Falles eine Vollebene an. Hierdurch vermehren wir die Winkelsumme <m>c_1 + c_2'</m> um <m>4\pi</m>, d. h. die Grösse <m>\psi</m> des vorigen Falles wird um 2 vermehrt, so dass sie in das richtige Intervall gelangt. Es kommt nun wieder darauf an,
+            <!-- page 72 (PDF 76) -->
+            durch Hinein- oder Hinausdrehen der Seiten dem Viereck auch die richtigen Winkel zu geben. Wir setzen genau wie im ersten Falle:
+            <md>
+                <mrow>\nu' \amp = \psi + \mu' + \lambda',</mrow>
+                <mrow>\mu' \amp = 0 + \mu',</mrow>
+                <mrow>\lambda' \amp = 0 + \lambda'</mrow>
+            </md>
+            und zeigen, dass es wieder allemal ein <em>brauchbares reducirtes Hülfsviereck</em> giebt, dessen Winkel Exponenten mit den reellen Theilen <m>\nu_0' = \psi</m>, <m>\mu_0' = 0</m>, <m>\lambda_0' = 0</m> entsprechen. Dieses Hülfsviereck wird also an den Ecken <m>a_1</m> und <m>b_1</m> wieder verschwindende Winkel besitzen müssen. Von demselben hat man in ganz derselben Weise, wie im ersten Falle, zu dem gesuchten Viereck aufzusteigen. Um nun das Hülfsviereck zu construiren, wollen wir nur solche geometrischen Processe anwenden, die für die beiden durch die eingehängten Vollebenen erweiterten Figuren <xref ref="schilling-1895-fig-7" text="custom">7</xref> und <xref ref="schilling-1895-fig-8" text="custom">8</xref> in gleicher Weise ausführbar sind. Man drehe zunächst die Seite <m>a_1 c_2'</m> noch weiter nach innen, bis Winkel <m>a_1</m> zu 0 wird, falls es nicht schon von vorneherein der Fall ist. Der erweiterte Bereich der <xref ref="schilling-1895-fig-7" text="custom">Fig. 7</xref> führt in solcher Weise zu einem Viereck, wie es <xref ref="schilling-1895-fig-9" text="custom">Figur 9</xref> darstellt. Dann drehe man noch die Seite <m>b_1 c_1</m> um den Winkel <m>\frac{\pi}{2}</m> nach innen, wodurch sie geradlinig wird und sich über das Unendliche erstreckt, und darauf ebenso die Seite <m>b_1 c_2'</m> so weit, bis Winkel <m>b_1</m> zu 0 wird. Man übersieht, dass keiner der geometrischen Processe in seiner Anwendung einer Schwierigkeit begegnet. Man erhält stets ein brauchbares reducirtes Hülfsviereck, in welchem, wie es sein soll, die Winkel <m>a_1</m> und <m>b_1</m> zu 0 geworden sind. <mdash/>
+        </p>
+        <!-- Original: Fig. 9., no caption, set at the left inside the paragraph above (page 72); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-9">
+            <caption/>
+            <image source="schilling-1895-figure-9" width="34%">
+                <description><p>Der durch eine angehängte Vollebene erweiterte Bereich der Fig. 7 nach dem weiteren Drehen der Seite a1c2'. Ein grosser Kreisbogen geht von a1 links nach rechts hinüber, darunter liegen die Punkte c1 und b1 und unten c2'; Kreisbogen verbinden c1, b1 und c2'. Teile der Fläche sind schraffiert, und ein unregelmässig begrenzter schraffierter Bereich umgibt die Figur rechts.</p></description>
+            </image>
+        </figure>
+        <p>
+            <em>Nun noch ein Wort dem Uebergangsfall, dass das Doppelverhältniss <m>(a_1 b_1 c_1 c_2')</m> reell ist, d. h. dass <m>c_2'</m> gleichfalls der Axe des Reellen angehört.</em> Dann haben wir die zwei Unterfälle einander gegenüberzustellen, je nachdem <m>c_2'</m> ausserhalb oder innerhalb der Strecke <m>a_1 b_1</m> liegt. Der Fall, dass <m>c_2'</m> mit einem der Punkte <m>a_1</m>, <m>b_1</m> oder <m>c_1</m> selbst zusammenfällt, ist von uns ausgeschlossen worden, da für ihn die Bedingung <m>\pm\lambda \pm \mu \pm \nu = 2n + 1</m> erfüllt ist. <em>Im ersten Unterfalle</em> erhalten wir das eine reducirte Hülfsviereck, welches dem Werthe <m>\psi = 0</m> angehört, sofort aus <xref ref="schilling-1895-fig-8" text="custom">Figur 8</xref>, wenn wir den Punkt <m>c_2'</m> auf die Axe des Reellen rücken lassen. Es stellt ein Viereck, dessen sämmtliche Winkel gleich 0 sind, vor. Das zweite hierher gehörige reducirte Hülfsviereck, welches dem Werthe <m>\psi = +2</m> angehört, ergiebt sich unmittelbar aus diesem ersten Hülfsviereck, wenn man längs eines
+            <!-- page 73 (PDF 77) -->
+            Verzweigungsschnittes von <m>c_1</m> nach <m>c_2'</m> eine Vollebene anhängt. <em>Im zweiten Unterfalle</em> stellen <xref ref="schilling-1895-fig-10a" text="custom">Fig. 10a</xref> und <xref ref="schilling-1895-fig-10b" text="custom">10b</xref> die beiden Hülfsvierecke vor, die den Werthen <m>\psi = +1</m> und <m>\psi = -1</m> entsprechen. Alle Figuren der Uebergangsfälle zeigen, wie wir sie gezeichnet haben, das Gemeinsame, dass ihre begrenzenden Kreisbogenseiten Halbkreise vorstellen, die auf der Axe des Reellen senkrecht stehen. Es ist überdies leicht zu sehen, wie die Figuren der drei Hauptfälle sich in diese Figuren der Uebergangsfälle continuirlich überführen lassen; die beiden Werthe der Grösse <m>\psi</m>, wie sie der einzelnen Lage des Punktes <m>c_2'</m> für die reducirten Bereiche entsprechen, gehören in der That jedesmal allen drei Intervallen von <m>-1</m> bis <m>+2</m> als Grenze an.
+        </p>
+        <!-- Original: Fig. 10a. and Fig. 10b., no caption, set side by side inside the paragraph above, between "das" and "Gemeinsame" (page 73); moved here, after the paragraph. -->
+        <figure xml:id="schilling-1895-fig-10">
+            <caption/>
+            <sidebyside widths="40% 48%" valign="bottom">
+                <figure xml:id="schilling-1895-fig-10a">
+                    <caption/>
+                    <image source="schilling-1895-figure-10a">
+                        <description><p>Fig. 10a: die Punkte a1, c1, c2', b1 auf einer gestrichelten waagerechten Strecke. Ein grosser Halbkreis unterhalb der Strecke von a1 nach c2' und kleinere Halbkreise oberhalb begrenzen einen schraffierten, mondsichelförmigen Bereich; kleine Halbkreise um c1 und c2' sind angedeutet.</p></description>
+                    </image>
+                </figure>
+                <figure xml:id="schilling-1895-fig-10b">
+                    <caption/>
+                    <image source="schilling-1895-figure-10b">
+                        <description><p>Fig. 10b: die Punkte a1, c1, c2', b1 auf einer gestrichelten waagerechten Strecke; ein grosser Kreis über a1c1 und ein kleinerer über c2'b1, die sich berühren. Der Aussenbereich ist schraffiert, angedeutet durch einen unregelmässig begrenzten schraffierten Ring um die Figur.</p></description>
+                    </image>
+                </figure>
+            </sidebyside>
+        </figure>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="schilling-1895-s4">
+        <title>Aufsteigen zu den erweiterten Fundamentalbereichen</title>
+        <p>
+            Jetzt tritt die weitere Frage an uns heran, <em>wie wir von den reducirten Fundamentalbereichen zu den allgemeinen aufsteigen.</em> Wir werden zu dem Zweck in ganz entsprechender Weise vorgehen, wie im § 25<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 25; not in this book --> der <q>Beiträge</q>, woselbst die Bedingung <m>\pm\lambda \pm \mu \pm \nu = 2n + 1</m> erfüllt ist. Die sich auf einem bestimmten reducirten Viereck mit den Exponenten <m>\lambda_0</m>, <m>\mu_0</m>, <m>\nu_0</m> aufbauenden verwandten Bereiche werden allgemein durch die Exponenten <m>\lambda = \lambda_0 + P</m>, <m>\mu = \mu_0 + Q</m>, <m>\nu = \nu_0 + R</m> gekennzeichnet, woselbst <m>P</m>, <m>Q</m>, <m>R</m> ganze positive Zahlen von gerader Summe <m>2S</m> bedeuten. Jetzt werden wir wieder die <em>beiden Fälle</em> zu unterscheiden haben, dass jede der Grössen <m>P</m>, <m>Q</m>, <m>R</m> kleiner oder gleich ist der Summe der beiden anderen, oder dass die grösste derselben grösser ist als die Summe der beiden anderen.
+        </p>
+        <p>
+            Im <em>ersten Falle</em> setzen wir genau wie an dem angeführten Orte:
+            <md>
+                <mrow>P \amp = B + C,</mrow>
+                <mrow>Q \amp = C + A,</mrow>
+                <mrow>R \amp = A + B.</mrow>
+            </md>
+            Dann ist:
+            <!-- page 74 (PDF 78) -->
+            <md>
+                <mrow>A \amp = \frac{Q + R - P}{2} = S - P,</mrow>
+                <mrow>B \amp = \frac{R + P - Q}{2} = S - Q,</mrow>
+                <mrow>C \amp = \frac{P + Q - R}{2} = S - R,</mrow>
+            </md>
+            d. h. <m>A</m>, <m>B</m>, <m>C</m> sind selbst wieder ganze Zahlen und <em>überdies sämmtlich positiv oder gleich</em> 0. Wir werden daher von dem vorliegenden reducirten Bereiche <m>\lambda_0</m>, <m>\mu_0</m>, <m>\nu_0</m> ausgehend zu dem allgemeinen Bereiche <m>\lambda_0 + P</m>, <m>\mu_0 + Q</m>, <m>\nu_0 + R</m> aufsteigen, <em>indem wir einmal die sich entsprechenden Seiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> zusammen um den Winkel <m>2B\pi</m>, die Seiten <m>b_1 c_1</m> und <m>b_1 c_2'</m> zusammen um den Winkel <m>2A\pi</m> nach aussen drehen und dann noch längs eines Verzweigungsschnittes</em>, <em>der die Ecken <m>a_1</m>, <m>b_1</m> in bekannter Weise verbindet</em>, <em>insgesammt <m>C</m> Vollebenen anhängen.</em> Ein Blick auf die Figuren der reducirten Bereiche zeigt sofort, dass diese geometrischen Processe niemals einer Schwierigkeit begegnen. Denn die einzelnen Seiten lassen sich stets nach aussen drehen, da niemals eine derselben sich überschlägt; andererseits lässt sich auch der Verzweigungsschnitt von <m>a_1</m> nach <m>b_1</m> allemal den in § 22<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 22; not in this book --> der <q>Beiträge</q> aufgestellten Bedingungen gemäss ziehen.
+        </p>
+        <p>
+            <em>Im zweiten Falle</em> sei <m>R \gt Q \geqq P</m> angenommen. Dann gilt zugleich die Bedingung <m>\nu' \geqq \mu' \geqq \lambda'</m>, da die Zahl <m>R</m> wenigstens um 2 grösser ist als jede der beiden anderen Zahlen <m>Q</m>, <m>P</m>. Jedoch braucht jetzt für das reducirte Viereck die früher stets angenommene Bedingung <m>\nu_0' \geqq \mu_0' \geqq \lambda_0'</m> ohne weiteres nicht mehr zu gelten. Wir setzen <m>R = P + Q + 2m</m>, woselbst <m>m \geqq 1</m> ist. Die Exponenten des erweiterten Bereiches bekommen somit die Form:
+            <!-- Original: (1), set at the left of a three-line system with a left brace. -->
+            <md xml:id="schilling-1895-eq-1" number="yes">
+                \left\{
+                \begin{aligned}
+                \nu \amp = \nu_0 + P + Q + 2m,\\
+                \mu \amp = \mu_0 + Q,\\
+                \lambda \amp = \lambda_0 + P.
+                \end{aligned}
+                \right.
+            </md>
+            Wir stellen nun zunächst eine kleine Ueberlegung an betreffs der Grösse des Ausdrucks <m>\psi = \nu' - \mu' - \lambda'</m> für diese erweiterten Bereiche, und unterscheiden zu dem Zweck zwei Unterfälle:
+        </p>
+        <p>
+            <em>Ist keine der reellen Grössen <m>\nu_0'</m>, <m>\mu_0'</m>, <m>\lambda_0'</m> gleich oder grösser als</em> 1 (d. h. ist das reducirte Viereck allgemein ein Grundviereck nach der Terminologie des § 22<!-- XREF: Schilling, Beiträge, Math. Annalen 44, § 22; not in this book --> der <q>Beiträge</q>), so muss der Werth des Ausdrucks <m>\psi = 2m + \nu_0' - \mu_0' - \lambda_0'</m> nothwendig grösser als 0 sein.
+        </p>
+        <p>
+            <em>Ist aber die grösste der reellen Grössen <m>\nu_0'</m>, <m>\mu_0'</m>, <m>\lambda_0'</m> grösser oder auch gleich</em> 1, (d. h. ist das reducirte Viereck allgemein ein Aussenviereck), so können wir die Bedingung hinzufügen, dass gerade <m>\nu_0'</m> gleich oder auch grösser als 1 sei, so dass <m>\nu_0' \geqq \mu_0' \geqq \lambda_0'</m> ist. Denn angenommen nicht <m>\nu_0'</m>, sondern etwa <m>\lambda_0'</m> wäre grösser oder gleich 1,
+            <!-- page 75 (PDF 79) -->
+            so construiren wir zunächst das reducirte Aussenviereck für die reellen Theile <m>\bar{\nu}_0' = \nu_0' + 1</m>, <m>\bar{\mu}_0' = \mu_0'</m>, <m>\bar{\lambda}_{0,} = \lambda_0' - 1</m><!-- As printed: a comma after the subscript 0 of the barred lambda, where the prime would be expected. --> der Exponenten, für welches dann sicher <m>\bar{\nu}_0'</m> gleich oder grösser als 1 ist, und stellen uns die Aufgabe, von ihm aus zu dem erweiterten Viereck für die Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> aufzusteigen. Wir setzen dann einfach:
+            <!-- Original: (2), set at the left of a three-line system with a left brace. -->
+            <md xml:id="schilling-1895-eq-2" number="yes">
+                \left\{
+                \begin{aligned}
+                \nu' \amp = \bar{\nu}_0' + 2(m - 1) + P' + Q,\\
+                \mu' \amp = \bar{\mu}_0' + Q,\\
+                \lambda' \amp = \bar{\lambda}_0' + P',
+                \end{aligned}
+                \right.
+            </md>
+            woselbst <m>P' = P + 1</m> ist.
+        </p>
+        <p>
+            Ist jetzt aber <m>m = 1</m>, so wird dieser zweite Anzatz<!-- As printed: "Anzatz"; elsewhere "Ansatz". -->, vermöge dessen das Viereck <m>\nu'</m>, <m>\mu'</m>, <m>\lambda'</m> sich auf dem Viereck <m>\bar{\nu}_0'</m>, <m>\bar{\mu}_0'</m>, <m>\bar{\lambda}_0'</m> aufbauen lässt, zu dem bereits soeben absolvirten ersten Fall zurückzuführen und damit bereits als erledigt anzusehen sein.
+        </p>
+        <p>
+            Ist aber <m>m \geqq 2</m>, so hat der Ansatz <xref ref="schilling-1895-eq-2" text="custom">2</xref> genau die Form, wie der Ansatz <xref ref="schilling-1895-eq-1" text="custom">1</xref>, nur gilt jetzt auch <m>\nu_0' \geqq \mu_0' \geqq \lambda_0'</m>, so dass wir in der That die Berechtigung erkennen, von vorneherein diese Annahme für unseren zweiten Unterfall zum Ansatz <xref ref="schilling-1895-eq-1" text="custom">1</xref> hinzufügen zu dürfen. Dann zeigt aber eine einfache Ueberlegung, dass der Werth des Ausdrucks <m>\psi</m> für diese noch nicht erledigten erweiterten Vierecke nothwendig gleich oder grösser als 1 sein muss. Wir fassen unsere bisherige Ueberlegung der beiden Unterfälle in den Satz zusammen: <em>Alle noch nicht erledigten Vierecke des zweiten Falles stellen Vierecke zweiter Art dar.</em>
+        </p>
+        <p>
+            Ihre Construction erledigt sich dann aber genau in derselben Weise, wie die Construction der reducirten Vierecke zweiter Art. In welchem Intervall auch die Grösse <m>\psi</m> gelegen sein mag, man kann stets ein <em>Hülfsviereck</em> construiren, in welchem die Winkel an den Ecken <m>a_1</m> und <m>b_1</m> gleich 0 sind, während die Summe der Winkel an den Ecken <m>c_1</m> und <m>c_2'</m> <m>2\psi\pi</m> beträgt.
+        </p>
+        <p>
+            <em>Man gelangt zu diesem Hülfsviereck der einzelnen Bereiche sehr einfach, indem man in den reducirten Hülfsvierecken der beiden ersten Intervalle von <m>0</m> bis <m>+1</m> und von <m>+1</m> bis <m>+2</m> längs eines Verzweigungsschnittes, der die Ecken <m>c_1</m> und <m>c_2'</m> verbindet, die richtige Zahl Vollebenen anhängt.</em> Und zwar ergeben sich in solcher Weise die Hülfsvierecke der Intervalle von <m>2n</m> bis <m>2n + 1</m> aus den Hülfsvierecken des Intervalles von 0 bis 1 und die Hülfsvierecke der Intervalle von <m>2n - 1</m> bis <m>2n</m> aus den Hülfsvierecken des Intervalles von 1 bis 2. Die Zahl der anzuhängenden Vollebenen aber wird durch das Symbol <m>E\left(\frac{\nu' - \mu' - \lambda'}{2}\right)</m> angegeben, woselbst <m>E</m> die grösste ganze Zahl bezeichnet, welche von dem beigesetzten Klammerausdruck überschritten wird.
+        </p>
+        <p>
+            Wir sind hiermit mit unseren Betrachtungen zu Ende gekommen. Es lässt sich nun leicht zeigen, dass die zur Construction des <!-- page 76 (PDF 80): the word is divided "Funda-" / "mentalbereiches" across the page turn. -->Fundamentalbereiches angewandten Methoden<!-- The t of "Methoden" is broken in the print. --> sich unmittelbar auf den Fall übertragen lassen, dass einer oder mehrere der Exponenten rein imaginär sind. Ich gedenke dies demnächst in einer <xref ref="schilling-1895-2" text="custom">zweiten Arbeit</xref><!-- The second paper appeared in this volume, printed pages 529-538. --> auszuführen; dieselbe wird insbesondere zugleich den Fall ganzzahliger Exponenten, sowie die allgemeine Theorie der Verwandtschaft besprechen. Das in der vorliegenden Arbeit erreichte Resultat fassen wir nochmals in dem Satze zusammen:
+        </p>
+        <!-- Original: unnumbered Satz, set in italics as a paragraph of its own, page 76. -->
+        <theorem xml:id="schilling-1895-thm-schluss">
+            <statement>
+                <p>
+                    Für jedes beliebige Werthetripel der Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, mag der einzelne unter ihnen reell oder complex sein (mit vorläufigem Ausschluss rein imaginärer Werthe) lässt sich allemal der Fundamentalbereich der zugehörigen Schwarz'schen <m>s</m>-Function in der Gestalt eines Kreisbogenvierecks wirklich construiren.
+                </p>
+            </statement>
+        </theorem>
+        <!-- "Göttingen" is letterspaced in the print. -->
+        <p>
+            <em>Göttingen</em>, Anfang August 1894.
+        </p>
+    </section>
 </chapter>

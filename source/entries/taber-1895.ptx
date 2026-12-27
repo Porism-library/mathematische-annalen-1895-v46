@@ -1,8 +1,1556 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="taber-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 561 (PDF 565) -->
     <title>On the Automorphic Linear Transformation of an Alternate Bilinear Form</title>
+    <!-- Byline as printed: "By Henry Taber of Worcester, Mass." -->
     <author>Henry Taber</author>
-    <p>
-        Not yet transcribed (printed pages 561-583).
-    </p>
+
+    <!-- The letter printed as an italic capital with curled arms is read as Greek Upsilon (\Upsilon) throughout; see the notes. -->
+
+    <!-- Original: § 1. -->
+    <section xml:id="taber-1895-s1">
+        <title/>
+        <p>
+            In the <pubtitle>Philosophical Transactions</pubtitle> for 1858 Cayley gave the
+            coefficients of the general linear substitution which transforms
+            automorphically an alternate bilinear form of two sets of <m>2n</m> cogrediant
+            variables and of non-zero determinant as rational functions of the
+            coefficients of the form and of the minimum number of
+            parameters.<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-1"><q>Memoir on the Automorphic Linear Transformation of a Bipartite
+            Quadric Function.</q></fn>
+        </p>
+
+        <p>
+            <!-- "the": the h is worn and looks like "tbe" (zoomed). -->
+            This representation was given in the form of a symbolic expression
+            for such substitutions, namely
+            <md>
+                (\Omega - \Upsilon)^{-1} (\Omega + \Upsilon),
+            </md>
+            in which <m>\Omega</m> denotes the matrix (that is, the square array of coefficients)
+            of the form and <m>\Upsilon</m> denotes an arbitrary symmetric linear substitution
+            or matrix, but such that the determinant of <m>\Omega - \Upsilon</m> is not
+            zero.<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-2">Or in the nomenclature of Frobenius, in which <m>\Omega</m> is the form in question
+            and <m>\Upsilon</m> an arbitrary symmetric form. This symbolic expression for Cayley<rsq/>s
+            representation is put here in a somewhat simpler form than as given by Cayley.
+            But Cayley proves the identity between this expression and the one given by
+            him, namely <m>\Omega^{-1} (\Omega + \Upsilon) (\Omega - \Upsilon)^{-1} \Omega</m>. The above expression was given by
+            Frobenius (see note <xref ref="taber-1895-fn-3" text="custom">p. 2</xref>).</fn>
+            <!-- "note p. 2": the article's own second page, printed page 562 (PDF 566), whose first footnote is about Frobenius. -->
+        </p>
+
+        <p>
+            Of the group of linear substitutions satisfying the conditions stated
+            above, all are given by Cayley<rsq/>s expression for finite values of the
+            parameters (that is for <m>\Upsilon</m> finite), except those whose characteristic
+            equation has <m>-1</m> as a root. These substitutions of the group are
+            not given by Cayley<rsq/>s representation for finite values of the parameters.
+            Nevertheless, as shown by Frobenius in <pubtitle>Crelle<rsq/>s Journal</pubtitle> for 1878, the
+            limit of Cayley<rsq/>s expression, as one or more of the parameters tends
+            to infinity, gives every substitution of the group whose characteristic
+            <!-- page 562 (PDF 566) -->
+            equation has <m>-1</m> as a root.<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-3">Frobenius gives the representation at which Cayley had arrived twenty-one
+            years earlier (Cayley<rsq/>s memoir was presented to the <em>Royal Society</em> in 1857)
+            without reference to Cayley, and was of course unaware of Cayley<rsq/>s priority.
+            Many of the theorems given by Frobenius in 1878 were given by Cayley in the
+            memoir above referred to, and in his <q>Memoir on Matrices</q> also contained in
+            the <pubtitle>Philosophical Transactions</pubtitle> for 1858.</fn>
+            That is, if <m>\varphi</m> is a substitution of the
+            group whose characteristic equation has <m>-1</m> as a root, we can always
+            find a symmetric linear substitution <m>\Upsilon_\varrho</m> whose coefficients (the
+            parameters of the substitution) are rational functions of a parameter <m>\varrho</m>,
+            of which one at least is infinite for <m>\varrho = 0</m>, such that for <m>\varrho</m> sufficiently
+            small the several coefficients of the substitution
+            <md>
+                (\Omega - \Upsilon_\varrho)^{-1} (\Omega + \Upsilon_\varrho)
+            </md>
+            can be made as nearly as we please equal to the corresponding
+            coefficients of <m>\varphi</m>.
+        </p>
+
+        <p>
+            Designating a linear substitution of the group as of the first or
+            second kind according as it is or is not the square (or second power) of
+            a linear substitution of the group, I show in what follows that every
+            substitution given by Cayley<rsq/>s expression, for finite values of the
+            parameters, is of the first kind; further that every linear substitution
+            of the first kind is given by the square of Cayley<rsq/>s expression (the
+            parameters being all finite), can be generated by the repetition of an
+            infinitesimal substitution of the group, and is the <m>m^{\text{th}}</m> power of a
+            substitution of the group for any index <m>m</m>. Whereas, I shall show that
+            no linear substitution of the second kind can be generated by the
+            repetition of one and the same infinitesimal substitution of the group,
+            nor can it be the <m>m^{\text{th}}</m> power of any substitution of the group for an
+            even index <m>m</m>; nevertheless, corresponding to any linear substitution <m>\varphi</m>
+            of the second kind can always be found a linear substitution <m>\psi_\varrho</m> of
+            the group whose coefficients are algebraic functions of a parameter <m>\varrho</m>,
+            such that for <m>\varrho</m> sufficiently small, the <m>(2m)^{\text{th}}</m> power of <m>\psi_\varrho</m> may be
+            made as nearly as we please equal to <m>\varphi</m>. Since we then have
+            <m>\lim. (\psi_\varrho)^{2m} = \varphi</m>, and <m>\varphi</m> is not an even power of any linear substitution
+            of the group, a discontinuity exists in the case of linear substitutions
+            of the group which are of the second kind.
+        </p>
+
+        <p>
+            Finally, I show that every real linear substitution which transforms
+            automorphically a real alternate bilinear form of two sets of congrediant
+            variables and of non zero determinant is given by the composition or
+            product of two of Cayley<rsq/>s expressions the parameters being all
+            finite.<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-4">See <pubtitle>Proceedings of the American Academy of Arts and Sciences</pubtitle>,
+            vol. 29, p. 379.</fn>
+            <!-- "congrediant" (with n) as printed here, against "cogrediant" elsewhere (zoomed). -->
+        </p>
+
+        <p>
+            The symbolic notation mentioned above, employed by Cayley in
+            his memoir, Cayley terms the <q>notation of matrices</q>. The notation
+            <!-- page 563 (PDF 567) -->
+            employed by Frobenius is substancially identical with the notation of
+            matrices. This notation will be employed in what follows.
+        </p>
+
+        <p>
+            In accordance with the notation of matrices, two linear
+            substitutions are regarded as susceptible of being added or subtracted. Let
+            <m>(\varphi)_{rs}</m> denote the coefficient of the linear substitution <m>\varphi</m> which is the
+            constituent in the <m>r^{\text{th}}</m> row and <m>s^{\text{th}}</m> column of its square array or matrix.
+            Then the <em>sum</em> or <em>difference</em> of two linear substitutions <m>\varphi</m> and <m>\psi</m> is
+            defined as follows:
+            <md>
+                (\varphi \pm \psi)_{rs} = (\varphi)_{rs} \pm (\psi)_{rs}.
+            </md>
+        </p>
+
+        <p>
+            As a linear substitution is determined by its matrix or square
+            array of coefficients, I shall in what follows use the term matrix
+            interchangeably with the term linear substitution.
+        </p>
+
+        <p>
+            <em>Multiplication</em> is taken as equivalent to the composition of linear
+            substitutions. Consequently, multiplication is associative and distributive,
+            but not in general commutative. That is, for any three linear
+            substitutions <m>\varphi, \psi, \chi</m>, we have
+            <md>
+                \varphi(\psi \chi) = (\varphi \psi) \chi,
+            </md>
+            and
+            <!-- "(\varphi\psi)" at the end of the first line as printed (zoomed); "(\varphi\chi)" would be expected. -->
+            <md>
+                <mrow>\varphi(\psi + \chi) = (\varphi \psi) + (\varphi \psi),</mrow>
+                <mrow>(\varphi + \psi) \chi = (\varphi \chi) + (\psi \chi).</mrow>
+            </md>
+            But in general we do not have
+            <md>
+                \varphi \psi = \psi \varphi.
+            </md>
+            <!-- The footnote mark "*)" is printed at the end of this display, after the full stop; the note is hung on the words that follow it. -->
+            <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-5">If <m>\psi</m> is a polynomial in integer powers of <m>\varphi</m>, then <m>\varphi \psi = \psi \varphi</m>. Further,
+            if <m>\varphi \psi = \psi \varphi</m>, and if <m>f(\varphi)</m> and <m>F(\psi)</m> are polynomials in <m>\varphi</m> and <m>\psi</m> respectively, we
+            have <m>f(\varphi) . F(\psi) = F(\psi) . f(\varphi)</m>.</fn>
+        </p>
+
+        <p>
+            Multiplication of a linear substitution or matrix by a <em>scalar</em> <m>g</m>
+            (that is, a real or imaginary of ordinary algebra) is defined as follows:
+            <md>
+                (g \varphi)_{rs} = g (\varphi)_{rs}.
+            </md>
+            We have
+            <md>
+                g \varphi = \varphi g.
+            </md>
+        </p>
+
+        <p>
+            The <em>reciprocal</em> of a linear substitution is, of course, that linear
+            substitution which multiplied by or into the given substitution gives
+            the identical substitution. We have
+            <md>
+                (\varphi \psi)^{-1} = \psi^{-1} \varphi^{-1}.
+            </md>
+        </p>
+
+        <p>
+            Following Cayley, the <em>identical substitution</em> will be denoted by 1.
+            If <m>g</m> is a scalar, for the linear substitution <m>g 1</m>, we have
+            <!-- The not-equal sign is printed as = with a vertical stroke, here and throughout; written \neq. -->
+            <md>
+                (g 1)_{rr} = g, \quad (g 1)_{rs} = 0, \quad (r \neq s).
+            </md>
+            <!-- The subscript of the second term is damaged in the print ("r's"); read rs. -->
+            And following Cayley this substitution will be denoted simply by <m>g</m>.
+            In particular, the substition whose coefficients are all zero (the
+            substitution or <em>matrix zero</em>) will be denoted simply by 0.
+        </p>
+
+        <p>
+            <em>Powers of a linear substitution</em> or matrix are defined as follows:
+            <!-- page 564 (PDF 568) -->
+            if <m>m</m> is any positive integer <m>\varphi^{m+1} = \varphi . \varphi^m</m>. We have <m>(\varphi^m)^{-1} = (\varphi^{-1})^m</m>.
+            Consequently either member of this equation may be denoted by <m>\varphi^{-m}</m>;
+            in which case the indexial law will be found, to hold for integer
+            powers of <m>\varphi</m>. If the linear substitution <m>\psi</m> satisfies the equation <m>\psi^m = \varphi</m>,
+            in which <m>m</m> is a positive integer, <m>\psi</m> will be termed an <m>m^{\text{th}}</m> root of <m>\varphi</m>.
+            Every linear substitution whose determinant does not vanish has an
+            <m>m^{\text{th}}</m> root for any index <m>m</m>. A formula for the <m>m^{\text{th}}</m> root of the linear
+            substitution <m>\varphi</m> as a polynomial in <m>\varphi</m> was given by Sylvester in the
+            <pubtitle>Contes Rendus</pubtitle>, vol. 94, pp. 55, 396. This formula Sylvester afterwards
+            extended to any function of <m>\varphi</m> expressable as a polynomial in
+            <m>\varphi</m><!-- Original: footnote *) --><fn xml:id="taber-1895-fn-6"><pubtitle>Johns Hopkins University Circulars</pubtitle>, 1884, p. 34.</fn>;
+            and <m>\varphi^m</m> for any scalar <m>m</m> can be defined in accordance with this formula.
+        </p>
+
+        <p>
+            The linear substitution <em>transverse</em> or <em>conjugate</em> to <m>\varphi</m> (obtained by
+            interchanging the rows and columns of the matrix or square array of
+            coefficients of <m>\varphi</m>) will be denoted by <m>\breve{\varphi}</m>. We have
+            <!-- On the left of the first line a second breve stands over the parenthesis; on the second and third lines a wide breve spans the whole parenthesis; written \breve over the group. -->
+            <md>
+                <mrow>\breve{(\breve{\varphi})} = \varphi,</mrow>
+                <mrow>\breve{(\varphi + \psi)} = \breve{\varphi} + \breve{\psi},</mrow>
+                <mrow>\breve{(\varphi \psi)} = \breve{\psi} \breve{\varphi},</mrow>
+                <mrow>(\breve{\varphi}^{-1}) = (\breve{\varphi})^{-1}.</mrow>
+            </md>
+            <!-- "\breve{g} = g": the second g is faint in the print. -->
+            In particular if <m>g</m> is a scalar, <m>\breve{g} = g</m>. Finally, if <m>f(\varphi)</m> denotes any
+            polynomial in powers of <m>\varphi</m>, the tranverse of <m>f(\varphi)</m> is <m>f(\breve{\varphi})</m>.
+        </p>
+
+        <p>
+            The linear substitution or matrix <m>\varphi</m> is <em>symmetric</em> if <m>(\varphi)_{rs} = (\varphi)_{sr}</m>,
+            for which the necessary and sufficient condition is <m>\breve{\varphi} = \varphi</m>. The linear
+            substitution <m>\varphi</m> is <em>skew symmetric</em> or <em>alternate</em> if <m>(\varphi)_{rs} = - (\varphi)_{sr}</m>, for
+            which the necessary and sufficient condition is <m>\breve{\varphi} = - \varphi</m>. A polynomial
+            in powers of a symmetric matrix is symmetric, and a polynomial in
+            odd powers of a skew symmetric matrix is skew symmetric. If
+            <!-- The index of summation i is printed at the upper right of each sign. -->
+            <md>
+                \sum_{1}^{2n}{}^{i} (\varphi)_{ir}^2 = 1, \quad \sum_{1}^{2n}{}^{i} (\varphi)_{ir} (\varphi)_{is} = 0,
+            </md>
+            for <m>r, s = 1, 2, \ldots (2n)</m>, but <m>r \neq s</m> is <em>orthogonal</em>, for which the
+            necessary and sufficient condition is <m>\breve{\varphi} \varphi = 1</m>.
+        </p>
+
+        <p>
+            The <em>determinant</em> of a linear substitution <m>\varphi</m> may be denoted by <m>|\varphi|</m>.
+            If <m>g</m> is a scalar, the determinant of the linear substitution
+            <md>
+                \varphi - g = \varphi - g 1
+            </md>
+            will then be denoted by <m>|\varphi - g|</m>; and the <em>characteristic equation</em> of <m>\varphi</m>
+            is then
+            <md>
+                |\varphi - g| = 0.
+            </md>
+            <!-- page 565 (PDF 569) -->
+            We have
+            <md>
+                <mrow>|\varphi \psi| = |\varphi| \cdot |\psi|,</mrow>
+                <mrow>|\breve{\varphi}| = |\varphi|,</mrow>
+                <mrow>|\varphi^{-1}| = \frac{1}{|\varphi|}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By a theorem of Cayley<rsq/>s if the roots of the characteristic equation
+            of the linear substitution <m>\varphi</m> of <m>2n</m> variables are <m>g_1, g_2, \ldots g_{2n}</m>, we have
+            <md>
+                (\varphi - g_1) (\varphi - g_2) \cdots (\varphi - g_{2n}) = 0.
+            </md>
+            This is termed by Cayley the <q>identical equation</q> to <m>\varphi</m>. If the roots
+            of the characteristic equation of <m>\varphi</m> are not all distinct, there may be
+            syzygies between powers of <m>\varphi</m> of lower order than <m>2n</m>. The syzygy
+            between powers of <m>\varphi</m> of lowest order may be termed the <em>fundamental
+            syzygy</em>. Every syzygy between powers of <m>\varphi</m> contains the factor <m>\varphi - g</m>
+            for each distinct root of the characteristic equation of
+            <m>\varphi</m>.<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-7">Frobenius: <pubtitle>Crelle</pubtitle>, vol. 84, p. 12.</fn>
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="taber-1895-s2">
+        <title/>
+        <p>
+            Cayley<rsq/>s notation for the bilinear form
+            <!-- The indices of summation r and s are printed at the upper right of the signs. -->
+            <md>
+                \sum_{1}^{2n}{}^{r} \sum_{1}^{2n}{}^{s} (\Omega)_{rs} x_s y_r
+            </md>
+            is
+            <!-- Cayley's bracket, printed as a small ")(" , is written \between throughout. -->
+            <md>
+                (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
+            </md>
+            in which <m>\Omega</m> denotes the matrix or square array of coefficients of the
+            form. Throughout this paper it will be assumed that the form is
+            alternate, that is, that
+            <md>
+                (\Omega)_{rr} = 0, \quad (\Omega)_{rs} = - (\Omega)_{sr};
+            </md>
+            for which the necessary and sufficient condition is
+            <md>
+                \breve{\Omega} = - \Omega.
+            </md>
+        </p>
+
+        <p>
+            If the <m>x</m><rsq/>s and <m>y</m><rsq/>s are cogrediant; and are transformed by the
+            linear substitution <m>\varphi</m> so that
+            <md>
+                x_r = \sum{}^{i} (\varphi)_{ri} \xi_i, \qquad y_r = \sum{}^{i} (\varphi)_{ri} \eta_i,
+            </md>
+            substituting we have
+            <!-- "y_2, . . , y_{2n}" with two dots as printed (zoomed). -->
+            <md>
+                <mrow>(\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, .\,., y_{2n})</mrow>
+                <mrow>= (\breve{\varphi} \Omega \varphi \between \xi_1, \xi_2, \ldots \xi_{2n} \between \eta_1, \eta_2, \ldots \eta_{2n}).</mrow>
+            </md>
+            <!-- The footnote mark "**)" is printed at the end of this display; the note is hung on the words that follow it. -->
+            <!-- Original: footnote **) --><fn xml:id="taber-1895-fn-8"><pubtitle>Philosophical Transactions</pubtitle>, 1858, p. 41.</fn>
+            Since <m>\Omega</m> is skew symmetric, the matrix of the new form is also skew
+            symmetris, and this form is therefore alternate.
+            <!-- "symmetris" as printed (zoomed). -->
+        </p>
+
+        <!-- page 566 (PDF 570) -->
+        <p>
+            The necessary and sufficient condition that the transformation
+            shall be automorphic is
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega.
+            </md>
+        </p>
+
+        <p>
+            It is assumed throughout this paper that the determinant of the
+            alternate bilinear form does not vanish, that is that <m>|\Omega| \neq 0</m>. But
+            then, since <m>|\breve{\varphi}| = |\varphi|</m>, and therefore
+            <md>
+                |\varphi|^2 |\Omega| = |\breve{\varphi} \Omega \varphi| = |\Omega|,
+            </md>
+            we have
+            <md>
+                |\varphi|^2 = 1.
+            </md>
+            Since the square root of the determinant of the alternate bilinear form,
+            that is the square root of <m>|\Omega|</m>, is a rational skew invariant of the
+            form, we must have <m>|\varphi| = + 1</m>.
+        </p>
+
+        <p>
+            If <m>-1</m> is not a root of the characteristic equation of <m>\varphi</m>, then
+            <m>1 + \varphi</m> has a reciprocal. We may therefore, in this case, put
+            <md>
+                \Upsilon = \Omega (1 - \varphi) (1 + \varphi)^{-1};
+            </md>
+            whence we obtain
+            <md>
+                <mrow>\breve{\Upsilon} = (1 + \breve{\varphi})^{-1} (1 - \breve{\varphi}) \breve{\Omega}</mrow>
+                <mrow>= - (1 - \breve{\varphi}) (1 + \breve{\varphi})^{-1} \Omega.</mrow>
+            </md>
+            But, from the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega,
+            </md>
+            since <m>|\varphi| \neq 0</m>, we derive
+            <md>
+                \breve{\varphi} \Omega = \Omega \varphi^{-1};
+            </md>
+            therefore
+            <md>
+                (1 \pm \breve{\varphi}) \Omega = \Omega (1 \pm \varphi^{-1}).
+            </md>
+            Whence it follows that
+            <md>
+                <mrow>\breve{\Upsilon} = - \Omega (1 - \varphi^{-1}) (1 + \varphi^{-1})^{-1}</mrow>
+                <mrow>= - \Omega . (\varphi - 1) \varphi^{-1} . \varphi (\varphi + 1)^{-1}</mrow>
+                <mrow>= \Upsilon.</mrow>
+            </md>
+            That is, <m>\Upsilon</m> is symmetric.
+        </p>
+
+        <p>
+            We also have
+            <md>
+                (\Omega + \Upsilon) \varphi = (\Omega - \Upsilon).
+            </md>
+            And since
+            <md>
+                \Omega \pm \Upsilon = 2 \Omega (1 + \varphi)^{-1} \quad \text{or} \quad 2 \Omega (1 + \varphi)^{-1} \varphi,
+            </md>
+            according as we take the upper or lower sign, therefore
+            <md>
+                |\Omega \pm \Upsilon| \neq 0.
+            </md>
+            Consequently,
+            <md>
+                \varphi = (\Omega + \Upsilon)^{-1} (\Omega - \Upsilon).
+            </md>
+            <!-- page 567 (PDF 571) -->
+            This is substancially Cayley<rsq/>s expression for the linear substitution
+            which automorphically transforms the alternate bilinear form whose
+            matrix is <m>\Omega</m>.
+        </p>
+
+        <p>
+            Conversely, if <m>\varphi</m> can be expressed thus in terms of a symmetric
+            linear substitution <m>\Upsilon</m>, for which <m>|\Omega + \Upsilon| \neq 0</m>, it will satisfy the
+            equation <m>\breve{\varphi} \Omega \varphi = \Omega</m><!-- Original: footnote *) --><fn xml:id="taber-1895-fn-9">For if <m>\varphi = (\Omega + \Upsilon)^{-1} (\Omega - \Upsilon)</m> in which <m>\Omega</m> is skew symmetric and <m>\Upsilon</m> is
+            symmetric, then
+            <!-- Original: a display. -->
+            <m>\displaystyle \breve{\varphi} = (\breve{\Omega} - \breve{\Upsilon}) (\breve{\Omega} + \breve{\Upsilon})^{-1} = (\Omega + \Upsilon) (\Omega - \Upsilon)^{-1}</m>.
+            Therefore, if
+            <!-- Original: a display. -->
+            <m>\displaystyle A = \Omega + \Upsilon, \quad B = (\Omega - \Upsilon), \quad \breve{\varphi} \Omega \varphi = A B^{-1} \left(\frac{A + B}{2}\right) A^{-1} B</m>
+            which is identically equal to <m>\dfrac{A + B}{2}</m> or <m>\Omega</m>.</fn>; and therefore transform automorphically the
+            alternate bilinear form
+            <md>
+                (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}).
+            </md>
+        </p>
+
+        <p>
+            From the expression for <m>\varphi</m> in terms of <m>\Upsilon</m>, or the reverse, we obtain
+            <md>
+                (1 + \varphi) (1 + \Omega^{-1} \Upsilon) = 2;
+            </md>
+            whence follows
+            <md>
+                <mrow>\frac{|1 + \varphi| . |\Omega + \Upsilon|}{|\Omega|} = |1 + \varphi| . |1 + \Omega^{-1} \Upsilon|</mrow>
+                <mrow>= |2|</mrow>
+                <mrow>= 2^{2n}.</mrow>
+            </md>
+            Therefore if <m>-1</m> is a root of the characteristic equation of <m>\varphi</m>, this
+            linear substitution is not given by Cayley<rsq/>s expression, at least for
+            finite values of the coefficients of the symmetric matrix <m>\Upsilon</m>.
+            Nevertheless, in this case by the theorem of Frobenius above referred to,
+            a symmetric linear substitution <m>\Upsilon_\varrho</m> can always be found whose
+            coefficients are rational functions of a parameter <m>\varrho</m> of which one at least
+            is infinite for <m>\varrho = 0</m>, such that <m>(\Omega + \Upsilon_\varrho)^{-1} (\Omega - \Upsilon_\varrho)</m> may be made as
+            nearly as we please equal to <m>\varphi</m> by taking <m>\varrho</m> sufficiently small.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="taber-1895-s3">
+        <title/>
+        <p>
+            As in the last section, let <m>\varphi</m> satisfy the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega.
+            </md>
+            Let the roots of the characteristic equation of <m>\varphi</m> be <m>-1</m> of
+            multiplicity <m>p</m>, <m>g_1</m> of multiplicity <m>p_1</m>, <m>g_2</m> of multiplicity <m>p_2</m>, etc., and <m>g_i</m> of
+            multiplicity <m>p_i</m>.<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-10">The roots of the characteristic equation of <m>\varphi</m> occur in pairs the product
+            of two the same pair being unity. Frobenius, <pubtitle>Crelle</pubtitle>, vol. 84, p. 34.
+            <!-- Original: a new paragraph of the footnote; a footnote holds no paragraphs. -->
+            Since the determinant of <m>\varphi</m> is equal to <m>+1</m>, <m>p</m> is even.</fn> We then have
+            <!-- page 568 (PDF 572) -->
+            <md>
+                |\varphi - g| = (g + 1)^p (g - g_1)^{p_1} (g - g_2)^{p_2} \ldots (g - g_i)^{p_i};
+            </md>
+            and the identical equation to <m>\varphi</m> is
+            <md>
+                (\varphi + 1)^p (\varphi - g_1)^{p_1} (\varphi - g_2)^{p_2} \ldots (\varphi - g_i)^{p_i} = 0.
+            </md>
+        </p>
+
+        <p>
+            Corresponding respectively to the distinct roots of the characteristic
+            equation of <m>\varphi</m>,
+            <md>
+                -1, g_1, g_2, \ldots g_i,
+            </md>
+            are certain polynomials in <m>\varphi</m> which will be denoted by
+            <md>
+                \Phi_0, \Phi_1, \Phi_2, \ldots \Phi_i.
+            </md>
+            If
+            <md>
+                <mrow>G^{(s)}(z) = \frac{\left[(z + 1)^p - (g_s + 1)^p\right]^{p_s}}{(-1)^{p_s} (g_s + 1)^{p p_s}},</mrow>
+                <mrow>G_r^{(s)}(z) = \frac{\left[(z - g_r)^{p_r} - (g_s - g_r)^{p_r}\right]^{p_s}}{(-1)^{p_s} (g_s - g_r)^{p_r p_s}},</mrow>
+            </md>
+            and if
+            <md>
+                <mrow>F_0(z) = G^{(1)}(z) \cdot G^{(2)}(z) \cdots G^{(i)}(z),</mrow>
+                <mrow>F_r(z) = \frac{\left[(z - g_r)^{p_r} - (-1 - g_r)^{p_r}\right]^p}{(-1)^{p (p_r + 1)} (1 + g_r)^{p_r p}}</mrow>
+                <mrow>\qquad \cdot G_r^{(1)}(z) \cdot G_r^{(2)}(z) \cdots G_r^{(r-1)}(z) \cdot G_r^{(r+1)}(z) \cdots G_r^{(i)}(z),</mrow>
+            </md>
+            <!-- The second line of F_r is printed on one line with the first; broken here to fit the page. -->
+            then
+            <md>
+                \Phi_0 = F_0(\varphi), \ \Phi_1 = F_1(\varphi), \ \Phi_2 = F_2(\varphi), \ \ldots \Phi_i = F_i(\varphi).
+            </md>
+            Since each polynomial contains every factor of the identical equation
+            except that factor belonging to the root to which the polynomial
+            corresponds, the binary products of different polynomials all vanish. But
+            <md>
+                \Phi_0^2 = \Phi_0, \quad \Phi_r^2 = \Phi_r \quad (r = 1, 2, \ldots i).
+            </md>
+            Moreover,
+            <!-- The subscript of the last term is broken in the print (only a speck remains); i, as the sum requires. -->
+            <md>
+                1 = \Phi_0 + \Phi_1 + \Phi_2 + \cdots + \Phi_i,
+            </md>
+            and
+            <md>
+                (\varphi + 1)^p \Phi_0 = 0, \quad (\varphi - g_r)^{p_r} \Phi_r = 0 \quad (r = 1, 2, \ldots i).
+            </md>
+            Finally, if <m>f(z)</m> denotes any rational integral function of <m>z</m>,
+            <!-- "(\varphi - g^r)^{p_r - 1}" in the last line, with r raised, as printed (zoomed). -->
+            <md>
+                <mrow>f(\varphi^{-1}) = \Big[f(z^{-1}) + (\varphi + 1) \frac{d}{dz} f(z^{-1}) + \frac{(\varphi + 1)^2}{2} \frac{d^2}{dz^2} f(z^{-1})</mrow>
+                <mrow>\qquad + \cdots + \frac{(\varphi + 1)^{p-1}}{(p - 1)!} \frac{d^{p-1}}{dz^{p-1}} f(z^{-1})\Big]_{z = -1} \Phi_0</mrow>
+                <mrow>+ \sum_{1}^{i}{}^{r} \Big[f(z^{-1}) + (\varphi - g_r) \frac{d}{dz} f(z^{-1}) + \frac{(\varphi - g_r)^2}{2} \frac{d^2}{dz^2} f(z^{-1})</mrow>
+                <mrow>\qquad + \cdots + \frac{(\varphi - g^r)^{p_r - 1}}{(p_r - 1)!} \frac{d^{p_r - 1}}{dz^{p_r - 1}} f(z^{-1})\Big]_{z = g_r} \Phi_r.</mrow>
+            </md>
+            <!-- The footnote mark "*)" is printed at the end of this display. -->
+            <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-11">See paper to appear in a forthcoming number of the <pubtitle>American Journal
+            of Mathematics</pubtitle>.</fn>
+        </p>
+
+        <!-- page 569 (PDF 573) -->
+        <p>
+            As a consequence of the last theorem we have
+            <md>
+                F_0(\varphi^{-1}) = \Phi_0;
+            </md>
+            since for <m>z = -1</m>,
+            <md>
+                F_0(z^{-1}) = 1, \ \frac{d}{dz} F_0(z^{-1}) = 0, \ \ldots \frac{d^{p-1}}{dz^{p-1}} F_0(z^{-1}) = 0,
+            </md>
+            and for
+            <md>
+                z = g_r \quad (r = 1, 2, \ldots i),
+            </md>
+            both <m>F_0(z^{-1})</m> and its first <m>p_r - 1</m> differential coefficients vanish.
+        </p>
+
+        <p>
+            Since
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega,
+            </md>
+            and since the determinant of <m>\varphi</m> is not zero,
+            <md>
+                <mrow>\breve{\varphi} \Omega = \Omega \varphi^{-1},</mrow>
+                <mrow>\breve{\varphi}^2 \Omega = \Omega \varphi^{-2},</mrow>
+                <mrow>\text{etc.},</mrow>
+            </md>
+            finally
+            <md>
+                f(\breve{\varphi}) \Omega = \Omega f(\varphi^{-1}).
+            </md>
+            Therefore by what has just been stated
+            <md>
+                \breve{\Phi}_0 \Omega = F_0(\breve{\varphi}) \Omega = \Omega F_0(\varphi^{-1}) = \Omega \Phi_0.
+            </md>
+        </p>
+
+        <p>
+            If now we put
+            <md>
+                \varphi_0 = 1 - 2 \Phi_0,
+            </md>
+            and
+            <md>
+                \varphi_1 = \varphi \varphi_0 = \varphi_0 \varphi,
+            </md>
+            we have
+            <md>
+                <mrow>\varphi_0^2 = (1 - 2 \Phi_0)^2 = 1,</mrow>
+                <mrow>\breve{\varphi}_0 \Omega = (1 - 2 \breve{\Phi}_0) \Omega = \Omega (1 - 2 \Phi_0) = \Omega \varphi_0.</mrow>
+            </md>
+            Consequently
+            <md>
+                <mrow>\breve{\varphi}_0 \Omega \varphi_0 = \Omega \varphi_0^2 = \Omega,</mrow>
+                <mrow>\breve{\varphi}_1 \Omega \varphi_1 = \breve{\varphi}_0 \breve{\varphi} \Omega \varphi \varphi_0 = \breve{\varphi}_0 \Omega \varphi_0 = \Omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Let
+            <md>
+                H(g) \equiv \frac{|\varphi - g|}{(g + 1)^p} = (g - g_1)^{p_1} (g - g_2)^{p_2} \cdots (g - g_i)^{p_i}.
+            </md>
+            Then any rational symmetric function of the roots of the equation
+            <m>H(g) = 0</m> can be expressed rationally in terms of the coefficients of
+            the equation <m>|\varphi - g| = 0</m>, the characteristic equation of <m>\varphi</m>. The
+            coefficients of this equation are rational functions of the coefficients of <m>\varphi</m>;
+            and since the coefficients of the powers of <m>g</m> in <m>F_0(g)</m> are rational
+            symmetric functions of the roots of the equation <m>H(g) = 0</m>, these
+            coefficients can be expressed rationally in terms of the coefficients
+            of <m>\varphi</m>. Consequently the coefficients of the linear subtitution <m>F_0(\varphi)</m> are
+            rational functions of the coefficients of <m>\varphi</m>.
+        </p>
+
+        <!-- page 570 (PDF 574) -->
+        <p>
+            From this it follows that the coefficients of the linear substitution
+            <m>\varphi_0 = 1 - 2 \Phi_0</m> and <m>\varphi_1 = \varphi \varphi_0</m> are rational functions of the
+            coefficients of <m>\varphi</m>.
+        </p>
+
+        <p>
+            Moreover, if <m>\varphi</m> is real, <m>\Phi_0</m> is real, since, if <m>\varphi</m> is real, the
+            imaginary roots of the characteristic equation of <m>\varphi</m> occur in pairs
+            which are conjugate imaginary. Therefore, if <m>\varphi</m> is real, both <m>\varphi_0</m> and
+            <m>\varphi_1</m> are real.
+        </p>
+
+        <p>
+            The characteristic equation of <m>\varphi_1</m> has not <m>-1</m> as a root. For
+            <md>
+                \varphi_1 = \varphi (1 - 2 \Phi_0) = - \varphi \Phi_0 + \varphi \Phi_1 + \varphi \Phi_2 + \cdots + \varphi \Phi_i.
+            </md>
+            Therefore,
+            <md>
+                (\varphi_1 - 1) \Phi_0 = - (\varphi + 1) \Phi_0,
+            </md>
+            and for <m>r = 1, 2, \ldots i</m>
+            <md>
+                (\varphi_1 - g_r) \Phi_r = (\varphi - g_r) \Phi_r;
+            </md>
+            and consequently
+            <md>
+                <mrow>(\varphi_1 - 1)^p \Phi_0 = (-1)^p (\varphi + 1)^p \Phi_0 = 0,</mrow>
+                <mrow>(\varphi_1 - g_r)^{p_r} \Phi_r = (\varphi - g_r)^{p_r} \Phi_r = 0.</mrow>
+            </md>
+            Whence we obtain
+            <md>
+                (\varphi_1 - 1)^p = (\varphi_1 - 1)^p (1 - \Phi_0)
+            </md>
+            and for <m>r = 1, 2, \ldots i</m>,
+            <md>
+                (\varphi_1 - g_r)^{p_r} = (\varphi_1 - g_r)^{p_r} (1 - \Phi_r);
+            </md>
+            and therefore
+            <md>
+                <mrow>(\varphi_1 - 1)^p (\varphi_1 - g_1)^{p_1} (\varphi_1 - g_2)^{p_2} \ldots (\varphi_1 - g_i)^{p_i}</mrow>
+                <mrow>= \left[(\varphi_1 - 1)^p (\varphi_1 - g_1)^{p_1} (\varphi_1 - g_2)^{p_2} \cdots (\varphi_1 - g_i)^{p_i}\right]</mrow>
+                <!-- The two brackets stand side by side on one printed line; broken here to fit the page. -->
+                <mrow>\qquad \left[1 - \Phi_0 - \Phi_1 - \Phi_2 - \cdots - \Phi_i\right]</mrow>
+                <mrow>= 0.</mrow>
+            </md>
+            But <m>\varphi_1 + 1</m> is not a factor of this syzygy in powers of <m>\varphi_1</m>, therefore
+            <m>-1</m> cannot be a root of the characteristic equation of <m>\varphi_1</m>.
+        </p>
+
+        <p>
+            Since <m>-1</m> is not a root of the characteristic equation of <m>\varphi_1</m>, we
+            may put
+            <md>
+                \Upsilon_1 = \Omega (1 - \varphi_1) (1 + \varphi_1)^{-1};
+            </md>
+            whence we obtain as in <xref ref="taber-1895-s2" text="custom">§ 2</xref>
+            <md>
+                \breve{\Upsilon}_1 = \Upsilon_1,
+            </md>
+            and
+            <md>
+                \varphi_1 = (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1).
+            </md>
+        </p>
+
+        <p>
+            The coefficients of <m>\Upsilon_1</m> are rational functions of the coefficients of
+            <m>\Omega</m> and of <m>\varphi</m>. For they are rational functions of the coefficients of <m>\Omega</m>
+            and of the coefficients of <m>\varphi_1</m>; and the latter are rational functions of
+            the coefficients of <m>\varphi</m>. Since if <m>\varphi</m> is real, <m>\varphi_1</m> is also real; therefore,
+            if <m>\varphi</m> and <m>\Omega</m> are real, <m>\Upsilon_1</m> is also real.
+        </p>
+    </section>
+
+    <!-- page 571 (PDF 575) -->
+    <!-- Original: § 4. -->
+    <section xml:id="taber-1895-s4">
+        <title/>
+        <p>
+            In this and in the next two sections it will be assumed that the
+            matrix <m>\Omega</m> of the alternate bilinear form is real, and that the linear
+            substitution <m>\varphi</m> satisfying the equation <m>\breve{\varphi} \Omega \varphi = \Omega</m> is also real. But
+            then since <m>\varphi</m> is real, both <m>\varphi_0</m> and <m>\varphi_1</m> are real.
+        </p>
+
+        <p>
+            If now <m>\Omega</m> is not only skew symmetric, but is also orthogonal,
+            that is, if <m>\breve{\Omega} \Omega = 1</m> (whence we derive <m>\Omega^2 = -1</m>), let
+            <md>
+                X = \breve{\varphi}_0 \Omega = \Omega \varphi_0.
+            </md>
+            We then have
+            <md>
+                \breve{X} = \breve{\Omega} \varphi_0 = - \Omega \varphi_0 = - X,
+            </md>
+            and
+            <md>
+                \Omega^{-1} X \Omega^{-1} X = \varphi_0^2 = 1;
+            </md>
+            and therefore
+            <md>
+                \breve{X} \Omega X = X (-\Omega) X = X \Omega^{-1} X = \Omega.
+            </md>
+        </p>
+
+        <p>
+            Since <m>\varphi_0</m> and <m>\Omega</m> are real, <m>X</m> is a real skew symmetric matrix.
+            Therefore <m>-1</m> is not a root of the characteristic equation of <m>X</m>.
+            Consequently we may put
+            <md>
+                \Upsilon_0 = \Omega (1 - X) (1 + X)^{-1};
+            </md>
+            whence we obtain
+            <md>
+                \breve{\Upsilon}_0 = \Upsilon_0,
+            </md>
+            and
+            <md>
+                X = (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0).
+            </md>
+        </p>
+
+        <p>
+            Since the coefficients of <m>\Upsilon_0</m> are rational functions of the
+            coefficients of <m>\Omega</m> and of <m>\varphi_0</m>, they are therefore rational functions of the
+            coefficients of <m>\Omega</m> and of <m>\varphi</m>.
+        </p>
+
+        <p>
+            We have now
+            <md>
+                <mrow>\varphi = \varphi_0 \varphi_1</mrow>
+                <mrow>= \Omega^{-1} X \varphi_1</mrow>
+                <mrow>= \Omega^{-1} (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0) (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1).</mrow>
+            </md>
+        </p>
+
+        <p>
+            If <m>-1</m> is not a root of the characteristic equation of <m>\varphi</m>, this
+            linear substitution can also be thus expressed. For, if in the above
+            expression, we put <m>\Upsilon_0 = 1</m>, it reduces to
+            <md>
+                (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1),
+            </md>
+            since
+            <!-- "(\Phi - 1)" on the first line as printed (zoomed); "(\Omega - 1)" would be expected. -->
+            <md>
+                <mrow>\Omega^{-1} (\Omega + 1)^{-1} (\Omega - 1) = (\Omega^2 + \Omega)^{-1} (\Phi - 1)</mrow>
+                <mrow>= (\Omega - 1)^{-1} (\Omega - 1)</mrow>
+                <mrow>= 1;</mrow>
+            </md>
+            and we have only to put
+            <!-- page 572 (PDF 576) -->
+            <md>
+                \Upsilon_1 = \Omega (1 - \varphi) (1 + \varphi)^{-1},
+            </md>
+            which is now possible.
+        </p>
+
+        <p>
+            <!-- A stray mark stands before "that" in the print. -->
+            In this case, that is, if <m>-1</m> is not a root of the characteristic
+            equation of <m>\varphi</m>, <m>p = 0</m>, and therefore <m>\Phi_0 = 0</m>; consequently <m>\varphi_0 = 1</m>,
+            <m>\varphi_1 = \varphi</m>, <m>X = \Omega</m>, and
+            <md>
+                <mrow>\Upsilon_1 = \Omega (1 - \varphi) (1 + \varphi)^{-1},</mrow>
+                <mrow>\Upsilon_0 = \Omega (1 - \Omega) (1 + \Omega)^{-1} = 1.</mrow>
+            </md>
+        </p>
+
+        <p>
+            We have therefore the following theorem:
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics, page 572 (PDF 576) -->
+        <theorem xml:id="taber-1895-theorem-orthogonal">
+            <statement>
+                <p>
+                    Every real linear substitution <m>\varphi</m> which transforms automorphically
+                    the real alternate and orthogonal bilinear form
+                    <md>
+                        (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
+                    </md>
+                    the <m>x</m><rsq/>s and <m>y</m><rsq/>s being cogredient, is given by the expression
+                    <md>
+                        \Omega^{-1} (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0) (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1),
+                    </md>
+                    in which <m>\Upsilon_0</m> and <m>\Upsilon_1</m> are real symmetric linear substitutions such that
+                    <md>
+                        |\Omega + \Upsilon_0| \neq 0, \quad |\Omega + \Upsilon_1| \neq 0.
+                    </md>
+                    Moreover, the coefficients of <m>\Upsilon_0</m> and <m>\Upsilon_1</m> can be expressed as rational
+                    functions of the coefficients of <m>\varphi</m> and the coefficients of the bilinear form.
+                    Thus if <m>-1</m> is a root of the characteristic equation of <m>\varphi</m> of multiplicity
+                    <m>p</m> (which may be zero), and if the roots of the characteristic equation
+                    of <m>\varphi</m>, other than <m>-1</m>, are
+                    <md>
+                        g_1, g_2, \ldots g_N, \qquad (N = 2n - p)
+                    </md>
+                    and if
+                    <md>
+                        F(z) = \frac{\left[(z + 1)^p - (g_1 + 1)^p\right] \left[(z + 1)^p - (g_2 + 1)^p\right] \cdots \left[(z + 1)^p - (g_N + 1)^p\right]}{(-1)^N (g_1 + 1)^p (g_2 + 1)^p \cdots (g_N + 1)^p},
+                    </md>
+                    we may put
+                    <!-- "[\Omega + 1)" with a square bracket opening and a round one closing, as printed (zoomed). -->
+                    <md>
+                        <mrow>\Upsilon_0 = [\Omega + 1) - 2 F(\varphi)] [(\Omega + 1) - 2 \Omega F(\varphi)]^{-1},</mrow>
+                        <mrow>\Upsilon_1 = \Omega [(1 - \varphi) + 2 \varphi F(\varphi)] [(1 + \varphi) - 2 \varphi F(\varphi)]^{-1}.</mrow>
+                    </md>
+                    <!-- The footnote mark "*)" is printed at the end of this display. -->
+                    <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-12"><m>F(\varphi)</m> now replaces <m>\Phi_0 = F_0(\varphi)</m>.</fn>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="taber-1895-s5">
+        <title/>
+        <p>
+            Now if <m>\varphi</m> is a solution of the equation <m>\breve{\varphi} \Omega \varphi = \Omega</m>, in which
+            <m>\Omega^2 = -1</m>, then <m>\psi = \Omega^{-1} \varphi</m> is also a solution of this equation. For then
+            <md>
+                \breve{\psi} \Omega \psi = \breve{\varphi} \breve{\Omega}^{-1} . \Omega . \Omega^{-1} \varphi = \breve{\varphi} \Omega \varphi = \Omega.
+            </md>
+            Since it is assumed that <m>\varphi</m> and <m>\Omega</m> are real, <m>\psi</m> also is real.
+        </p>
+
+        <p>
+            Let <m>-1</m> be a root of the characteristic equation of <m>\psi</m> of
+            multiplicity <m>p'</m> (which may be equal to zero), and let the roots of the
+            characteristic equation of <m>\psi</m> other than <m>-1</m> be
+            <md>
+                g_1', g_2', \ldots g_{N'}' \qquad (N' = 2n - p').
+            </md>
+            <!-- page 573 (PDF 577) -->
+            Further, let
+            <!-- The first exponent of the numerator is p, unprimed, as printed (zoomed at 600 dpi); the others are p'. -->
+            <md>
+                F(z) = \frac{\left[(z + 1)^p - (g_1' + 1)^{p'}\right] \left[(z + 1)^{p'} - (g_2' + 1)^{p'}\right] \cdots \left[(z + 1)^{p'} - (g_{N'}' + 1)^{p'}\right]}{(-1)^{N'} (g_1' + 1)^{p'} (g_2' + 1)^{p'} \cdots (g_{N'}' + 1)^{p'}}.
+            </md>
+        </p>
+
+        <p>
+            Then as shown in the last section, if
+            <!-- The second line ends "]," with no exponent -1, as printed (zoomed). -->
+            <md>
+                <mrow>\Upsilon_0' = [(\Omega + 1) - 2 F(\psi)] [(\Omega + 1) - 2 \Omega F(\psi)]^{-1},</mrow>
+                <mrow>\Upsilon_1' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)],</mrow>
+            </md>
+            <m>\Upsilon_0'</m> and <m>\Upsilon_1'</m> are symmetric, and we have
+            <md>
+                \Omega^{-1} \varphi = \psi = \Omega^{-1} (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
+            </md>
+            Therefore
+            <md>
+                \varphi = (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1') (\Omega - \Upsilon_1').
+            </md>
+            <!-- "(\Omega + \Upsilon_1')" without the exponent -1, as printed. -->
+        </p>
+
+        <p>
+            In this expression for <m>\varphi</m> the coefficients of <m>\Upsilon_0'</m>, <m>\Upsilon_1'</m> are rational
+            functions of the coefficients of <m>\Omega</m> and of <m>\psi = \Omega^{-1} \varphi</m>, and are therefore
+            rational functions of the coefficients of <m>\Omega</m> and of <m>\varphi</m>.
+        </p>
+
+        <p>
+            The roots of the characteristic equation of <m>\psi</m>, namely the roots
+            of the equation
+            <md>
+                |\psi - g| = 0,
+            </md>
+            are identical with the roots of the equation
+            <md>
+                |\varphi - g \Omega| = 0.
+            </md>
+            For
+            <!-- The closing bar of the third member is printed doubled; read as a single bar. -->
+            <md>
+                |\psi - g| = |\Omega^{-1} \varphi - g| = |\Omega^{-1} (\varphi - g \Omega)| = \frac{1}{|\Omega|} |\varphi - g \Omega|.
+            </md>
+        </p>
+
+        <p>
+            We have therefore the following theorem:
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics, pages 573-574 (PDF 577-578) -->
+        <theorem xml:id="taber-1895-theorem-orthogonal-second">
+            <statement>
+                <p>
+                    Every real linear substitution <m>\varphi</m> which transforms automorphically
+                    the real alternate and orthogonal bilinear form
+                    <md>
+                        (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
+                    </md>
+                    the <m>x</m><rsq/>s and <m>y</m><rsq/>s being cogrediant, is given by the expression
+                    <md>
+                        (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1'),
+                    </md>
+                    in which <m>\Upsilon_0'</m> and <m>\Upsilon_1'</m> are real symmetric linear substitutions such that
+                    <md>
+                        |\Omega + \Upsilon_0'| \neq 0, \quad |\Omega + \Upsilon_1'| \neq 0.
+                    </md>
+                    Moreover, if <m>-1</m> is a root of multiplicity <m>p'</m> (which may be zero) of
+                    the equation
+                    <md>
+                        |\varphi - g \Omega| = 0,
+                    </md>
+                    and if the root of the equation, other than <m>-1</m>, are
+                    <md>
+                        g_1', g_2', \ldots g_N', \qquad (N' = 2n - p')
+                    </md>
+                    and if
+                    <md>
+                        F(z) = \frac{\left[(z + 1)^{p'} - (g_1' + 1)^{p'}\right] \left[(z + 1)^{p'} - (g_2' + 1)^{p'}\right] \cdots \left[(z + 1)^{p'} - (g_{N'}' + 1)^{p'}\right]}{(-1)^{N'} (g_1' + 1)^{p'} (g_2' + 1)^{p'} \cdots (g_{N'}' + 1)^{p'}},
+                    </md>
+                    we may put
+                    <!-- page 574 (PDF 578) -->
+                    <md>
+                        <mrow>\Upsilon_0' = [(1 + \Omega) - 2 F(\Omega^{-1} \varphi)] [(1 + \Omega) - 2 \Omega F(\Omega^{-1} \varphi)]^{-1},</mrow>
+                        <mrow>\Upsilon_1' = [(\Omega - \varphi) + 2 \varphi F(\Omega^{-1} \varphi)] [(\Omega + \varphi) - 2 \varphi F(\Omega^{-1} \varphi)]^{-1} \Omega.</mrow>
+                    </md>
+                    The coefficients of <m>\Upsilon_0'</m> and <m>\Upsilon_1'</m> are then rational functions of the
+                    coefficients of <m>\varphi</m> and of <m>\Omega</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="taber-1895-s6">
+        <title/>
+        <p>
+            If <m>\Omega</m> is real but is not orthogonal, we may proceed as follows.
+            Since <m>\Omega</m> is real and skew symmetric, the roots of its characteristic
+            equation are purely imaginary. Therefore, the roots of the characteristic
+            equation of the real symmetric matrix <m>-\Omega^2</m> are all positive; and
+            consequently there are real symmetric fourth roots of
+            <m>-\Omega^2</m>.<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-13"><pubtitle>Proceedings of the London Mathematical Society</pubtitle>, vol. 22, p. 461.</fn>
+            Let <m>\omega</m>
+            denote any real symmetric fourth root of <m>-\Omega^2</m> expressable as a
+            polynomial in <m>-\Omega^2</m>. Then <m>\omega</m> is commutative with <m>\Omega</m>; and if
+            <md>
+                \Omega' = \frac{\Omega}{\omega^2}
+            </md>
+            we have
+            <md>
+                \Omega'^2 = \left(\frac{\Omega}{\omega^2}\right)^2 = \frac{\Omega^2}{\omega^4} = -1.
+            </md>
+        </p>
+
+        <p>
+            Let now <m>\varphi</m> be any real solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega.
+            </md>
+            This equation may be written
+            <md>
+                \breve{\varphi} \omega \cdot \frac{\Omega}{\omega^2} \cdot \omega \varphi = \omega \frac{\Omega}{\omega^2} \omega,
+            </md>
+            that is
+            <!-- The first \varphi is printed without a breve (zoomed at 600 dpi). -->
+            <md>
+                \omega^{-1} \varphi \omega \cdot \Omega' \cdot \omega \varphi \omega^{-1} = \Omega',
+            </md>
+            which if
+            <md>
+                \psi = \omega \varphi \omega^{-1},
+            </md>
+            becomes,
+            <md>
+                \breve{\psi} \Omega' \psi = \Omega'.
+            </md>
+        </p>
+
+        <p>
+            Conversely, if <m>\psi</m> satisfies this equation,
+            <md>
+                \varphi = \omega^{-1} \psi \omega
+            </md>
+            will satisfy the equation
+            <!-- Printed without a breve on the first \varphi (zoomed at 600 dpi). -->
+            <md>
+                \varphi \Omega \varphi = \Omega.
+            </md>
+        </p>
+
+        <p>
+            Since <m>\varphi</m> and <m>\omega</m> are real, <m>\psi</m> is also real. Therefore by <xref ref="taber-1895-s5" text="custom">§ 5</xref> we
+            may put
+            <md>
+                \psi = (\Omega' + \Upsilon_0')^{-1} (\Omega' - \Upsilon_0') (\Omega' + \Upsilon_1')^{-1} (\Omega' - \Upsilon_1'),
+            </md>
+            in which <m>\Upsilon_0'</m> and <m>\Upsilon_1'</m> are real and symmetric.
+        </p>
+        <!-- page 575 (PDF 579) -->
+        <p>
+            In this expression for <m>\psi</m> substituting for <m>\Omega'</m> its equal <m>\omega^{-1} \Omega \omega^{-1}</m>,
+            and putting
+            <md>
+                <mrow>\Upsilon_0' = \omega^{-1} \Upsilon_0 \omega^{-1},</mrow>
+                <mrow>\Upsilon_1' = \omega^{-1} \Upsilon_1 \omega^{-1},</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\omega \varphi \omega^{-1} = \psi</mrow>
+                <mrow>= (\omega^{-1} \Omega \omega^{-1} + \omega^{-1} \Upsilon_0 \omega^{-1})^{-1} (\omega^{-1} \Omega \omega^{-1} - \omega^{-1} \Upsilon_0 \omega^{-1})</mrow>
+                <mrow>\qquad \times (\omega^{-1} \Omega \omega^{-1} + \omega^{-1} \Upsilon_1 \omega^{-1})^{-1} (\omega^{-1} \Omega \omega^{-1} - \omega^{-1} \Upsilon_1 \omega^{-1})</mrow>
+                <mrow>= \omega (\Omega + \Upsilon_0)^{-1} \omega \cdot \omega^{-1} (\Omega - \Upsilon_0) \omega^{-1}</mrow>
+                <mrow>\qquad \times \omega (\Omega + \Upsilon_1)^{-1} \omega . \omega^{-1} (\Omega - \Upsilon_1) \omega^{-1}</mrow>
+                <mrow>= \omega (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0) (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1) \omega^{-1}.</mrow>
+            </md>
+            Therefore
+            <md>
+                \varphi = (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0) (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1).
+            </md>
+            Since
+            <md>
+                <mrow>\Upsilon_0 = \omega \Upsilon_0' \omega,</mrow>
+                <mrow>\Upsilon_1 = \omega \Upsilon_1' \omega,</mrow>
+            </md>
+            both <m>\Upsilon_0</m> and <m>\Upsilon_1</m> are real and symmetric.
+        </p>
+
+        <p>
+            We thus obtain the following theorem:
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics, page 575 (PDF 579) -->
+        <theorem xml:id="taber-1895-theorem-real">
+            <statement>
+                <p>
+                    Every real linear substitution which transforms automorphically the
+                    real alternate bilinear form
+                    <md>
+                        (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n})
+                    </md>
+                    of non-zero determinant, the <m>x</m><rsq/>s and <m>y</m><rsq/>s being cogrediant, is given by
+                    the expression
+                    <md>
+                        (\Omega + \Upsilon_0)^{-1} (\Omega - \Upsilon_0) (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1)
+                    </md>
+                    in which <m>\Upsilon_0</m> and <m>\Upsilon_1</m> are real and symmetric and such that
+                    <md>
+                        |\Omega + \Upsilon_0| \neq 0, \quad |\Omega + \Upsilon_1| \neq 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="taber-1895-s7">
+        <title/>
+        <p>
+            <!-- The index of summation r is printed at the upper right of the sign. -->
+            Let <m>e^\Theta</m> denote the infinite series <m>\displaystyle\sum_{0}^{\infty}{}^{r} \frac{\Theta^r}{r!}</m>, convergent for any matrix
+            or linear substitution. We then have
+            <!-- On the second line a wide breve spans "e^\Theta". -->
+            <md>
+                <mrow>(e^\Theta)^{-1} = e^{-\Theta},</mrow>
+                <mrow>\breve{(e^\Theta)} = e^{\breve{\Theta}},</mrow>
+            </md>
+            and for any integer <m>m</m>
+            <md>
+                (e^\Theta)^m = e^{m \Theta};
+            </md>
+            moreover if <m>\Theta</m> and <m>\Theta'</m> are commutative,
+            <md>
+                e^\Theta e^{\Theta'} = e^{\Theta + \Theta'}.
+            </md>
+            <!-- page 576 (PDF 580) -->
+            Finally, for any linear substitution <m>\varphi</m> whose determinant is not zero,
+            a polynomial <m>\Theta</m> in integer powers of <m>\varphi</m> can be found such that
+            <md>
+                \varphi = e^\Theta.
+            </md>
+        </p>
+
+        <p>
+            Let now <m>\Omega</m> be any skew symmetric matrix real or imaginary
+            whose determinant is not zero, and let <m>\varphi</m> be any solution of the
+            equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            real or imaginary given by Cayley<rsq/>s expression; that is, let
+            <md>
+                \varphi = (\Omega + \Upsilon)^{-1} (\Omega - \Upsilon) = (1 + \Omega^{-1} \Upsilon)^{-1} (1 - \Omega^{-1} \Upsilon),
+            </md>
+            in which <m>\Upsilon</m> is symmetric, and such that <m>|\Omega + \Upsilon| \neq 0</m>. But then, since
+            <m>|1 + \Omega^{-1} \Upsilon| \neq 0</m>, it follows from what precedes that a polynomial in
+            <m>\Omega^{-1} \Upsilon</m>, namely <m>\vartheta_1 = f(\Omega^{-1} \Upsilon)</m> can be found such that
+            <md>
+                1 + \Omega^{-1} \Upsilon = e^{\vartheta_1}.
+            </md>
+            If <m>\vartheta_2 = f(-\Omega^{-1} \Upsilon)</m>, we then have
+            <md>
+                1 - \Omega^{-1} \Upsilon = e^{\vartheta_2};
+            </md>
+            <!-- The footnote mark "*)" is printed at the end of this display, after the semicolon. -->
+            <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-14">Equating the transverse of both members of equation
+            <!-- Original: a display. -->
+            <m>\displaystyle 1 + \Omega^{-1} \Upsilon = e^{\vartheta_1}</m>,
+            we have
+            <!-- Original: a display. -->
+            <m>\displaystyle 1 - \Upsilon \Omega^{-1} = e^{\breve{\vartheta}_1}</m>.
+            But
+            <!-- Original: a display of two lines; a wide breve spans "\Omega^{-1} \Upsilon" in the first member. -->
+            <m>\displaystyle \breve{\vartheta}_1 = f(\breve{(\Omega^{-1} \Upsilon)}) = f(- \Upsilon \Omega^{-1}) = f(- \Omega . \Omega^{-1} \Upsilon . \Omega^{-1}) = \Omega f(- \Omega^{-1} \Upsilon) . \Omega^{-1} = \Omega \vartheta_2 \Omega^{-1}</m>.
+            Therefore
+            <!-- Original: a display. -->
+            <m>\displaystyle \Omega (1 - \Omega^{-1} \Upsilon) \Omega^{-1} = 1 - \Upsilon \Omega^{-1} = e^{\breve{\vartheta}_1} = e^{\Omega \vartheta_2 \Omega^{-1}} = \Omega e^{\vartheta_2} \Omega^{-1}</m>;
+            and consequently
+            <!-- Original: a display. -->
+            <m>\displaystyle 1 - \Omega^{-1} \Upsilon = e^{\vartheta_2}</m>.</fn>
+            and therefore, (since <m>\vartheta_1</m> and <m>\vartheta_2</m> are both polynomials in <m>\Omega^{-1} \Upsilon</m> and
+            consequently commutative) if <m>\Theta \Omega = - \vartheta_1 + \vartheta_2</m>,
+            <md>
+                \varphi = (e^{\vartheta_1})^{-1} e^{\vartheta_2} = e^{-\vartheta_1} e^{\vartheta_2} = e^{\Theta \Omega}.
+            </md>
+        </p>
+
+        <p>
+            For any integer <m>r</m>, <m>(\Omega^{-1} \Upsilon)^{2r+1} \Omega^{-1}</m> is symmetric; and therefore,
+            since
+            <md>
+                - \vartheta_1 + \vartheta_2 = - f(\Omega^{-1} \Upsilon) + f(- \Omega^{-1} \Upsilon)
+            </md>
+            is a polynomial in odd powers of <m>\Omega^{-1} \Upsilon</m>,
+            <md>
+                \Theta = (- \vartheta_1 + \vartheta_2) \Omega^{-1}
+            </md>
+            is symmetric. Consequently, if <m>m</m> is any positive integer, and if
+            <md>
+                \psi = e^{\frac{1}{m} \Theta \Omega},
+            </md>
+            then
+            <md>
+                \breve{\psi} = e^{-\frac{1}{m} \Omega \Theta};
+            </md>
+            <!-- page 577 (PDF 581) -->
+            and we have
+            <md>
+                <mrow>\breve{\psi} \Omega \psi = e^{-\frac{1}{m} \Omega \Theta} \Omega e^{\frac{1}{m} \Theta \Omega}</mrow>
+                <mrow>= \Omega e^{-\frac{1}{m} \Theta \Omega} e^{\frac{1}{m} \Theta \Omega}</mrow>
+                <mrow>= \Omega.</mrow>
+            </md>
+            <!-- The footnote mark "*)" is printed at the end of the second line of this display. -->
+            <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-15">For any positive integer <m>r</m>, we have
+            <!-- Original: a display. -->
+            <m>\displaystyle (\Omega \Theta)^r \Omega = \Omega (\Theta \Omega)^r</m>.
+            Therefore
+            <!-- Original: a display. -->
+            <m>\displaystyle e^{-\frac{1}{m} \Omega \Theta} \Omega = \Omega e^{-\frac{1}{m} \Theta \Omega}</m>.</fn>
+            We also have
+            <md>
+                \varphi = e^{\Theta \Omega} = \left(e^{\frac{1}{m} \Theta \Omega}\right)^m = \psi^m.
+            </md>
+        </p>
+
+        <p>
+            Whence it follows that any solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            given by Cayley<rsq/>s expression has an <m>m^{\text{th}}</m> root which is also a solution
+            of this equation. The coefficients of this <m>m^{\text{th}}</m> root <m>\psi</m> can be expressed
+            as algebraic functions of the coefficients of the substitution <m>\varphi</m>.
+        </p>
+
+        <p>
+            By taking <m>m</m> sufficiently great the coefficients of the linear
+            substitution or matrix <m>\frac{1}{m} \Theta \Omega</m> may all be made as nearly as we please
+            equal to zero, and thus <m>e^{\frac{1}{m} \Theta \Omega}</m> may be made to approach as near as we
+            please to the identical substitution. But since, however great <m>m</m> may be,
+            <md>
+                \varphi = \psi^m,
+            </md>
+            and
+            <md>
+                \breve{\psi} \Omega \psi = \Omega,
+            </md>
+            it follows that every solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            given by Cayley<rsq/>s expression can be generated by the repetition of an
+            infinitesimal linear substitution (that is, a linear substitution differing
+            infinitesimally from the identical substitution) which is also a solution
+            of this equation.
+        </p>
+
+        <p>
+            <em>A-fortiori</em>, if <m>\varphi</m> is a solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            given by the square of Cayley<rsq/>s expression, a symmetric linear
+            substitution <m>\Theta</m> can be found such that
+            <md>
+                \varphi = e^{\Theta \Omega};
+            </md>
+            and then if
+            <md>
+                \psi = e^{\frac{1}{m} \Theta \Omega},
+            </md>
+            <!-- page 578 (PDF 582) -->
+            <m>\psi</m> is also a solution of the equation, and
+            <md>
+                \varphi = \psi^m.
+            </md>
+            Consequently every solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            given by the square of Cayley<rsq/>s expression has an <m>m^{\text{th}}</m> root which is
+            a solution of this equation, and can be generated by the repetition
+            of an infinitesimal substitution which also satisfies this equation.
+        </p>
+
+        <p>
+            In <xref ref="taber-1895-s3" text="custom">§ 3</xref> it was shown that if <m>\varphi</m> is any solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega,
+            </md>
+            we may put
+            <md>
+                \varphi = \varphi_0 \varphi_1,
+            </md>
+            in which <m>\varphi_0</m> and <m>\varphi_1</m> are commutative; and
+            <md>
+                <mrow>\varphi_0^2 = 1,</mrow>
+                <mrow>\varphi_1 = (\Omega + \Upsilon)^{-1} (\Omega - \Upsilon)</mrow>
+            </md>
+            (<m>\Upsilon</m> being symmetric and such that <m>|\Omega + \Upsilon| \neq 0</m>). We therefore have
+            <md>
+                \varphi^2 = \varphi_0^2 \varphi_1^2 = \varphi_1^2 = [(\Omega + \Upsilon)^{-1} (\Omega - \Upsilon)]^2.
+            </md>
+            Consequently every solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega
+            </md>
+            which is the second power of a solution of this equation is given by
+            the square of Cayley<rsq/>s expression.
+        </p>
+
+        <p>
+            But not every solution of this equation is the second power of a
+            linear substitution satisfying the equation. We are therefore led to
+            designate a solution of this equation, that is a substitution of the
+            group of linear substitutions which transform automorphically the
+            alternate bilinear form
+            <md>
+                (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n})
+            </md>
+            as of the first or second kind according as it is or is not the second
+            power of a substitution of the group. From what precedes, we see
+            that every substitution of the group given by Cayley<rsq/>s expression is
+            of the first kind; and that every linear substitution of the first kind
+            is given by the square of Cayley<rsq/>s expression, has an <m>m^{\text{th}}</m> root belonging
+            to the group, and can be generated by the repetition of an infinitesimal
+            substitution of the group.
+        </p>
+        <p>
+            The characteristic equation of an infinitesimal linear substitution
+            cannot have <m>-1</m> as a root. Therefore every infinitesimal substitution
+            of the group is given by Cayley<rsq/>s expression (the coefficients of <m>\Upsilon</m>
+            <!-- page 579 (PDF 583) -->
+            being all infinately near to zero)<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-16">If <m>-1</m> is not a root of the characteristic equation of <m>\varphi</m>, then
+            <!-- Original: a display. -->
+            <m>\displaystyle \varphi = (\Omega + \Upsilon)^{-1} (\Omega - \Upsilon)</m>,
+            and
+            <!-- Original: a display. -->
+            <m>\displaystyle \Upsilon = \Omega (1 - \varphi) (1 + \varphi)^{-1}</m>.
+            If <m>\varphi</m> is infinately near to the identical substitution, the coefficients of <m>1 - \varphi</m> are
+            all infinitesimal, and the linear substitution <m>1 + \varphi</m> is infinately near to the
+            substitution <m>2 . 1</m>; therefore, since <m>\Omega</m> is finite, the coefficients of the linear substitution
+            <m>\Omega (1 - \varphi) (1 + \varphi)^{-1}</m> are all infinitesimal, that is the coefficients of <m>\Upsilon</m> are all
+            infinately near to zero.</fn>, and is consequently of the first
+            kind. Since the repetition of a linear substitution of the first kind
+            gives a substitution of that kind, it follows that no linear substitution
+            of the second kind can be generated by the repetition of an infinitesimal
+            substitution of the group.<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-17">That is, no linear substitution of the second kind can be generated by
+            the repetition of <em>one and the same</em> infinitesimal substitution of the group. Every
+            linear substitution of the group can be generated by infinitesimal substitutions
+            of the group.</fn>
+        </p>
+
+        <p>
+            Every linear substitution of the second kind has a <m>(2m + 1)^{\text{th}}</m> root
+            belonging to the group, for any positive integer <m>m</m>. For if <m>\varphi</m> is any
+            solution of the equation
+            <md>
+                \breve{\varphi} \Omega \varphi = \Omega,
+            </md>
+            (and therefore, <em>a-fortiori</em>, if <m>\varphi</m> is a solution of this equation of the
+            second kind), we may put
+            <md>
+                \varphi = \varphi_0 \varphi_1,
+            </md>
+            in which <m>\varphi_0</m> and <m>\varphi_1</m> are solution of the equation, are commutative, and
+            <md>
+                \varphi_0^2 = 1;
+            </md>
+            whereas, <m>-1</m> is not a root of the characteristic equation of <m>\varphi_1</m>, so
+            that we may put
+            <md>
+                \Omega^{-1} \Upsilon = (1 - \varphi_1) (1 + \varphi_1)^{-1}
+            </md>
+            <!-- The letter here is printed as an upright roman Y; it is the same matrix as elsewhere. -->
+            (in consequence of which <m>\Upsilon</m> is symmetric), and have
+            <md>
+                \varphi_1 = (1 + \Omega^{-1} \Upsilon)^{-1} (1 - \Omega^{-1} \Upsilon).
+            </md>
+            Proceedings as before, if
+            <md>
+                \vartheta_1 = f(\Omega^{-1} \Upsilon)
+            </md>
+            is a polynomial in <m>\Omega^{-1} \Upsilon</m> such that
+            <md>
+                1 + \Omega^{-1} \Upsilon = e^{\vartheta_1},
+            </md>
+            then, if
+            <md>
+                <mrow>\vartheta_2 = f(- \Omega^{-1} \Upsilon),</mrow>
+                <mrow>1 - \Omega^{-1} \Upsilon = e^{\vartheta_2};</mrow>
+            </md>
+            and if
+            <md>
+                \Theta = (- \vartheta_1 + \vartheta_2) \Omega^{-1},
+            </md>
+            <!-- page 580 (PDF 584) -->
+            <m>\Theta</m> is symmetric, and
+            <md>
+                \varphi_1 = e^{\Theta \Omega}.
+            </md>
+        </p>
+
+        <p>
+            Since <m>\Theta \Omega</m> is a polynomial in <m>\Omega^{-1} \Upsilon</m>, it can be expressed as a
+            polynomial in <m>\varphi_1</m>. Therefore <m>\Theta \Omega</m> is commutative with <m>\varphi_0</m>, and
+            <m>e^{\frac{1}{2m+1} \Theta \Omega}</m> is also commutative with <m>\varphi_0</m>. If now
+            <md>
+                \psi = \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega},
+            </md>
+            we then have
+            <!-- "= \psi^m" on the last line as printed (zoomed). -->
+            <md>
+                <mrow>\varphi = \varphi_0 \varphi_1</mrow>
+                <mrow>= \varphi_0 e^{\Theta \Omega}</mrow>
+                <mrow>= \left(\varphi_0 e^{\frac{1}{2m+1} \Theta \Omega}\right)^{2m+1}</mrow>
+                <mrow>= \psi^m,</mrow>
+            </md>
+            and, moreover,
+            <!-- The first \psi of the left-hand member is printed without a breve (zoomed at 600 dpi). -->
+            <md>
+                <mrow>\psi \Omega \psi = e^{-\frac{1}{2m+1} \Omega \Theta} \breve{\varphi}_0 \Omega \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
+                <mrow>= e^{-\frac{1}{2m+1} \Omega \Theta} \Omega e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
+                <mrow>= \Omega e^{-\frac{1}{2m+1} \Theta \Omega} e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
+                <mrow>= \Omega.</mrow>
+            </md>
+        </p>
+
+        <p>
+            By definition no linear substitution of the second kind can have
+            a <m>(2m)^{\text{th}}</m> root which is a substitution of the group. But from the
+            theorem of Frobenius referred to in <xref ref="taber-1895-s1" text="custom">§ 1</xref>, it follows that a substitution
+            of the first kind (itself an even power of a substitution of the group)
+            can be found which shall be as nearly as we please equal to the
+            substitution of the second kind in question. Thus, if <m>\varphi</m> is any
+            substitution of the second kind, by the theorem of Frobenius, a symmetric
+            linear substitution <m>\Upsilon_\varrho</m> can be found whose coefficients are rational
+            functions of a parameter <m>\varrho</m>, one of which at least is infinite for <m>\varrho = 0</m>,
+            such that the several coefficients of the substitution
+            <md>
+                \varphi_\varrho = (\Omega + \Upsilon_\varrho)^{-1} (\Omega - \Upsilon_\varrho)
+            </md>
+            can be made as nearly as we please equal to the corresponding
+            coefficients of <m>\varphi</m> by taking <m>\varrho</m> sufficiently small. Thus we have
+            <md>
+                \varphi = \lim\nolimits_{\varrho = 0} [(\Omega + \Upsilon_\varrho)^{-1} (\Omega - \Upsilon_\varrho)].
+            </md>
+        </p>
+
+        <p>
+            Since <m>\varphi_\varrho</m> is given by Cayley<rsq/>s expression, a linear substitution
+            <m>\psi_\varrho</m> which also belongs to the group can be found whose coefficients
+            are algebraic functions of the coefficients of <m>\varphi_\varrho</m> (and therefore algebraic
+            functions of the parameter <m>\varrho</m>) such that
+            <md>
+                \varphi_\varrho = \psi_\varrho^{2m}.
+            </md>
+            <!-- page 581 (PDF 585) -->
+            Therefore, by taking <m>\varrho</m> sufficiently small, <m>\psi_\varrho^{2m}</m> can be made as nearly
+            as we please equal to <m>\varphi</m>. So long as <m>\varrho \neq 0</m>, <m>\varphi_\varrho</m> is a linear substitution
+            of the first kind, that is, it is an even power of a linear substitution
+            of the group; but the limit of <m>\varphi_\varrho</m>, for <m>\varrho = 0</m>, namely the linear
+            substitution <m>\varphi</m>, is of the second kind, that is <m>\varphi</m> is not an even power
+            of any linear substitution of the group. A discontinuity therefore
+            exists is the case of linear substitutions of the second kind.
+        </p>
+
+        <p>
+            These results may be summarized as follows.
+        </p>
+
+        <!-- Original: unnumbered summary set in italics, run on after "These results may be summarized as follows.", page 581 (PDF 585) -->
+        <theorem xml:id="taber-1895-theorem-summary">
+            <statement>
+                <p>
+                    Any linear substitution (real or imaginary) belonging to the group of linear substitutions
+                    which transform automorphically the alternate bilinear form
+                    <md>
+                        (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n})
+                    </md>
+                    of non-zero determinant, the <m>x</m><rsq/>s and <m>y</m><rsq/>s being cogrediant is of the first
+                    or second kind according as it is or is not the second power of a linear
+                    substitution of the group. All linear substitutions given by Cayley<rsq/>s
+                    expression (including all infinitesimal linear substitutions of the group)
+                    are of the first kind. And every linear substitution of the first kind has
+                    an <m>m^{\text{th}}</m> root belonging to the group for any index <m>m</m>, can be generated
+                    by the repetition of an infinitesimal substitution of the group, and is
+                    given by the square of Cayley<rsq/>s expression. No linear substitution of the
+                    second kind can be generated by the repetition of one and the same
+                    infinitesimal substitution of the group. Every linear substitution of the
+                    second kind has a <m>(2m + 1)^{\text{th}}</m> root belonging to the group for any
+                    integer <m>m</m>; but no linear substitution of the second kind has a <m>(2m)^{\text{th}}</m> root
+                    belonging to the group. Nevertheless, corresponding to any linear substitution
+                    <m>\varphi</m> of the second kind, a linear substitution <m>\psi_\varrho</m> belonging to the group,
+                    whose coefficients are algebraic functions of a parameter <m>\varrho</m>, can always
+                    be found such that <m>(\psi_\varrho)^{2m}</m> can be made as nearly as we please equal
+                    to <m>\varphi</m> by taking <m>\varrho</m> sufficiently small.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="taber-1895-s8">
+        <title/>
+        <p>
+            If <m>\varphi</m> is a linear substitution of the first kind which transforms
+            automorphically the alternate bilinear form
+            <md>
+                (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
+            </md>
+            then, as shown in the preceeding section, a linear substitution <m>\psi</m>
+            belonging to the group can be found such that
+            <md>
+                \varphi = \psi^2.
+            </md>
+        </p>
+
+        <p>
+            Since <m>\psi</m> belongs to the group, we have
+            <md>
+                \breve{\psi} \Omega \psi = \Omega.
+            </md>
+            <!-- page 582 (PDF 586) -->
+            Therefore
+            <!-- The left-hand \psi is printed without a breve (zoomed at 600 dpi). -->
+            <md>
+                \psi = \Omega \psi^{-1} \Omega^{-1};
+            </md>
+            that is, <m>\breve{\psi}</m> und <m>\psi^{-1}</m> are
+            equivalent<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-18">Two substitutions <m>\varphi</m> and <m>\psi</m> are equivalent if we can find a substitution <m>\chi</m>
+            of non-zero determinant such that
+            <!-- Original: a display. -->
+            <m>\displaystyle \varphi = \chi \psi \chi^{-1}</m>.</fn>.
+            <!-- "und" as printed (zoomed). -->
+        </p>
+
+        <p>
+            If <m>-1</m> is a root of the characteristic equation of <m>\varphi</m>, then both
+            <m>\pm \sqrt{-1}</m> are roots of the characteristic equation of <m>\psi</m>. For the roots
+            of the characteristic equation of <m>\varphi</m> are the squares of the roots of the
+            characteristic equation of <m>\psi</m>; and if <m>\sqrt{-1}</m> is a root of the characteristic
+            equation of <m>\psi</m>, that is if
+            <md>
+                |\psi - \sqrt{-1}| = 0,
+            </md>
+            then the determinant of the transverse of <m>\psi - \sqrt{-1}</m> is zero, that is
+            <md>
+                |\breve{\psi} - \sqrt{-1}| = 0.
+            </md>
+            <!-- "the substitutions \psi and \psi^{-1}": the first \psi is printed without a breve (zoomed). -->
+            But since the substitutions <m>\psi</m> and <m>\psi^{-1}</m> are equivalent, the substitutions
+            <m>\breve{\psi} - \sqrt{-1}</m> and <m>\psi^{-1} - \sqrt{-1}</m> are also equivalent. Therefore
+            <md>
+                |\psi^{-1} - \sqrt{-1}| = 0;
+            </md>
+            and since
+            <md>
+                - \sqrt{-1} \psi^{-1} (\psi + \sqrt{-1}) = \psi^{-1} - \sqrt{-1},
+            </md>
+            consequently
+            <md>
+                |\psi + \sqrt{-1}| = 0,
+            </md>
+            since <m>|\psi^{-1}| \neq 0</m>.
+        </p>
+
+        <p>
+            If the nullity<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-19">The term nullity is due to Sylvester. Nullity of order <m>m</m> is equivalent
+            to <em>rank</em> (<em>Rang</em>) <m>2n - m</m>, the number of variables of the substitution being <m>2n</m>.</fn>
+            of <m>\psi - \sqrt{-1}</m> is <m>m</m> (that is, if the <m>(m - 1)^{\text{th}}</m>
+            minors of the determinant of <m>\psi - \sqrt{-1}</m> all vanish, but not all the
+            <m>m^{\text{th}}</m> minors), then the nullity of the transverse of this substitution,
+            namely <m>\breve{\psi} - \sqrt{-1}</m>, which only differs from it by the interchange of
+            the rows and columns of its square array of coefficients, is also <m>m</m>.
+            But since <m>\breve{\psi} - \sqrt{-1}</m> and <m>\psi^{-1} - \sqrt{-1}</m> are equivalent, the nullity of
+            <m>\psi^{-1} - \sqrt{-1}</m> is then <m>m</m>; and therefore the nullity of
+            <md>
+                \psi + \sqrt{-1} = \sqrt{-1} \psi (\psi^{-1} - \sqrt{-1})
+            </md>
+            is <m>m</m>. Whence it follows from the corollary of the law of
+            nullity<!-- Original: footnote ***) --><fn xml:id="taber-1895-fn-20">See <pubtitle>Johns Hopkins University Circularo</pubtitle>, vol 3, p. 10.</fn>
+            <!-- "Circularo" and "vol 3" without a full stop, as printed (zoomed). -->
+            that the nullity of
+            <md>
+                \varphi + 1 = (\psi - \sqrt{-1}) (\psi + \sqrt{-1})
+            </md>
+            <!-- page 583 (PDF 587) -->
+            is <m>2m</m>, <mdash/> that is the <m>(2m - 1)^{\text{th}}</m> minors of the determinant of <m>\varphi + 1</m>
+            all vanish but not all the <m>(2m)^{\text{th}}</m> minors.
+        </p>
+
+        <p>
+            We have therefore the following theorem:
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italics, page 583 (PDF 587) -->
+        <theorem xml:id="taber-1895-theorem-nullity">
+            <statement>
+                <p>
+                    If <m>\varphi</m> is a linear substitution of the first kind belonging to the group
+                    of linear substitutions which transform automorphically the alternate
+                    bilinear form
+                    <!-- The subscript of the last x is printed as a bare 2 (the n is lost in the print); read 2n, as everywhere else. -->
+                    <md>
+                        (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
+                    </md>
+                    of non-zero determinant, then if the <m>(2m)^{\text{th}}</m> minors of <m>\varphi + 1</m> (the minors
+                    of order <m>2n - 2m</m>) all vanish, the <m>(2m + 1)^{\text{th}}</m> minors of <m>\varphi + 1</m> (the
+                    minors of order <m>2n - 2m - 1</m>) all vanish also. That is, the order
+                    of the minor of <m>\varphi + 1</m> of highest order that does not vanish is even.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Further we may show in like manner that the nullity of <m>(\varphi + 1)^2</m>
+            is even; that is that the order of the non-vanishing minor of <m>(\varphi + 1)^2</m>
+            of highest order is even. Similarly with respect to <m>(\varphi + 1)^3</m> and the
+            successive powers of <m>\varphi + 1</m>.
+        </p>
+
+        <p>
+            Worcester, Mass., February <m>6^{\text{th}}</m>, 1895.
+        </p>
+    </section>
 </chapter>
