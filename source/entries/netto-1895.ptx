@@ -74,7 +74,7 @@
         nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden
         <md>
             <!-- As printed: the second line reads "f_2 = f_3 Q_3 + f_3". -->
-            <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_3,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{E_1}</mrow>
+            <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_3,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{$E_1$}</mrow>
         </md>
         Die <m>f_1, f_2, \ldots f_r</m>; <m>Q_2, Q_3, \ldots Q_r</m> sind dabei ganz in <m>x</m> und rational
         <!-- page 312 (PDF 316) -->
@@ -177,7 +177,7 @@
         </md>
         an, in denen <m>x</m> als Variable, <m>\gamma_1, \gamma_2</m> als Parameter betrachtet werden sollen. Hierbei möge dann entstehen
         <md>
-            <mrow xml:id="netto-1895-eq-E2">\begin{aligned} \varphi_1 \amp = \varphi_2 K_2 + \varphi_3,\\ \varphi_2 \amp = \varphi_3 K_3 + \varphi_4,\\ \amp \cdots\cdots\cdots\\ \varphi_{r-1} \amp = \varphi_r K_r + \varphi_{r+1},\\ \amp \cdots\cdots\cdots \end{aligned} \tag{E_2}</mrow>
+            <mrow xml:id="netto-1895-eq-E2">\begin{aligned} \varphi_1 \amp = \varphi_2 K_2 + \varphi_3,\\ \varphi_2 \amp = \varphi_3 K_3 + \varphi_4,\\ \amp \cdots\cdots\cdots\\ \varphi_{r-1} \amp = \varphi_r K_r + \varphi_{r+1},\\ \amp \cdots\cdots\cdots \end{aligned} \tag{$E_2$}</mrow>
         </md>
         alle <m>\varphi</m> und alle <m>K</m> sollen dabei ganz in <m>x</m> und rational in <m>\gamma_1, \gamma_2</m> sein, und zwar derart, dass jede einzelne Function auf ihren kleinsten Nenner gebracht ist.
     </p>
