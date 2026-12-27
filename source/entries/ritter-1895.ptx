@@ -975,9 +975,9 @@
         </p>
         <p>
             Für die Ausführung der Integration sind drei Fälle zu unterscheiden:
-            <!-- As printed: the numerator of the third fraction in case 1) is λ₁ without a prime (λ₁' in cases 2) and 3)); read at 600 dpi.  The relation sign in case 1) is ≷ (> over <). -->
+            <!-- As printed: the relation sign in case 1) is ≷ (> over <). -->
             <md>
-                <mrow>\text{1)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \gtrless 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1}{\lambda_1'^2 + \lambda_2'^2} \gtrless 1,</mrow>
+                <mrow>\text{1)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \gtrless 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} \gtrless 1,</mrow>
                 <mrow>\text{2)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} = 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} \gt 1,</mrow>
                 <mrow>\text{3)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \lt 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} = 1,</mrow>
             </md>
