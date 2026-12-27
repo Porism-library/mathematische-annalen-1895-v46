@@ -1,8 +1,217 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="picard-1895-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 521 (PDF 525) -->
     <title>Sur les points singuliers des équations différentielles du premier ordre</title>
+    <!-- Byline as printed: "Par M. Émile Picard à Paris." (name in small capitals) -->
     <author>Émile Picard</author>
-    <p>
-        Not yet transcribed (printed pages 521-528).
+
+    <!-- Original: printed between the title and the byline, centred, in small type.  A chapter allows no subtitle, so it is kept as the first paragraph. -->
+    <p xml:id="picard-1895-2-sous-titre">
+        (Extrait d'une lettre adressée à M. Klein).
     </p>
+
+    <!-- The article is divided into articles numbered 1 to 6, printed as a number at the head of a paragraph, with no titles.  Each is a paragraphs block titled with the number as printed.  The third is printed "5." (a misprint for 3; the numbering then goes on 4, 5, 6), and its title keeps the printed number. -->
+
+    <!-- Original: 1. -->
+    <paragraphs xml:id="picard-1895-2-art-1">
+        <title>1</title>
+        <p>
+            Je voudrais vous présenter quelques remarques sur l'étude des courbes définies par une équation différentielle du premier ordre. C'est un sujet qui a fait l'objet de bien des recherches, mais il me semble que quelques points n'ont pas été traités avec une rigueur suffisante. Ainsi prenons d'abord une équation différentielle du premier ordre et du premier degré dans le voisinage d'un point singulier que nous pouvons supposer être l'origine. Nous aurons l'équation
+            <md>
+                \frac{dx}{ax + by + \cdots} = \frac{dy}{a'x + b'y + \cdots}.
+            </md>
+            les termes non écrits étant de degrés supérieurs au premier. La nature des racines de l'équation du second degré en <m>\lambda</m>
+            <md xml:id="picard-1895-2-eq-1" number="yes">
+                \begin{vmatrix} a - \lambda \amp b \\ a' \amp b' - \lambda \end{vmatrix} = 0,
+            </md>
+            <!-- The first e of "général" shows no accent on the scan (worn or missing); "á" (acute) in "c'est á dire" is printed so. -->
+            joue, comme vous savez, un rôle capital dans l'étude du point singulier. En nous bornant au cas général c'est á dire sans supposer de relations particulières entre les coefficients, il y a trois cas à distinguer. Si les racines de <xref ref="picard-1895-2-eq-1" text="custom">(1)</xref> sont réelles et de même signe, toutes les courbes intégrales se rapprochant <!-- As printed: "suffissament". -->suffissament de l'origine passent à l'origine et on a alors ce que M. Poincaré dans ses études classiques sur ce sujet (<pubtitle>Journal de Liouville</pubtitle>, 1881 et 1882) appelle un <em>nœud</em>. Quand les racines de l'équation <xref ref="picard-1895-2-eq-1" text="custom">(1)</xref> sont imaginaires, il y a une infinité de courbes intégrales ayant comme point asymptote l'origine, que M. Poincaré appelle alors un <em>foyer</em>. Je n'ai aucune remarque à faire sur ces deux cas, mais il reste encore le cas du <em>col</em> où l'équation <xref ref="picard-1895-2-eq-1" text="custom">(1)</xref> a ses racines réelles et de signes contraires. Il résulte alors immédiatement des anciennes recherches de Briot et Bouquet que l'on peut trouver deux courbes intégrales passant à l'origine, mais on n'a ici
+            <!-- page 522 (PDF 526) -->
+            aucune forme de l'intégrale générale dans le voisinage de l'origine, et pour affirmer que les deux courbes intégrales trouvées sont <em>les seules qui passent à l'origine ou s'en rapprochent indéfiniment</em>, quelques compléments sont nécessaires. Il est d'abord presque évident que, si une courbe intégrale passe à l'origine avec une tangente déterminée, elle coïncidera avec une des deux courbes que je viens de signaler; c'est un point sur lequel il n'est pas besoin d'insister. Il nous suffira donc de montrer que toute courbe intégrale de l'équation différentielle passant à l'origine ou s'en rapprochant indéfiniment <em>a nécessairement une tangente déterminée</em> au point singulier. A cet effet, remarquons d'abord qu'on peut faire un changement de variables tel que les axes des <m>x</m> et des <m>y</m> soient les deux intégrales dont nous venons de parler. L'équation différentielle aura nécessairement alors la forme
+            <md>
+                \frac{dx}{x(\lambda_1 + \cdots)} = \frac{dy}{y(\lambda_2 + \cdots)}
+            </md>
+            les termes non écrits étant au moins du premier degré en <m>x</m> et <m>y</m>. Il est clair d'abord que, dans la région autour de l'origine où convergent les séries des dénominateurs, une courbe intégrale ne peut rencontrer l'axe des <m>x</m> ou l'axe des <m>y</m>. Si, en effet, une intégrale rencontre l'axe des <m>y</m> au point <m>(x = 0,\ y_0 \neq 0)</m>, elle sera tangente en ce point avec l'axe des <m>y</m> et devra par suite coïncider avec lui. Ceci posé, envisageons une courbe intégrale passant à l'origine ou s'en rapprochant indéfiniment et distincte de <m>Ox</m> et <m>Oy</m>. Nous pouvons supposer que, depuis un certain point <m>P_0</m>, elle est dans l'angle <m>(xOy)</m>. Suivons la courbe depuis le point <m>P_0</m> jusqu' à l'origine; si <m>P</m> désigne le point mobile de la courbe, le rayon vecteur <m>OP</m> tourne toujours dans le même sens autour de l'origine <m>O</m>, car autrement pour la position du point <m>P</m> correspondant à ce changement de sens, la droite <m>OP</m> serait tangente en <m>P</m> à la courbe, et on aurait pour les coordonnées de ce point
+            <md>
+                \frac{dx}{x} = \frac{dy}{y}
+            </md>
+            et, par suite,
+            <md>
+                \frac{1}{\lambda_1 + \cdots} = \frac{1}{\lambda_2 + \cdots}
+            </md>
+            égalité impossible, puisque <m>\lambda_1</m> est différent de <m>\lambda_2</m>. Supposons, pour fixer les idées; que <m>OP</m> marche dans le sens de <m>Ox</m> vers <m>Oy</m>; quand <m>P</m> tendra vers l'origine, <em><m>OP</m> aura nécessairement une limite</em>, puisque <m>OP</m> marche toujours dans le même sens et ne peut dépasser <m>Oy</m>, d'après ce que nous avons dit plus haut. Il est donc établi que <em>la courbe intégrale considérée a une tangente à l'origine</em>, et nous sommes alors assuré qu'il n'y a que deux courbes intégrales passant par le point singulier <!-- As printed: "considérée" (feminine, with "point"). -->considérée, c'est à dire par un col.
+        </p>
+    </paragraphs>
+
+    <!-- page 523 (PDF 527) -->
+    <!-- Original: 2. -->
+    <paragraphs xml:id="picard-1895-2-art-2">
+        <title>2</title>
+        <p>
+            Une question du même genre, mais un peu moins simple, se présente pour les équations différentielles du premier ordre et du second degré, qu'il n'est peut être pas sans intérêt de discuter d'une manière complète à cause des nombreuses questions de géométrie où elles se rencontrent. Prenons donc l'équation
+            <!-- The first factor is printed "(ax + by + · · )" with two dots, the third probably not inked; written \cdots as in the other factors. -->
+            <md>
+                <mrow>\amp (ax + by + \cdots)\left(\frac{dy}{dx}\right)^2 + 2(a_1x + b_1y + \cdots)\left(\frac{dy}{dx}\right)</mrow>
+                <mrow>\amp \qquad + (a_2x + b_2y + \cdots) = 0</mrow>
+            </md>
+            et <em>cherchons les courbes intégrales passant à l'origine ou s'en rapprochant indéfiniment</em>. Il est expressément entendu que nous nous plaçons dans le <em>cas général</em>, c'est à dire que nous ne supposons remplie aucune condition particulière d'égalité entre <m>a</m>, <m>b</m>, <m>a_1</m>, <m>b_1</m>, <m>a_2</m> et <m>b_2</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 5. (as printed; it stands between 2. and 4., so it is the third article) -->
+    <paragraphs xml:id="picard-1895-2-art-3">
+        <title>5</title>
+        <p>
+            On voit immédiatement que, si une courbe intégrale possède une tangente à l'origine, le coefficient angulaire de cette tangente devra être une racine de l'équation du troisième degré
+            <md xml:id="picard-1895-2-eq-2" number="yes">
+                (a + bt)t^2 + 2(a_1 + b_1t)t + a_2 + b_2t = 0.
+            </md>
+            Des circonstances différentes se présenteront suivant la nature des racines de cette équation du troisième degré; les racines réelles seules seront ici intéressantes, et à une racine réelle <m>t_0</m> correspondront, pour l'équation, une seule intégrale <!-- As printed: "on" (for "ou"). -->on une infinité d'intégrales suivant que l'équation différentielle en <m>t</m>, proposée de la transformée en posant <m>y = tx</m>, aura une intégrale ou une infinité d'intégrales prenant pour <m>x = 0</m> la valeur <m>t_0</m>.
+        </p>
+        <p>
+            L'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> se retrouve en faisant dans l'équation <m>y = tx</m>. On aura, en résolvant d'abord
+            <md xml:id="picard-1895-2-eq-3" number="yes">
+                \frac{dy}{dx} = \frac{-(a_1x + b_1y + \cdots) \pm \sqrt{(a_1x + b_1y + \cdots)^2 - (ax + by + \cdots)(a_2x + b_2y + \cdots)}}{ax + by + \cdots}
+            </md>
+            et par suite
+            <!-- The empty parentheses x(  ) stand for power series, as the text says next; written x(\quad). -->
+            <md xml:id="picard-1895-2-eq-4" number="yes">
+                x\frac{dt}{dx} = \frac{-t(a + bt) - (a_1 + b_1t) + x(\quad) \pm \sqrt{(a_1 + b_1t)^2 - (a + bt)(a_2 + b_2t) + x(\quad)}}{a + bt + x(\quad)}
+            </md>
+            en marquant par des parenthèses des séries entières en <m>x</m> et <m>t</m>. Pour <m>x = 0</m>, le second membre se réduit à
+            <md>
+                \frac{-t(a + bt) - (a_1 + b_1t) \pm \sqrt{(a_1 + b_1t)^2 - (a + bt)(a_2 + b_2t)}}{a + bt}.
+            </md>
+            En égalant cette expression à zéro, on retrouve l'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> du troisième degré, après suppression de la racine <m>t = -\frac{a}{b}</m>. On pourrait avoir à craindre, pour l'équation différentielle <xref ref="picard-1895-2-eq-4" text="custom">(4)</xref> en <m>t</m>, quelque difficulté à cause de cette racine <m>t = -\frac{a}{b}</m>. Le second <!-- As printed: "nombre" (for "membre"). -->nombre de cette équation se présente en effet sous forme indéterminée pour <m>x = 0</m>, <m>t = -\frac{a}{b}</m>,
+            <!-- page 524 (PDF 528) -->
+            du moins pour une des déterminations du radical. Ne pourrait-il pas y avoir alors une intégrale <m>t</m> de l'équation tendant vers <m>-\frac{a}{b}</m>, quand <m>x</m> tend vers zéro. Pour voir que la chose est impossible, il suffit de considérer dans l'équation différentielle proposée en <m>x</m> et <m>y</m>, <m>x</m> comme fonction de <m>y</m>, et, posant <m>x = t'y</m>, on aura une équation différentielle entre <m>y</m> et <m>t'</m>, et cette équation ne pourra avoir une intégrale <m>t'</m> tendant vers <m>-\frac{b}{a}</m> quand <m>y</m> tend vers zéro, car il n'y a plus ici aucune difficulté, puisque <m>ab_2 - a_2b \neq 0</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 4. -->
+    <paragraphs xml:id="picard-1895-2-art-4">
+        <title>4</title>
+        <p>
+            Les courbes intégrales que nous venons d'étudier étaient supposées avoir une tangente à l'origine. <em>Peut-il exister des courbes intégrales se rapprochant indéfiniment de l'origine sans avoir de tangente déterminée?</em> Telle est la question qui doit maintenant nous occuper. Outre l'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> nous aurons encore à considérer l'équation
+            <md xml:id="picard-1895-2-eq-5" number="yes">
+                (a_1 + b_1t)^2 - (a + bt)(a_2 + b_2t) = 0
+            </md>
+            correspondant aux directions qui donnent une racine double pour <m>\frac{dy}{dx}</m>.
+        </p>
+    </paragraphs>
+
+    <!-- Original: 5. -->
+    <paragraphs xml:id="picard-1895-2-art-5">
+        <title>5</title>
+        <p>
+            Supposons d'abord que l'équation <xref ref="picard-1895-2-eq-5" text="custom">(5)</xref> ait ses racines imaginaires. En se servant des coordonnées polaires, l'équation différentielle devient
+            <!-- The left-hand differential is printed d\varphi (the same glyph as in \varphi(\Theta)); the footnote speaks of "le coefficient de d\varrho dans (6)".  Kept as printed. -->
+            <md xml:id="picard-1895-2-eq-6" number="yes">
+                [f(\Theta) + \varrho(\quad)]\,d\varphi = \varrho[\varphi(\Theta) + \varrho(\quad)]\,d\Theta
+            </md>
+            en posant
+            <!-- As printed: "f(\Theta" without its closing parenthesis, and a_1 (not a_2) with b_2 in the last factor under the radical; compare P(\Theta) on page 527. -->
+            <md>
+                <mrow>\amp f(\Theta = -\sin\Theta\,(a\cos\Theta + b\sin\Theta) - \cos\Theta(a_1\cos\Theta + b_1\sin\Theta)</mrow>
+                <mrow>\amp \pm\cos\Theta\sqrt{(a_1\cos\Theta + b_1\sin\Theta)^2 - (a\cos\Theta + b\sin\Theta)(a_1\cos\Theta + b_2\sin\Theta)}</mrow>
+            </md>
+            et <m>\varphi(\Theta)</m> ayant une expression analogue. Les coefficients de <m>\varrho</m>, qui sont marqués dans l'équation <xref ref="picard-1895-2-eq-6" text="custom">(6)</xref> par des parenthèses, sont des séries ordonnées suivant les puissances de <m>\varrho</m> et convergentes quel que soit <m>\Theta</m>; nous nous appuyons ici sur ce que l'équation <xref ref="picard-1895-2-eq-5" text="custom">(5)</xref> a ses racines imaginaires, d'où il résulte que le radical figurant dans <m>f(\Theta)</m> ne peut s'annuler.
+        </p>
+        <p>
+            <!-- As printed: "dé" (with an accent). -->
+            Les racines de l'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> correspondent aux racines dé l'équation
+            <md xml:id="picard-1895-2-eq-7" number="yes">
+                f(\Theta) = 0
+            </md>
+            où il est entendu, une fois pour toutes, que parmi ces racines nous ne comptons pas la racine sans intérêt pour nous répondant à
+            <md>
+                a\cos\Theta + b\sin\Theta = 0.
+            </md>
+        </p>
+        <p>
+            Il résulte de la forme de l'équation <xref ref="picard-1895-2-eq-6" text="custom">(6)</xref> que, partant d'une valeur initiale <m>(\varrho_0, \Theta_0)</m> avec une détermination fixée pour le radical qui figure dans <m>f(\Theta)</m>, <em>nous pourrons toujours faire varier <m>\Theta</m> dans le même sens.</em><!-- Original: footnote *) on page 524, continued on page 525.  It has three paragraphs and two displays in the original; a footnote holds neither, so the paragraphs are run together (the breaks marked by comments) and the displays are set in display style inside the text. --><fn xml:id="picard-1895-2-fn-1">Si l'on veut développer davantage ce point, sur lequel nous passons peut-être un peu rapidement dans le texte, on peut raisonner de la manière suivante. Il pourrait arriver que le rayon vecteur changeât de sens de rotation, si l'on
+                <!-- page 525 (PDF 529), footnote continued -->
+                arrivait à un point <m>(x, y)</m> de la courbe telle que la tangente en ce point passe à l'origine. Or le lieu des points des courbes intégrales pour lesquels la tangente passe à l'origine est la courbe que l'on obtient en remplaçant dans l'équation différentielle <m>\frac{dy}{dx}</m> par <m>\frac{y}{x}</m>. Cette courbe a un point triple à l'origine, les tangentes correspondant aux directions données par l'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref>. En coordonnées polaires, cette courbe a pour équation le coefficient de <m>d\varrho</m> dans <xref ref="picard-1895-2-eq-6" text="custom">(6)</xref>, c'est-à-dire
+                <!-- Original: a display labelled (L) at the left: "(L)   f(\Theta) + \varrho(  ) = 0." -->
+                (L) <m>\displaystyle f(\Theta) + \varrho(\quad) = 0</m>.
+                <!-- Original: new paragraph. -->
+                On pourrait craindre qu'une intégrale eût, sur une branche de la courbe précédente, une infinité de points dans le voisinage de l'origine, pour lesquels la tangente à l'intégrale passerait à l'origine. <!-- As printed: "Dan". -->Dan ce cas, il ne serait plus permis d'affirmer que, si près de l'origine qu'on considère l'intégrale, le rayon vecteur marche toujours dans le même sens. Pour démontrer qu'il n'en peut être ainsi, remarquons qu'il y a une courbe intégrale tangente à l'origine à la branche considérée de la courbe (L); nous pouvons supposer, en effectuant préalablement un changement de variable, que cette courbe intégrale est l'axe des <m>x</m>. Pour une détermination convenable du radical <m>f(\Theta)</m> s'annulera pour <m>\Theta = 0</m>, et l'équation différentielle devant être satisfaite pour <m>\Theta = 0</m>, quel que soit <m>\varrho</m>, le second terme dans (L) s'annulera pour <m>\Theta = 0</m>, quel que soit <m>\varrho</m>. Il en résulte que, dans le voisinage de <m>\Theta = 0</m>, l'équation différentielle peut prendre la forme
+                <!-- Original: an unlabelled display. -->
+                <m>\displaystyle \Theta[1 + (\quad)]\,d\varrho = \varrho[\varphi(\Theta) + \varrho(\quad)]\,d\Theta</m>,
+                la quantité représentée dans le premier membre par une parenthèse s'annulant pour <m>\varrho = \Theta = 0</m>. Si maintenant on suit une intégrale à partir d'une détermination initiale <m>(\Theta_0, \varrho_0)</m>, <m>\Theta_0</m> et <m>\varrho_0</m> désignant des quantités positives très petites, et que <m>\Theta</m> commence par décroître, il continuera nécessairement à décroître jusqu'à <m>\Theta = 0</m>, car le multiplicateur de <m>d\varrho</m> ne s'annule que pour <m>\Theta = 0</m>. Ce sera pour cette dernière valeur que <m>\varrho</m> s'annulera si la courbe se rapproche indéfiniment de l'origine, il est clair que <m>\varphi(0)</m> sera alors nécessairement positif.
+                <!-- Original: new paragraph. -->
+                Les considérations <!-- As printed: "précedentes". -->précedentes un peu développées permettraient même d'éviter la discussion que nous faisons dans le texte, mais on pénètre ainsi moins profondément dans la question.</fn>
+        </p>
+        <p>
+            <!-- page 525 (PDF 529) -->
+            Les seules valeurs de <m>\Theta</m>, appelant l'attention, sont les racines de l'équation <xref ref="picard-1895-2-eq-7" text="custom">(7)</xref>. Si, <m>\Theta</m> arrivant à une telle racine <m>\Theta_0</m>, <m>\varrho</m> prend la valeur zéro, nous serons dans le cas étudié d'une courbe ayant une tangente déterminée à l'origine. Si <m>\varrho</m> ne prend pas la valeur zéro, le point ne présente rien de particulier pour nous.
+        </p>
+        <p>
+            Nous venons de dire que l'on pourra toujours suivre une courbe intégrale en faisant varier <m>\Theta</m> dans le même sens, tant qu'on n'aura pas atteint l'origine. On peut donc penser qu'il est possible d'avoir une intégrale ayant la forme d'une spirale; nous allons voir qu'il n'en est rien.
+        </p>
+        <p>
+            L'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> ayant au moins une racine réelle, il y aura toujours une courbe intégrale passant à l'origine et formant un arc analytique, à savoir celle qui correspond à l'intégrale holomorphe de l'équation différentielle en <m>t</m>. Soit <m>C</m> cette courbe; concevons une autre courbe intégrale <m>\Gamma</m> rencontrant en <m>m</m> la première, et passant à l'origine ou s'en rapprochant indéfiniment. En suivant <m>\Gamma</m>, nous pourrons arriver
+            <!-- page 526 (PDF 530) -->
+            au point <m>O</m>, <m>\Theta</m> marchant toujours dans le même sens. Cherchons si <m>\Gamma</m> peut rencontrer <m>C</m> en un second point <m>m'</m> qui sera nécessairement situé sur <m>C</m> de l'autre côté que <m>m</m> par rapport à <m>O</m> (dans le cas contraire, <m>\Theta</m> aurait du rétrograder à un certain moment).
+        </p>
+        <p>
+            En <m>m</m> l'équation différentielle donne deux valeurs pour <m>\frac{dy}{dx}</m>; l'une convient à <m>C</m> l'autre à <m>\Gamma</m>. Sous le radical qui figure dans l'expression de <m>\frac{dy}{dx}</m> se trouve une expression toujours positive. Les points <m>m</m> et <m>m'</m> sont de part et d'autre de <m>O</m> et très voisins. Supposons qu'en <m>m</m> ce soit la détermination positive du radical qui convienne à <m>\Gamma</m>; le coefficient angulaire de la tangente à <m>\Gamma</m> en <m>m</m> est
+            <md xml:id="picard-1895-2-eq-E">
+                \frac{-(a_1x + b_1y + \cdots) + \sqrt{(a_1x + b_1y + \cdots)^2 - \cdots}}{ax + by + \cdots} \tag{E}
+            </md>
+            tandis que pour <m>C</m> il faudra mettre le signe <em>moins</em> devant le radical. Suivons maintenant <m>(x, y)</m> sur <m>\Gamma</m> de <m>m</m> en <m>m'</m>; le radical gardera toujours le même signe, en <m>m'</m> et en <m>m</m> les coordonnées <m>x</m> et <m>y</m> sont respectivement de signes contraires, le rapport <m>\frac{y}{x}</m> ayant à très peu près la même valeur. Il en résulte qu'en suivant <m>\Gamma</m>, nous trouvons en <m>m'</m> une valeur de <xref ref="picard-1895-2-eq-E" text="custom">(E)</xref> très voisine de la valeur de <m>\frac{dy}{dx}</m> en <m>m</m> pour la courbe <m>C</m>, et par suite très voisine de celle de <m>\frac{dy}{dx}</m> en <m>m'</m> pour la même courbe <m>C</m>. Mais en <m>m'</m> l'équation différentielle donne deux valeurs différentes pour <m>\frac{dy}{dx}</m>; les deux valeurs que nous avons trouvées très peu différentes sont donc rigoureusement égales, et par suite la tangente en <m>m'</m> à la courbe <m>C</m> <!-- As printed: "coincide" without the diaeresis here; "coïncider-aient" just after has it. -->coincide avec la tangente à <m>\Gamma</m>: les deux courbes <m>C</m> et <m>\Gamma</m> coïncideraient donc, ce qui est absurde. La courbe <m>\Gamma</m> ne peut donc rencontrer <m>C</m> en aucun autre point que <m>O</m> (en dehors de <m>m</m>), et elle arrive par suite en <m>O</m> avec une tangente déterminée, rentrant ainsi dans la classe d'intégrales dont nous avons fait l'étude. Notre conclusion est donc que <em>toutes les <!-- The c of "courbes" is printed broken, like an e. -->courbes intégrales cherchées ont à l'origine une tangente déterminée.</em>
+        </p>
+    </paragraphs>
+
+    <!-- Original: 6. -->
+    <paragraphs xml:id="picard-1895-2-art-6">
+        <title>6</title>
+        <p>
+            Examinons maintenant le cas où l'équation <xref ref="picard-1895-2-eq-5" text="custom">(5)</xref> a ses racines réelles. En écrivant que les deux valeurs de <m>\frac{dy}{dx}</m> données par l'équation différentielle sont égales, on obtient une courbe ayant un point double à l'origine avec tangentes distinctes. On peut faire un changement de variables tel que les deux branches de la courbe coïncident avec <m>Ox</m> et <m>Oy</m>; nous allons nous placer dans cette hypothèse. D'après un théorème classique, les axes de coordonnées sont alors <em>le lieu des points de rebroussement</em> des courbes intégrales, et celles-ci avant d'atteindre l'origine resteront toujours dans un même quadrant que nous pouvons
+            <!-- page 527 (PDF 531) -->
+            supposer être le premier. Quand on suit une courbe intégrale, le rayon vecteur marche toujours dans le même sens, sauf pour les positions <m>Ox</m> et <m>Oy</m> où change le sens du mouvement; c'est ce qui résulte de ce que la seule irrationnelle figurant dans l'équation est le radical
+            <md xml:id="picard-1895-2-eq-P">
+                P(\Theta) = \sqrt{(a_1\cos\Theta + b_1\sin\Theta)^2 - (a\cos\Theta + b\sin\Theta)(a_2\cos\Theta + b_2\sin\Theta)}
+            </md>
+            qui d'ailleurs se réduit ici à <m>\sqrt{\cos\Theta\sin\Theta}</m> d'après nos hypothèses. Le signe du radical sera à changer quand <m>\Theta</m> arrivera à <em>zéro</em> ou à <m>\frac{\pi}{2}</m>.
+        </p>
+        <p>
+            Remarquons encore que toute racine réelle <m>\tau</m> de l'équation <xref ref="picard-1895-2-eq-2" text="custom">(2)</xref> satisfait à l'inégalité
+            <md>
+                (a_1 + b_1\tau)^2 - (a + b\tau)(a_2 + b_2\tau) > 0
+            </md>
+            comme on le conclut de suite de l'équation
+            <md>
+                (a + b\tau)\tau^2 + 2(a_1 + b_1\tau)\tau + a_2 + b_2\tau = 0.
+            </md>
+            Il en résulte qu'il y aura au moins dans le premier quadrant une courbe intégrale avec une tangente déterminée.
+        </p>
+        <!-- Original: an unnumbered, uncaptioned figure set at the right of the next paragraph (PDF 531).  The text's curve C is labelled G in the figure, as printed. -->
+        <figure xml:id="picard-1895-2-fig-1">
+            <caption></caption>
+            <image source="picard-1895-2-figure-1" width="30%">
+                <description><p>Axes x (horizontal) and y (vertical) crossing at the origin. A curve labelled G (the curve C of the text) passes through the origin from the lower left, labelled O there, rising to the upper right. A curve labelled Gamma runs from a point a on the y axis in an arc to a point b on the x axis, crossing G at m and again, nearer the origin, at m prime.</p></description>
+            </image>
+        </figure>
+        <p>
+            Nous pouvons maintenant chercher à suivre une courbe intégrale qui tendrait vers l'origine. Soit <m>C</m> une intégrale ayant une tangente déterminée à l'origine; suivons une autre intégrale <m>\Gamma</m>, et supposons que, en suivant la courbe en allant vers l'origine, <m>\Theta</m> aille d'abord en croissant. Il pourra arriver que <m>\varrho</m> tende vers zéro pour une valeur de <m>\Theta</m> moindre que <m>\frac{\pi}{2}</m>, et alors nous aurons une branche de courbe avec une tangente déterminée. Dans le cas contraire, <m>\Theta</m> pourra croître jusqu'à <m>\frac{\pi}{2}</m> et la courbe <m>\Gamma</m> aura un point de rebroussement <m>a</m> sur l'axe des <m>y</m>. Il faut alors faire décroître <m>\Theta</m>. Deux cas pourront maintenant se rencontrer: ou bien <m>\varrho</m> prendra la valeur <em>zéro</em> pour une certaine valeur de <m>\Theta</m> comprise entre <m>\frac{\pi}{2}</m> et <m>0</m>, et alors nous aurons une courbe intégrale avec une tangente déterminée, ou bien <m>\Theta</m> pourra atteindre la valeur zéro et on aura en <m>b</m> sur <m>Ox</m> un second point de rebroussement. Dans ce cas, il y aura certainement un point <m>m</m> de rencontre de <m>\Gamma</m> avec <m>C</m>, et pour la branche <m>ab</m> de <m>\Gamma</m>, le radical <m>\sqrt{P(\Theta)}</m> aura un certain signe. Continuons à avancer sur <m>\Gamma</m>: ou bien la courbe intégrale arrivera à l'origine avec une tangente déterminée, ou bien <m>\Theta</m> pourra aller jusqu'à <m>\frac{\pi}{2}</m>; mais, dans ce dernier cas, il y aura un second point de rencontre <m>m'</m> de <m>\Gamma</m> avec <m>C</m>. Pour la branche <m>bm'</m>, le radical <m>\sqrt{P(\Theta)}</m> a dans l'équation différentielle un autre signe que pour la branche <m>bm</m>. Or en <m>m</m> l'équation différentielle donne deux valeurs de <m>\frac{dy}{dx}</m> correspondant aux deux courbes intégrales passant
+            <!-- page 528 (PDF 532) -->
+            en <m>m</m>; ces valeurs correspondent aux deux signes du radical. L'une correspond à <m>C</m> l'autre à <m>\Gamma</m>, mais en <m>m</m> et <m>m'</m> les coefficients angulaires de la tangente à <m>C</m> sont très peu différents. Il s'en suit que le coefficient angulaire de la tangente en <m>m'</m> à <m>\Gamma</m> coïncide avec le coefficient angulaire de la tangente à <m>C</m> (puisque en <m>m</m> ils étaient distincts, et que le signe du radical a changé en <m>b</m>). Nous arrivons donc encore à une contradiction qui établit l'impossibilité du second point de rencontre <m>m'</m>, à moins que ce dernier ne coïncide avec l'origine. Nous avons donc dans tous les cas la conclusion suivante:
+        </p>
+        <!-- Original: an unheaded statement set in italics as a paragraph of its own.  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="picard-1895-2-thm-conclusion">
+            <statement>
+                <p>
+                    Toutes les courbes intégrales passant à l'origine ou s'en rapprochant indéfiniment arrivent nécessairement en ce point avec une tangente déterminée.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ainsi se trouve traité d'une manière qui me parait complètement rigoureuse le cas <em>général</em> de l'équation du second degré, intéressant dans diverses questions de <!-- As printed: "géometrie" (géométrie on page 523). -->géometrie notamment dans la recherche des lignes de courbure passant par un ombilic.
+        </p>
+        <!-- Original: dateline, indented, the place letter-spaced (written em, as letter-spacing is elsewhere in the book). -->
+        <p>
+            <em>Paris</em>, 4. Janvier 1895.
+        </p>
+    </paragraphs>
 </chapter>
