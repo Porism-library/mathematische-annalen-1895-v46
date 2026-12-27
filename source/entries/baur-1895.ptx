@@ -1,8 +1,1332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="baur-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Aufstellung eines vollständigen Systems von Differentialen erster Gattung in einem cubischen Functionenkörper</title>
+    <!-- Byline as printed: "Von Ludwig Baur in Darmstadt." -->
     <author>Ludwig Baur</author>
-    <p>
-        Not yet transcribed (printed pages 31-61).
-    </p>
+
+    <!-- Throughout, "I" is the author's earlier paper in Math. Ann. 43 (cited at the start of the introduction): every "I, ..." reference points there, outside this book. -->
+    <!-- Fraktur letters (ideals, modules, points) are written \mathfrak{...}; the old multiplication sign after "const." is written \times. -->
+
+    <introduction>
+        <!-- page 31 (PDF 35) -->
+        <p>
+            Im 43ten<!-- printed with "ten" superscript --> Bande der <pubtitle>Math. Ann.</pubtitle><!-- XREF: Math. Ann. 43, the author's earlier paper ("I"), not in this book --> habe ich gezeigt, dass man die Grundgleichung eines jeden cubischen Körpers <m>\Omega</m> algebraischer Functionen einer Veränderlichen <m>x</m> in die Form
+            <md>
+                <mrow xml:id="baur-1895-eq-1" number="yes">F(y, x) = y^3 + f_2(x)y + f_3(x) = 0</mrow>
+            </md>
+            setzen kann, wo <m>f_2</m> und <m>f_3</m> derartige ganze rationale Functionen von <m>x</m> sind, dass <m>G\bigl(f_2^{\frac{1}{2}}\bigr)</m>, <m>G\bigl(f_3^{\frac{1}{3}}\bigr)</m> keinen gemeinsamen Theiler haben und <m>F(y, x)</m> selbst irreducibel ist. Dabei bedeutet allgemein <m>G\bigl(f^{\frac{1}{n}}\bigr)</m> diejenige ganze rationale Function höchsten Grades von <m>x</m>, die in <m>f^{\frac{1}{n}}</m> enthalten ist. Ebendaselbst habe ich nachgewiesen, wie dann stets auf rationalem Wege eine ganze algebraische Function <m>\omega_3</m> so bestimmt werden kann, dass die drei ganzen Functionen
+            <md>
+                <mrow>\omega_1 = 1,</mrow>
+                <mrow>\omega_2 = y,</mrow>
+                <mrow>\omega_3 = \frac{2}{3}\,\frac{A_2Bh_2}{D} - \frac{9h_4t}{D}\,y + \frac{y^2}{A_1BD} = \omega</mrow>
+            </md>
+            <!-- The footnote mark *) stands in the display, after the final omega; the note is attached here, at the end of the display. --><fn xml:id="baur-1895-fn-1">Ueber die Bedeutung der hier auftretenden Functionen vergl. die citirte Arbeit oder das erste näher ausgeführte Beispiel im <xref ref="baur-1895-s7" text="custom">§ 7</xref>.</fn> eine <em>Basis des Systems</em> <m>\mathfrak{o}</m>, d. h. des Inbegriffs aller <em>ganzen</em> algebraischen Functionen des Körpers <m>\Omega</m> bilden. Mit Hülfe dieser Basis lässt sich bereits eine Reihe von Fragen, die sich in der allgemeinen Theorie der algebraischen Functionen darbieten, für die Functionen des cubischen Körpers beantworten und, nachdem ich am erwähnten Orte bereits die <em>Verzweigungszahl</em> und das <em>Geschlecht</em> des Körpers <m>\Omega</m> auf rationalem Wege bestimmt habe<fn xml:id="baur-1895-fn-2">Mit den in meiner vorigen Arbeit behandelten Fragen hat sich auch Herr Hensel beschäftigt. Bei einer Besprechung, die ich mit ihm zu einer Zeit hatte, als die daselbst veröffentlichte Untersuchung bereits in ihren wesentlichen Zügen feststand <mdash/> ich legte Herrn Hensel damals die zunächst unter der Voraussetzung, dass <m>f_2</m> und <m>f_3</m> keinen gemeinsamen Theiler haben, fertig gebildete Basis von <m>\mathfrak{o}</m>, sowie den Ausdruck der entsprechenden Discriminante <m>\Delta(\mathfrak{o})</m> vor <mdash/> theilte mir Herr Hensel mit, dass er die auf rationalem Wege zu bewerkstelligende Zerlegung der <q>Gattungsdiscriminante</q> auf einem anderen Wege <mdash/> damals vor etwa einem Jahre <mdash/> hergeleitet hätte. Herr Hensel hat versprochen, seine Resultate bei Gelegenheit einer allgemeineren Untersuchung auseinanderzusetzen.<!-- The footnote runs on to the foot of page 32 (PDF 36) from "hatte, als". --></fn>, soll jetzt noch ein kurzer Abriss der Theorie
+            <!-- page 32 (PDF 36) -->
+            der entsprechenden <em>Ideale</em> gegeben, schliesslich aber eine andere Basis, eine <em>Normalbasis</em> gebildet, ein <em>vollständiges System von linear unabhängigen Differentialen I. Gattung</em> aufgestellt, und die Untersuchungen an einigen <em>Beispielen</em> wirklich durchgeführt werden. Ich behalte dabei die Bezeichnungen der vorigen, hier kurz mit I citirten Arbeit ungeändert bei mit der einzigen Ausnahme, dass die dort p. 519 mit <m>\varepsilon_1</m> und <m>\varepsilon_2</m> bezeichneten Zahlen jetzt bezüglich <m>\varkappa_1</m> und <m>\varkappa_2</m> genannt werden, um in Uebereinstimmung mit der Dedekind-Weber'schen Arbeit (<pubtitle>Journal für Mathematik</pubtitle> Bd. 92) jetzt die Zeichen <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> für die zu <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> complementäre Basis verwenden zu können.
+        </p>
+        <p>
+            Ich hebe wiederum hervor, dass die vorliegenden Untersuchungen eine grosse Classe von Curven umfassen, alle diejenigen nämlich, welche in Bezug auf die eine Coordinate von beliebigem, in Bezug auf die andere vom 3ten<!-- printed with "ten" superscript --> Grade sind (I, p. 520) und dass hierzu insbesondere auch <em>alle Curven vierter Ordnung</em> gehören, also <em>der allgemeine Fall</em> <m>p = 3</m>. Denn bedeuten <m>b_{\iota 1}</m>, <m>b_{\iota 2}</m>, <m>b_{\iota 3}</m> die homogenen Coordinaten eines Punktes <m>B_\iota</m>, so geht die Gleichung
+            <md>
+                <mrow>F(x_1, x_2, x_3) = \Sigma a_{\nu\varrho\sigma\tau} x_\nu x_\varrho x_\sigma x_\tau = 0 \qquad (\nu, \varrho, \sigma, \tau = 1, 2, 3)</mrow>
+            </md>
+            einer beliebigen Curve 4ter<!-- printed with "ter" superscript --> Ordnung durch die lineare Substitution
+            <md>
+                <mrow>x_\nu = \Sigma b_{\iota\nu} y_\iota \qquad (\iota, \nu = 1, 2, 3),</mrow>
+            </md>
+            deren Determinante <m>|b_{\iota\nu}|</m> nicht verschwindet, über in
+            <md>
+                <mrow>\Phi(y_1, y_2, y_3) = \Sigma B_{\iota\varkappa\lambda\mu}\, y_\iota y_\varkappa y_\lambda y_\mu = 0 \qquad (\iota, \varkappa, \lambda, \mu = 1, 2, 3),</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>B_{\iota\varkappa\lambda\mu} = \Sigma a_{\nu\varrho\sigma\tau}\, b_{\iota\nu} b_{\varkappa\varrho} b_{\lambda\sigma} b_{\mu\tau} \qquad (\nu, \varrho, \sigma, \tau = 1, 2, 3)</mrow>
+            </md>
+            gesetzt ist, sie nimmt mithin, wenn <mdash/> was zulässig ist <mdash/> die Punkte <m>B_i</m> z. B. so gewählt werden, dass <m>B_1</m> ein beliebiger nicht singulärer Punkt der Curve <m>F = 0</m>, <m>B_2</m> ein beliebiger Punkt der in <m>B_1</m> an die genannte Curve gelegten Tangente und <m>B_3</m> ein beliebiger nicht auf dieser Tangente liegender Punkt ist, für <m>y_1 = \Theta</m>, <m>y_2 = x</m>, <m>y_3 = 1</m> diejenige Form an, von der ich in I (1) ausgegangen bin, mit der Massgabe, dass die dort mit <m>a_0</m> bezeichnete Grösse jetzt eine nicht verschwindende Constante, <m>\Theta</m> also bereits eine ganze Function von <m>x</m> ist.
+        </p>
+    </introduction>
+
+    <!-- page 33 (PDF 37) -->
+    <!-- Original: § 1. -->
+    <section xml:id="baur-1895-s1">
+        <title>Die zu <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> complementäre Basis</title>
+        <p>
+            Die zu <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> complementäre Basis von <m>\Omega</m> werde durch <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> bezeichnet. Dann ist, wenn
+            <md>
+                <mrow xml:id="baur-1895-eq-2" number="yes">e_{ik} = S(\omega_i\omega_k) \qquad (i, k = 1, 2, 3),</mrow>
+                <mrow xml:id="baur-1895-eq-3" number="yes">E(x) = |e_{ik}| = \Delta(\omega_1, \omega_2, \omega_3) = \Delta(\Omega),</mrow>
+                <mrow>E_{ik} = \frac{\partial E}{\partial e_{ik}}</mrow>
+            </md>
+            gesetzt wird, <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> definirt durch die Gleichungen
+            <md>
+                <mrow>\omega_i = \Sigma e_{ik}\,\varepsilon_k \qquad (i, k = 1, 2, 3),</mrow>
+            </md>
+            so dass
+            <md>
+                <mrow xml:id="baur-1895-eq-4" number="yes">E\,\varepsilon_\lambda = \Sigma E_{i\lambda}\,\omega_i</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\Delta(\omega_1, \omega_2, \omega_3) = E^2\Delta(\varepsilon_1, \varepsilon_2, \varepsilon_3),</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow xml:id="baur-1895-eq-5" number="yes">E\,\Delta(\varepsilon_1, \varepsilon_2, \varepsilon_3) = 1</mrow>
+            </md>
+            ist. Nun folgt (I, § 2, 3)
+            <md>
+                <mrow>e_{11} = S(1) = 3,</mrow>
+                <mrow xml:id="baur-1895-eq-6" number="yes">e_{12} = e_{21} = S(y) = 0,</mrow>
+                <mrow>e_{13} = e_{31} = S(\omega) = 0,</mrow>
+                <mrow>e_{22} = S(y^2) = -2A_1A_2B^2h_2,</mrow>
+            </md>
+            <md>
+                <!-- The second sign of the first line is printed as a dash, the lower bar of "=" apparently not printed. -->
+                <mrow>e_{23} = e_{32} = S(\omega y) \amp = \frac{1}{D}\Bigl(\frac{2}{3}A_2Bh_2S(y) - 9h_4tS(y^2) + \frac{1}{A_1B}S(y^3)\Bigr)</mrow>
+                <mrow>\amp = \frac{1}{D}(18h_4tA_1A_2B^2h_2 - 3A_1A_2Bh_4)</mrow>
+                <mrow>\amp = \frac{3A_1A_2Bh_4}{D}(6Bh_2t - 1)</mrow>
+                <mrow>\amp = 3A_1A_2Bh_4ks,</mrow>
+            </md>
+            und <m>\varepsilon_{33}</m><!-- As printed: epsilon, evidently for e_33. --> berechnet sich am einfachsten daraus, dass, wie die wirkliche Ausrechnung zeigt,
+            <md>
+                <mrow>E = 3(e_{22}e_{33} - e_{23}^2),</mrow>
+            </md>
+            mithin (I, 50)
+            <md>
+                <mrow>3e_{22}e_{33} = E + 3e_{23}^2 = -A_1A_2^2B^2\Delta_3 + 27A_1^2A_2^2B^2h_4^2k^2s^2</mrow>
+            </md>
+            oder (I, p. 517 unten)
+            <md>
+                <mrow>6h_2e_{33} \amp = A_2(\Delta_3 - 27A_1h_4^2k^2s^2)</mrow>
+                <mrow>\amp = A_2(\Delta_3 - k^2s^2D^2\Delta_3 + 4A_2B^2h_2^3k^2s^2).</mrow>
+            </md>
+            Da nun weiter (I, Seite 517, unten)
+            <md>
+                <mrow>1 - k^2s^2D^2 = (1 - ksD)6Bh_2t,</mrow>
+            </md>
+            <!-- page 34 (PDF 38) -->
+            so folgt schliesslich, wenn der Kürze halber
+            <md>
+                <mrow xml:id="baur-1895-eq-7" number="yes">(1 - ksD)t\Delta_3 + \frac{2}{3}A_2Bh_2^2k^2s^2 = C</mrow>
+            </md>
+            gesetzt wird,
+            <md>
+                <mrow xml:id="baur-1895-eq-8" number="yes">e_{33} = A_2BC,</mrow>
+            </md>
+            und demgemäss ist
+            <md>
+                <mrow>\varepsilon_1 = \frac{1}{3},</mrow>
+                <mrow xml:id="baur-1895-eq-9" number="yes">\varepsilon_2 = 3\,\frac{-C\omega_2 + 3A_1h_4ks\omega_3}{A_1A_2B\Delta_3},</mrow>
+                <mrow>\varepsilon_3 = 3\,\frac{3h_4ks\omega_2 + 2Bh_2\omega_3}{A_2B\Delta_3} = \frac{\tilde{y}_3}{A_2B\Delta_3} \quad \text{(vergl. I, 48).}</mrow>
+            </md>
+            Der Modul
+            <md>
+                <mrow xml:id="baur-1895-eq-10" number="yes">\mathfrak{e} = [\varepsilon_1, \varepsilon_2, \varepsilon_3]</mrow>
+            </md>
+            wird der zu <m>\mathfrak{o}</m> <em>complementäre Modul</em> genannt. Seine Basisfunctionen sind im allgemeinen gebrochene algebraische Functionen von <m>x</m>. Versteht man nun unter dem <em>Hauptnenner</em> mehrerer gebrochener algebraischer Functionen von <m>x</m> diejenige <em>ganze rationale Function von <m>x</m> niedrigsten Grades</em>, die so beschaffen ist, dass durch Multiplication mit ihr jene gebrochenen Functionen in <em>ganze</em> algebraische Functionen von <m>x</m> verwandelt werden, so muss der Hauptnenner der Brüche <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> wegen <m>\varepsilon_3</m> jedenfalls die Factoren <m>A_2</m>, <m>B</m>, <m>\Delta_3</m> enthalten, da ja <m>\tilde{y}_3</m> nicht mehr durch eine ganze rationale Function von <m>x</m> theilbar ist (I, 48). Was ferner den Zähler von <m>\varepsilon_2</m> anbelangt, so kann dieser nicht durch einen Factor <m>x - a_1</m> von <m>A_1</m> theilbar sein, denn sonst müsste auch der mit <m>D^2</m> multiplicirte Zähler von <m>\varepsilon_2</m>, und da (I, 46, 27)
+            <md>
+                <mrow>D^2\Delta_3 \equiv 4A_2B^2h_2^3 \qquad (\text{mod. } x - a_1),</mrow>
+            </md>
+            <m>A_2Bh_2^2</m> aber relativ prim zu <m>A_1</m> ist, auch
+            <md>
+                <mrow>6Bh_2t(ksD - 1) - k^2s^2D^2 \equiv 0 \qquad (\text{mod. } x - a_1)</mrow>
+            </md>
+            d. i. (I, p. 517)
+            <md>
+                <mrow>(ksD + 1)(ksD - 1) - k^2s^2D \equiv 0 \quad (\text{mod. } x - a_1)</mrow>
+            </md>
+            sein, was nicht stattfindet.
+        </p>
+        <p>
+            Daher muss der fragliche Hauptnenner auch den Factor <m>A_1</m> enthalten d. h. <em>der Hauptnenner der drei gebrochenen Functionen <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> ist</em>
+            <md>
+                <mrow xml:id="baur-1895-eq-11" number="yes">r(x) = A_1A_2B\Delta_3,</mrow>
+            </md>
+            er ist also <em>gleich dem Product aller von einander verschiedenen in <m>\Delta(\mathfrak{o})</m> enthaltenen Linearfactoren.</em>
+        </p>
+        <p>
+            Da nun stets (D. W. § 10, 10)<fn xml:id="baur-1895-fn-3">Durch D. W. bezeichne ich die für das folgende stets zu vergleichende Arbeit der Herren Dedekind und Weber <articletitle>Theorie der algebraischen Functionen einer Veränderlichen</articletitle> im 92ten<!-- printed with "ten" superscript --> Bande des <pubtitle>Journals für Mathematik</pubtitle>.</fn>
+            <!-- page 35 (PDF 39) -->
+            <md>
+                <mrow>\mathfrak{o}\mathfrak{e} = \mathfrak{e}</mrow>
+            </md>
+            und demnach auch
+            <md>
+                <mrow>\mathfrak{o}r\mathfrak{e} = r\mathfrak{e},</mrow>
+            </md>
+            so besitzt der Modul <m>r\mathfrak{e}</m> die eine charakteristische Eigenschaft der Ideale und da derselbe ausserdem bloss ganze Functionen enthält, so ist der Modul
+            <md>
+                <mrow xml:id="baur-1895-eq-12" number="yes">r\mathfrak{e} \quad \textit{ein Ideal.}</mrow>
+            </md>
+        </p>
+        <p>
+            Daraus folgt dann weiter, dass
+            <md>
+                <mrow>\Delta(r\varepsilon_1, r\varepsilon_2, r\varepsilon_3) = \text{const.} \times N(r\mathfrak{e})^2\Delta(\omega_1, \omega_2, \omega_3),</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow>N(r\mathfrak{e})^2 = \text{const.} \times \frac{r^6\Delta(\varepsilon_1, \varepsilon_2, \varepsilon_3)}{E} = \text{const.} \times \frac{r^6}{E^2},</mrow>
+            </md>
+            woraus dann
+            <md>
+                <mrow>N(r\mathfrak{e}) = \text{const.} \times \frac{r^3}{E}</mrow>
+            </md>
+            oder
+            <md>
+                <mrow xml:id="baur-1895-eq-13" number="yes">N(r\mathfrak{e}) = \text{const.} \times A_1^2A_2B\Delta_3^2</mrow>
+            </md>
+            sich ergiebt.
+        </p>
+        <p>
+            Demnach besitzt <m>N(r\mathfrak{e})</m> genau dieselben Linearfactoren wie <m>\Delta(\mathfrak{o})</m>, aber von umgekehrter Ordnungszahl d. h. die ein- bezw. zweifachen Linearfactoren von <m>\Delta(\mathfrak{o})</m> sind zwei- bezw. einfache Linearfactoren von <m>N(r\mathfrak{e})</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="baur-1895-s2">
+        <title>Primideale und Verzweigungsideal</title>
+        <p>
+            Die dritte Basisfunction von <m>\mathfrak{o}</m>, nämlich <m>\omega_3 = \omega</m>, möge als rationale Function von <m>x</m> und <m>y</m> durch <m>\omega(x, y)</m> bezeichnet werden. Es kann dann, wie ich im 32ten<!-- printed with "ten" superscript --> Bande dieser Zeitschrift<!-- XREF: Math. Ann. 32, not in this book --> bewiesen habe, jedes Primideal, dessen Norm gleich <m>x - x_0</m> ist, in der Form
+            <md>
+                <mrow xml:id="baur-1895-eq-14" number="yes">[x - x_0,\ y - y_{x_0},\ \omega(x, y) - \omega(x_0, y_0)]</mrow>
+            </md>
+            dargestellt werden, wo <m>y_{x_0}</m> jede Wurzel der Gleichung
+            <md>
+                <mrow xml:id="baur-1895-eq-15" number="yes">F(y, x_0) = 0</mrow>
+            </md>
+            sein darf und umgekehrt ist jedes in dieser Form enthaltene Ideal ein Primideal. Bezeichnet man also die drei conjugirten, zu <m>x = x_0</m> gehörigen Werthe von <m>y</m> durch <m>y'_{x_0}</m>, <m>y''_{x_0}</m>, <m>y'''_{x_0}</m> und setzt
+            <md>
+                <mrow xml:id="baur-1895-eq-16" number="yes">\mathfrak{p}^{(i)}_{x_0} = [x - x_0,\ y - y^{(i)}_{x_0},\ \omega(x, y) - \omega(x_0, y^{(i)}_{x_0})] \qquad (i = 1, 2, 3),</mrow>
+            </md>
+            so ist
+            <md>
+                <mrow>N(\mathfrak{p}'_{x_0}) = N(\mathfrak{p}''_{x_0}) = N(\mathfrak{p}'''_{x_0}) = x - x_0,</mrow>
+            </md>
+            und man erhält alle Primideale des Körpers <m>\Omega</m>, wenn man <m>x_0</m> alle Werthe durchlaufen lässt. Da hiernach <m>x - x_0</m> durch die drei Primideale<!-- page 36 (PDF 40): "Prim-" ends page 35, "ideale" begins page 36 -->
+ <m>\mathfrak{p}^{(i)}_{x_0}</m> und nur durch diese theilbar ist, so ergiebt sich für das Hauptideal <m>\mathfrak{o}(x - x_0)</m> sofort die Factorenzerlegung
+            <md>
+                <mrow xml:id="baur-1895-eq-17" number="yes">\mathfrak{o}(x - x_0) = \mathfrak{p}'_{x_0}\mathfrak{p}''_{x_0}\mathfrak{p}'''_{x_0}.</mrow>
+            </md>
+        </p>
+        <p>
+            Soll insbesondere <m>x - x_0</m> durch das Quadrat eines Primideals theilbar sein, so müssen zwei von den in <xref ref="baur-1895-eq-16" text="custom">(16)</xref> angeführten Primidealen einander gleich werden z. B. <m>\mathfrak{p}'_{x_0}</m> und <m>\mathfrak{p}''_{x_0}</m>. Dies tritt aber immer und nur dann ein, wenn der grösste gemeinsame Theiler <m>\mathfrak{t}</m> dieser beiden Ideale <m>\mathfrak{p}'_{x_0}</m> selbst ist. Nun ist aber <m>\mathfrak{t}</m> wieder ein Ideal, für das die sechs Basisfunctionen von <m>\mathfrak{p}'_{x_0}</m> und <m>\mathfrak{p}''_{x_0}</m> eine reducibele Basis bilden und es folgt daher:
+            <!-- No equation (18) is printed: the numbering goes from (17) to (19). -->
+            <md>
+                <mrow>\mathfrak{t} = [\amp x - x_0,\ y - y'_{x_0},\ \omega(x, y) - \omega(x_0, y'_{x_0}),\ x - x_0,</mrow>
+                <mrow>\amp y - y''_{x_0},\ \omega(x, y) - \omega(x_0, y''_{x_0})]</mrow>
+                <mrow>= [\amp x - x_0,\ y - y'_{x_0},\ \omega(x, y) - \omega(x_0, y'_{x_0}),</mrow>
+                <mrow>\amp 0,\ y'_{x_0} - y''_{x_0},\ \omega(x_0, y'_{x_0}) - \omega(x_0, y''_{x_0})].</mrow>
+            </md>
+            Da nun <m>\mathfrak{o}</m> das einzige Ideal ist, das eine Constante enthält (D. W. § 7), so wäre geradezu <m>\mathfrak{t} = \mathfrak{o}</m>, wenn nicht die beiden in <m>\mathfrak{t}</m> auftretenden constanten Basisfunctionen verschwänden. Damit dieser Fall nicht eintritt, muss also
+            <md>
+                <mrow>y'_{x_0} = y''_{x_0},</mrow>
+                <mrow>\omega(x_0, y'_{x_0}) = \omega(x_0, y''_{x_0}) \tag{19}</mrow>
+            </md>
+            sein. <em>Dies ist mithin die nothwendige aber</em>, wie man sofort sieht, <em>auch hinreichende Bedingung</em> dafür, dass <m>\mathfrak{t} = \mathfrak{p}'_{x_0}</m> d. h. <em>dafür, dass die beiden conjugirten Primideale <m>\mathfrak{p}'_{x_0}</m> und <m>\mathfrak{p}''_{x_0}</m> einander gleich werden</em>, und da (D. W. § 16)
+            <md>
+                <mrow>E(x) = (\Sigma \pm \omega_1'\,\omega_2''\,\omega_3''')^2</mrow>
+            </md>
+            so folgt weiter, dass <m>x - x_0</m> nur dann durch eine höhere Potenz eines Primideals theilbar sein kann, wenn <m>E(x_0) = 0</m>, d. h. <m>x - x_0</m> ein Factor von <m>E(x)</m> ist. Da das Product aller von einander verschiedenen Linearfactoren von <m>E</m>, welches in <xref ref="baur-1895-eq-11" text="custom">(11)</xref> durch <m>r</m> bezeichnet wurde, die Form
+            <md>
+                <mrow xml:id="baur-1895-eq-20">r(x) = \Pi(x - a_1)(x - a_2)(x - b)(x - d_3) \tag{20}</mrow>
+            </md>
+            hat, wo das Product über alle Linearfactoren
+            <md>
+                <mrow>x - a_i \text{ von } A_i,\quad x - b \text{ von } B,\quad x - d_3 \text{ von } \Delta_3</mrow>
+            </md>
+            auszudehnen ist, so muss nunmehr jeder einzelne dieser Factoren auf seine Theilbarkeit durch eine höhere Potenz eines Primideals untersucht werden.
+        </p>
+        <p>
+            Bedeutet nun zunächst <m>x - c</m> einen der Factoren <m>x - a_2</m> oder <m>x - b</m>, so folgt sofort aus der Gleichung
+            <md>
+                <mrow>y^3 + A_1A_2B^2h_2y + A_1^2A_2B^2h_4 = 0</mrow>
+            </md>
+            <!-- page 37 (PDF 41) -->
+            für <m>y</m> und der andern (I, p. 509, 510)
+            <md>
+                <mrow xml:id="baur-1895-p37-y3">y_3(y_3 + A_2Bh_2)^2 - A_1A_2^2Bh_4^2 = 0</mrow>
+            </md>
+            für <m>y_3 = \frac{y^2}{A_1B}</m>, dass sowohl die 3 conjugirten Werthe von <m>y</m> wie die von <m>y_3</m> für <m>x = c</m> verschwinden und dass, da <m>A_2B</m> relativ prim zu <m>D</m> ist, das gleiche jedenfalls auch für die 3 conjugirten Werthe von <m>\omega(x, y)</m> gilt. Daher ist, wenn
+            <md>
+                <mrow xml:id="baur-1895-eq-21">\mathfrak{a}_2 \amp = [x - a_2,\ y,\ \omega(x, y)],</mrow>
+                <!-- The comma after y is printed with a stray vertical stroke ("y|,"). -->
+                <mrow>\mathfrak{b} \amp = [x - b,\ y,\ \omega(x, y)] \tag{21}</mrow>
+            </md>
+            gesetzt wird
+            <md>
+                <mrow>\mathfrak{p}'_{a_2} \amp = \mathfrak{p}''_{a_2} = \mathfrak{p}'''_{a_2} = \mathfrak{a}_2,</mrow>
+                <mrow>\mathfrak{p}'_b \amp = \mathfrak{p}''_b = \mathfrak{p}'''_b = \mathfrak{b}</mrow>
+            </md>
+            und
+            <md>
+                <mrow xml:id="baur-1895-eq-22">\mathfrak{o}(x - a_2) \amp = \mathfrak{a}_2^3,</mrow>
+                <mrow>\mathfrak{o}(x - b) \amp = \mathfrak{b}^3. \tag{22}</mrow>
+            </md>
+            Ebenso verschwinden auch für <m>x = a_1</m> die 3 conjugirten Werthe von <m>y</m>; <m>y_3</m> dagegen erhält für <m>x = a_1</m> einmal den Werth 0 und zweimal den Werth <m>-(A_2Bh_2)_{a_1}</m>, und demgemäss <m>\omega</m> einmal den Werth <m>\frac{2}{3}\bigl(\frac{A_2Bh_2}{D}\bigr)_{a_1}</m> und zweimal den Werth <m>-\frac{1}{3}\bigl(\frac{A_2Bh_2}{D}\bigr)_{a_1}</m>. Wenn daher
+            <md>
+                <mrow xml:id="baur-1895-eq-23">\mathfrak{a}_1 \amp = \Bigl[x - a_1,\ y,\ \omega + \frac{1}{3}\Bigl(\frac{A_2Bh_2}{D}\Bigr)_{a_1}\Bigr],</mrow>
+                <mrow>\mathfrak{a}_1' \amp = \Bigl[x - a_1,\ y,\ \omega - \frac{2}{3}\Bigl(\frac{A_2Bh_2}{D}\Bigr)_{a_1}\Bigr] \tag{23}</mrow>
+            </md>
+            gesetzt wird, wobei zu berücksichtigen ist, dass <m>D</m> auch mit <m>A_1</m> keinen Factor gemein hat (I, 46), so sind von den 3 conjugirten Primidealen <m>\mathfrak{p}^{(i)}_{a_1}</m> zwei gleich <m>\mathfrak{a}_1</m>, das dritte gleich <m>\mathfrak{a}_1'</m>, und man erhält
+            <md>
+                <mrow xml:id="baur-1895-eq-24">\mathfrak{o}(x - a_1) = \mathfrak{a}_1^2\mathfrak{a}_1'. \tag{24}</mrow>
+            </md>
+        </p>
+        <p>
+            Ferner für <m>x = d_3</m> ist zu beachten, dass allgemein
+            <md>
+                <mrow>9h_4ksy + 6Bh_2\,\omega = \tilde{y}_3</mrow>
+            </md>
+            und <m>\tilde{y}_3</m> der Gleichung (I, 41, 42, 48)
+            <md>
+                <mrow xml:id="baur-1895-p37-ty3">\tilde{y}_3^3 - 3A_2B^2h_2\Delta_3\tilde{y}_3 - A_2B^2D\Delta_3^2 = 0</mrow>
+            </md>
+            genügt, dass mithin für <m>x = d_3</m> die drei conjugirten Werthe von <m>\tilde{y}_3</m> verschwinden und zunächst
+            <md>
+                <mrow>6(Bh_2\,\omega)_{d_3} = -9(h_4ksy)_{d_3}</mrow>
+            </md>
+            ist.
+        </p>
+        <p>
+            Da ferner <m>\Delta(1, y, y^2) \equiv 0 \pmod{x - d_3}</m><!-- printed "(mod. x - d_3)" -->, so hat die Gleichung <m>F(y, d_3) = 0</m> eine Doppelwurzel und diese wird geliefert durch das simultane System
+            <!-- page 38 (PDF 42) -->
+            <md>
+                <mrow>y^3 + f_2(d_3)y + f_3(d_3) \amp = 0,</mrow>
+                <mrow>3y^2 + f_2(d_3) \amp = 0,</mrow>
+            </md>
+            aus dem sich für jene Doppelwurzel der Werth
+            <md>
+                <mrow>-\frac{f_3(d_3)}{2f_2(d_3)} = -\Bigl(\frac{A_1h_4}{h_2}\Bigr)_{d_3}</mrow>
+            </md>
+            und demgemäss für die einfache Wurzel der Werth <m>2\bigl(\frac{A_1h_4}{h_2}\bigr)_{d_3}</m> ergiebt. Auch diese Form kann nicht befremden, da <m>h_2</m> relativ prim zu <m>\Delta_3</m> ist (I, 46). Der zur Doppelwurzel <m>y</m> gehörige Werth von <m>\omega</m> ist dann
+            <md>
+                <mrow>\Bigl(\frac{3A_1h_4^2ks}{2Bh_2^2}\Bigr)_{d_3}</mrow>
+            </md>
+            oder gemäss (I, 27)
+            <md>
+                <mrow>-\frac{2}{9}(A_2Bh_2ks)_{d_3}</mrow>
+            </md>
+            und dementsprechend, da <m>S(\omega) = 0</m> ist, der zur einfachen Wurzel <m>y</m> gehörige Werth von <m>\omega</m>
+            <md>
+                <mrow>+\frac{4}{9}(A_2Bh_2ks)_{d_3}.</mrow>
+            </md>
+            Nach Einführung der Bezeichnung
+            <md>
+                <mrow xml:id="baur-1895-eq-25">\mathfrak{d}_3 \amp = \Bigl[x - d_3,\ y + \Bigl(\frac{A_1h_4}{h_2}\Bigr)_{d_3},\ \omega + \frac{2}{9}(A_2Bh_2ks)_{d_3}\Bigr],</mrow>
+                <mrow>\mathfrak{d}_3' \amp = \Bigl[x - d_3,\ y - 2\Bigl(\frac{A_1h_4}{h_2}\Bigr)_{d_3},\ \omega - \frac{4}{9}(A_2Bh_2ks)_{d_3}\Bigr] \tag{25}</mrow>
+            </md>
+            schliessen wir, wie vorhin, dass
+            <md>
+                <mrow xml:id="baur-1895-eq-26">\mathfrak{o}(x - d_3) = \mathfrak{d}_3^2\mathfrak{d}_3'. \tag{26}</mrow>
+            </md>
+        </p>
+        <p>
+            Wir können also unser Resultat dahin zusammenfassen:
+        </p>
+        <!-- Unnumbered statement, set in italics without a heading; also the "Satze Seite 38" cited on page 41 (PDF 45). -->
+        <theorem xml:id="baur-1895-thm-p38">
+            <statement>
+                <p>
+                    Nur die Linearfactoren von <m>E(x)</m> sind durch höhere Potenzen eines Primideals theilbar und zwar die einfachen Linearfactoren durch das Quadrat, die zweifachen Linearfactoren durch die dritte Potenz eines Primideals.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Primideale <m>\mathfrak{a}_1</m>, <m>\mathfrak{a}_2</m>, <m>\mathfrak{b}</m>, <m>\mathfrak{d}_3</m> <mdash/> die einzigen, von denen eine höhere als die erste Potenz in ihrer Norm aufgeht, <mdash/> nenne ich <em>singulär</em>. Wird dann das <em>Verzweigungsideal</em> <m>\mathfrak{z}</m> durch die Gleichung
+            <md>
+                <mrow xml:id="baur-1895-eq-27">\mathfrak{z} = \Pi\,\mathfrak{a}_1\mathfrak{a}_2^2\mathfrak{b}^2\mathfrak{d}_3 \tag{27}</mrow>
+            </md>
+            definirt und das Product aller in <m>E</m> oder, was dasselbe ist, aller in <m>r</m> enthaltener von einander verschiedener Primideale durch <m>\mathfrak{r}</m> bezeichnet, so ergeben sich jetzt aus <xref ref="baur-1895-eq-22" text="custom">(22)</xref>, <xref ref="baur-1895-eq-24" text="custom">(24)</xref>, <xref ref="baur-1895-eq-26" text="custom">(26)</xref> die Gleichungen
+            <md>
+                <mrow xml:id="baur-1895-eq-28">N(\mathfrak{z}) = \text{const.} \times \Pi A_1A_2^2B^2\Delta_3 = \text{const.} \times E(x), \tag{28}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="baur-1895-eq-29">\mathfrak{r} \amp = \Pi\,\mathfrak{a}_1\mathfrak{a}_1'\mathfrak{a}_2\mathfrak{b}\mathfrak{d}_3\mathfrak{d}_3',</mrow>
+                <mrow>\mathfrak{o}r \amp = \Pi\,\mathfrak{a}_1^2\mathfrak{a}_1'\mathfrak{a}_2^3\mathfrak{b}^3\mathfrak{d}_3^2\mathfrak{d}_3' \tag{29}</mrow>
+            </md>
+            <!-- page 39 (PDF 43) -->
+            oder
+            <md>
+                <mrow xml:id="baur-1895-eq-30">\mathfrak{o}r = \mathfrak{r}\mathfrak{z}. \tag{30}</mrow>
+            </md>
+        </p>
+        <p>
+            Weiter ist aber nach <xref ref="baur-1895-eq-12" text="custom">(12)</xref> auch <m>r\mathfrak{e}</m> ein Ideal und da
+            <md>
+                <mrow>N(r\mathfrak{e}) = \text{const.} \times \Pi A_1^2A_2B\Delta_3^2</mrow>
+            </md>
+            nach <xref ref="baur-1895-eq-11" text="custom">(11)</xref> bloss die Linearfactoren von <m>r</m> enthält, so kann <m>r\mathfrak{e}</m> bloss durch die in <m>r</m> auftretenden Primideale, und es muss <m>r\mathfrak{e}</m> genau durch die ersten Potenzen von <m>\mathfrak{a}_2</m> und <m>\mathfrak{b}</m> theilbar sein, und man erhält daher für <m>r\mathfrak{e}</m> zunächst die Darstellung
+            <md>
+                <!-- The four exponents are very small; read as e_1, e_2, e_3, e_4. -->
+                <mrow>r\mathfrak{e} = \Pi\,\mathfrak{a}_2\mathfrak{b}\mathfrak{a}_1^{e_1}\mathfrak{a}_1'^{e_2}\mathfrak{d}_3^{e_3}\mathfrak{d}_3'^{e_4}.</mrow>
+            </md>
+            Wenn man aber vorübergehend unter <m>\mathfrak{a}</m> eines der Ideale <m>\mathfrak{a}_1</m> oder <m>\mathfrak{a}_1'</m> versteht, also
+            <md>
+                <mrow>\mathfrak{a} = [x - a_1,\ y,\ \omega + c]</mrow>
+            </md>
+            setzt, wo <m>c</m> eine Constante bedeutet, so ist gemäss <xref ref="baur-1895-eq-9" text="custom">(9)</xref>
+            <md>
+                <mrow>\text{Th}(\mathfrak{a}, r\mathfrak{e}) \amp = [x - a_1,\ y,\ \omega + c,</mrow>
+                <mrow>\amp \qquad r,\ -Cy + 3A_1h_4ks\omega,\ 3A_1h_4ksy + 2A_1Bh_2\omega]</mrow>
+                <mrow>\amp = [x - a_1,\ y,\ \omega + c,\ 0,\ A_1h_4ks\omega,\ A_1Bh_2\omega]</mrow>
+                <mrow>\amp = [x - a_1,\ y,\ \omega + c,\ -A_1h_4sc,\ -A_1Bh_2c]</mrow>
+                <mrow>\amp = [x - a_1,\ y,\ \omega + c] = \mathfrak{a};</mrow>
+            </md>
+            d. h. <m>r\mathfrak{e}</m> ist sowohl theilbar durch <m>\mathfrak{a}_1</m> wie durch <m>\mathfrak{a}_1'</m>, und da <m>N(r\mathfrak{e})</m> durch <m>(x - a_1)^2 = N(\mathfrak{a}_1) \cdot N(\mathfrak{a}_1')</m> theilbar ist, so muss <m>r\mathfrak{e}</m> genau durch <m>\mathfrak{a}_1\mathfrak{a}_1'</m> theilbar sein.
+        </p>
+        <p>
+            Ebenso lässt sich beweisen, dass <m>r\mathfrak{e}</m> genau durch <m>\mathfrak{d}_3\mathfrak{d}_3'</m> theilbar ist und wir erhalten somit
+            <md>
+                <mrow>r\mathfrak{e} = \Pi\,\mathfrak{a}_2\mathfrak{b}\mathfrak{a}_1\mathfrak{a}_1'\mathfrak{d}_3\mathfrak{d}_3',</mrow>
+            </md>
+            oder
+            <md>
+                <mrow xml:id="baur-1895-eq-31">r\mathfrak{e} = \mathfrak{r}, \tag{31}</mrow>
+            </md>
+            und es folgt dann
+            <md>
+                <mrow>r\mathfrak{e}\mathfrak{z} = \mathfrak{r}\mathfrak{z} = \mathfrak{o}r,</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow xml:id="baur-1895-eq-32">\mathfrak{e}\mathfrak{z} = \mathfrak{o}. \tag{32}</mrow>
+            </md>
+        </p>
+        <p>
+            Weitere Beziehungen zwischen den hier auftretenden Idealen ergeben sich leicht, sind indessen für die ferneren Entwicklungen nicht nothwendig. Aus <xref ref="baur-1895-eq-32" text="custom">(32)</xref> folgt noch
+            <md>
+                <mrow>E\mathfrak{e}\mathfrak{z} = \mathfrak{o}E = \Pi\,\mathfrak{a}_1^2\mathfrak{a}_1'\mathfrak{a}_2^6\mathfrak{b}^6\mathfrak{d}_3^2\mathfrak{d}_3'</mrow>
+            </md>
+            oder, wenn
+            <md>
+                <mrow xml:id="baur-1895-eq-33">\mathfrak{d} = \Pi\,\mathfrak{a}_2^2\mathfrak{b}^2\mathfrak{a}_1'\mathfrak{d}_3' \tag{33}</mrow>
+            </md>
+            gesetzt wird,
+            <md>
+                <mrow>E\mathfrak{e}\mathfrak{z} = \mathfrak{z}^2\mathfrak{d},</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow>E\mathfrak{e} = \mathfrak{z}\mathfrak{d}.</mrow>
+            </md>
+            <!-- page 40 (PDF 44) -->
+            Multiplicirt man diese Gleichung noch mit <xref ref="baur-1895-eq-32" text="custom">(32)</xref>, so folgt
+            <md>
+                <mrow>E\mathfrak{e}^2\mathfrak{z} = \mathfrak{z}\mathfrak{d},</mrow>
+            </md>
+            mithin
+            <md>
+                <mrow xml:id="baur-1895-eq-34">E\mathfrak{e}^2 = \mathfrak{d}, \tag{34}</mrow>
+            </md>
+            und hieraus zunächst, dass die Functionen <m>E\varepsilon_i\varepsilon_k</m> ganze Functionen, und weiter, dass gerade <m>E</m> <em>der Hauptnenner für die drei gebrochenen Functionen <m>\varepsilon_1\varepsilon_2</m>, <m>\varepsilon_1\varepsilon_3</m>, <m>\varepsilon_2\varepsilon_3</m> ist.</em> Denn bedeutet <m>F</m> irgend eine ganze rationale Function von <m>x</m> derart, dass <m>F\varepsilon_i\varepsilon_k</m> ganze Functionen sind, so muss doch <m>F\mathfrak{e}^2</m> und demgemäss, wenn <m>E_1</m> den grössten gemeinsamen Theiler von <m>E</m> und <m>F</m> bedeutet, mit Rücksicht auf <xref ref="baur-1895-eq-34" text="custom">(34)</xref> auch <m>E_1\mathfrak{e}^2</m> ein Ideal sein. Aus
+            <md>
+                <mrow>E = E_1E_2</mrow>
+            </md>
+            folgt dann
+            <md>
+                <mrow>N(\mathfrak{d}) = N(E_1\mathfrak{e}^2) \cdot E_2^3,</mrow>
+            </md>
+            es muss also <m>N(\mathfrak{d})</m> durch die dritte Potenz der ganzen rationalen Function <m>E_2</m> von <m>x</m> theilbar sein, was gemäss <xref ref="baur-1895-eq-33" text="custom">(33)</xref> nur dann stattfindet, wenn <m>E_2</m> sich auf eine Constante reducirt, mithin <m>F</m> gleich <m>E</m> selbst oder gleich einem Vielfachen von <m>E</m> ist, woraus das Gesagte sich ergiebt.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="baur-1895-s3">
+        <title>Die Riemann'sche Fläche. Darstellung linearer Functionen von <m>x</m> durch Polygonquotienten</title>
+        <p>
+            Zu jedem Primideal gehört ein bestimmter Punkt, der sogenannte <q><em>Nullpunkt</em></q> dieses Primideals. Allgemein bezeichnen wir den Nullpunkt des Primideals <m>\mathfrak{p}^{(i)}_{x_0}</m> durch <m>\mathfrak{P}^{(i)}_{x_0}</m> und insbesondere die Nullpunkte der singulären Primideale <m>\mathfrak{a}_1</m>, <m>\mathfrak{a}_2</m>, <m>\mathfrak{b}</m>, <m>\mathfrak{d}_3</m> d. i. die singulären Punkte bezüglich durch <m>\mathfrak{A}_1</m>, <m>\mathfrak{A}_2</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{D}_3</m>. Da im Nullpunkte eines Primideales alle Functionen dieses Ideales, insbesondere auch die Basisfunctionen verschwinden müssen, so bedeutet z. B. <m>\mathfrak{P}^{(i)}_{x_0}</m> den Punkt, in welchem <m>x = x_0</m>, <m>y = y^{(i)}_{x_0}</m>, <m>\omega = \omega(x_0, y^{(i)}_{x_0})</m> ist. Um auch noch die Punkte zu finden, in welchen <m>x = \infty</m> ist, müssen wir noch die Primideale in <m>\bar{\mathfrak{o}}</m>, dem System der ganzen Functionen von <m>\bar{x} = \frac{1}{x}</m>, aufstellen. Bezeichnen wir den Exponenten von <m>y</m> durch <m>r_2</m><fn xml:id="baur-1895-fn-4">Ueber die Bestimmung des Exponenten einer beliebigen Function <m>\omega</m> des Systems <m>\mathfrak{o}</m> sei folgendes bemerkt: Genügt <m>\omega</m> unter der Voraussetzung, dass <m>\varphi_i</m> ganze rationale Functionen von <m>x</m> sind, der Gleichung <!-- displayed in the original; a footnote may not hold md --><m>\omega^3 + \varphi_1\omega^2 + \varphi_2\omega + \varphi_3 = 0</m>, welche in Bezug auf <m>x</m> vom Grade <m>\varrho</m> ist, so gilt für <!-- displayed in the original --><m>\bar{\omega}_1 = \omega\bar{x}^\varrho</m>
+                <!-- page 41 (PDF 45) -->
+                die andere <!-- displayed in the original --><m>\bar{\omega}_1^3 + \bar{\varphi}_1\bar{\omega}_1^2 + \bar{\varphi}_2\bar{\omega}_1 + \bar{\varphi}_3 = 0</m>, wo <!-- displayed in the original --><m>\bar{\varphi}_i = \varphi_i\bar{x}^{i\varrho}</m> ganze rationale Functionen von <m>\bar{x}</m> sind. Bedeutet nun <m>\varrho_1</m> die grösste ganze Zahl derart, dass <!-- displayed in the original --><m>\bar{\varphi}_i \equiv 0 \text{ mod. } \bar{x}^{i\varrho_1} \quad (i = 1, 2, 3)</m>, so ist eben noch <!-- displayed in the original --><m>\omega\bar{x}^{\varrho - \varrho_1} = \bar{\omega}</m> eine ganze Function von <m>\bar{x}</m> und <m>r = \varrho - \varrho_1</m> der Exponent von <m>\omega</m>.</fn>, so ist
+            <md>
+                <mrow xml:id="baur-1895-eq-35">\bar{y} = y \cdot \bar{x}^{r_2} \tag{35}</mrow>
+            </md>
+            eine Function in <m>\bar{\mathfrak{o}}</m>. Da diese Function einer Gleichung von derselben Form genügt, wie <m>y</m>, nämlich der Gleichung
+            <md>
+                <mrow xml:id="baur-1895-eq-36">\bar{y}^3 + \bar{f}_2(\bar{x})\,\bar{y} + \bar{f}_3(\bar{x}) = 0, \tag{36}</mrow>
+            </md>
+            worin die Functionen <m>\bar{f}_2</m> und <m>\bar{f}_3</m> ganze rationale Functionen von <m>\bar{x}</m> sind <mdash/> dieselben gehen aus den Functionen <m>f_2</m> und <m>f_3</m> bezüglich durch Multiplication mit <m>\bar{x}^{2r_2}</m> und <m>\bar{x}^{3r_2}</m> hervor <mdash/> so bilden die ganzen Functionen
+            <md>
+                <mrow xml:id="baur-1895-eq-37">\bar{\omega}_1 \amp = 1,</mrow>
+                <mrow>\bar{\omega}_2 \amp = \bar{y},</mrow>
+                <!-- As printed: the final x is unbarred, "\bar\omega(x, \bar y)". -->
+                <mrow>\bar{\omega}_3 \amp = \frac{1}{\bar{D}}\Bigl(\frac{2}{3}\,\bar{A}_2\bar{B}\,\bar{h}_2 - 9\,\bar{h}_4\bar{t}\,\bar{y} + \frac{\bar{y}^2}{\bar{A}_1\bar{B}}\Bigr) = \bar{\omega}(x, \bar{y}) \tag{37}</mrow>
+            </md>
+            eine Basis von <m>\bar{\mathfrak{o}}</m>, wenn man den überstrichenen Grössen in Bezug auf <m>\bar{f}_2</m> und <m>\bar{f}_3</m> dieselbe Bedeutung beilegt wie den entsprechenden nicht überstrichenen Grössen in Bezug auf <m>f_2</m> und <m>f_3</m>. Daher ist dann weiter
+            <md>
+                <mrow>[\bar{x} - \bar{x}_0,\ \bar{y} - \bar{y}^{(i)}_{x_0},\ \bar{\omega}(\bar{x}, \bar{y}) - \omega(\bar{x}_0, y^{(i)}_{x_0})]</mrow>
+            </md>
+            die allgemeine Form der Primideale in <m>\bar{\mathfrak{o}}</m>, und die Punkte <m>\bar{\mathfrak{P}}'</m>, <m>\bar{\mathfrak{P}}''</m>, <m>\bar{\mathfrak{P}}'''</m><fn xml:id="baur-1895-fn-5"><m>\bar{\mathfrak{P}}^{(i)}</m> hat dieselbe Bedeutung wie <m>\mathfrak{P}^{(i)}_\infty</m>.</fn>, in welchen <m>\bar{x} = 0</m>, erzeugen daher die Primideale
+            <md>
+                <mrow xml:id="baur-1895-eq-38">\bar{\mathfrak{p}}^{(i)} = [\bar{x},\ \bar{y} - \bar{y}^{(i)}_0,\ \bar{\omega}(\bar{x}, \bar{y}) - \bar{\omega}(0, y^{(i)}_0)]. \tag{38}</mrow>
+            </md>
+            Da nun (vergl. I, 55)
+            <md>
+                <mrow xml:id="baur-1895-eq-39">\Delta(\bar{\mathfrak{o}}) = \bar{A}_1\bar{A}_2^2\,\bar{B}^2\bar{\Delta}_3, \tag{39}</mrow>
+            </md>
+            so ist nach dem Satze <xref ref="baur-1895-thm-p38" text="custom">Seite 38</xref> <m>\bar{x}</m> durch das Quadrat oder durch die 3te<!-- printed with "te" superscript --> oder nur durch die erste Potenz eines Primideals theilbar, je nachdem das Product <m>\bar{A}_1\bar{\Delta}_3</m> oder das Product <m>\bar{A}_2\bar{B}</m> oder keines dieser Producte durch <m>\bar{x}</m> theilbar ist.
+        </p>
+        <p>
+            Enthalten demnach diese Producte den Factor <m>\bar{x}</m> bezüglich <m>\varkappa_1</m> und <m>\varkappa_2</m> mal, so ist (vergl. I, § 4 unter Berücksichtigung des in der Einleitung zur vorliegenden Arbeit erwähnten Wechsels in der Bezeichnung)
+            <md>
+                <!-- As printed: the first line has x unbarred on the left. -->
+                <mrow>\bar{\mathfrak{o}}x \amp = \bar{\mathfrak{p}}'\bar{\mathfrak{p}}''\bar{\mathfrak{p}}''', \amp\amp \text{wenn} \amp\amp \varkappa_1 = 0,\ \varkappa_2 = 0,</mrow>
+                <mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}^2\bar{\mathfrak{p}}'\ , \amp\amp \text{,,} \amp\amp \varkappa_1 = 1,\ \varkappa_2 = 0,</mrow>
+                <mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}^3\ \ \ , \amp\amp \text{,,} \amp\amp \varkappa_1 = 0,\ \varkappa_2 = 1,</mrow>
+            </md>
+            <!-- page 42 (PDF 46) -->
+            und man kann daher in jedem Falle
+            <md>
+                <mrow xml:id="baur-1895-eq-40">\bar{\mathfrak{o}}\bar{x} = \bar{\mathfrak{p}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{u}_1 \tag{40}</mrow>
+            </md>
+            setzen, wenn man der Kürze halber durch <m>\bar{\mathfrak{p}}</m> dasjenige vollständig bestimmte Primideal, das unter den conjugirten Primidealen <m>\bar{\mathfrak{p}}'</m>, <m>\bar{\mathfrak{p}}''</m>, <m>\bar{\mathfrak{p}}'''</m> mehrfach auftritt, und durch <m>\mathfrak{u}_1</m> das Product der <m>(3 - \varkappa_1 - 2\varkappa_2)</m> von einander <em>verschiedenen</em> in <m>\bar{\mathfrak{o}}\bar{x}</m> aufgehenden Primideale bezeichnet.
+        </p>
+        <p>
+            Daher verschwindet <m>\bar{x}</m> oder es wird, was dasselbe ist, <m>x</m> unendlich gross in 3 Punkten, nämlich <m>(\varkappa_1 + 2\varkappa_2)</m>-mal in dem Nullpunkte <m>\bar{\mathfrak{P}}</m> des Primideales <m>\bar{\mathfrak{p}}</m>, und je einmal in den Nullpunkten der <m>(3 - \varkappa_1 - 2\varkappa_2)</m> in <m>\mathfrak{u}_1</m> enthaltenen Primideale.
+        </p>
+        <p>
+            Da die Variable <m>x</m> mithin <em>jeden</em> Zahlenwerth <m>x_0</m> in drei verschiedenen oder zusammenfallenden Punkten <m>\mathfrak{P}'_{x_0}</m>, <m>\mathfrak{P}''_{x_0}</m>, <m>\mathfrak{P}'''_{x_0}</m> annimmt, so besitzt sie <em>die Ordnungszahl</em> 3. Diese drei Punkte mögen zusammen das Polygon <m>\mathfrak{C}</m> bilden, dann ist im Sinne der Herren Dedekind und Weber das Product aller dieser Polygone
+            <md>
+                <mrow>\Pi\,\mathfrak{C} = T\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\,\Pi\,\mathfrak{A}_1\mathfrak{D}_3\mathfrak{A}_2^2\mathfrak{B}^2,</mrow>
+            </md>
+            wo <m>T</m> die einfache Gesammtheit aller Punkte der <em>Riemann'schen Fläche</em> und
+            <md>
+                <mrow xml:id="baur-1895-eq-41">\mathfrak{Z}_x = \bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\,\Pi\,\mathfrak{A}_1\mathfrak{D}_3\mathfrak{A}_2^2\mathfrak{B}^2 \tag{41}</mrow>
+            </md>
+            das <em>Verzweigungs-</em> oder <em>Windungspolygon</em> genannt wird; und es kann demnach diese Fläche im <em>Endlichen sicher nur dann zweifache Verzweigungspunkte besitzen, wenn die in der Grundgleichung auftretenden Coefficienten einen gemeinsamen Theiler haben;</em> sind diese Coefficienten theilerfremd, so giebt es im Endlichen bloss 0- oder 1-fache Verzweigungspunkte.
+        </p>
+        <p>
+            Im Anschluss an <xref ref="baur-1895-eq-40" text="custom">(40)</xref> werde noch das Polygon, in dem <m>\bar{x} = 0</m> oder <m>x = \infty</m> wird, durch <m>\mathfrak{U}</m> bezeichnet; es ist dann
+            <md>
+                <mrow xml:id="baur-1895-eq-42">\mathfrak{U} = \bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\,\mathfrak{U}_1 \tag{42}</mrow>
+            </md>
+            das <em>Untereck von <m>x</m></em>, und zwar enthält das Polygon <m>\mathfrak{U}_1</m> alle von einander verschiedenen Punkte, in denen <m>x = \infty</m> ist, aber jeden nur einmal.
+        </p>
+        <p>
+            Da ferner <m>x - x_0</m> in den Punkten des Polygons <m>\mathfrak{P}'_{x_0}\mathfrak{P}''_{x_0}\mathfrak{P}'''_{x_0}</m> verschwindet, so wird eben dieses Polygon das <em>Obereck</em> von <m>x - x_0</m> genannt und wir erhalten somit folgende Darstellungen durch Polygonquotienten: allgemein
+            <md>
+                <mrow xml:id="baur-1895-eq-43">x - x_0 = \frac{\mathfrak{P}'_{x_0}\mathfrak{P}''_{x_0}\mathfrak{P}'''_{x_0}}{\mathfrak{U}}, \tag{43}</mrow>
+            </md>
+            und insbesondere
+            <!-- The display (44) runs from the foot of page 42 (PDF 46) to the head of page 43 (PDF 47); the label stands beside each half. -->
+            <md>
+                <mrow xml:id="baur-1895-eq-44">x - a_1 \amp = \frac{\mathfrak{A}_1^2\mathfrak{A}_1'}{\mathfrak{U}},</mrow>
+                <mrow>x - d_3 \amp = \frac{\mathfrak{D}_3^2\mathfrak{D}_3'}{\mathfrak{U}},</mrow>
+                <!-- page 43 (PDF 47) -->
+                <mrow>x - a_2 \amp = \frac{\mathfrak{A}_2^3}{\mathfrak{U}},</mrow>
+                <mrow>x - b \amp = \frac{\mathfrak{B}^3}{\mathfrak{U}}. \tag{44}</mrow>
+            </md>
+        </p>
+        <p>
+            Bezüglich des Zusammenhangs der überstrichenen Functionen mit den nicht überstrichenen mache ich noch folgende Bemerkungen. Da <m>\bar{f}_2</m> und <m>\bar{f}_3</m> sich von <m>f_2</m> bezw. von <m>f_3</m> nur durch multiplicative Potenzen von <m>\bar{x}</m> unterscheiden, so muss auch der grösste gemeinsame Theiler von <m>\bar{f}_2</m> und <m>\bar{f}_3</m> aus dem von <m>f_2</m> und <m>f_3</m> durch Multiplication mit einer bestimmten Potenz von <m>\bar{x}</m> hervorgehen.<fn xml:id="baur-1895-fn-6">Aus <!-- displayed in the original --><m>\bar{A}\bar{B}^2 = \text{Th}(\bar{f}_2, \bar{f}_3) = \text{Th}(f_2\bar{x}^{2r_2}, f_3\bar{x}^{3r_2})</m> folgt nämlich <!-- displayed in the original, on four lines --><m>x^{3r_2} \cdot \bar{A}\bar{B}^2 = \text{Th}(f_2x^{r_2}, f_3) = AB^2\,\text{Th}(h_2x^{r_2}, h_3) = AB^2\,\text{Th}(x^{r_2}, h_3) = AB^2 \cdot x^{r'}</m><!-- The last exponent is tiny: an r with a prime-like mark; read as r'. --> u. s. w.</fn> So weiterschliessend und Schritt für Schritt den genannten Zusammenhang verfolgend findet man, dann
+            <!-- Printed as three columns separated by vertical rules. -->
+            <md>
+                <mrow xml:id="baur-1895-eq-45">\bar{B} \amp = B \cdot \bar{x}^{\beta'} \amp \Bigm| \quad \bar{A}_1 \amp = A_1\bar{x}^{\alpha_1'} \amp \Bigm| \quad \bar{\Delta}_1 \amp = \Delta_1 \cdot \bar{x}^{3\alpha_1' + 2\alpha_2' + 4\beta}<!-- As printed, as far as the zoom shows: no prime on the last beta, unlike the line below. --></mrow>
+                <mrow>\bar{A} \amp = A\bar{x}^{\alpha'} \amp \Bigm| \quad \bar{A}_2 \amp = A_2\bar{x}^{\alpha_2'} \amp \Bigm| \quad \bar{\Delta}_2 \amp = \Delta_2 \cdot \bar{x}^{6r_2 - (3\alpha_1' + 2\alpha_2' + 4\beta')}</mrow>
+                <mrow>\bar{h}_2 \amp = h_2\bar{x}^{2r_2 - (\alpha' + 2\beta')} \amp \Bigm| \quad \bar{h}_2 \amp = h_2\bar{x}^{2r_2 - (\alpha_1' + \alpha_2' + 2\beta')} \amp \Bigm| \quad \bar{D} \amp = D \cdot \bar{x}^{\delta'}</mrow>
+                <!-- The exponent of the last entry is printed with a small subscript that looks like 2 (delta_2'); the text below has delta_3'. Kept as it appears. -->
+                <mrow>\bar{h}_3 \amp = h_3\bar{x}^{3r_2 - (\alpha' + 2\beta')} \amp \Bigm| \quad \bar{h}_4 \amp = h_4\bar{x}^{3r_2 - (2\alpha_1' + \alpha_2' + 2\beta')} \amp \Bigm| \quad \bar{\Delta}_3 \amp = \Delta_3 \cdot \bar{x}^{\delta_2'}, \tag{45}</mrow>
+            </md>
+            wo die Exponenten lauter ganze, nicht negative Zahlen sind, zwischen denen gemäss I (23), (46) die Gleichungen
+            <md>
+                <mrow>\alpha' \amp = \alpha_1' + \alpha_2',</mrow>
+                <mrow>2\delta' + \delta_3' \amp = 6r_2 - (3\alpha_1' + 2\alpha_2' + 4\beta')</mrow>
+            </md>
+            bestehen. Es ist dann
+            <md>
+                <mrow>\bar{A}_1\bar{\Delta}_3 \amp = A_1\Delta_3\,\bar{x}^{\alpha_1' + \delta_3'},</mrow>
+                <mrow>\bar{A}_2\bar{B} \amp = A_2B\,\bar{x}^{\alpha_2' + \beta'},</mrow>
+            </md>
+            und daher (I, § 4)
+            <md>
+                <mrow>\alpha_1 + \delta_3 + \varkappa_1 \amp = \alpha_1' + \delta_3',</mrow>
+                <mrow>\alpha_2 + \beta + \varkappa_2 \amp = \alpha_2' + \beta',</mrow>
+                <mrow xml:id="baur-1895-eq-46">w_x \amp = \alpha_1' + \delta_3' + 2(\alpha_2' + \beta')</mrow>
+                <mrow>\amp = 6r_2 - 2(\alpha_1' + \beta' + \delta'). \tag{46}</mrow>
+            </md>
+            Demnach ist <em>die Verzweigungszahl stets eine gerade Zahl.</em>
+        </p>
+        <p>
+            <!-- page 44 (PDF 48) -->
+            Da ferner
+            <md>
+                <mrow>E(x) \amp = \frac{\Delta(1, y, y^2)}{A_1^2B^2D^2},</mrow>
+                <mrow>\bar{E}(\bar{x}) \amp = \frac{\Delta(1, \bar{y}, \bar{y}^2)}{\bar{A}_1^2\,\bar{B}^2\,\bar{D}^2} = \frac{\Delta(1, y, y^2) \,.\, \bar{x}^{6r_2}}{A_1^2B^2D^2 \cdot \bar{x}^{2(\alpha_1' + \beta' + \delta')}},</mrow>
+            </md>
+            so folgt noch
+            <md>
+                <mrow xml:id="baur-1895-eq-47">\bar{E}(\bar{x}) = E(x)\,\bar{x}^{w_x}. \tag{47}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="baur-1895-s4">
+        <title>Differentiale erster Gattung</title>
+        <p>
+            Ist nun <m>\varpi</m> eine beliebige ganze Function von <m>x</m> (eine Function in <m>\mathfrak{o}</m>), so wird im allgemeinen <m>\frac{d\varpi}{dx}</m> keine ganze Function von <m>x</m> sein; indessen muss das Unterideal von <m>\frac{d\varpi}{dx}</m> in dem Verzweigungsideal aufgehen (D. W. § 23, 5), so dass, wenn
+            <md>
+                <mrow>\mathfrak{z}\,\frac{d\varpi}{dx} = \mathfrak{a}</mrow>
+            </md>
+            gesetzt wird, <m>\mathfrak{a}</m> ein Ideal ist. Daraus folgt dann wegen <xref ref="baur-1895-eq-32" text="custom">(32)</xref>
+            <md>
+                <mrow>\mathfrak{o}\,\frac{d\varpi}{dx} = \mathfrak{e}\mathfrak{a},</mrow>
+            </md>
+            so dass, da <m>\mathfrak{e}</m> die charakteristische Eigenschaft (I) der Ideale besitzt, <em>die Functionen <m>\frac{d\varpi}{dx}</m> sämmtlich dem zu <m>\mathfrak{o}</m> complementären Modul <m>\mathfrak{e}</m> angehören</em> (D. W. § 23, 5).
+        </p>
+        <p>
+            Ist weiter <m>\eta</m> eine beliebige Function in <m>\Omega</m>, so wird jeder Ausdruck von der Form
+            <md>
+                <mrow>\eta\,dx</mrow>
+            </md>
+            ein Differential in <m>\Omega</m> genannt und zwar ein <em>eigentliches Differential</em>, wenn <m>\eta\,dx</m> das Differential einer Function in <m>\Omega</m>, andernfalls ein uneigentliches oder <em>Abel'sches Differential;</em> in beiden Fällen wird dasselbe durch <m>d\tilde{\eta}</m> bezeichnet, so dass
+            <md>
+                <mrow>d\tilde{\eta} = \eta\,dx.</mrow>
+            </md>
+            In diesem Sinne kann jede Function <m>\eta</m> in <m>\Omega</m> entweder als eigentlicher oder als Abel'scher <em>Differentialquotient</em> aufgefasst und in der Form
+            <md>
+                <mrow>\eta = \frac{d\tilde{\eta}}{dx}</mrow>
+            </md>
+            dargestellt werden. Ist <m>\frac{d\tilde{\eta}}{dx}</m> ein eigentlicher Differentialquotient, also <m>\tilde{\eta}</m> eine Function in <m>\Omega</m>, so lässt sich leicht zeigen, dass <m>\frac{d\tilde{\eta}}{dx} = \eta</m> als Polygon<!-- page 45 (PDF 49) -->quotient in die Form <m>\frac{\mathfrak{U}^2\mathfrak{A}}{\mathfrak{Z}\mathfrak{B}}</m> gesetzt werden kann, wo <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> irgend zwei Polygone bedeuten. Im andern Falle, wenn nämlich <m>\frac{d\tilde{\eta}}{dx}</m> ein Abel'scher Differentialquotient ist, muss doch jedenfalls <m>\frac{d\tilde{\eta}}{dx} = \eta</m> eine Function in <m>\Omega</m> sein, und kann als solche, nöthigenfalls durch zweckmässiges Erweitern, ebenfalls in der Form
+            <md>
+                <mrow>\eta = \frac{\mathfrak{U}^2\mathfrak{A}}{\mathfrak{Z}\mathfrak{B}}</mrow>
+            </md>
+            dargestellt werden, worin <m>\mathfrak{A}</m> und <m>\mathfrak{B}</m> Polygone bedeuten, deren Ordnungszahlen <m>a</m> und <m>b</m> der Bedingung
+            <md>
+                <mrow>a + 6 = b + w_x</mrow>
+            </md>
+            oder
+            <md>
+                <mrow xml:id="baur-1895-eq-48">a = b + 2p - 2 \tag{48}</mrow>
+            </md>
+            genügen (D W. § 25). Man erhält demnach stets für <m>\frac{d\tilde{\eta}}{dx}</m> die Darstellung
+            <md>
+                <mrow xml:id="baur-1895-eq-49">\frac{d\tilde{\eta}}{dx} = \frac{\mathfrak{U}^2\mathfrak{A}}{\mathfrak{Z}\mathfrak{B}}. \tag{49}</mrow>
+            </md>
+        </p>
+        <p>
+            Unter <em>Differentialquotienten erster Gattung</em> werden dann diejenigen verstanden, bei denen im Untereck bloss die Verzweigungspunkte auftreten, also <m>\mathfrak{B}</m> das Nulleck <m>\mathfrak{O}</m> ist, so dass, wenn <m>\mathfrak{W}</m> ein beliebiges Polygon bedeutet, der Ausdruck
+            <md>
+                <mrow xml:id="baur-1895-eq-50">\frac{dw}{dx} = u = \frac{\mathfrak{U}^2\mathfrak{W}}{\mathfrak{Z}} = \frac{\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{U}_1^2\mathfrak{W}}{\Pi\,\mathfrak{A}_1\mathfrak{D}_3\mathfrak{A}_2^2\mathfrak{B}^2} \tag{50}</mrow>
+            </md>
+            <em>alle Differentialquotienten erster Gattung und nur sie</em> umfasst. Die Ordnungszahl <m>w'</m> des <q><em>Grundpolygons</em></q> <m>\mathfrak{W}</m> ergiebt sich <mdash/> wegen der gleichen Ordnungszahlen von Ober- und Untereck der Function <m>u</m> in <m>\Omega</m> <mdash/> aus
+            <md>
+                <mrow>w' + 6 = w_x = 2p + 2,</mrow>
+            </md>
+            nämlich
+            <md>
+                <mrow xml:id="baur-1895-eq-51">w' = 2p - 4. \tag{51}</mrow>
+            </md>
+            Da
+            <md>
+                <mrow>\mathfrak{o}r(x) = \mathfrak{o}A_1A_2B\Delta_3 = \Pi\,\mathfrak{a}_1^2\mathfrak{a}_1'\mathfrak{d}_3^2\mathfrak{d}_3'\mathfrak{a}_2^3\mathfrak{b}^3,</mrow>
+            </md>
+            so ergiebt sich
+            <md>
+                <mrow>r(x) \amp = \frac{\Pi\,\mathfrak{A}_1^2\mathfrak{A}_1'\mathfrak{D}_3^2\mathfrak{D}_3'\mathfrak{A}_2^3\mathfrak{B}^3}{\mathfrak{U}^{\alpha_1 + \alpha_2 + \beta + \delta_3}}</mrow>
+                <mrow>\amp = \mathfrak{Z}\,\frac{\Pi\,\mathfrak{A}_1\mathfrak{A}_1'\mathfrak{A}_2\mathfrak{B}\mathfrak{D}_3\mathfrak{D}_3'}{\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{U}^{\alpha_1 + \alpha_2 + \beta + \delta_3}},</mrow>
+            </md>
+            und mithin
+            <md>
+                <mrow>r(x) \cdot u = \frac{\mathfrak{U}^2\mathfrak{W}\mathfrak{R}}{\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{U}^\varrho},</mrow>
+            </md>
+            wo <m>\mathfrak{R}</m> das Polygon aller von einander verschiedener, im Endlichen gelegener Verzweigungspunkte und <m>\varrho</m> den Grad von <m>r(x)</m> d. h. die
+            <!-- page 46 (PDF 50) -->
+            Anzahl aller von einander verschiedener Linearfactoren der Discriminante unseres Körpers bezeichnet.
+        </p>
+        <p>
+            Da nun andererseits das Ideal <m>\mathfrak{r}</m> die sämmtlichen Functionen enthält, die in <m>\mathfrak{R}</m> verschwinden, so muss <m>r(x) \,.\, u</m> eine Function in <m>\mathfrak{r} = r\mathfrak{e}</m> und demnach <em><m>u</m> eine Function in <m>\mathfrak{e}</m></em>, also, wenn wiederum <m>u_1</m>, <m>u_2</m>, <m>u_3</m> ganze rationale Functionen von <m>x</m> bedeuten,
+            <md>
+                <mrow>u = u_1\varepsilon_1 + u_2\varepsilon_2 + u_3\varepsilon_3</mrow>
+            </md>
+            sein. Daraus folgt dann:
+            <md>
+                <mrow>u_i = S(u\,\omega_i).</mrow>
+            </md>
+        </p>
+        <p>
+            Da nun
+            <md>
+                <mrow>ux = \frac{\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{U}_1^2\mathfrak{W}\mathfrak{P}_0'\mathfrak{P}_0''\mathfrak{P}_0'''}{\Pi\,\mathfrak{A}_1\mathfrak{D}_3\mathfrak{A}_2^2\mathfrak{B}^2\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\mathfrak{U}_1} = \frac{\mathfrak{U}_1\mathfrak{W}\mathfrak{P}_0'\mathfrak{P}_0''\mathfrak{P}_0'''}{\Pi\,\mathfrak{A}_1\mathfrak{D}_3\mathfrak{A}_2^2\mathfrak{B}^2},</mrow>
+            </md>
+            so verschwindet <m>ux</m> in allen Punkten, in denen <m>x</m> unendlich gross ist. Da ferner <m>\frac{\omega_i}{x^{r_i}}</m> dem System <m>\bar{\mathfrak{o}}</m> angehört, so hat diese Function in allen eben genannten Punkten einen endlichen Werth; mithin muss
+            <md>
+                <mrow>\frac{u_i}{x^{r_i - 1}} = S\Bigl(ux \cdot \frac{\omega_i}{x^{r_i}}\Bigr) = 0 \quad \text{für} \quad x = \infty \qquad (i = 1, 2, 3),</mrow>
+            </md>
+            und daher <m>u_1 = 0</m> und die Grade von <m>u_2</m> und <m>u_3</m> jedenfalls bezüglich kleiner als <m>r_2 - 1</m> und <m>r_3 - 1</m> sein; d. h.
+        </p>
+        <p>
+            Alle Differentialquotienten erster Gattung des cubischen Körpers sind enthalten in der Form
+            <md>
+                <mrow xml:id="baur-1895-eq-52">\Sigma c_{2\sigma}x^{\sigma - 1}\varepsilon_2 + \Sigma c_{3\tau}x^{\tau - 1}\varepsilon_3 \qquad \begin{pmatrix} \sigma = 1, \dots r_2 - 1 \\ \tau = 1, \dots r_3 - 1 \end{pmatrix}, \tag{52}</mrow>
+            </md>
+            wo die <m>c_{21}, c_{22}, \dots, c_{31}, c_{32}, \dots</m> constante Grössen sind.
+        </p>
+        <p>
+            Damit ist aber nicht gesagt, dass bei beliebiger Wahl der Constanten <m>c_{2\sigma}</m>, <m>c_{3\tau}</m> auch alle hierin enthaltenen Functionen wirklich Differentialquotienten erster Gattung sind. Diese Frage erfordert vielmehr noch weitere Untersuchungen.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="baur-1895-s5">
+        <title>Normalgleichung</title>
+        <p xml:id="baur-1895-p46">
+            Ich habe die bisherigen Betrachtungen vollständig durchgeführt unter Beibehaltung der in meiner vorigen Arbeit aufgestellten Basis <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> des Systems <m>\mathfrak{o}</m>. Nachdem man aber einmal weiss, dass die Gleichungsdiscriminante blos den ausserwesentlichen Factor <m>A_1^2B^2D^2</m> besitzt (I, (50) ff.)<!-- the outer parentheses are printed large -->, kann man in jedem gegebenen Falle rascher und einfacher zur Aufstellung einer solchen Basis gelangen. Da nämlich die ganze Function <m>y^2</m> und daher auch die ganze Function <m>y^2 - \frac{1}{3}S(y^2)</m> durch <m>A_1B</m> (I, p. 509) und weiter die unter I (41) eingeführte ganze
+            <!-- page 47 (PDF 51) -->
+            Function <m>y_3'</m> <mdash/> die übrigens, wie ich gleich hier erwähnen will, abgesehen von dem Factor <m>\frac{\text{const.}}{A_1^2A_2B^2}</m> nichts anderes ist, als die Discriminante der Grundgleichung (7)<!-- As printed: "(7)"; equation (7) of this article is the definition of C, the Grundgleichung is (1). --> dividirt durch die nach <m>y</m> genommene erste Ableitung der linken Seite dieser Gleichung<fn xml:id="baur-1895-fn-7">Diese Thatsache lässt sich leicht verificiren, erscheint im übrigen aber als specieller Fall eines viel allgemeineren Satzes, auf den ich demnächst zurückzukommen hoffe.</fn> <mdash/> durch <m>D</m> theilbar ist, so gehören die beiden Functionen
+            <md>
+                <mrow xml:id="baur-1895-eq-53">y_4 = -\frac{1}{3}S(y_3) + y_3 = \frac{2}{3}A_2Bh_2 + \frac{y^2}{A_1B}, \tag{53}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="baur-1895-eq-54">\tilde{y}_3 = \frac{-9h_4y + 6Bh_2y_4}{D} \tag{54}</mrow>
+            </md>
+            dem System <m>\mathfrak{o}</m> an und zwar genügt die erste der Gleichung (vergl. die Gleichung für <m>y_3</m> <xref ref="baur-1895-p37-y3" text="custom">Seite 7</xref><!-- As printed: "Seite 7", evidently the page of the separate offprint, = p. 37 of the journal (PDF 41), where the equation for y_3 stands. -->)
+            <md>
+                <mrow>y_4^3 - \frac{1}{3}A_2^2B^2h_2^2y_4 + 2A_2B^2h_2^3 + 27A_1h_4^2 = 0,</mrow>
+            </md>
+            die letzte der Gleichung (vergl. <xref ref="baur-1895-p37-ty3" text="custom">Seite 7</xref> unten<!-- As printed; = p. 37 (PDF 41), foot of the page. -->)
+            <md>
+                <!-- A speck after the leading 3 ("3ıA_2"). -->
+                <mrow>\tilde{y}_3^3 - 3A_2B^2h_2\Delta_3\tilde{y}_3 - A_2B^2D\Delta_3^2 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Daraus folgt dann, dass auch die Functionen
+            <md>
+                <mrow xml:id="baur-1895-eq-55">\eta \amp = \frac{h_5y + h_6y_4}{D},</mrow>
+                <mrow>\xi \amp = my_4 + n\eta = \frac{nh_5y + y_4}{D},</mrow>
+                <mrow>\lambda \amp = \frac{ly + y_4}{D} \tag{55}</mrow>
+            </md>
+            algebraisch ganz sind, wenn <m>h_5</m>, <m>h_6</m>, <m>l</m> bezüglich die mod. <m>D</m> genommenen kleinsten Reste der mit <m>D</m> theilerfremden ganzen rationalen Functionen <m>-9h_4</m>, <m>6Bh_2</m> und <m>nh_5</m> bedeuten, wobei <m>m</m> und <m>n</m> als ganze rationale Functionen von <m>x</m> so bestimmt werden, dass
+            <md>
+                <mrow xml:id="baur-1895-eq-56">mD + nh_6 = 1; \tag{56}</mrow>
+            </md>
+            und wegen der Gleichung
+            <md>
+                <mrow>\Delta(1, y, \lambda) = \frac{1}{D^2}\Delta(1, y, y_4) = \Delta(\mathfrak{o})</mrow>
+            </md>
+            bilden <em>die 3 Functionen <m>1</m>, <m>y</m>, <m>\lambda</m> ebenfalls eine Basis für <m>\mathfrak{o}</m>.</em> Es tritt dann in dieser Basis ausser <m>A_1</m>, <m>B</m> und <m>D</m> nur noch die eine Function <m>l</m> auf, deren einfachste Bestimmung am Schluss des <xref ref="baur-1895-s6" text="custom">§ 6</xref> gezeigt wird.
+        </p>
+        <p>
+            Dementsprechend bilden weiterhin die Functionen
+            <md>
+                <mrow xml:id="baur-1895-eq-57">1,\ \bar{y},\ \bar{\lambda} = \frac{\bar{l}\,\bar{y} + \bar{y}_4}{\bar{D}} \tag{57}</mrow>
+            </md>
+            <em>eine Basis für</em> <m>\bar{\mathfrak{o}}</m>, wenn <m>\bar{l}</m> aus <m>\bar{f}_2</m> und <m>\bar{f}_3</m> gerade so abgeleitet wird, wie <m>l</m> aus <m>f_2</m> und <m>f_3</m>. Dabei ist
+            <md>
+                <mrow xml:id="baur-1895-eq-58">\bar{y}_4 = y_4 \cdot \bar{x}^{2r_2 - \alpha_1' - \beta'}. \tag{58}</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 48 (PDF 52) -->
+            Aber auch diese Basis wird im Allgemeinen nicht beibehalten werden; es wird vielmehr zunächst eine <q><em>Normalgleichung</em></q> des Körpers <m>\Omega</m> gebildet werden müssen. Hierzu schicke ich folgende Bemerkungen voraus.
+        </p>
+        <p xml:id="baur-1895-rem-I">
+            I) Bedeutet <m>\omega</m> eine beliebige Function des Körpers <m>\Omega</m>, die nicht eine rationale Function von <m>x</m> allein ist, so bilden die 3 Functionen <m>1</m>, <m>\omega</m>, <m>\omega^2</m> eine Basis von <m>\Omega</m>.
+        </p>
+        <p>
+            In der That, der Grad derjenigen Gleichung niedrigsten Grades für <m>\omega</m>, die rationale Functionen von <m>x</m> zu Coefficienten hat, muss wegen der vorausgesetzten Irreducibilität der Grundgleichung ein Theiler des Grades dieser Grundgleichung d. h. ein Theiler von 3 sein; es kann also <m>\omega</m>, da es keine rationale Function von <m>x</m> allein ist, keiner Gleichung von niedrigerem als dem 3ten<!-- printed with "ten" superscript --> Grade genügen und es sind mithin die 3 Functionen <m>1</m>, <m>\omega</m>, <m>\omega^2</m> rational unabhängig, woraus das Gesagte folgt.
+        </p>
+        <p>
+            Ist hiernach
+            <md>
+                <mrow>\omega^3 + g_1(x)\,\omega^2 + g_2(x)\,\omega + g_3(x) = 0</mrow>
+            </md>
+            die in Rede stehende Gleichung, so muss dieselbe irreducibel sein und kann ebenfalls zur Definition des Körpers <m>\Omega</m> benutzt werden.
+        </p>
+        <p xml:id="baur-1895-rem-II">
+            II) Setzt man, unter <m>c</m> eine Constante verstehend, <m>x = x_1 - c</m>, so ist jede ganze Function <m>\omega</m> von <m>x</m> gleichzeitig eine ganze Function von <m>x_1</m>, und der Exponent <m>r</m> von <m>\omega</m> in Bezug auf <m>x</m> ist zugleich der Exponent von <m>\omega</m> in Bezug auf <m>x_1</m>.
+        </p>
+        <p>
+            Der erste Theil dieser Behauptung ist ohne Weiteres klar und ergiebt sich auch unmittelbar aus der eben aufgestellten Gleichung für <m>\omega</m>, in welcher jetzt <m>g_1</m>, <m>g_2</m>, <m>g_3</m> <em>ganze</em> rationale Functionen von <m>x</m> bedeuten. Für die zu <m>\bar{\mathfrak{o}}</m> gehörende Function
+            <md>
+                <mrow>\bar{\omega} = \omega\bar{x}^r</mrow>
+            </md>
+            besteht dann die Gleichung
+            <md>
+                <!-- As printed: the argument of the second coefficient is an unbarred x. -->
+                <mrow>\bar{\omega}^3 + \bar{g}_1(\bar{x})\,\bar{\omega}^2 + \bar{g}_2(x)\,\bar{\omega} + \bar{g}_3(\bar{x}) = 0,</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>\bar{g}_i = g_i\bar{x}^{ir} \qquad (i = 1, 2, 3)</mrow>
+            </md>
+            ist und in Folge der Bedeutung des Exponenten nicht etwa für alle 3 Werthe von <m>i</m> zugleich die Congruenz <m>\bar{g}_i \equiv 0 \text{ mod. } \bar{x}^i</m> stattfindet. Demnach überschreitet zwar der Grad von <m>g_i</m> die Zahl <m>ir</m> nicht, aber er ist auch nicht für die 3 Werthe von <m>i</m> zugleich kleiner oder ebenso gross wie <m>i(r - 1)</m>.
+        </p>
+        <p>
+            Durch die genannte Transformation geht nun die Gleichung für <m>\omega</m> über in
+            <md>
+                <mrow>\omega^3 + g_{11}(x_1)\,\omega^2 + g_{21}(x_1)\,\omega + g_{31}(x_1) = 0,</mrow>
+            </md>
+            wo die ganzen rationalen Functionen <m>g_{i1}</m> von demselben Grade wie die <m>g_i</m> sind, und es genügt daher die Function
+            <!-- page 49 (PDF 53) -->
+            <md>
+                <mrow>\omega\bar{x}_1^r = \bar{\omega}_1</mrow>
+            </md>
+            der Gleichung
+            <md>
+                <mrow>\bar{\omega}_1^3 + \bar{g}_{11}(x_1)\,\bar{\omega}_1^2 + \cdots = 0,</mrow>
+            </md>
+            in welcher
+            <md>
+                <mrow>\bar{g}_{i1} = g_{i1}\bar{x}_1^{ir} \qquad (i = 1, 2, 3)</mrow>
+            </md>
+            ganze rationale Functionen von <m>\bar{x}_1</m> sind. Es ist mithin <m>\bar{\omega}_1</m> eine ganze Function von <m>\bar{x}_1</m> und demnach der Exponent von <m>\omega</m> in Bezug auf <m>x_1</m> jedenfalls nicht grösser wie <m>r</m>. Derselbe kann aber auch nicht kleiner wie <m>r</m> sein, denn sonst müsste <m>\bar{\omega}_1</m> durch <m>\bar{x}_1</m> d. h. <m>\bar{g}_{i1}</m> durch <m>\bar{x}_1^i</m> theilbar, mithin der Grad von <m>g_{i1}</m> oder, was dasselbe ist, der Grad von <m>g_i</m> <m>\leqq i(r - 1)</m> sein, und zwar für <m>i = 1, 2, 3</m>, was nicht stattfindet. Damit ist die Behauptung bewiesen.
+        </p>
+        <p>
+            Nunmehr bilden wir eine <em>Normalgleichung</em> des cubischen Körpers nach folgender für die Praxis geeigneten Vorschrift:
+        </p>
+        <p>
+            Die gegebene Grundgleichung
+            <md>
+                <mrow>F(y, x) = y^3 + f_2(x)\,y + f_3(x) = 0 \tag{1}</mrow>
+            </md>
+            ging durch die Substitution
+            <md>
+                <mrow>y\bar{x}^{r_2} = \bar{y} \tag{35}</mrow>
+            </md>
+            über in
+            <md>
+                <!-- As printed: y unbarred in the argument of F-bar and in the middle term. -->
+                <mrow>\bar{F}(y, \bar{x}) = \bar{y}^3 + \bar{f}_2(\bar{x})\,y + \bar{f}_3(\bar{x}) = 0. \tag{36}</mrow>
+            </md>
+        </p>
+        <p>
+            Enthält nun die in dem ausserwesentlichen Theiler von <m>\bar{\Delta}</m> auftretende Function <m>\bar{D}</m>, die eine ganze rationale Function von <m>\bar{x}</m> ist und jetzt ausführlicher durch <m>\bar{D}(\bar{y})</m> bezeichnet werden soll, den Factor <m>\bar{x}</m>, so setze man
+            <md>
+                <mrow>\bar{x} = \bar{x}_1 - c_1, \quad \bar{y} = \bar{y}_1</mrow>
+            </md>
+            und wähle <mdash/> was immer geschehen kann <mdash/> die Constante <m>c_1</m> so, dass <m>\bar{D}(\bar{y})</m> nicht mehr durch <m>\bar{x}_1</m> theilbar ist. Hierdurch gehe die vorige Gleichung über in
+            <md>
+                <!-- As printed: the middle term has an unbarred y_1. -->
+                <mrow>\bar{F}(\bar{y}_1, \bar{x}_1) = \bar{y}_1^3 + \bar{f}_{21}(\bar{x}_1)\,y_1 + \bar{f}_{31}(\bar{x}_1) = 0,</mrow>
+            </md>
+            dann ist der Exponent von <m>\bar{y}_1</m> in Bezug auf <m>\bar{x}_1</m> nach <xref ref="baur-1895-rem-II" text="custom">II)</xref> auch gleich <m>r_2</m>. Setzt man daher
+            <md>
+                <mrow>\bar{y}_1x_1^{r_2} = y_1,</mrow>
+            </md>
+            so erhält man für <m>\Omega</m> eine neue Grundgleichung
+            <md>
+                <mrow xml:id="baur-1895-eq-1-1">F_1(y_1, x_1) = y_1^3 + f_{21}(x_1)\,y_1 + f_{31}(x_1) = 0 \tag{$1_1$}</mrow>
+            </md>
+            und es hat <m>y_1</m> in Bezug auf <m>x_1</m> ebenfalls den Exponenten <m>r_2</m>,<fn xml:id="baur-1895-fn-8">Darin ist die Thatsache enthalten: Ist <m>y</m> eine ganze Function von <m>x</m> mit dem Exponenten <m>r_2</m> und setzt man <m>x = \frac{x_1}{1 - c_1x_1}</m>, so ist <m>y_1 = y(1 - c_1x_1)^{r_2}</m> eine ganze Function von <m>x_1</m> und <m>r_2</m> die niedrigste ganze Zahl, für welche dies statt<!-- the footnote continues at the foot of page 50 (PDF 54) -->findet. Weiter ist der Exponent von <m>y_1</m> in Bezug auf <m>x_1</m> gleich dem von <m>y</m> in Bezug auf <m>x</m>. Dies ergiebt sich direct nach Ausführung der Substitution aus der Grundgleichung. Das oben auseinandergesetzte Verfahren dürfte sich aber für die Praxis am Besten eignen.</fn> während jetzt <m>\bar{D}(\bar{y}_1)</m> nicht mehr durch <m>\bar{x}_1</m> theilbar ist.
+        </p>
+        <p>
+            <!-- page 50 (PDF 54) -->
+            Bildet man zu <m>1</m>, <m>y_1</m> als dritte Basisfunction des Systems <m>\mathfrak{o}_1</m> der ganzen Functionen von <m>x_1</m> das zugehörige <m>\lambda_1 = y_1'</m>, und ist der Exponent <m>r'</m> von <m>y_1'</m> in Bezug auf <m>x_1</m> kleiner als <m>r_2</m>, so bilde man die Gleichung für <m>y_1'</m>, etwa
+            <md>
+                <mrow xml:id="baur-1895-eq-1p">y_1'^3 + f_2'(x_1)\,y_1' + f_3'(x_1) = 0, \tag{1'}</mrow>
+            </md>
+            in welcher <m>f_2'</m>, <m>f_3'</m> ganze rationale Functionen von <m>x_1</m> sind <mdash/> dies ist die zutreffende Form, da <m>S(y_1') = S(\lambda_1) = 0</m>; ausserdem ist diese Gleichung nach <xref ref="baur-1895-rem-I" text="custom">I)</xref> irreducibel, da in <m>\lambda</m> sicher <m>y^2</m>, mithin in <m>y_1'</m> sicher <m>y_1^2</m> vorkommt <mdash/> und sieht jetzt <xref ref="baur-1895-eq-1p" text="custom">(1')</xref> gemäss <xref ref="baur-1895-rem-I" text="custom">I)</xref> als Grundgleichung für <m>\Omega</m> an. Dieser steht dann vermöge der Relation
+            <md>
+                <mrow>y_1'\,\bar{x}_1^{r'} = \bar{y}_1'</mrow>
+            </md>
+            die andere
+            <md>
+                <mrow>\bar{y}_1'^3 + \bar{f}_2'(\bar{x}_1) \cdot \bar{y}_1' + \bar{f}_3'(\bar{x}_1) = 0</mrow>
+            </md>
+            zur Seite, deren Coefficienten ganze rationale Functionen von <m>\bar{x}_1</m> sind, und wenn jetzt das entsprechende <m>\bar{D}(\bar{y}_1')</m> wieder durch <m>\bar{x}_1</m> theilbar sein sollte, so kann man durch Wiederholung des vorigen Verfahrens d. i. durch Substitutionen von der Form
+            <md>
+                <mrow>\bar{x}_1 = \bar{x}_2 - c_2, \quad \bar{y}_1 = \bar{y}_2, \quad \bar{y}_2x_2^{r'} = y_2</mrow>
+            </md>
+            die beiden Gleichungen
+            <md>
+                <mrow>\bar{y}_2^3 + \bar{f}_{22}(\bar{x}_2)\,\bar{y}_2 + \bar{f}_{32}(\bar{x}_2) \amp = 0,</mrow>
+                <mrow xml:id="baur-1895-eq-1-1p">y_2^3 + f_{22}(x_2)\,y_2 + f_{32}(x_2) \amp = 0 \tag{$1_1'$}</mrow>
+            </md>
+            herleiten, wo jetzt wiederum das entsprechende <m>\bar{D}(\bar{y}_2)</m> nicht durch <m>\bar{x}_2</m> theilbar, der <em>Exponent von <m>y_2</m></em> in Bezug auf <m>x_2</m> aber gleich <m>r'</m> und mithin <em>kleiner wie</em> <m>r_2</m> ist. Nunmehr wird <xref ref="baur-1895-eq-1-1p" text="custom">(<m>1_1'</m>)</xref> als Grundgleichung für <m>\Omega</m> angenommen. Bildet man nun wiederum zu <m>1</m>, <m>y_2</m> als 3te<!-- printed with "te" superscript --> Basisfunction das zugehörige <m>\lambda_2 = y_2'</m>, so schlägt man, falls der Exponent <m>r''</m> der dritten Basisfunction <m>y_2'</m> wieder kleiner als der der zweiten Basisfunction <m>y_2</m> d. i. kleiner als <m>r'</m> sein sollte, wiederum dasselbe Verfahren ein. Man kommt so zu immer neuen Grundgleichungen. Da sich aber hierbei der Exponent der zweiten Basisfunction fortwährend erniedrigt, so kommt man jedenfalls nach einer endlichen Anzahl von Wiederholungen zu einer solchen Basis <m>1</m>, <m>y_\nu</m>, <m>y_\nu'</m> für das System <m>\mathfrak{o}_\nu</m> der ganzen Functionen von <m>x_\nu</m>, bei der der Exponent der dritten Basisfunction <m>y_\nu'</m> in Bezug auf die Variable <m>x_\nu</m> nicht kleiner ist wie der der zweiten Basisfunction <m>y_\nu</m>, während gleichzeitig das entsprechende <m>\bar{D}(\bar{y}_\nu)</m> den Factor <m>\bar{x}_\nu</m> nicht enthält. Dabei ist <m>x_\nu</m> eine gebrochene lineare Function von <m>x</m>,
+            <!-- page 51 (PDF 55) -->
+            <m>y_\nu</m> eine rationale Function von <m>x</m> und <m>y</m>. Die Gleichung für <m>y_\nu</m> soll dann endgültig als Grundgleichung für <m>\Omega</m> beibehalten und als eine <em>Normalgleichung</em> für <m>\Omega</m> bezeichnet werden. Da diese Normalgleichung aber dieselbe Form hat, wie die gegebene Grundgleichung, so setze ich von jener Grundgleichung von jetzt ab voraus, dass sie bereits durch die eben angeführten, in jedem Falle ausführbaren Transformationen zur Normalgleichung gemacht sei d. h. ich <em>setze voraus:</em>
+            <ol marker="I.">
+                <li><em>dass die zur Gleichung</em> <xref ref="baur-1895-eq-36" text="custom">(36)</xref> <em>gehörige Function <m>\bar{D}</m> den Factor <m>\bar{x}</m> nicht enthalte,</em></li>
+                <li><em>dass <m>r_3 \geqq r_2</m>, d. h. dass der Exponent von <m>\lambda</m> in Bezug auf <m>x</m> nicht kleiner sei als der von <m>y</m>.</em></li>
+            </ol>
+        </p>
+        <p>
+            Zwischen diesen Exponenten <m>r_2</m> und <m>r_3</m> besteht nun ein einfacher Zusammenhang. Derselbe ergiebt sich aus der Bedingung, dass in Folge der Bedeutung des Exponenten
+            <md>
+                <mrow>\lambda\bar{x}^{r_3} = \bar{k}_1 + \bar{k}_2\bar{y} + \bar{k}_3\bar{\lambda},</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\bar{k}_1,\ \bar{k}_2,\ \bar{k}_3</mrow>
+            </md>
+            ganze rationale Functionen von <m>\bar{x}</m> ohne den gemeinsamen Theiler <m>\bar{x}</m> sein müssen.
+        </p>
+        <p>
+            Nimmt man von beiden Seiten die Spur, so folgt zunächst
+            <md>
+                <mrow>\bar{k}_1 = 0,</mrow>
+            </md>
+            und aus der Thatsache, dass <m>1</m>, <m>y</m>, <m>y_4</m> ein System linear unabhängiger Functionen bilden, weiter mit Rücksicht auf <xref ref="baur-1895-eq-55" text="custom">(55)</xref> und <xref ref="baur-1895-eq-58" text="custom">(58)</xref>
+            <md>
+                <!-- As printed: the first D is unbarred. -->
+                <mrow>\frac{\bar{x}^{r_3}}{D} = \frac{\bar{k}_3}{\bar{D}}\,\bar{x}^{2r_2 - \alpha_1' - \beta'},</mrow>
+            </md>
+            d. i. wegen <xref ref="baur-1895-eq-45" text="custom">(45)</xref>
+            <md>
+                <mrow>\bar{k}_3 = \bar{x}^{r_3 + \alpha_1' + \beta' + \delta' - 2r_2} = \bar{x}^{r_3 + r_2 - \frac{1}{2}w_x},</mrow>
+            </md>
+            und schliesslich
+            <md>
+                <mrow>\frac{l\bar{x}^{r_3}}{D} = \bar{k}_2\bar{x}^{r_2} + \bar{k}_3\,\frac{\bar{l}}{\bar{D}}\,\bar{x}^{r_2},</mrow>
+            </md>
+            d. i.
+            <md>
+                <mrow>\bar{k}_2 = \frac{l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x}}{\bar{D}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Gleichung für <m>\bar{k}_3</m> sagt aus, dass
+            <md>
+                <mrow>r_3 + r_2 - \frac{1}{2}w_x \geqq 0</mrow>
+            </md>
+            sein muss. Ferner muss der Bedeutung von <m>l</m> nach der Grad dieser Function kleiner wie der von <m>D</m>, mithin zufolge <xref ref="baur-1895-eq-45" text="custom">(45)</xref> jedenfalls auch kleiner wie <m>\delta'</m> sein, zudem ist <m>r_3 \geqq r_2</m>; der Zähler des vorstehenden Bruches ist demnach eine ganze rationale Function von <m>\bar{x}</m>, und da
+            <!-- page 52 (PDF 56) -->
+            auch <m>\bar{k}_2</m> eine ebensolche Function ist, so folgt, dass jener Zähler durch <m>\bar{D}</m> theilbar und demnach zwischen <m>l</m> und <m>\bar{l}</m> eine Gleichung von der Form
+            <md>
+                <!-- As printed: "(1 + xg)" with x and g unbarred, although g-bar is named just below. -->
+                <mrow>l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} = c(1 + xg)\,\bar{x}^\gamma\,\bar{D}</mrow>
+            </md>
+            bestehen muss, wo <m>c</m> eine Constante, <m>\bar{g}</m> eine ganze rationale Function von <m>\bar{x}</m> und <m>\gamma</m> eine ganze, nicht negative Zahl bedeutet. Demgemäss ist dann
+            <md>
+                <mrow>\bar{k}_2 = c(1 + x\bar{g})\,\bar{x}^\gamma.</mrow>
+            </md>
+            Nun können 2 Fälle eintreten:
+        </p>
+        <p>
+            1) <m>\bar{k}_2 \equiv 0 \text{ mod. } \bar{x}</m>, dann darf <m>\bar{k}_3</m> nicht durch <m>\bar{x}</m> theilbar, es muss vielmehr
+            <md>
+                <mrow>r_2 + r_3 = \frac{1}{2}w_x; \quad \bar{k}_3 = 1</mrow>
+            </md>
+            sein.
+        </p>
+        <p>
+            2) <m>\bar{k}_2</m> ist nicht congruent 0 mod. <m>\bar{x}</m>, dann muss
+            <md>
+                <mrow>\gamma \amp = 0,</mrow>
+                <!-- The unequal sign is printed as "=" with a vertical stroke through it. -->
+                <mrow>\bar{k}_2 \amp = c(1 + \bar{x}\bar{g}), \qquad c \neq 0</mrow>
+            </md>
+            und
+            <md>
+                <mrow>l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} = c(1 + xg)\,D</mrow>
+            </md>
+            sein, und daraus ergiebt sich die Congruenz
+            <md>
+                <!-- As printed: the power is of an unbarred x. -->
+                <mrow>c\bar{D} \equiv -\bar{l}x^{r_3 + r_2 - \frac{1}{2}w_x} \ (\text{mod. } \bar{x}),</mrow>
+            </md>
+            die <mdash/> da <m>\bar{D}</m> nicht congruent 0 mod. <m>\bar{x}</m> <mdash/> jedenfalls nur dann bestehen kann, wenn auch jetzt
+            <md>
+                <mrow xml:id="baur-1895-eq-r2r3">r_2 + r_3 = \frac{1}{2}w_x</mrow>
+            </md>
+            ist.
+        </p>
+        <p>
+            <em>Diese wichtige Gleichung besteht daher in jedem Falle</em> und aus ihr folgt
+            <md>
+                <mrow>\bar{k}_3 \amp = 1,</mrow>
+                <mrow>\lambda\bar{x}^{r_3} \amp = \bar{k}_2\bar{y} + \bar{\lambda}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="baur-1895-s6">
+        <title>Normalbasis und vollständiges System von Differentialen erster Gattung</title>
+        <p>
+            Setzt man jetzt der Bequemlichkeit wegen
+            <md>
+                <mrow xml:id="baur-1895-eq-59">\lambda_1 \amp = 1, \amp \lambda_1' \amp = 1,</mrow>
+                <mrow>\lambda_2 \amp = y, \amp \lambda_2' \amp = \lambda_2\bar{x}^{r_2} = \bar{y},</mrow>
+                <mrow>\lambda_3 \amp = \lambda, \amp \lambda_3' \amp = \lambda_3\bar{x}^{r_3} = \bar{k}_2y + \bar{\lambda}, \tag{59}</mrow>
+            </md>
+            <!-- page 53 (PDF 57) -->
+            so ist
+            <md>
+                <mrow>\Delta(\lambda_1', \lambda_2', \lambda_3') = \Delta(1, \bar{y}, \lambda) = \Delta(\bar{\mathfrak{o}})</mrow>
+            </md>
+            und demgemäss bilden die Functionen <m>\lambda_1'</m>, <m>\lambda_2'</m>, <m>\lambda_3'</m> eine Basis für <m>\bar{\mathfrak{o}}</m>. Wegen der hierin enthaltenen Eigenschaft der Basis <m>1</m>, <m>y</m>, <m>\lambda</m> soll diese jetzt eine <em>Normalbasis</em> genannt werden.<fn xml:id="baur-1895-fn-9">Es lässt sich leicht direct beweisen, dass <m>1</m>, <m>y</m>, <m>\lambda</m> auch eine Normalbasis im Sinne der Herren Dedekind<!-- letterspaced --> und Weber<!-- letterspaced --> ist.</fn>
+        </p>
+        <p>
+            Bezeichnet man weiter von nun an durch <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> nicht mehr die zu <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m>, sondern die zu <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m> <em>complementäre</em>, durch <m>\varepsilon_1'</m>, <m>\varepsilon_2'</m>, <m>\varepsilon_3'</m> die zu <m>\lambda_1'</m>, <m>\lambda_2'</m>, <m>\lambda_3'</m> complementäre Basis, so ist (D. W. § 10, 5)
+            <md>
+                <mrow>\varepsilon_1' = \varepsilon_1, \quad \varepsilon_2' = \varepsilon_2x^{r_2}, \quad \varepsilon_3' = \varepsilon_3x^{r_3}</mrow>
+            </md>
+            und es folgt gerade wie in <xref ref="baur-1895-s4" text="custom">§ 4</xref>, dass alle Differentialquotienten erster Gattung in der Form
+            <md>
+                <mrow>u = \Sigma c_{2\sigma}x^{\sigma - 1}\varepsilon_2 + \Sigma c_{3\tau}x^{\tau - 1}\varepsilon_3 \qquad \begin{pmatrix} \sigma = 1, \dots r_2 - 1 \\ \tau = 1, \dots r_3 - 1 \end{pmatrix}</mrow>
+            </md>
+            enthalten sind, wo die <m>c_{21}, c_{22}, \dots c_{31}, c_{32}, \dots</m> constante Grössen bedeuten. Umgekehrt ist aber jetzt auch jede in dieser Form enthaltene Function ein Differentialquotient erster Gattung.
+        </p>
+        <p>
+            Da nämlich <m>\mathfrak{e}\mathfrak{z} = \mathfrak{o}</m>, d. h. jede Function in <m>\mathfrak{e}</m>, insbesondere also auch <m>u</m>, multipliciert mit jeder Function in <m>\mathfrak{z}</m> eine ganze Function ist, so kann <m>u</m> im Endlichen blos in den Punkten <m>\infty</m> gross werden, in denen <m>\mathfrak{z}</m> verschwindet, d. i. in den Punkten des Polygons <m>\Pi\,\mathfrak{A}_1\mathfrak{A}_2^2\mathfrak{B}^2\mathfrak{D}_3</m>. Da ferner
+            <md>
+                <mrow>ux^2 = \varepsilon_2'\,\Sigma c_{2\sigma}\,\bar{x}^{r_2 - 1 - \sigma} + \varepsilon_3'\,\Sigma c_{3\tau}\,\bar{x}^{r_3 - 1 - \tau} \qquad \begin{pmatrix} \sigma = 1, \dots r_2 - 1 \\ \tau = 1, \dots r_3 - 1 \end{pmatrix},</mrow>
+            </md>
+            so gehört <m>ux^2</m> dem Modul <m>\bar{\mathfrak{e}}</m> an, und es kann daher <m>ux^2</m> im Unendlichen blos in den Punkten <m>\infty</m> gross werden, in denen <m>\bar{\mathfrak{z}}</m> verschwindet, d. i. wegen <xref ref="baur-1895-eq-27" text="custom">(27)</xref> und <xref ref="baur-1895-eq-39" text="custom">(39)</xref> in <m>\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}</m>, im Endlichen aber blos in den Punkten in denen <m>u</m> selbst unendlich gross wird. Daher sind die Unendlichkeitsstellen von <m>ux^2</m> alle enthalten in dem Polygon
+            <md>
+                <mrow>\bar{\mathfrak{P}}^{\varkappa_1 + 2\varkappa_2}\,\Pi\,\mathfrak{A}_1\mathfrak{A}_2^2\mathfrak{B}^2\mathfrak{D}_3 = \mathfrak{Z}</mrow>
+            </md>
+            und es kann daher, wenn <m>\mathfrak{C}</m> ein gleich näher zu bestimmendes Polygon bedeutet,
+            <md>
+                <mrow>ux^2 = \frac{\mathfrak{C}}{\mathfrak{Z}}</mrow>
+            </md>
+            gesetzt werden, woraus sich zunächst wegen <xref ref="baur-1895-eq-43" text="custom">(43)</xref>
+            <md>
+                <mrow>u = \frac{\mathfrak{U}^2\mathfrak{C}}{(\mathfrak{P}_0\mathfrak{P}_0'\mathfrak{P}_0'')^2\,\mathfrak{Z}}</mrow>
+            </md>
+            ergiebt. Da aber jede Function des Moduls <m>u\mathfrak{z}</m> eine ganze Function ist und demgemäss an keiner der Stellen <m>\mathfrak{P}_0\mathfrak{P}_0'\mathfrak{P}_0''</m> <m>\infty</m> gross wird,
+            <!-- page 54 (PDF 58) -->
+            und da ferner das Polygon <m>\mathfrak{U}</m> relativ prim zu <m>\mathfrak{P}_0\mathfrak{P}_0'\mathfrak{P}_0''</m> ist <xref ref="baur-1895-eq-42" text="custom">(42)</xref>, so muss <m>\mathfrak{C}</m> durch <m>(\mathfrak{P}_0\mathfrak{P}_0'\mathfrak{P}_0'')^2</m> theilbar sein, so dass, wenn <m>\mathfrak{W}</m> ein neues Polygon bedeutet, <m>\mathfrak{C} = (\mathfrak{P}_0\mathfrak{P}_0'\mathfrak{P}_0'')^2\,\mathfrak{W}</m>, mithin
+            <md>
+                <mrow>u = \frac{\mathfrak{U}^2\mathfrak{W}}{\mathfrak{Z}}</mrow>
+            </md>
+            gesetzt werden kann, und demnach wirklich ein Differentialquotient erster Gattung ist, w. z. b. w.
+        </p>
+        <p>
+            Die Werthe von <m>\varepsilon_1</m>, <m>\varepsilon_2</m>, <m>\varepsilon_3</m> lassen sich leicht angeben. Nach D. W, § 10, 8) heisst nämlich die zu <m>1</m>, <m>y</m>, <m>y^2</m> complementäre Basis in unserem Falle
+            <md>
+                <mrow>\frac{f_2 + y^2}{F'(y)},\ \frac{y}{F'(y)},\ \frac{1}{F'(y)},</mrow>
+            </md>
+            wobei
+            <md>
+                <mrow xml:id="baur-1895-eq-60">F'(y) = \frac{\partial F(y, x)}{\partial y} \tag{60}</mrow>
+            </md>
+            gesetzt ist, und der Satz von Nr. 5 desselben Paragraphen liefert, da
+            <md>
+                <mrow>\lambda = \frac{2}{3}\,\frac{f_2}{A_1BD} + \frac{l}{D}\,y + \frac{1}{A_1BD}\,y^2,</mrow>
+            </md>
+            die Gleichungen
+            <md>
+                <mrow>\frac{y^2 + f_2}{F'(y)} \amp = \varepsilon_1 + \frac{2}{3}\,\frac{f_2}{A_1BD}\,\varepsilon_3,</mrow>
+                <mrow>\frac{y}{F'(y)} \amp = \varepsilon_2 + \frac{l}{D}\,\varepsilon_3,</mrow>
+                <mrow>\frac{1}{F'(y)} \amp = \frac{1}{A_1BD}\,\varepsilon_3,</mrow>
+            </md>
+            woraus
+            <md>
+                <mrow xml:id="baur-1895-eq-61">\varepsilon_3 = \frac{A_1BD}{F'(y)}, \quad \varepsilon_2 = \frac{y - A_1Bl}{F'(y)}, \quad \varepsilon_1 = \frac{1}{3} \tag{61}</mrow>
+            </md>
+            sich ergiebt.
+        </p>
+        <p>
+            Wir kommen also zu dem Resultat:
+        </p>
+        <!-- Unnumbered statement in italics, without a heading. -->
+        <theorem xml:id="baur-1895-thm-p54">
+            <statement>
+                <p>
+                    Die Differentiale
+                    <md>
+                        <mrow xml:id="baur-1895-eq-62">dw_\sigma \amp = \frac{A_1BD}{F'(y)}\,x^{\sigma - 1}\,dx \amp \amp (\sigma = 1, \dots r_3 - 1),</mrow>
+                        <!-- The subscript r_3 of dw is very small; read as r_3, matching the range of sigma above. -->
+                        <mrow>dw_{r_3 - 1 + \tau} \amp = \frac{y - A_1Bl}{F'(y)}\,x^{\tau - 1}\,dx \amp \amp (\tau = 1, \dots r_2 - 1) \tag{62}</mrow>
+                    </md>
+                    bilden ein vollständiges System von linear unabhängigen Differentialen erster Gattung. Die Anzahl derselben ist
+                    <md>
+                        <mrow>(r_2 - 1) + (r_3 - 1) = \frac{1}{2}w_x - 2 = p,</mrow>
+                    </md>
+                    <!-- In the original the theorem's italics stop here; "sie ist" is upright and "gleich dem Geschlecht des Körpers" italic again. -->
+                    sie ist gleich dem Geschlecht des Körpers <m>\Omega</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Jedes andere Differential erster Gattung <m>dw</m> kann, wenn <m>c_1, c_2, \dots c_p</m> Constanten bedeuten, in der Form dargestellt werden:
+            <!-- page 55 (PDF 59) -->
+            <md>
+                <mrow xml:id="baur-1895-eq-63">dw = c_1\,dw_1 + c_2\,dw_2 + \cdots + c_p\,dw_p, \tag{63}</mrow>
+            </md>
+            und da nach den Euler'schen Formeln
+            <md>
+                <mrow>S(\varepsilon_2) = S(\varepsilon_3) = 0</mrow>
+            </md>
+            ist, so gilt stets die Gleichung
+            <md>
+                <mrow xml:id="baur-1895-eq-64">S\Bigl(\frac{dw}{dx}\Bigr) = 0, \tag{64}</mrow>
+            </md>
+            d. i. <em>das Abel'sche Theorem für Differentiale erster Gattung.</em>
+        </p>
+        <p>
+            Damit sind denn auch die <em>Riemann'schen <m>\varphi</m>-Functionen</em> für den cubischen Körper fertig gebildet. Setzt man
+            <md>
+                <mrow xml:id="baur-1895-eq-65">\varphi_1 \amp = A_1BD,</mrow>
+                <mrow>\varphi_2 \amp = y - A_1Bl, \tag{65}</mrow>
+            </md>
+            so bilden die <m>p</m> Functionen
+            <md>
+                <mrow xml:id="baur-1895-eq-66">\amp \varphi_1,\ \varphi_1x,\ \dots,\ \varphi_1x^{r_3 - 2},</mrow>
+                <mrow>\amp \varphi_2,\ \varphi_2x,\ \dots,\ \varphi_2x^{r_2 - 2} \tag{66}</mrow>
+            </md>
+            ein <em>vollständiges System von Riemann'schen <m>\varphi</m>-Functionen</em> und jede andere Function <m>\varphi</m> ist in der Form enthalten:
+            <md>
+                <mrow>\varphi = \amp \varphi_1(c_1 + c_2x + \cdots + c_{r_3 - 1}x^{r_3 - 2})</mrow>
+                <mrow>\amp + \varphi_2(c_1' + c_2'x + \cdots + c_{r_2 - 1}'x^{r_2 - 2}),</mrow>
+            </md>
+            derart, dass auch umgekehrt bei beliebiger Wahl der Constanten <m>c_\sigma</m>, <m>c_\tau'</m> der vorstehende Ausdruck eine <m>\varphi</m> Function liefert (vergl. Riemann<!-- letterspaced -->, <pubtitle>Theorie der Abel'schen Functionen</pubtitle>, ges. Werke, II. Aufl., Seite 117).
+        </p>
+        <p>
+            Bemerkenswerth ist noch die Form dieser Functionen. Es ist nämlich <m>\varphi_1</m> nichts anderes als <em>die Quadratwurzel aus dem ausserwesentlichen Theiler der Discriminante der Normalgleichung</em>, der ja stets ein volles Quadrat ist, nämlich (vergl. I, Seite 518 und diese Abhandlung <xref ref="baur-1895-p46" text="custom">Seite 16</xref><!-- As printed: "Seite 16", evidently the page of the separate offprint, = p. 46 of the journal (PDF 50), where the factor A_1^2 B^2 D^2 is named. -->)
+            <md>
+                <mrow xml:id="baur-1895-eq-67">\varphi_1 = A_1BD = \sqrt{\frac{\Delta(1, y, y^2)}{\Delta(1, y, \lambda)}}. \tag{67}</mrow>
+            </md>
+            Was ferner <m>\varphi_2</m> angeht, so kommt darin ausser den bereits in dem gemeinsamen Theiler der Gleichungscoefficienten <m>f_2</m> und <m>f_3</m> auftretenden Factoren <m>A_1</m> und <m>B</m> nur noch die auch für <m>\lambda</m> charakteristische Function <m>l</m> vor. Dieselbe genügt, wie die Betrachtung der <xref ref="baur-1895-eq-55" text="custom">Seite 17</xref><!-- As printed: "Seite 17", the offprint page, = p. 47 of the journal (PDF 51), where the functions (55) are introduced. --> auftretenden Functionen zeigt, der Congruenz
+            <md>
+                <mrow>6Bh_2l \equiv h_6l \equiv h_6nh_5 \equiv h_5 \equiv -9h_4 \quad (\text{mod. } D)</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>2Bh_2l + 3h_4 \equiv 0 \quad (\text{mod. } D)</mrow>
+            </md>
+            oder auch
+            <md>
+                <mrow xml:id="baur-1895-eq-68">2R(Bh_2)\,l + 3R(h_4) \equiv 0 \quad (\text{mod. } D), \tag{68}</mrow>
+            </md>
+            wenn man jetzt der Anschaulichkeit halber durch <m>R(Bh_2)</m> und <m>R(h_4)</m>
+            <!-- page 56 (PDF 60) -->
+            die nach dem Modul <m>D</m> genommenen kleinsten Reste von <m>Bh_2</m> bezw. <m>h_4</m> bezeichnet.
+        </p>
+        <p>
+            Umgekehrt ist auch <m>l</m> <em>vollkommen bestimmt durch die Bedingung, dass es diejenige ganze rationale Function von <m>x</m> sein soll, die der Congruenz</em> <xref ref="baur-1895-eq-68" text="custom">(68)</xref> <em>genügt und von niedrigerem Grade wie <m>D</m> ist.</em> Die Bestimmung von <m>l</m> erweist sich demnach als unabhängig von den früher eingeführten Hülfsfunctionen. Beiläufig folgt noch aus <xref ref="baur-1895-eq-68" text="custom">(68)</xref>, da <m>h_4</m> theilerfremd zu <m>D</m> ist, dass auch <m>l</m> mit <m>D</m> keinen Factor gemeinsam hat.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="baur-1895-s7">
+        <title>Beispiele</title>
+        <p>
+            Zur Veranschaulichung der vorstehenden Entwicklungen will ich dieselben nun für einen speciellen Fall, bezw. für 2 concrete Beispiele durchführen.
+        </p>
+        <p>
+            Der specielle Fall, den ich wegen seines häufigen Vorkommens besonders hervorheben will, ist der, dass der ausserwesentliche Theiler <m>A_1^2B^2D^2</m> der Discriminante der Normalgleichung keine anderen Factoren enthält, als solche, die bereits in dem gemeinsamen Theiler der Coefficienten <m>f_2</m> und <m>f_3</m> jener Gleichung auftreten. <em>In diesem Falle ist <m>D = 1</m>,</em> mithin <m>l = 0</m>, die 3 Functionen <m>\lambda_1 = 1</m>, <m>\lambda_2 = y</m>, <m>\lambda_3 = y_4</m> bilden eine Normalbasis, und die <m>p</m> Differentiale
+            <md>
+                <mrow>dw_\sigma \amp = \frac{A_1B}{F'(y)}\,x^{\sigma - 1}\,dx \amp \amp (\sigma = 1, \dots r_3 - 1),</mrow>
+                <mrow>dw_{r_3 - 1 + \tau} \amp = \frac{y}{F'(y)}\,x^{\tau - 1}\,dx \amp \amp (\tau = 1, \dots r_2 - 1)</mrow>
+            </md>
+            ein vollständiges System von Differentialen I. Gattung, mit der Massgabe, dass jetzt <m>r_3</m> einfach den Exponenten von <m>y_4</m> oder, was dasselbe ist, den von <m>y_3 = \frac{y^2}{A_1B}</m> bedeutet, und demgemäss den Werth
+            <md>
+                <mrow>2r_2 - \alpha_1' - \beta'</mrow>
+            </md>
+            hat. Hierher gehört z. B. die bekannte Curve 4ter<!-- printed with "ter" superscript --> Ordnung
+            <md>
+                <mrow>y^3 + x^3y + x = 0,</mrow>
+            </md>
+            für welche
+            <md>
+                <mrow>r_2 = 2, \quad r_3 = 3, \quad D = 1, \quad \bar{D} = 1</mrow>
+            </md>
+            und
+            <md>
+                <mrow>p = (r_2 - 1) + (r_3 - 1) = 3</mrow>
+            </md>
+            ist, was mit den Betrachtungen von Riemann<!-- letterspaced --> und Clebsch<!-- letterspaced --> insofern stimmt, als die vorliegende Curve weder Doppel- noch Rückkehrpunkte besitzt und dementsprechend das Geschlecht
+            <md>
+                <mrow>\frac{3 \,.\, 2}{1 \,.\, 2} - 0 - 0 = 3</mrow>
+            </md>
+            <!-- page 57 (PDF 61) -->
+            haben muss. Die zugehörigen Differentiale erster Gattung heissen
+            <md>
+                <mrow>dw_1 = \frac{dx}{F'(y)}, \quad dw_2 = \frac{x\,dx}{F'(y)}, \quad dw_3 = \frac{y\,dx}{F'(y)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Rechnungen sind indessen zu einfach, als dass ich sie hier, namentlich mit Rücksicht auf die folgenden Beispiele, im Einzelnen ausführen sollte.
+        </p>
+        <p>
+            Ich betrachte jetzt den Fall, dass <em><m>D</m> eine lineare Function von <m>x</m></em> ist. Dies findet z. B. statt bei der Gleichung
+            <md>
+                <mrow>F(y, x) = y^3 - 3xy + x^6(9x - 11) = 0.</mrow>
+            </md>
+            Dieselbe ist irreducibel. Denn wäre sie reducibel, so müsste <m>F(y, x)</m> einen Factor von der Form <m>y - R(x)</m> enthalten, wo <m>R(x)</m> eine ganze rationale Function und zwar ein Theiler von <m>x^6(9x - 11)</m> sein müsste. Man sieht aber leicht, dass ein solcher Werth <m>R(x)</m>, für <m>y</m> gesetzt, der Gleichung <m>F(y, x) = 0</m> nicht genügt. Die Gleichung <m>F(y, x) = 0</m> kann daher als Grundgleichung eines Körpers <m>\Omega</m> angenommen werden. Ihr steht dann vermöge der Relation
+            <md>
+                <mrow>\bar{y} = y\bar{x}^3</mrow>
+            </md>
+            die andere
+            <md>
+                <mrow>\bar{y}^3 - 3\bar{x}^5\bar{y} + \bar{x}^2(9 - 11\bar{x}) = 0</mrow>
+            </md>
+            zur Seite und es ergeben sich dann folgende Resultate:
+            <md>
+                <mrow>\amp f_2 = -3x, \quad f_3 = x^6(9x - 11),</mrow>
+                <!-- The separator in Th(f_2, f_3) looks like a semicolon; read as a comma. -->
+                <mrow>\amp AB^2 = \text{Th}(f_2, f_3) = x, \quad B = 1, \quad A = x,</mrow>
+                <mrow>\amp h_2 = \frac{f_2}{AB^2} = -3, \quad h_3 = \frac{f_3}{AB^2} = x^5(9x - 11),</mrow>
+                <mrow>\amp A_1 = \text{Th}(A, h_3) = x, \quad A_2 = \frac{A}{A_1} = 1, \quad h_4 = \frac{h_3}{A_1} = x^4(9x - 11),</mrow>
+                <mrow>\amp \frac{1}{27}\Delta = \frac{4}{27}f_2^3 + f_3^2 = -4x^3 + x^{12}(9x - 11)^2,</mrow>
+                <mrow>\amp \Delta_1 = A_1^3A_2^2B^4 = x^3,</mrow>
+                <mrow>\amp \frac{1}{27}\Delta_2 = \frac{1}{27}\,\frac{\Delta}{\Delta_1} = -4 + x^9(9x - 11)^2, \quad \frac{d\Delta_2}{dx} = x^8(9x - 11)(x - 1),</mrow>
+                <mrow>\amp D = G\Bigl(\Delta_2^{\frac{1}{2}}\Bigr) = x - 1, \quad R(Bh_2) = -3, \quad R(h_4) = -2,</mrow>
+                <mrow>\amp \frac{1}{27}\Delta_3 = \frac{1}{27}\,\frac{\Delta_2}{D^2} = \frac{x^9(9x - 11)^2 - 4}{(x - 1)^2} = 81x^9 + \cdots,</mrow>
+                <mrow>\amp y_4 = \frac{y^2}{A_1B} + \frac{2}{3}A_2Bh_2 = \frac{y^2}{x} - 2.</mrow>
+            </md>
+            <!-- page 58 (PDF 62) -->
+            Schliesslich ist <m>l</m> bestimmt durch die Congruenz
+            <md>
+                <mrow>2R(Bh_2)\,l + 3R(h_4) = 2 \cdot -3l + 3 \cdot -2 \equiv 0 \quad (\text{mod. } x - 1), \tag{68}</mrow>
+            </md>
+            also
+            <md>
+                <mrow>l = -1</mrow>
+            </md>
+            und
+            <md>
+                <!-- As printed: labelled (56), although lambda was defined in (55). -->
+                <mrow>\lambda = \frac{-y + y_4}{x - 1}. \tag{56}</mrow>
+            </md>
+            Ferner entsprechend:
+            <md>
+                <mrow>\amp \bar{y} = y \,.\, \bar{x}^3, \quad r_2 = 3,</mrow>
+                <mrow>\amp \bar{f}_2 = -3\bar{x}^5, \quad \bar{f}_3 = \bar{x}^2(9 - 11\bar{x}),</mrow>
+                <mrow>\amp \bar{A}\bar{B}^2 = \bar{x}^2, \quad \bar{B} = \bar{x}, \quad \beta = 0, \quad \varkappa_2 = 1, \quad \beta' = 1,</mrow>
+                <mrow>\amp \bar{A} = 1, \quad \bar{h}_2 = -3\bar{x}^3, \quad \bar{h}_3 = 9 - 11\bar{x},</mrow>
+                <mrow>\amp \bar{A}_1 = 1, \quad \alpha_1 = 1, \quad \alpha_1' = 1, \quad \bar{A}_2 = 1, \quad \alpha_2 = 0,</mrow>
+                <mrow>\amp \bar{h}_4 = 9 - 11\bar{x},</mrow>
+                <mrow>\amp \frac{1}{27}\bar{\Delta} = -4\bar{x}^{15} + \bar{x}^4(9 - 11\bar{x})^2, \quad \bar{\Delta}_1 = \bar{x}^4,</mrow>
+                <mrow>\amp \frac{1}{27}\bar{\Delta}_2 = -4\bar{x}^{11} + (9 - 11\bar{x})^2, \quad \bar{D} = \bar{x} - 1, \quad \delta' = 1,</mrow>
+                <mrow>\amp \frac{1}{27}\bar{\Delta}_3 = \frac{-4\bar{x}^{11} + (9 - 11\bar{x})^2}{(\bar{x} - 1)^2}, \quad \delta_3 = 9, \quad \varkappa_1 = 0,</mrow>
+                <mrow>\amp \bar{y}_4 = \frac{\bar{y}^2}{\bar{x}} - 2\bar{x}^4.</mrow>
+            </md>
+            Aus
+            <md>
+                <mrow>\bar{D} = \bar{x} - 1, \quad R(\bar{B}\bar{h}_2) = -3, \quad R(\bar{h}_4) = -2</mrow>
+            </md>
+            folgt dann wie vorhin
+            <md>
+                <mrow>l = -1 \quad \text{und} \quad \bar{\lambda} = \frac{-\bar{y} + \bar{y}_4}{\bar{x} - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nach I, (56) ergiebt sich demnach
+            <md>
+                <mrow>\amp w_x = \alpha_1 + \delta_3 + \varkappa_1 + 2(\alpha_2 + \beta + \varkappa_2) = 1 + 9 + 2 \cdot 1 = 12,</mrow>
+                <mrow>\amp p = \frac{1}{2}w_x - 2 = 4</mrow>
+            </md>
+            oder in Uebereinstimmung hiermit nach <xref ref="baur-1895-eq-45" text="custom">(45)</xref>
+            <md>
+                <mrow>w_x = 6r_2 - 2(\alpha_1' + \beta' + \delta') = 6 \cdot 3 - 2(1 + 1 + 1) = 12.</mrow>
+            </md>
+        </p>
+        <p>
+            Da
+            <md>
+                <mrow>-\Delta(\mathfrak{o}) \amp = A_1A_2^2B^2\Delta_3 = x\Delta_3,</mrow>
+                <mrow>-\Delta(\bar{\mathfrak{o}}) \amp = \bar{x}^2\bar{\Delta}_3,</mrow>
+            </md>
+            <!-- page 59 (PDF 63) -->
+            so besitzt der Körper im Endlichen 10 einfache, im Unendlichen 1 doppelten Verzweigungspunkt (vergl. I, p. 519). <mdash/>
+        </p>
+        <p>
+            Weiter folgt
+            <md>
+                <mrow>\bar{y}_4 = y^2\,\frac{\bar{x}^6}{\bar{x}} - 2\bar{x}^4 = y_4 \cdot \bar{x}^4</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\lambda\bar{x}^3 = \frac{-\bar{x}\bar{y} + \bar{y}_4}{1 - \bar{x}} = \bar{y} + \bar{\lambda};</mrow>
+            </md>
+            der Exponent von <m>\lambda</m> ist mithin nicht kleiner wie der von <m>y</m> <mdash/> es ist <m>r_3 = r_2 = 3</m> <mdash/>; ausserdem enthält <m>\bar{D}</m> den Factor <m>\bar{x}</m> nicht. Die vorliegende Gleichung erfüllt daher die Bedingungen einer Normalgleichung. Und in der That ist auch
+            <md>
+                <mrow>(r_2 - 1) + (r_3 - 1) = 2 + 2 = 4 = p;</mrow>
+            </md>
+            und die 4 Differentiale
+            <md>
+                <mrow>dw_1 \amp = \frac{x(x - 1)}{F'(y)}\,dx, \amp dw_2 \amp = \frac{x^2(x - 1)}{F'(y)}\,dx,</mrow>
+                <mrow>dw_3 \amp = \frac{y + x}{F'(y)}\,dx, \amp dw_4 \amp = \frac{y + x}{F'(y)}\,x\,dx</mrow>
+            </md>
+            bilden ein vollständiges System von Differentialen erster Gattung.
+        </p>
+        <p>
+            Zum Schlusse noch ein Beispiel, wo <em><m>D</m> eine ganze rationale Function 2ten<!-- printed with "ten" superscript --> Grades</em> ist. Dazu benutzen wir die Gleichung
+            <md>
+                <mrow>\amp F(y, x) =</mrow>
+                <mrow>\amp y^3 + 3(x + 1)^2 \cdot \{x(x - 1)(33x - 1) - 4\}\,y - 16(9x - 1) = 0.</mrow>
+            </md>
+            Auch diese ist irreducibel <mdash/> dies ergiebt sich auf ganz dieselbe Weise, wie bei dem vorigen Beispiel <mdash/> und bildet daher ebenfalls die Grundgleichung eines cubischen Körpers. Durch die Substitution
+            <md>
+                <mrow>\bar{y} = y \cdot \bar{x}^3</mrow>
+            </md>
+            geht dieselbe über in
+            <md>
+                <mrow>\bar{y}^3 + 3\bar{x}(1 + \bar{x})^2\,\{(1 - \bar{x})(33 - \bar{x}) - 4\bar{x}^3\}\,\bar{y} - 16\bar{x}^8(9 - \bar{x}) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist daher jetzt
+            <md>
+                <mrow>r_2 = 3, \quad A_1 = A_2 = B = \Delta_1 = 1, \quad h_2 = f_2, \quad h_4 = f_3,</mrow>
+                <mrow>\Delta_2 = \Delta = 4f_2^3 + 27f_3^2, \quad \alpha_1 = \alpha_2 = \beta = 0.</mrow>
+            </md>
+            <m>\Delta</m> und <m>\frac{d\Delta}{dx}</m> verschwinden gleichzeitig blos einmal für <m>x = 0</m> und <m>x = 1</m>, so dass
+            <!-- page 60 (PDF 64) -->
+            <md>
+                <mrow>D \amp = x(x - 1),</mrow>
+                <mrow>\Delta_3 \amp = \frac{\Delta}{x^2(x - 1)^2}, \quad \delta_3 = 11.</mrow>
+            </md>
+            Ferner ist
+            <md>
+                <mrow>R(Bh_2) = -12(3x + 1), \quad R(h_4) = R(f_3) = -16(9x - 1),</mrow>
+            </md>
+            mithin nach <xref ref="baur-1895-eq-68" text="custom">(68)</xref> <m>l</m> definirt durch
+            <md>
+                <mrow>-24(3x + 1)\,l - 48(9x - 1) \equiv 0 \quad \bigl(\text{mod. } x(x - 1)\bigr)</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>(3x + 1)\,l + 2(9x - 1) \equiv 0 \quad \bigl(\text{mod. } x(x - 1)\bigr),</mrow>
+            </md>
+            so dass
+            <md>
+                <mrow>l = 2(1 - 3x)</mrow>
+            </md>
+            und
+            <md>
+                <mrow>\lambda = \frac{2(1 - 3x)\,y + y_4}{x(x - 1)}.</mrow>
+            </md>
+            Entsprechend ergiebt sich
+            <md>
+                <mrow>\bar{B} = 1, \quad \bar{A}_1 = \bar{x}, \quad \bar{A}_2 = 1, \quad \varkappa_1 = 1, \quad \varkappa_2 = 0,</mrow>
+            </md>
+            mithin gemäss 1 (56)<!-- As printed: the digit 1, not the Roman I of "Nach I, (56)" on page 58; the earlier paper is meant. -->
+            <md>
+                <!-- As printed: the last term in the bracket is kappa_1 (kappa_2 on page 58). -->
+                <mrow>\amp w_x = \alpha_1 + \delta_3 + \varkappa_1 + 2(\alpha_2 + \beta + \varkappa_1) = 11 + 1 = 12,</mrow>
+                <mrow>\amp p = \frac{1}{2}w_x - 2 = 4;</mrow>
+            </md>
+            und weiter
+            <md>
+                <mrow>\bar{y}_4 \amp = \frac{\bar{y}^2}{\bar{x}} + \frac{2}{3}\bar{A}_2\bar{B}\,\bar{h}_2 = \frac{\bar{y}^2}{\bar{x}} + \frac{2}{3}\,\frac{\bar{f}_2}{\bar{x}},</mrow>
+                <mrow>\bar{D} \amp = 1 - \bar{x},</mrow>
+                <mrow>\bar{\lambda} \amp = \frac{-4\bar{y} + \bar{y}_4}{1 - \bar{x}},</mrow>
+                <mrow>\amp \alpha_1' = 1, \quad \beta' = 0, \quad \delta' = 2,</mrow>
+                <mrow>w_x \amp = 6 \cdot 3 - 2(1 + 2) = 12.</mrow>
+            </md>
+        </p>
+        <p>
+            Aber aus
+            <md>
+                <mrow>\bar{y}_4 = y_4 \cdot \bar{x}^5</mrow>
+            </md>
+            folgt:
+            <md>
+                <mrow>\lambda\bar{x}^3 = \frac{2\bar{x}(\bar{x} - 3)\,\bar{y} + \bar{y}_4}{1 - \bar{x}} = 2(\bar{x} - 2)\,\bar{y} + \bar{\lambda},</mrow>
+            </md>
+            also
+            <md>
+                <mrow>r_3 = 3.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 61 (PDF 65) -->
+            Wiederum erfüllt die Grundgleichung die beiden Bedingungen einer Normalgleichung: <m>r_3 \geqq r_2</m>, <m>\bar{D}</m> nicht theilbar durch <m>\bar{x}</m>, und demgemäss bilden die <m>p = (r_2 - 1) + (r_3 - 1) = 4</m> Differentiale
+            <md>
+                <mrow>dw_1 \amp = \frac{x(x - 1)}{F'(y)}\,dx, \amp dw_2 \amp = \frac{x(x - 1)}{F'(y)}\,x\,dx,</mrow>
+                <mrow>dw_3 \amp = \frac{y - 2(1 - 3x)}{F'(y)}\,dx, \amp dw_4 \amp = \frac{y - 2(1 - 3x)}{F'(y)}\,x\,dx,</mrow>
+            </md>
+            ein vollständiges System von Differentialen 1ter<!-- printed with "ter" superscript --> Gattung.
+        </p>
+        <!-- Place and date, set letterspaced at the end of the article. -->
+        <p>
+            Darmstadt, Mai 1894.
+        </p>
+    </section>
 </chapter>

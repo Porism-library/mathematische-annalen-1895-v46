@@ -1,0 +1,71 @@
+entry: baur-1895
+decisions:
+  - pdf_page: 38
+    pdf_pages: [38, 40, 44]
+    where: "the word \"Basisfunctionen\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints Basisfunctionen; the OCR's \"basisfunetionen\" (c read as e) is the damage, not the transcription"
+  - pdf_page: 39
+    pdf_pages: [39, 54]
+    where: "the word \"Basisfunction\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints Basisfunction; \"basisfunetion\" is the OCR's c/e confusion"
+  - pdf_page: 39
+    pdf_pages: [39, 40]
+    where: "§ 2, last line of PDF 39: \"durch die drei Prim- / ideale\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "word divided across the page break joined as Primideale; the page-break comment kept after it"
+  - pdf_page: 42
+    where: "§ 2, after display (26)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "\"Wir können also unser Resultat dahin zusammenfassen:\" is indented on the page; a new paragraph now begins there"
+  - pdf_page: 44
+    where: "the word \"Multiplicirt\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the period spelling multiplicirt is what the page prints, capitalised here at the start of a sentence; \"multiplieirt\" is OCR damage"
+  - pdf_page: 51
+    where: "§ 5, display (55), second line"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\zeta", "\\xi"]
+    note: "at zoom the letter has the middle bump of ξ, which ζ lacks"
+  - pdf_page: 53
+    pdf_pages: [53, 55, 65]
+    where: "every \\leqq / \\geqq in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints the double-barred ≦ / ≧ (seen on PDF 55: r_3 ≧ r_2 and the display after it); \\leqq and \\geqq render exactly that. No new rule is needed"
+  - pdf_page: 62
+    where: "§ 7, first example, before \"Da -Δ(o) = ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "\"Da\" is indented on the page; a new paragraph now begins there"
+  - pdf_page: 64
+    where: "§ 7, second example, before \"Aber aus\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "\"Aber aus\" is indented on the page; a new paragraph now begins there"
+summary: "Five fixes: ζ corrected to ξ in display (55), three paragraph breaks restored after displays (PDF 42, 62, 64), and the word Primideale, divided across a page break, joined. The worker's checks (OCR-looking words, ≦/≧) were all false alarms and are rejected."
