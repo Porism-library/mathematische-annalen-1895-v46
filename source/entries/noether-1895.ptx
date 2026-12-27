@@ -1,8 +1,816 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="noether-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 462 (PDF 466) -->
     <title>Arthur Cayley</title>
+    <!-- Byline as printed: "Von M. Noether in Erlangen." (surname in small capitals) -->
     <author>M. Noether</author>
+
     <p>
-        Not yet transcribed (printed pages 462-480).
+        Vor etwa fünfzig Jahren entsprosste dem noch ganz jungen Stamme der algebraischen
+        Geometrie ein neuer Wissenszweig: die Invariantentheorie; er entwickelte eine kräftige
+        Krone, unter deren Schatten auch der Stamm vortrefflich gedieh. Meister von vier
+        Nationen wetteiferten in der Pflege des Gebildes: Plücker und Hesse, Boole, Cayley,
+        Sylvester und Salmon, Aronhold, Hermite und Brioschi, endlich auch Clebsch <mdash/> um
+        nur die bedeutendsten zu nennen. Aber während die deutschen Meister, wie auch der
+        erstgenannte der englischen, längst geschieden sind, leuchtete das Fünfgestirn der
+        Auswärtigen noch hell in unsere Jetztzeit hinein, bis nun auch einer seiner Sterne
+        erloschen ist. Dem dahingegangenen Mitschöpfer und unermüdlichen Förderer zweier
+        Wissenschaften, deren Anforderungen diese Annalen hauptsächlich ihr Entstehen verdanken
+        und denen sie lange ihre besondere Pflege gewidmet haben, dem Mitarbeiter vom ersten
+        Hefte an auch in ihren Blättern einen eingehenderen Nachruf zu widmen, ist eine
+        ehrenvolle Pflicht, welcher die folgenden Zeilen entsprechen
+        sollen<!-- Original: footnote *) on page 462 --><fn xml:id="noether-1895-fn-sources">Ich
+        beschränke mich des Raumes halber mehr auf die wissenschaftliche Würdigung, welche
+        übrigens mit der von F. Brioschi <articletitle><foreign xml:lang="it">Notizie sulla vita
+        e sulle opere di Arturo Cayley</foreign></articletitle> (<pubtitle>Rendic. d. R. Accad.
+        d. Lincei</pubtitle>, v. 3. März d. J.) sich nahe berührt. Für das Persönliche wurden
+        einige von Mrs. Cayley mir freundlichst zur Verfügung gestellte Daten benutzt, ferner
+        die lebhafte Schilderung von der Hand G. Salmon's (Zeitschrift
+        <q><pubtitle>Nature</pubtitle></q>, v. 20. Sept. 1883), und die auf die
+        wissenschaftlichen Lebensumstände eingehende Darstellung von J. W. L. Glaisher
+        (<q><pubtitle>The Cambridge Review</pubtitle></q>, v. 7. Febr. d. J.); eine Reihe
+        weiterer Details enthält auch der warme Nachruf von E. V. [von der Hand eines
+        langjährigen Freundes des Verstorbenen, des Canon Venables] in der Ztg.
+        <q><pubtitle>The Guardian</pubtitle></q>, v. 6. Febr. d. J. Vgl. ferner: Ch. Hermite in
+        den <pubtitle>C. R.</pubtitle> v. 4. Febr. d. J.; Ch. A. Scott im <pubtitle>Bullet. of
+        the Amer. Soc.</pubtitle>, März d. J.
+        <!-- The footnote has a second paragraph, indented, from "[Ausführliche" to its end; a fn holds no p, so the two are run together. -->
+        [Ausführliche biographische und wissenschaftliche Notizen über A. Cayley giebt A. R.
+        Forsyth, der Herausgeber der weiteren Bände der <pubtitle>Math. Papers</pubtitle>, in dem
+        eben erschienenen <m>8^{\text{ten}}</m> Bande (zuerst in den <pubtitle>Proc. of the R.
+        Soc.</pubtitle><!-- The full stop after "Soc" is not visible on the scan: a space and then the comma. -->,
+        Bd. 58). (Zusatz bei der Revision, Aug. 1895.)]</fn>.
+    </p>
+
+    <p>
+        <!-- Original: "Arthur Cayley" letter-spaced -->
+        <em>Arthur Cayley</em>, als Sohn eines St. Petersburger Kaufmanns Henry Cayley, der einer
+        ursprünglich Yorkshire'schen Familie entstammte, während eines kurzen Aufenthalts der
+        Eltern in England
+        <!-- page 463 (PDF 467) -->
+        den 16. August 1821 in Richmond (Surrey) geboren, verbrachte seine ersten acht
+        Lebensjahre in Russland, lebte aber von 1829 an, nach dauernder Uebersiedlung der
+        Familie, wieder auf englischem Boden, erst bei London, dann, nach dem
+        <m>14^{\text{ten}}</m> Lebensjahre, in King's College in London. Schon 1838 trat er in
+        das Trinity College der Universität Cambridge ein. Seine Fähigkeiten nicht bloss für
+        das Mathematische, insbesondere seine energische Hingebung an jede ihn interessirende
+        Materie, deren fast unmittelbares Erfassen und Durchdringen, haben sich früh und so
+        glänzend entwickelt, dass er die nach englischen Begriffen höchsten Ehren eines
+        <q>Senior Wrangler</q> <mdash/> wie kurz vor ihm Ellis und Stokes, ein Jahr nachher
+        Adams <mdash/> und eines <q>First Smith's Prizeman</q> erreichte und im selben Jahre
+        1842 Fellow Tutor seines Collegs wurde. Schon 1841 begann die lange stetige Reihe seiner
+        mathematischen Arbeiten, die auch durch grössere 1843<ndash/>44 nach der Schweiz und
+        Italien unternommene Reisen nicht unterbrochen wurde. Hier ist ihm der Sinn sowohl für
+        die Natur als für die alte Kunst aufgegangen; jener hat ihn noch manchmal zu grösseren
+        Fusswanderungen den Alpen zugeführt, dieser begleitete ihn noch bis zuletzt, wo er
+        zeichnend und construirend sich seinen Erinnerungen hingab.
+    </p>
+
+    <p>
+        Seine math. Thätigkeit wird nicht einmal durch die Wahl eines neuen Berufes
+        unterbrochen, dem sich Cayley zur grösseren Sicherung seiner Lebensstellung nun
+        zuwendet: 1844<ndash/>1849 arbeitet er bei einem berühmten Notar (conveyancer)
+        London's, von da bis 1863 fungirt er selbständig als Barrister in Lincoln's Inn, mit
+        Erfolg und den besten Aussichten in dieser Laufbahn. Im Gegentheil; es ist, als ob der
+        Gegensatz zwischen beiden Thätigkeiten, der juristischen im Berufe und der
+        mathematischen in den Mussestunden, der Gegensatz zwischen jener mehr formalen und
+        dieser mehr abstracten Beschäftigung seine mathematischen Fähigkeiten und seine
+        Arbeitsfreudigkeit auf's Höchste angeregt hätte. Aus der Zeit jenes Doppellebens stammen
+        fast alle Arbeiten, welche die ersten vier Quartbände der Gesammtausgabe anfüllen;
+        darunter gerade die, welche man als die bedeutendsten Leistungen seines Lebens auf
+        dem<!-- "dem": the letters are damaged on the scan. --> formentheoretischen,
+        grösstentheils auch auf dem geometrischen, Gebiete zu bezeichnen hat, ferner
+        Forschungen über elliptische Functionen und eine ausgedehnte Reihe von Untersuchungen
+        auf dem Gebiete der Dynamik, insbesondere der astronomischen. Ein für die Wissenschaft
+        einflussreiches Ereigniss dieser Zeit ist weiter die enge Fühlung mit J. Sylvester, so
+        innig, dass die beiden Forscher selbst nicht in der Lage waren, ihren Antheil an den
+        einzelnen Entdeckungen, besonders in den Processen der Invariantentheorie, völlig klar
+        zu legen; es führte auch zur gemeinsamen Gründung (1857) und Leitung des
+        <pubtitle>Quarterly Journal</pubtitle>, an Stelle des <pubtitle>Cambridge Math.
+        Journ.</pubtitle> (von 1841 an) und des <pubtitle>Cambr. and Dubl. Math. Journ.</pubtitle>
+        <!-- page 464 (PDF 468) -->
+        (von 1846 an). Auch die Freundschaft zwischen den Beiden und G. Salmon ist vielfach der
+        Wissenschaft zu gut gekommen; wie sich dies besonders an den Büchern des Letzteren
+        bewährt hat, die in ihrem Gehalte, besonders auch in den neuen von Cayley mitbesorgten
+        Auflagen, sich vorzugsweise an die beiden Forscher anlehnen, und die, vor Allem in der
+        deutschen Bearbeitung, auf die geometrisch-algebraische Schule die stärkste Einwirkung
+        ausgeübt haben. Endlich fällt in die Londoner Zeit die Thätigkeit Cayley's als
+        Herausgeber der Publicationen der dortigen R. Astron. Society, eine Periode, die nachdem
+        er schon 1852 Mitglied der Londoner R. Society geworden war, 1863 durch seine Wahl zum
+        corresp. Mitgliede der astronomischen Section der Pariser Akademie abgeschlossen wurde.
+    </p>
+
+    <p>
+        Dieses Jahr brachte einen Wendepunkt in Cayley's Leben: er übernahm, nachdem er sich (8.
+        Sept.) vermählt hatte, die neugegründete <q>Sadlerian</q>-Professur an der Universität
+        zu Cambridge. Von da an lebte er ganz seiner Wissenschaft, in dem ruhigen Behagen einer
+        glücklichen Ehe, aus der ein Sohn und eine Tochter hervorgegangen sind, eines
+        freundlichen stillen, aber gastlichen Hauses, eines gläubigen Gemüths, einer
+        Lehrthätigkeit, in der er nach freier Wahl über ihn eben beschäftigende Disciplinen
+        vortrug, einer erstaunlichen, nicht nachlassenden mathematischen
+        Productionsfähigkeit, endlich einer an seiner Universität hochgeschätzten
+        geschäftlichen Thätigkeit. Die zahllosen ihm zu Theil gewordenen Ehren mögen hier
+        übergangen sein; erwähnt sei nur, dass Cayley von Januar bis Mai 1882 an der John
+        Hopkins Universität in Baltimore auf deren Einladung hin einen gefeierten
+        Vorlesungscurs hielt. Am 26. Januar d. J., nach längeren Leiden, beschloss Cayley sein
+        bis zuletzt in hingebender Arbeit und in selbstloser Pflichterfüllung verbrachtes
+        Leben.
+    </p>
+
+    <p>
+        Dem Bande 6 der <pubtitle>Math. Papers</pubtitle> ist ein Bildniss des Mannes beigegeben,
+        nach einem Oelbild von 1874, das in Bd. 7 durch eine Kopfskizze von 1893, von derselben
+        Hand und in derselben Auffassung, ergänzt wird: bei kleiner Statur ein besonders in der
+        oberen Hälfte mächtig entwickelter Kopf, leuchtender, in sich gekehrter Blick, eine
+        kräftige Nase, aber als vorherrschender Zug Freundlichkeit und Milde; es charakterisirt
+        vollständig den bescheidenen und anspruchslosen Gelehrten. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Von der immensen Fruchtbarkeit und Vielseitigkeit der Production Cayley's geben fast
+        alle mathematischen Journale und viele Akademieschriften Zeugniss; einen vollen
+        Einblick gewährt aber erst die Sammlung der gegen 900 Aufsätze, welche die Cambridge
+        University Press in einer auf etwa 12 Bände zu berechnenden Quartausgabe seit 1889
+        veranstaltet und von welcher, unter Aufsicht des Verfassers selbst und
+        <!-- page 465 (PDF 469) -->
+        mit seinen Noten versehen, bis jetzt 7 Bände erschienen sind. Eine chronologische
+        Anordnung der Publication ist im grossen Ganzen eingehalten, wird aber durch
+        Zusammenfassen der Arbeiten nach Bänden der Zeitschriften im Einzelnen überall
+        durchbrochen. Trotzdem bietet sie eine genügende Unterlage zur Uebersicht und Würdigung
+        der wissenschaftlichen Thätigkeit.<!-- Original: footnote *) on page 465 --><fn xml:id="noether-1895-fn-numbers">Die
+        Nummern der folgenden Citate sind die der Abhandlungen in den genannten
+        <q><pubtitle>Collected Mathem. Papers</pubtitle></q>.</fn>
+    </p>
+
+    <p>
+        Schon die ersten 12 Arbeiten (1841<ndash/>1843, meist in dem neu gegründeten
+        <pubtitle>Cambr. Math. J.</pubtitle>) bewegen sich, wie alle späteren, auf
+        <em>algebraischem</em><!-- The e of "algebraischem" is damaged on the scan. -->,
+        <em>geometrischem</em>, <em>analytischem</em>, <em>mechanischem</em> Gebiete und zeigen
+        die Basis, auf welcher Cayley steht: vor Allen Lagrange und Euler, auf welche die
+        leichte Beherrschung aller Hülfsmittel zurückzuführen ist, dann die übrigen Classiker in
+        jeder Richtung: Laplace und Poisson, Carnot bis Chasles, Abel und Jacobi, Cauchy und
+        Gauss, Plücker bis Hesse. Er bemächtigt sich zuvörderst, gleichzeitig mit Jacobi 1841,
+        des Instruments der <em>Determinanten</em>, findet (Nr. 1) selbständig den
+        Multiplicationssatz wieder und leitet daraus Relationen <mdash/> die freilich sachlich
+        bekannt waren <mdash/> für die Distanzen zwischen 5 Punkten im Raume und ähnliche in
+        Formeln ab, bei denen zum ersten Male die geränderten Determinanten auftreten; er
+        bemächtigt sich ferner der <em>symbolischen</em> Rechnungsprocesse, welche von Cauchy,
+        Boole u. A. für Differentiationsoperationen angewendet worden waren. Geschieht dies auch
+        zunächst nur in den Problemen der Attraction eines Ellipsoides und für die
+        Lagrange'sche Reihe, so ist dieser Gebrauch doch als Vorstufe für die sich nun
+        entwickelnde allgemeinere algebraische Ideenbildung wichtig. Ausgehend von der
+        Auffassung einer Determinante als derivirt aus einer bilinearen Form, erweitert Cayley
+        (Nr. 12) solche Bildungen zu höheren nach Analogie der schon vorher (Nr. 11) betrachteten
+        Reciprokaltheorie der Flächen <m>2^{\text{ten}}</m> Grades, und ausserdem zu Bildungen,
+        die aus Permutation von mehr als 2 Indices entstehen, den späteren
+        <q>Permutanten</q>. In diesen Gedankenkreis schlagen nun von drei Seiten Arbeiten ein, in
+        denen ein und dieselbe Eigenschaft gewisser abgeleiteter Functionen zum Ausdruck kommt:
+        Boole's Bemerkung (<pubtitle>Cambr. Math. J.</pubtitle> Bd. 2, 1842, Bd. 3, 1843), dass
+        die Discriminante einer Form bei linearer Transformation sich bis auf einen Factor
+        reproducirt; Hesse's Nachweis (<pubtitle>Crelle's J.</pubtitle> 28, 1844) des analogen
+        Verhaltens seiner <q>Determinante</q>, sowie eine Eisenstein'sche Formel über binäre
+        Formen (<pubtitle>Cr. J.</pubtitle> 27, 1844); und dieser Stoss löst plötzlich die
+        Ideenfülle aus, die zur <q>neueren Algebra</q> führen sollte. Indem C. auf die
+        verschiedenen Variabelnreihen seiner mehrfach linearen Formen unabhängige lineare
+        Substitutionen anwendet (Nr. 13, 1845),
+        <!-- page 466 (PDF 470) -->
+        erhält er durch die einfache Benutzung des Multiplicationssatzes der Determinanten den
+        Beweis der Boole'schen Sätze und zugleich in den rationalen Functionen der früheren
+        Bildungen, den <q>Hyperdeterminanten</q>, eine bedeutende Erweiterung der invarianten
+        Functionen; überdies schon eine Definition dieser Functionen durch ein System
+        partieller Differentialgleichungen, welches freilich für das Zusammenfallen der
+        Variabelnreihen, also für Formen höherer Ordnung, nicht mehr unmittelbar gilt. Mit der
+        Erkenntniss aber, die sich ihm durch Boole's Mittheilung der Invariante dritten Grades
+        der binären biquadratischen Form erschliesst, dass seine Permutationsmethode doch nicht
+        genügend umfassend sei, tritt sogleich (Nr. 14, 1845; Nr. 13 und 14 zusammengefasst im
+        <articletitle><foreign xml:lang="fr">Mém. sur les Hyperdéterminants</foreign></articletitle>,
+        <pubtitle>Cr. J.</pubtitle> 30) die allgemeine Fragestellung auf: <q>für irgend eine
+        gegebene Reihe von Grundformen das Gesammtsystem der abgeleiteten Formen zu bilden,
+        welche für lineare Transformation der Variabeln ihrer Gestalt nach (d. h. bis auf einen
+        Factor) unverändert bleiben</q>. Und von dem Begriff schreitet C. sofort zur That, indem
+        er, durch <em>symbolische</em> Auffassung der früheren Operationen, eine wenigstens die
+        binären Formen erledigende Methode zur Bildung des abgeleiteten Systems schafft; wobei
+        er auch die Bedeutung der Aufgabe, die im System unabhängigen Formen zu bestimmen und die
+        übrigen auf sie zurückzuführen, schon voll erkennt.
+    </p>
+
+    <p>
+        In dieser Auffassung ist der Grund gelegt zu der neuen Wissenschaft der
+        <em>Invariantentheorie</em> der Formen (Quantics), deren Grundgedanke: die
+        Transformationsfunctionen (<q><foreign xml:lang="en">transforming functions</foreign></q>)
+        aufzusuchen, welche bei einer gegebenen Schaar von Transformationen invariant sind, mit
+        der Zeit auf immer umfassendere Gebiete ausgedehnt und zu einem die moderne Algebra und
+        Analysis beherrschenden geworden ist. Es lassen sich zwar, wie bei jedem grossen
+        Gedanken, einzelne Wurzeln zurückverfolgen, auch über die schon genannten algebraischen
+        Arbeiten hinaus in das Gebiet der Zahlentheorie und insbesondere in das der Geometrie,
+        aus welcher das systematische Begriffsmaterial der projectiven Eigenschaften von Cayley
+        aufgenommen war; aber in voller Klarheit, und zwar in fast plötzlicher Allgemeinheit,
+        kommt die Idee erst bei Cayley zum Ausdruck. Sie ist daher als sein unvergängliches
+        Eigenthum anzusehen, der Wissenszweig als seine Schöpfung.
+    </p>
+
+    <p>
+        Der grosse Antheil, welchen Cayley selbst an der <em>Ausgestaltung</em> der von ihm
+        zuerst aufgestellten Idee hat, soll hier nur in seinen Hauptmomenten kurz charakterisirt
+        werden; sie beziehen sich auf seine symbolische Methode, auf seine Abzählungen, auf die
+        geometrischen Anwendungen.
+    </p>
+
+    <p>
+        In ersterer Hinsicht bildet C. Determinanten aus
+        Differentialoperationen,<!-- page 467 (PDF 471): the page begins with "operationen," after "Differential-" --> deren
+        Producte <em>symbolisch</em> als höhere Differentiale aufzufassen sind: es ist der
+        <q><m>\Omega</m>-Process</q>, von dem ein specieller Fall auf den von den deutschen
+        Mathematikern an den symbolisch geschriebenen Formen ausgeführten
+        <q>Ueberschiebungs-</q>, oder genauer auf den <q>Faltungs</q>-Process führt. Wenn die
+        deutsche Entwickelung der Theorie wesentlich darauf beruht, dass die umfassende
+        Bedeutung dieses Falles erkannt worden ist, so hat die englische Symbolik den Vorzug,
+        für specielle Grundformen und nicht-homogene Variable direct anwendbar zu bleiben. Auf
+        die symbolischen Methoden überhaupt führen alle späteren Fortschritte in der
+        Erzeugungsweise der Formen des Systems zurück.
+    </p>
+
+    <p>
+        Die <em>abzählende Richtung</em>, schon 1845 angebahnt, wird hauptsächlich in dem zweiten
+        (1856) der zehn <q><foreign xml:lang="en">Memoirs on Quantics</foreign></q>
+        eingeschlagen, jener in den <pubtitle>Philos. Transactions der R. Society</pubtitle>
+        1854<ndash/>1878 erschienenen Serie von Abhandlungen, in welchen C. seine Entdeckungen
+        in der Formentheorie vorzugsweise zusammengefasst hat, die ersten sieben noch in der
+        Londoner Zeit. Hier wird die Definition der Invarianten und Covarianten mittels
+        partieller Differentialgleichungen auf Grundformen höherer Ordnung ausgedehnt, wobei C.
+        sich mit Sylvester und Aronhold begegnet; und es wird der Versuch gemacht, die Frage der
+        unabhängigen Formen auf Abzählungen mittelst <q>Theilung</q> der Zahlen, also <mdash/>
+        nach Euler <mdash/> auf Entwickelung einer <q>erzeugenden Function</q> zurückzuführen.
+        So sehr die letztere Methode auf inductivem Boden steht, hat sie doch auch die Theorie in
+        zweifacher Weise gefördert: indirect, indem sie durch einen übereilten Schluss den
+        Anstoss zu dem Gordan'schen Fundamentalsatz von der Endlichkeit der (rational-ganz)
+        unabhängigen Formen des Systems <mdash/> <q>dessen Wichtigkeit bez. der ganzen
+        Formentheorie zu überschätzen unmöglich ist</q>, wie C. freudig anerkannte
+        (<m>9^{\text{tes}}</m> Mem., Nr. 462) <mdash/> und damit erst zu einer Möglichkeit des
+        Einblicks in die Structur des ganzen Formenkreises gab (1868); direct, indem sie in viel
+        späterer Zeit eine Reihe von Arbeiten Sylvester's, Cayley's und ihrer Schüler
+        hervorrief, welche für die Abzählung der Formen von gegebenem Grad und Ordnung von Erfolg
+        waren und auch für jenes volle System leitende Gesichtspunkte boten. Auf jener
+        Definition durch Differentialgleichungen beruht aber auch (ib., oder Nr. 131 in
+        <pubtitle>Cr. J.</pubtitle> 47, 1854) Cayley's Erzeugung einer Covariante aus ihrem
+        Leitgliede, die sich für die Algebra und die Theorie der Differentialgleichungen als
+        folgenreich erwiesen hat, und von welcher die Faà di Bruno'sche (<pubtitle>Cr.
+        J.</pubtitle> 90) nur eine andere Ausdrucksweise vorstellt; und hieran schliesst sich,
+        nachdem Mac Mahon (<pubtitle>American J.</pubtitle> Bd. 7, 1884) den Zusammenhang
+        dieser <q>Seminvarianten</q> der binären Formen mit den symmetrischen Functionen der
+        Wurzeln einer Gleichung gezeigt hatte, eine neuerliche Arbeitsperiode C.'s auf dem
+        formen- und
+        gleichungstheoretischen<!-- page 468 (PDF 472): the page begins with "chungstheoretischen" after "glei-" -->
+        Gebiete, die sich wiederum durch Abzählungen und vielfache tabellarische Anordnungen
+        kennzeichnet.
+    </p>
+
+    <p>
+        Was die <em>Anwendungen der Formentheorie auf Geometrie</em> betrifft, so haben erst bei
+        Cayley die projectiven Gedanken ihre vollständige algebraische Gestaltung erfahren.
+        Haben insbesondere projective Verallgemeinerungen von metrischen Beziehungen schon vor
+        Cayley für den geometrisch-algebraischen Standpunkt <q>einen nicht hoch genug
+        anzuschlagenden Fortschritt</q> (s. A. Clebsch über J. Plücker) bedeutet, so ist doch
+        erst durch eine von Cayley's höchsten Leistungen, durch seine <em>projective
+        Massbestimmung</em> (<m>6^{\text{tes}}</m> Mem., Nr. 158, 1859), das eigentliche Messen
+        selbst dem allgemeinen projectiven Begriffe des Doppelverhältnisses eingefügt worden
+        und zugleich durch die Theorie der quadratischen Formen <q>zum vollendeten analytischen
+        Ausdruck</q> (Clebsch ib.) gelangt. Auf die weitere Bedeutung dieses Schrittes werden
+        wir noch unten zurückkommen. <mdash/> Auf der anderen Seite haben die von der Geometrie
+        gestellten Probleme die algebraischen Methoden, insbesondere die der
+        <em>Elimination</em>, in hohem Grade angeregt. Die früheste hierhergehörige Leistung
+        ist in der Abhandlung <articletitle><foreign xml:lang="fr">Recherches sur l'élimination
+        et sur la théorie des courbes</foreign></articletitle> (Nr. 53 in <pubtitle>Cr.
+        J.</pubtitle> 34, 1847) enthalten; dort wird, im Anschluss an Joachimsthal, zuerst ein
+        ternäres Curvenproblem auf ein binäres zurückgebracht, und die von Hesse schon für die
+        Wendepunkte gelöste Aufgabe, bei der Elimination auftretende überschüssige Factoren
+        wegzuschaffen, für die Reciprokalgleichung der Curve <m>3^{\text{ter}}</m> Ordnung,
+        hauptsächlich aber für das Doppeltangentenproblem verfolgt, mit einem Ansatz, der Hesse
+        für die Curve <m>4^{\text{ter}}</m> Ordnung zum Ziel geführt hat. Ueberdies nimmt dieser
+        Aufsatz, eine wirkliche Pionierarbeit, eine Reihe später wiedergefundener Resultate
+        voraus, so das Rechnen mit Identitäten, das Verhalten der Hesse'schen Determinante in
+        Doppel- und Rückkehrpunkten. Nach der Wendung, welche Salmon 1858 dem
+        Doppeltangentenproblem gegeben hatte, baut C. 1859 (Nr. 260) dessen Methode für die
+        allgemeine Curve <m>n^{\text{ter}}</m> Ordnung auf Invariantenidentitäten auf; und diese
+        algebraische Kunst zeigt sich in noch höherem Grade in dem gleichzeitig (Nr. 261, bes.
+        aber in Nr. 341, 1864) auf Grund eines Hesse'schen Ansatzes behandelten Problem der
+        Berührungspunkte <m>5^{\text{ter}}</m> Ordnung einer Curve mit einem Kegelschnitt. In
+        diesen Arbeiten liegen die Wurzeln der späteren algebraisch-geometrischen Forschungen
+        von Clebsch. Auch die kurzen, für Gradabzählungen wichtig gewordenen Noten in
+        <pubtitle>Cr. J.</pubtitle> 63 und 64 (Nr. 338, 352), welche an Stelle einer gegebenen
+        Curve lineare Curvenschaaren setzen und, im Falle dass eine Resultante verschwindet,
+        specielle (reducirte) Resultanten einführen, sind hier zu erwähnen. <mdash/> Endlich
+        muss, bei dem Zusammenhange der Geometrie mit der Invariantentheorie, noch an die drei
+        zusammengehörigen durch
+        <!-- page 469 (PDF 473) -->
+        die Polarentheorie einer ebenen Curve zugeordneten Curven, von denen eine den Namen der
+        <em>Cayley'schen Curve</em> trägt, erinnert werden: C. hat sie zuerst (1844, Nr. 26)
+        geometrisch an der Curve <m>3^{\text{ter}}</m> Ordnung erschlossen und später (1856, Nr.
+        146) als <q><foreign xml:lang="en">Pippian</foreign></q> (wegen ihrer Gleichung
+        <m>P(u)</m> so genannt) formentheoretisch erörtert, wie er solches an der Curve
+        <m>3^{\text{ter}}</m> Ordnung überhaupt vielfach gethan hat.
+    </p>
+
+    <p>
+        Statt alle einzelnen Entdeckungen Cayley's auf dem Gebiete der Invariantentheorie zu
+        verfolgen, darf hier auf den <q><pubtitle>Bericht über den gegenwärtigen Stand der
+        Invariantentheorie</pubtitle></q> von F. Meyer (1892) verwiesen werden; insbesondere
+        auch für die Beziehungen zu J. Sylvester und Ch. Hermite. Cayley, bei dem sich jede
+        gewonnene Anregung in Selbstschaffen umsetzte, giebt nicht nur deren Resultate in
+        seinen <q><foreign xml:lang="en">Memoirs</foreign></q> in eigener Weise wieder; er
+        verallgemeinert auch die Formerzeugungsprocesse und neuen Begriffe, wie die
+        <q>kanonischen</q> Darstellungen des Ersteren, die <q>typischen</q> des Letzteren. Nur
+        die neue Form der Auflösung der Gleichung <m>4^{\text{ten}}</m> Grades (Nr. 135 in
+        <pubtitle>Cr. J.</pubtitle> 50, Nr. 232 in <pubtitle>Cr. J.</pubtitle> 54, etc.) sei
+        desshalb besonders genannt, weil Cayley in seinem ersten Beitrag zu diesen Annalen auf
+        das Thema zurückkommt. Die ganze Richtung, noch wesentlich ergänzt durch die
+        Untersuchungen über die Abhängigkeit der Formen des Systems von den Wurzeln der durch
+        die Grundform dargestellten Gleichung, ist nach 1854 von F. Brioschi zusammenfassend
+        weiter verfolgt worden. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Cayley's Arbeiten auf <em>algebraischem</em> Gebiet sind nicht nur
+        invariantentheoretischer Art; sie erstrecken sich über alle angrenzenden Disciplinen.
+        Zunächst über <em>Determinanten</em> und <em>Matrices</em>. Von dem von ihm sogenannten
+        <q><foreign xml:lang="fr">déterminants gauches</foreign></q> giebt er (Nr. 69 in
+        <pubtitle>Cr. J.</pubtitle> 38, 1848 und Nr. 137 in <pubtitle>Cr. J.</pubtitle> 50,
+        1855) die Eigenschaften und die Berechnung, vor Allem aber verwendet er sie (Nr. 52 in
+        <pubtitle>Cr. J.</pubtitle> 32, 1846) dazu, um die <m>n^2</m> Coefficienten einer
+        orthogonalen Substitution als rationale Functionen von <m>\frac{1}{2}n(n-1)</m> Elementen
+        auszudrücken, in directer Verallgemeinerung dessen, was Euler für <m>n = 3</m> und 4
+        <q><foreign xml:lang="la">nulla certa methodo, sed potius quasi divinando</foreign></q>
+        geleistet hatte <mdash/> und so hat man auf Cayley das von Euler hinzugefügte
+        Wort<!-- Original: footnote *) on page 469 --><fn xml:id="noether-1895-fn-baltzer">Citirt
+        in Baltzer's <pubtitle>Determinanten</pubtitle>, § 14.</fn> anzuwenden: <q><foreign
+        xml:lang="la">si quis viam directam ad hanc solutionem manuducentem investigaverit,
+        insignia certe subsidia analysi attulisse erit censendus.</foreign></q> Mit dem Fall
+        <m>n = 3</m> hatte sich übrigens C. schon früher bei Gelegenheit des Rotationsproblems
+        (Nr. 6, 37) beschäftigt, seine allgemeine Lösung hatte 1854 Hermite's Arbeit über die
+        Transformation der quadratischen ternären Formen in sich (<pubtitle>Cambr. a. Dubl.
+        Math. J.</pubtitle> Bd. 9)
+        <!-- page 470 (PDF 474) -->
+        veranlasst, und diese wieder Verallgemeinerungen von Cayley auf quaternäre
+        (<pubtitle>Cr. J.</pubtitle> 50) und auf bilineare Formen (Nr. 153, in <pubtitle>Philos.
+        Transact.</pubtitle> 1858). Diese Verallgemeinerungen sind besonders der Rechnung mit
+        Matrices <mdash/> quadratisch oder rectangulär geordneten Elementen <mdash/> zu danken,
+        welche Cayley (Nr. 11, 152) schon in dem Sinne eingeleitet hat, in dem sie später (1867)
+        durch Laguerre weitergebildet worden ist. Bei Gelegenheit der Matrices wollen wir gleich
+        eine durch sie bei Cayley angeregte Untersuchungsrichtung abzählender Art erwähnen: es
+        handelt sich für ein System überschüssiger Bedingungsgleichungen nicht nur um die Anzahl
+        der unabhängigen Bedingungen, sondern um die <em>Ordnung</em> des Systems, d. h. die
+        Anzahl der Lösungssysteme (Nr. 77, 1849), eine Frage, die von ihm gleichzeitig mit
+        Salmon in Angriff genommen, von Letzterem aber zu allgemeinen Formeln hin weitergeführt
+        worden ist; auch die Frage nach der <em>Basis</em> eines solchen Systems von Bedingungen
+        ist von Cayley zuerst angeregt worden (Nr. 413 in <pubtitle>Phil. Transact.</pubtitle>
+        Bd. 160, 1869).
+    </p>
+
+    <p>
+        Die Theorie der <em>Elimination</em> der Variabeln aus zwei binären Formen verdankt
+        Cayley den für die formentheoretische Behandlung wichtig gewordenen Fortschritt, dass er
+        die Bézout'sche Methode in die bilineare Form <mdash/> <q><foreign xml:lang="en">Bézoutic
+        emanant</foreign></q> <mdash/> zusammenfasste, deren Determinante die Resultante ist (Nr.
+        230 in <pubtitle>Cr. J.</pubtitle> 53, 1855, und Nr. 155 im <m>4^{\text{ten}}</m> der
+        <foreign xml:lang="en">Memoirs</foreign>, 1858); für ternäre Formen stellt er die
+        Resultante wenigstens als Quotienten dar (Nr. 40, 59), indem er die Elimination aus
+        überschüssigen linearen Gleichungen erledigt. Ferner giebt er für jene erstere
+        Resultante zahlreiche Tafeln, sei es für ihre Determinantenformen, sei es für ihre
+        Ausdrücke in symmetrischen Functionen der Wurzeln, welch' letztere Theorie er schon seit
+        1857 (Nr. 147) nach der Seite ihrer Berechnung hin eifrig gefördert hatte. Seine
+        Geschicklichkeit in algebraischen Umformungen, die ihn in der Durchführung verwickelter
+        Rechnungen, und seine Lust zu tabuliren, die ihn im Ausdenken immer neuer Anordnungen
+        unerschöpflich machen, zeigen sich noch in vielen analogen Aufgaben: so wenn er die
+        Sturm'schen Functionen durch die Coefficienten ausdrückt (Nr. 48, 65), oder wenn er die
+        Bedingungen für Gleichheiten unter den Wurzeln aufstellt, ebenso in
+        Resolventenbildungen aller Art (Nr. 262, ff.), wie für die Gleichung fünften Grades (Nr.
+        268 u. ff.). Auch.<!-- As printed: a full stop after "Auch" (zoomed). --> die Arbeiten
+        auf dem Gebiete der Zahlentheorie sind wesentlich tabellarischer Art.
+    </p>
+
+    <p>
+        Aber auch die <em>Substitutionstheorie</em> ist in seinen späteren Arbeiten vertreten:
+        durch Tabellen und durch graphische Versinnlichungen von Gruppen, durch geometrische
+        Untersuchungen von Configurationen. Cayley nimmt sogar den Galois'schen
+        <em>Gruppenbegriff</em> von den Vertauschungen explicit auf die <em>Operationen</em>
+        überhaupt herüber (Nr. 125, 126 in <pubtitle>Philos. Mag.</pubtitle> Bd. 7, 1854) und
+        definirt die Gruppe durch eine
+        <!-- page 471 (PDF 475) -->
+        Reihe von Relationen zwischen einigen erzeugenden Operationen. Er ist sich hierbei der
+        Bedeutung des Begriffs, wenn auch nur für discontinuirliche Gruppen, vollkommen bewusst
+        (vgl. Nr. 299, 1860: <q><foreign xml:lang="en">the most outlying term</foreign></q>); und
+        so kann auch diese die jetzige mathematische Forschung durchdringende Idee den Namen
+        Cayley's in ihre Geschichte aufnehmen. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Das zweite Hauptgebiet von Cayley's Thätigkeit ist die <em>Geometrie</em>, und zwar in
+        ihren sämmtlichen Zweigen. Diese Thätigkeit erstreckt sich über die ganze
+        Schaffenszeit, sie erreicht aber ihre grösste Intensität zwischen 1860 und 1870. Um an
+        die oben schon erwähnten algebraisch-geometrischen Arbeiten anzuschliessen, sei hier
+        zunächst die grosse Reihe der auf die <em>Reciprokaltheorie</em> der Curven und Flächen
+        bezüglichen Abhandlungen angeführt. Das früheste wichtige Ergebniss in dieser Richtung
+        ist die Ausdehnung der Plücker'schen Formeln von ebenen Curven auf Raumcurven, für welche
+        Salmon schon den Begriff der <q>scheinbaren Doppelpunkte</q> eingeführt hatte, und auf
+        developpable Flächen (Nr. 30 in <pubtitle>Liouv. J.</pubtitle> Bd. 10, 1845; s. auch Nr.
+        83). Von da an tritt die Reciprokaltheorie der <em>Flächen</em> in den Vordergrund, und
+        zwar in engster Verbindung mit Salmon's Arbeiten von 1847, 1848 und 1857: eine Reihe von
+        Untersuchungen über die Flächen dritter Ordnung (Nr. 47, 1847; Nr. 76, 1849, wobei
+        übrigens die Bezeichnungsweise für die Configuration der Geraden noch ungenügend ist)
+        und eine systematische geometrische Auffassung der von besonderen berührenden Ebenen
+        auf einer Fläche erzeugten Curven (Nr. 106, 1852) mussten vorausgehen, bis 1862 (Nr.
+        227) die Salmon'schen Flächenformeln auf ihren Zusammenhang hin geprüft werden konnten;
+        ja erst, nachdem er 1869 (Nr. 412) in Anknüpfung an und Ergänzung von Schläfli's Arbeit
+        die Flächen dritter Ordnung nach ihren Singularitäten eingetheilt und einzeln durch
+        Rechnung auf ihre Reciprokaleigenschaften erforscht hatte, konnte er jene Formeln
+        inductiv erweitern oder verificiren (1869, Nr. 411 etc.). Obwohl C. hierbei tief in die
+        Eigenschaften der Singularitäten vielfacher Curven auf Flächen eindringt, ist doch nur
+        der sogenannte <q>allgemeine</q> Fall behandelt, während sich C., wie er dies auch sonst
+        oft that, die Behandlung specieller Vorkommnisse einer supplementären Untersuchung
+        vorbehalten denkt; so kam es, dass in der Gestalt, in welcher die Formeln in Salmon's
+        Raumgeometrie übergegangen sind, manches der späteren Behandlung (Zeuthen) überlassen
+        blieb. <mdash/> Die Flächenformeln werden dann wieder (Nr. 373, 1865), zum Theil in
+        Verbindung mit Cremona, zur Vervollständigung der vorher gefundenen Formeln für
+        Raumcurven und abwickelbare Flächen benutzt (s. <pubtitle>Quart. J.</pubtitle> Bd. 11,
+        1869).
+    </p>
+
+    <p>
+        Von der geometrischen Auffassung der Tangentenebene ausgehend,
+        <!-- page 472 (PDF 476) -->
+        gab C. weiter das Verhalten der Doppelcurve einer <em>windschiefen Fläche</em> zu deren
+        Erzeugenden (Nr. 107, 1852) an; wie er denn diese Flächenart überhaupt systematisch
+        verfolgte, sei es <mdash/> wieder im Anschluss an Salmon <mdash/> in Bezug auf ihre
+        Erzeugung durch 3 Leitcurven (Nr. 339, 1863; ff.), sei es durch Discussion der
+        Regelflächen von niedrigeren Ordnungen. In den Arbeiten der ersteren Art finden sich
+        auch Abzählungen der Ordnung mittelst Functionalformeln, die überhaupt für die spätere
+        abzählende Richtung der Geometrie von Bedeutung geworden sind; und andere
+        bemerkenswerthe Resultate (4-punktige Sehnen der Raumcurven, algebr. Discussion von
+        rationalen Raumcurven).
+    </p>
+
+    <p>
+        Von den übrigen geometrischen Leistungen seien die hauptsächlichsten nach ihrer
+        Zeitfolge besprochen.
+    </p>
+
+    <p>
+        Schon 1843 (Nr. 5) stellt Cayley <mdash/> nur auf Chasles gestützt und ohne zunächst
+        Plücker zu nennen<!-- Original: footnote *) on page 472 --><fn xml:id="noether-1895-fn-scott">Vgl.
+        die o. c. Note von Scott.</fn> <mdash/> einen sehr allgemeinen Satz für ebene Curven
+        auf, der seitdem, als <q><em>Cayley'scher Schnittpunktsatz</em></q>, eine der Grundlagen
+        der abzählenden ebenen Geometrie geworden, freilich erst weiterhin genügend
+        sichergestellt und begrenzt worden ist. Zu bemerken ist hierzu, dass C. selbst in der
+        ursprünglichen Note seine Ableitung als nicht so concludent hinstellt, wie später.
+    </p>
+
+    <p>
+        Und wiederum begegnet sich Cayley mit Plücker in der Schöpfung der <q><em>Coordinaten
+        einer Geraden im Raume</em></q><!-- Original: footnote **) on page 472 --><fn xml:id="noether-1895-fn-pluecker">Vgl.
+        hierzu Clebsch über <articletitle>J. Plücker</articletitle>.</fn>. Indem er 1860 (Nr.
+        284, s. auch Nr. 294, 1862) eine Raumcurve durch alle sie schneidenden, zu Kegeln
+        geordneten, Geraden darstellt, gelangt er zu den 6 Coordinaten der Geraden. Sie dienen
+        C. zur Lösung einfacher Aufgaben, wie zur Aufstellung der Involutionsbedingung für 6
+        Gerade (linearen Relationen zwischen den Coordinaten) und zu mechanischen Anwendungen
+        (Nr. 300, 1861; 388; 435), die Entwickelung einer Geometrie des Raumes, unter Auffassung
+        der Geraden als Element, blieb Plücker vorbehalten. C. ist selbst (s. die Noten zum IV.
+        Band der <pubtitle>Papers</pubtitle>) ängstlich bemüht, Plücker das Verdienst dieser Idee
+        voll zu lassen, der eine von ihm schon 1846 angedeutete, aber in Vergessenheit gerathene
+        Idee erst 1865, unter Hinweis auf Cayley, wieder aufgenommen hatte: ein sprechender
+        Beweis für die Selbstlosigkeit des Mannes. Uebrigens kommt C. auf diese Geometrie selten
+        zurück, zuletzt in <pubtitle>Proc. of the London Math. Soc.</pubtitle> Bd. 8, 1877 bei den
+        Normalencongruenzen.
+    </p>
+
+    <p>
+        Eine verwandte Leistung, welche die Grundlage für eine Reihe von
+        geometrisch-algebraischen Arbeiten Anderer werden sollte, bildet die <em>Darstellung
+        einer Raumcurve</em> durch Kegel und Monoid (eine Fläche <m>n^{\text{ter}}</m> Ordnung
+        mit <m>(n-1)</m>-fachem Punkt) (Nr. 302, 305 in <pubtitle>C. R.</pubtitle> 1862, 1864).
+        C. behandelte mit diesem Hülfsmittel selbst nur die niedrigeren
+        <!-- page 473 (PDF 477) -->
+        Fälle (vorher schon die auf der Fläche <m>2^{\text{ter}}</m> Ordnung gelegenen
+        Raumcurven, indem er sich hierzu (Nr. 314, 1861), wie bald darauf Chasles, der
+        Plücker'schen Parameterdarstellung bedient); aber er verfolgte mit Aufmerksamkeit die
+        Entwickelungen Anderer, bes. diejenigen von Halphen (vgl. Note zu
+        <pubtitle>Papers</pubtitle>, V).
+    </p>
+
+    <p>
+        In die Polarentheorie gehört wieder eine der bekanntesten Leistungen Cayley's, die
+        Untersuchung der <em>singulären Punkte</em> der algebraischen ebenen Curven (Nr. 354 und
+        374, 1865; vorher Nr. 343), deren bei Gelegenheit des Berichtes über die Entwickelung
+        der Theorie der algebraischen Functionen (<pubtitle>Math. Vereinigung</pubtitle> 1893)
+        eingehend gedacht wurde. Hier sei nur erwähnt, dass sie hauptsächlich in der, durch
+        Clebsch's Verwendung der Geschlechtszahl <m>p</m> (1864) angeregten Einführung von vier
+        ganzzahligen Aequivalenzzahlen besteht. Von dieser Note datirt, wiewohl die
+        Aequivalenzbeweise nicht erschöpfend waren, die Aufnahme der höheren Singularitäten in
+        die Curvengeometrie.
+    </p>
+
+    <p>
+        In demselben Jahrzehnt wurde die Geometrie noch durch eine weitere folgenschwere
+        Entdeckung bereichert: nach Ausdehnung des Chasles'schen <em>Correspondenzprincips</em>
+        auf rationale Curven wird Cayley durch eine rasche Verallgemeinerung auf das für Curven
+        von beliebigem Geschlecht <m>p</m> geführt. Auch die Geschichte dieses Princips und
+        seiner Anwendungen findet sich in dem soeben citirten Bericht; hier sei nur
+        hervorgehoben, dass sich kaum in irgend einem anderen Gebiet die
+        inductiv-verallgemeinernde Kraft Cayley's so deutlich zeigt, wie in dem vorliegenden.
+        Auch war er sich der Begrenzung seines versuchten Beweises wohl bewusst, und er schloss
+        sich brieflich gern den späteren, von ihm unabhängig gefundenen Resultaten in dieser
+        Richtung an. Ihm bleibt dabei das Verdienst, den Satz zuerst formulirt, seine Bedeutung
+        für die projective Geometrie erkannt und durch zahlreiche Beispiele, wie die Bestimmung
+        der Zahl der Kegelschnitte für gegebene Bedingungen (Nr. 407, 1867), zu einem reichen
+        Wissenszweige angeregt zu haben. <mdash/> Unabhängig von diesen Anwendungen ist auch die
+        sich hierbei entwickelnde Anschauung bemerkenswerth: die Coefficienten der Kegelschnitte
+        als Variable in einem höheren Raume zu deuten, wobei alles auf Aufsuchen der singulären
+        Stellen von Gebilden dieses Raumes zurückkommt. Nur dass Cayley auch von dieser
+        Auffassung bloss eine Skizze giebt, wie er es bei allgemeinen Anschauungen überhaupt
+        liebte, während sich seine Untersuchungen auf alles Detail der einzelnen Fälle
+        erstreckten.
+    </p>
+
+    <p>
+        Auch in die Probleme der <em>rationalen Transformation</em>, die im Mittelpunkt der
+        neueren Geometrie stehen, hat Cayley eingegriffen. So giebt er, von Clebsch angeregt,
+        die Reduction der Curven vom Geschlecht <m>p</m> auf Normalcurven
+        <m>(p+2)^{\text{ter}}</m> Ordnung (Nr. 384, 1865); ferner den geometrischen Beweis für
+        die Erhaltung des Moduls bei
+        <!-- page 474 (PDF 478) -->
+        <m>p = 1</m>, während ihm die Ausdehnung auf die Moduln für höhere <m>p</m> hierbei, und
+        auch späterhin, nicht glückte. Aus dem Jahre 1869 stammt die, erst Ende 1870
+        erschienene, Abhandlung über die eindeutigen Ebenen- und Raumtransformationen (Nr. 447,
+        450); die letzteren werden auf dem Wege der Verallgemeinerung gewonnen, wie gleich
+        darauf von zwei anderen Seiten auf dem Wege der Flächenabbildungen, für die Ebene wird
+        ohne Beweis der Satz von der Zusammensetzung der Transformationen aus quadratischen
+        mitgetheilt, welchen Clifford, Cayley's nächster Schüler, aus Beispielen abstrahirt
+        hatte. Die Abhandlung enthält auch Abzählungen für das Auftreten vielfacher Elemente von
+        Flächen: Zahlen, welche, nach brieflichem Verkehr verbessert, Cayley zur Aufstellung
+        einer <em>negativen</em> Geschlechtszahl für die Flächenclasse, welcher die Regelflächen
+        zugehören, Veranlassung gegeben haben.
+    </p>
+
+    <p>
+        Man könnte nun noch weiter auf ganze Serien von geometrischen Arbeiten hinweisen, wie
+        über die Flächen vierter Ordnung mit Knotenpunkten, insbesondere die Kummer'sche Fläche
+        (1870 ff.), oder über die Theorie der zweien Kegelschnitten ein-, bezw. umgeschriebenen
+        Polygone (1863 ff.), u. s. w.; es mag aber genügen zu sagen, dass, wie vielseitig und
+        beziehungsreich auch ihre Methoden sind und wie sehr auch gerade in diesem Umstande ihr
+        weitreichender Einfluss begründet ist, Cayley doch überall vorzugsweise als der
+        <em>Algebraiker</em> zu erkennen ist, welcher jede Construction und jeden Satz auf
+        algebraische Identitäten zurückzuführen und in diesen Formeln das Gerüste ihres Aufbaus
+        blosszulegen sucht. Indessen ist auch die <em>intuitive</em> Seite stark ausgeprägt. Sie
+        zeigt sich schon, als C. (Nr. 36, 1846) jede Bewegung eines festen Körpers durch ein
+        Drehen und Gleiten zweier windschiefer Flächen auf einander ersetzte; ferner in der Art
+        des Erfassens der Singularitäten von Flächen und Curven; vor Allem in vielfachen
+        <em>gestaltlichen</em> Untersuchungen. Die letzteren betreffen Kegelschnittsysteme (Nr.
+        280, 285, 342, 390), Kegel und Curven <m>3^{\text{ter}}</m> Ordnung (Nr. 249, 345, 350,
+        351, 399) <mdash/> wo Gestaltliches und Analytisches ganz im Plücker'schen Sinne
+        behandelt wird <mdash/>, Curven <m>4^{\text{ter}}</m> Ordnung (Nr. 361 ff.),
+        Brenncurven u. s. w., die Erzeugung und Symmetrieeigenschaften der Polyeder (Nr. 308,
+        375). Diese Seite zeigt sich auch in zahlreichen Zeichnungen, welche sich gelegentlich
+        bis zur Herstellung von Modellen erheben, in dem Interesse für topographische Probleme
+        (Nr. 246) und für mechanische Erzeugungen von Curven mittelst eigener Constructionen (Nr.
+        446 ff.), in graphischen Constructionen astronomischer Vorgänge (s. unten) oder von
+        Substitutionsgruppen (<pubtitle>American J.</pubtitle> I, XI), in Discussion von
+        Figuren, die zugleich die symbolischen Formeln der Invariantentheorie und die
+        Substitutionsformeln der organischen Chemie illustriren (<pubtitle>American
+        J.</pubtitle> V); auch viele einzelne
+        <!-- page 475 (PDF 479) -->
+        Beweisführungen bezeugen die Thätigkeit der Anschauungskraft des Urhebers. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Auf dem Gebiete der <em>Analysis</em> liegen zahlreiche Leistungen Cayley's vor, welche,
+        wenn sie auch hinter den algebraischen und geometrischen zurückstehen, doch vortretend
+        genug sind, um hier charakterisirt zu werden. Durch Abel und Jacobi angeregt, hat Cayley
+        der Theorie der <em>elliptischen Functionen</em> sehr früh Interesse entgegengebracht,
+        und ist dann dieser Richtung immer ergeben geblieben. Von den Abel'schen doppelt
+        unendlichen Producten ausgehend sucht er (Nr. 19, 23, 24, 25, 130; 1844 und 1845), die
+        Eigenschaften der Thetafunctionen und die Transformationstheorie zu begründen, und
+        erhält, ein Jahr vor Eisenstein, wichtige Resultate des Letzteren. Auch der Aufsatz Nr.
+        45 (1847), wo von der Differentialgleichung für <m>\sin \operatorname{am} u</m> und der
+        Definition der Thetafunction durch das Integral <m>2^{\text{ter}}</m> Gattung aus auf
+        einfachem Wege zur Quotientendarstellung jener elliptischen Function, und weiter, aber
+        nur implicit (s. Nr. 307), zur Potenzentwickelung für den Zähler vorgeschritten wird,
+        kann als Vorläufer der Veröffentlichungen von Weierstrass bezeichnet werden. Die
+        Ergebnisse der ausgedehnten rechnerischen Thätigkeit C.'s im Sinne der
+        <q><pubtitle>Fundamenta</pubtitle></q> sind im Wesentlichen im<!-- As printed: "im dem Werke" (zoomed). -->
+        dem Werke <q><pubtitle>An elementary treatise on elliptic functions</pubtitle></q>, 1876
+        (1880 mit Zusätzen über Transformation von F. Brioschi italienisch herausgegeben), dem
+        einzigen selbständigen Buche, das Cayley veröffentlicht hat, gesammelt, wo nur seine
+        Determinantenformeln für die Addition (Nr. 94 in <pubtitle>Cr. J.</pubtitle> 41) und
+        seine geometrischen Deutungen der Modulargleichungen (<pubtitle>Philos. Tr.</pubtitle>
+        1874) fehlen; auch hat er für die Transformation <m>7^{\text{ten}}</m> Grades (ib. 1878)
+        und <m>11^{\text{ten}}</m> Grades (<pubtitle>C. R.</pubtitle> 1890) in demselben Sinne
+        weitergearbeitet. <mdash/> Aber auch der mehr formentheoretischen Richtung, welche Cayley
+        schon 1846 (Nr. 33) die Reduction des allgemeinen binären elliptischen Differentials
+        auf die Jacobi'sche Normalform mittelst Homogenmachen und linearer Transformation
+        verdankt, hat er, als sie durch F. Klein auch in die Theorie der Modulargleichungen
+        hineingetragen worden war, noch frische Aufnahmefähigkeit entgegengebracht und durch
+        ausführliche Bearbeitung der Zusammenhänge zwischen Multiplicator- und
+        Modulargleichungen für die niedrigen Grade Rechnung getragen (<pubtitle>American
+        J.</pubtitle> IX, X; s. auch diese Annalen Bd. 30<!-- XREF: Math. Ann. Bd. 30, not in this book --> etc.).
+    </p>
+
+    <p>
+        Das Interesse für algebraisch-geometrische Fragen hat Cayley weiterhin auch zu den
+        <em>Thetafunctionen</em> von zwei Argumenten geführt. Er fand, dass die Relationen
+        zwischen den Ausdrücken für die singulären Elemente der Kummer'schen Fläche denen
+        zwischen jenen Functionen, für die Nullargumente, analog sind (<pubtitle>Cr.
+        J.</pubtitle> 83, 1877), und wurde dann durch Borchardt auf den Ausdruck der Coordinaten
+        der
+        <!-- page 476 (PDF 480) -->
+        Fläche in jenen Functionen hingewiesen. Seine ausführlichen Untersuchungen der
+        Additionstheoreme und der Relationen zwischen den Wurzelfunctionen, auch für den
+        hyperelliptischen Fall mit <m>p = 3</m> (vgl. den citirten Bericht über algebr.
+        Functionen, Abschn. IX) gipfeln wieder in vergleichenden Tabellen, welche freilich durch
+        eine systematische Charakteristikentheorie ersetzt werden könnten. <mdash/> Die
+        Vorlesungen, die er in Baltimore 1862<!-- As printed (zoomed at 487 dpi); page 464 (PDF 468) gives 1882. --> hielt
+        (<pubtitle>Amer. J.</pubtitle> Bd. 5, 7), beziehen sich wesentlich auf die Grundlagen der
+        Clebsch-Gordan'schen Theorie der <em>Abel'schen Functionen</em>, aber mit reichen
+        Einzelausführungen und in glücklicher Formulirung. Besonders hinzuweisen ist dabei auf
+        einen Gedanken, der zwar von Weierstrass längst für hyperelliptische Ausdrücke fruchtbar
+        gemacht und für allgemeine in seinen Vorlesungen mitgetheilt war, der aber hier von
+        Cayley selbständig gefasst wird: die Integranden <m>2^{\text{ter}}</m> Gattung
+        <em>algebraisch</em> so zu normiren, dass sie die Vertauschbarkeit von Argument und
+        Parameter zulassen; ausgeführt wird dieser Gedanke für die allgemeine Curve
+        <m>3^{\text{ter}}</m> Ordnung, theilweise auch für die Curve <m>4^{\text{ter}}</m>
+        Ordnung, ein Weg, der zur Lösung von anderer Seite angeregt hat.
+    </p>
+
+    <p>
+        Eine grosse Reihe von Einzelarbeiten aus allen Perioden bezieht sich ferner auf die
+        Theorie der <em>bestimmten Integrale</em> und die der <em>Differentialgleichungen</em>.
+        Für die singulären Lösungen der letzteren führt Cayley zum ersten Male
+        geometrisch-algebraische Begriffe ein, welche sie der Art nach zu unterscheiden geeignet
+        sind (Nr. 330, 1863); die Orthogonalflächen, die Minimalflächen verfolgt er geometrisch
+        (<pubtitle>C. R.</pubtitle> 75, <pubtitle>Phil. Transact.</pubtitle> Bd. 163 (1872),
+        <pubtitle>C. R.</pubtitle> 106 (1888)), auch die Polyederfunctionen, welche aus der
+        verallgemeinerten hypergeometrischen Reihe hervorgehen, behandelt er eingehend
+        (<pubtitle>Cambr. Transact.</pubtitle> XIII, 1880). Bei den linearen
+        Differentialgleichungen interessiren ihn ferner die Differentialinvarianten
+        (<pubtitle>Quart. J.</pubtitle> 21, 1886), und die Reihenentwickelungen der Lösungen in
+        der Nähe eines singulären Punktes (ibid., u. <pubtitle>Cr. J.</pubtitle> 100, 101), diese
+        aber in formalem Sinne. Denn die Functionentheorie, in dem strengen Sinne dieser
+        Wissenschaft, welcher in allen Problemen die Gültigkeitsgrenzen festzustellen verlangt,
+        lag ausserhalb Cayley's Sphäre; am weitesten von ihm ab lag diejenige Richtung, welche
+        die Functionen gar nicht durch analytische Ausdrücke, sondern durch Bedingungen
+        definirt, ihre Existenz beweist und sie dann erst aus ihren Eigenschaften aufbaut: die
+        Riemann'sche Richtung. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Auch der <em>angewandten Mathematik</em> hat Cayley eine intensive und fruchtbringende
+        Thätigkeit zugewandt, getragen von der Anschauung, die er in seiner Präsidentenrede beim
+        Meeting der British Association zu Southport 1883 darlegte. Wiewohl er die anregenden
+        Einwirkungen der von dem Leben und von der empirischen Forschung gestellten
+        <!-- page 477 (PDF 481) -->
+        Aufgaben auf die Entwickelung der Mathematik voll anerkennt, erscheint es ihm doch als
+        selbstverständlich, dass die <em>Bewerthung</em> der rein mathematischen Forschung davon
+        unabhängig und nur aus ihr selbst zu schöpfen sei. Er zögert daher nicht, eine ganze
+        Reihe von fremden Arbeiten aus der Mechanik, insbesondere der Astronomie, berichtlich
+        wiederzugeben, wenn sie wegen eines methodischen Interesses ihn ansprechen und seine
+        Selbstthätigkeit wachrufen; und in anderen, die eigene Untersuchungen enthalten, scheut
+        er auch nicht davor zurück, sie bis in die letzten numerischen Entwickelungen
+        fortzusetzen, welche der rechnenden Astronomie unmittelbar zugut kommen können. Sie
+        betreffen fast durchaus die Probleme der Rotation und der Gravitation, hier wieder die
+        Potentialtheorie und das Problem der drei Körper, eine Gruppe von Arbeiten, welche
+        hauptsächlich in die Londoner Zeit fällt. Eine zweite kleinere Gruppe von Arbeiten mehr
+        graphischen Inhalts datirt aus späterer Zeit; wir wenden uns zunächst zur ersteren.
+    </p>
+
+    <p>
+        Die frühesten Arbeiten Cayley's über <em>Rotation</em> haben zum Zweck, die drei
+        Parameter der orthogonalen Substitution einzuführen und bei hinzutretenden Kräften die
+        Methode der <em>Variation der Constanten</em> anzuwenden (Nr. 6, 37); und diesem
+        letzteren Problem widmet er nun auch in der <em>Störungstheorie</em> seine volle
+        Aufmerksamkeit. Er verfolgt die Hansen'sche Mondtheorie von 1838, indem er ihre
+        Differentialgleichungen mit Jacobi's Elementen in kanonische Form setzt (Nr. 163, 176,
+        180, 212; von 1857 an), und (Nr. 181) Hamilton's so berühmt gewordene Theorie von 1834,
+        welche die Bewegung auf nur <em>eine</em> charakteristische Function zurückführt. Eine
+        Uebersicht über alle diese Fortschritte der theoretischen Dynamik, besonders bez. der
+        Variation der Constanten, giebt er (Nr. 195) in einem ausgedehnten Bericht an die
+        British Assoc. von 1857, welcher in objectiver Weise und in wesentlich historischer
+        Aneinanderreihung die Hauptresultate der Forscher, von Lagrange und Poisson bis Jacobi
+        (und seinen Erklärern Donkin u. s. w.) mittheilt, freilich ohne auf die Genesis der
+        Begriffsbildungen näher einzugehen. Der klare Bericht würde auch erschöpfend geworden
+        sein, wenn die Entwickelungen Jacobi's damals schon vollständiger publicirt gewesen
+        wären.
+    </p>
+
+    <p>
+        Der Vorgang des Reproducirens und Producirens wiederholt sich nun an den
+        <em>numerischen</em> Entwickelungen der Störungstheorie und gipfelt wieder in einem
+        Berichte über Dynamik (Nr. 298, 1862), welcher auch eine Reihe weiterer dynamischer
+        Probleme in Betracht zieht, mit Newton beginnend im Wesentlichen alle classischen
+        Arbeiten berücksichtigt und auch heute noch lesenswerth ist. Diese Referate bilden einen
+        charakteristischen Zug in Cayley's Thätigkeit, die darauf gerichtet ist, die vorhandenen
+        Methoden und Resultate zu beherrschen und zugänglich zu machen: auch von der Redaction
+        dieser Annalen
+        <!-- page 478 (PDF 482) -->
+        wünschte er bei Gründung der neuen Zeitschrift die Aufnahme von Berichten über die
+        algebraisch-geometrischen Fortschritte, ein Wunsch, der in Deutschland später auf
+        andere Weise realisirt werden sollte. <mdash/> Die Thätigkeit dieser Periode bezieht sich
+        vornehmlich auf die Mondtheorie: auf die Messung der Längen in der beweglichen
+        Bahnebene (Nr. 212), auf die numerische Entwickelung der Störungsfunction nach Potenzen
+        des Entfernungsverhältnisses (Nr. 213) und der reciproken Entfernung nach wahren oder
+        nach mittleren Anomalien. Cayley wird nicht müde, neue Durchrechnungen vorzunehmen, wenn
+        etwa das Einführen einer neuen Variabeln eine Vereinfachung oder Klärung der Methode
+        verspricht, und seine Tafeln mit denen der übrigen Autoren zu vergleichen. Als eine
+        Frucht dieser Bemühungen erscheint (Nr. 221, 1862) die unabhängige Bestätigung der von
+        Adams erhaltenen periodischen und säcularen Glieder in der Länge des Mondes, welche von
+        der Veränderlichkeit der Excentricität der Sonnenbahn abhängen; insbesondere hat er das
+        wichtige säculare Glied gegenüber dem in der Plana'schen Theorie bestätigt, in welcher
+        Cayley später in der That mehrere Auslassungen entdeckt (Nr. 464, 468). Die
+        Störungsrechnungen hat C. 1872 (Nr. 479 ff.) noch einmal aufgenommen.
+    </p>
+
+    <p>
+        Mit <em>graphischen</em> Hülfsmitteln ist Cayley an zweierlei astronomische Aufgaben
+        herangetreten. Die eine ist die Bestimmung einer Planetenbahn aus drei Beobachtungen (Nr.
+        471, 472, 476; 1869). Es handelt sich darum, wenn der Brennpunkt der Bahn und drei Linien
+        im Raume gegeben sind, die Bahnebene durch zwei Zeitbedingungen zu bestimmen; Cayley
+        lässt je eine dieser Bedingungen aus und construirt auf der Sphäre die geometrischen
+        Oerter des Poles der Bahnebene, sowie die Oerter bei constanter Excentricität; wobei er
+        jeweils die kritischen Lagen für die Bahnebene aufsucht. Er greift das Problem nur für
+        specielle Lagen der drei zu treffenden Geraden an, discutirt die Curven numerisch und
+        stellt Zeichnungen her. <mdash/> Die zweite Aufgabe betrifft die Schatten- oder
+        Halbschattencurve, die auf der Erdoberfläche bei einer Sonnenfinsterniss entsteht; er
+        stellt sie in stereographischer Projection als Kreisenveloppe dar (Nr. 473<ndash/>477;
+        1870, und <pubtitle>Quart. J.</pubtitle> 15, 1878), eine übrigens schon von Moutard 1862
+        angegebene Construction. In Nr. 477 (<pubtitle>Mem. R. Astr. Soc.</pubtitle>) ist diese
+        Projection numerisch und zeichnerisch ausgeführt und giebt ein scharfes Bild der
+        Erscheinung; C. hält die Methode sogar für practisch verwerthbar. <mdash/> Offenbar sind
+        diese Veranschaulichungen für die geometrische Einsicht in Gebiete, die sonst nur
+        rechnerisch behandelt zu werden pflegen, sehr geeignet. <mdash/>
+    </p>
+
+    <!-- Original: a wider space between the paragraphs here -->
+    <p>
+        Die Werke Cayley's bieten nicht nur der Forschung unvergängliche Resultate und
+        fortwirkende Anregungen; sie liefern auch ein überreiches
+        <!-- page 479 (PDF 483) -->
+        <em>didaktisches</em> Material in den fast alle Gegenstände der elementaren und höheren
+        Betrachtungen umfassenden zahllosen kleinen Noten, Zusammenstellungen und Aufgaben, die
+        hauptsächlich im <q><pubtitle>Messenger of Math.</pubtitle></q> veröffentlicht, der
+        Prüfungsthätigkeit ihres Verfassers das Entstehen verdanken. Auch die kleinste der
+        Arbeiten ist lehrreich durch irgend eine neue Methode die Formeln anzupacken, durch
+        irgend eine Begriffsmodification, oder noch mehr durch die Art, aus ganz
+        <em>speciellen</em> Fällen zu <em>allgemeineren Schlüssen</em>, oft bis zu den
+        allgemeinsten, aufzusteigen. Was man von den Engländern überhaupt gesagt hat: <q>dass
+        sie geduldige Geister sind, deren Wesen auf Aneinanderreihen und Umspannen einer Menge
+        kleiner Thatsachen aufgeht, um daraus ein Gesetz zu finden <mdash/> die besten unter
+        ihnen sind aristotelische Köpfe <ellipsis/></q><!-- Original: footnote *) on page 479 --><fn xml:id="noether-1895-fn-brandes">G.
+        Brandes in <q><pubtitle>Menschen und Werke</pubtitle></q>, Essay über F. Nietzsche, p.
+        199.</fn>, trifft völlig auf Cayley zu: es liegt nicht in seiner Art, die Begriffe bis in
+        ihre letzten Elemente zu analysiren, aus wenigen Voraussetzungen ein System aufzubauen
+        oder seinen Entwickelungen eine allgemeingültige, alle Details von selbst
+        einschliessende Form zu geben. Meister aber ist er in der <em>empirischen</em>
+        Verwendung des Materials: wie er es in einem abstracten Gedanken vereinigt, diesen
+        generalisirt und dem rechnenden Versuch unterwirft, wie dann aus den neugewonnenen Daten
+        mit einem Schlage die allgemeine umfassende Idee erscheint, an deren nachträglicher
+        Bewährung durch die verificirende Rechnung Jahre der Arbeit gesetzt werden. So ist
+        Cayley der <em>Naturforscher</em> unter den Mathematikern. Auf seinem Wege ist er nicht
+        nur der Schöpfer der Invariantentheorie geworden; er hat durch seine projective
+        Massbestimmung sogar der <em>Philosophie</em> einen Dienst geleistet: denn da die
+        Zuordnung der Staudt'schen Würfe zu Doppelverhältnissen, wie F. Klein betonte, von
+        unserer Metrik unabhängig ist, so ergiebt sich die endgültige Unterordnung des
+        Metrischen unter das Projective, die Identität jener Massbestimmung mit der der
+        allgemeinen hypereuklidischen Geometrie im Raume constanter Krümmung (was schon bei
+        Beltrami, aber nur implicit, enthalten ist), und somit eine neue anschauliche
+        Versinnlichung der vom Parallelenaxiom unabhängigen Raumbegriffe.
+    </p>
+
+    <p>
+        <em>Stil</em> und <em>Darstellungsweise</em> Cayley's entsprechen völlig dieser
+        Schaffensart; ersterer ist schlicht und sachlich, giebt ohne viel Reflexionen die
+        Resultate und die Rechnungen wieder und ist in den Bezeichnungen oft plastisch;
+        letztere bringt gewöhnlich zunächst einen rechnerisch ausgeführten speciellen Fall, dann
+        ein allgemein ausgesprochenes Resultat, zuletzt dessen Verification. Für das letztere
+        Stück gilt dann wohl die der ganzen Darstellungsweise von Salmon zugelegte Bezeichnung
+        <q>synthetisch</q>, im Gegensatz zu einer organisch
+        <!-- page 480 (PDF 484) -->
+        verallgemeinernden Darlegung. Jedenfalls sind die Arbeiten so niedergeschrieben, wie sie
+        entstanden sind, mit weniger Rücksicht auf das Wie, als auf das Was; jede Anregung wird
+        ihm, bei seiner abstrahirenden Kraft und den ihm immer flüssigen Hülfsmitteln der
+        Analysis, sogleich zur That, entweder in besonderer Publication, oder doch in
+        vertrauensvoller brieflicher Mittheilung an den Urheber der Anregung; und auch die
+        Mittheilungen eines ausgedehnten vielseitigen wissenschaftlichen Verkehrs sind wohl im
+        wichtigeren Theil in spätere eigene Arbeiten oder in die Veröffentlichungen Anderer
+        übergegangen. Wir verdanken der Harmonie zwischen Denken und Thun, auf welcher die ganze
+        Persönlichkeit Cayley's ruht, auch den glücklichen Umstand, dass die volle mathematische
+        Gedankenarbeit dieses universalen Geistes uns aufgeschlossen vorliegt.
+    </p>
+
+    <!-- Original: dateline, indented, the place letter-spaced; a closing ornament follows -->
+    <p>
+        Erlangen, Juni 1895.
     </p>
 </chapter>
