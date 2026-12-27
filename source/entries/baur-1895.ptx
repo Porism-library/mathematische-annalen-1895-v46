@@ -202,9 +202,8 @@
             <md>
                 <mrow>N(\mathfrak{p}'_{x_0}) = N(\mathfrak{p}''_{x_0}) = N(\mathfrak{p}'''_{x_0}) = x - x_0,</mrow>
             </md>
-            und man erhält alle Primideale des Körpers <m>\Omega</m>, wenn man <m>x_0</m> alle Werthe durchlaufen lässt. Da hiernach <m>x - x_0</m> durch die drei Prim-
-            <!-- page 36 (PDF 40) -->
-            ideale <m>\mathfrak{p}^{(i)}_{x_0}</m> und nur durch diese theilbar ist, so ergiebt sich für das Hauptideal <m>\mathfrak{o}(x - x_0)</m> sofort die Factorenzerlegung
+            und man erhält alle Primideale des Körpers <m>\Omega</m>, wenn man <m>x_0</m> alle Werthe durchlaufen lässt. Da hiernach <m>x - x_0</m> durch die drei Primideale<!-- page 36 (PDF 40): "Prim-" ends page 35, "ideale" begins page 36 -->
+ <m>\mathfrak{p}^{(i)}_{x_0}</m> und nur durch diese theilbar ist, so ergiebt sich für das Hauptideal <m>\mathfrak{o}(x - x_0)</m> sofort die Factorenzerlegung
             <md>
                 <mrow xml:id="baur-1895-eq-17" number="yes">\mathfrak{o}(x - x_0) = \mathfrak{p}'_{x_0}\mathfrak{p}''_{x_0}\mathfrak{p}'''_{x_0}.</mrow>
             </md>
@@ -320,6 +319,8 @@
             <md>
                 <mrow xml:id="baur-1895-eq-26">\mathfrak{o}(x - d_3) = \mathfrak{d}_3^2\mathfrak{d}_3'. \tag{26}</mrow>
             </md>
+        </p>
+        <p>
             Wir können also unser Resultat dahin zusammenfassen:
         </p>
         <!-- Unnumbered statement, set in italics without a heading; also the "Satze Seite 38" cited on page 41 (PDF 45). -->
@@ -692,7 +693,7 @@
             Daraus folgt dann, dass auch die Functionen
             <md>
                 <mrow xml:id="baur-1895-eq-55">\eta \amp = \frac{h_5y + h_6y_4}{D},</mrow>
-                <mrow>\zeta \amp = my_4 + n\eta = \frac{nh_5y + y_4}{D},</mrow>
+                <mrow>\xi \amp = my_4 + n\eta = \frac{nh_5y + y_4}{D},</mrow>
                 <mrow>\lambda \amp = \frac{ly + y_4}{D} \tag{55}</mrow>
             </md>
             algebraisch ganz sind, wenn <m>h_5</m>, <m>h_6</m>, <m>l</m> bezüglich die mod. <m>D</m> genommenen kleinsten Reste der mit <m>D</m> theilerfremden ganzen rationalen Functionen <m>-9h_4</m>, <m>6Bh_2</m> und <m>nh_5</m> bedeuten, wobei <m>m</m> und <m>n</m> als ganze rationale Functionen von <m>x</m> so bestimmt werden, dass
@@ -1204,6 +1205,8 @@
             <md>
                 <mrow>w_x = 6r_2 - 2(\alpha_1' + \beta' + \delta') = 6 \cdot 3 - 2(1 + 1 + 1) = 12.</mrow>
             </md>
+        </p>
+        <p>
             Da
             <md>
                 <mrow>-\Delta(\mathfrak{o}) \amp = A_1A_2^2B^2\Delta_3 = x\Delta_3,</mrow>
@@ -1297,6 +1300,8 @@
                 <mrow>\amp \alpha_1' = 1, \quad \beta' = 0, \quad \delta' = 2,</mrow>
                 <mrow>w_x \amp = 6 \cdot 3 - 2(1 + 2) = 12.</mrow>
             </md>
+        </p>
+        <p>
             Aber aus
             <md>
                 <mrow>\bar{y}_4 = y_4 \cdot \bar{x}^5</mrow>
