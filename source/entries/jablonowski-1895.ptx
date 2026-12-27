@@ -1,8 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jablonowski-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preisaufgabe der Fürstlich Jablonowski'schen Gesellschaft</title>
+    <!-- No byline is printed; the author is the one named in the survey (the society that sets the prize). -->
     <author>Fürstlich Jablonowski'sche Gesellschaft</author>
+
+    <!-- page 319 (PDF 323) -->
+    <!-- Original: the line below is set in small type, centred, under the title. -->
+    <p xml:id="jablonowski-1895-announced">
+        (Bekannt gemacht im Jahresbericht der Gesellschaft Leipzig im März 1895).
+    </p>
+    <!-- Original: a short centred rule, then the centred bold heading "Für das Jahr 1898." -->
+
+    <paragraphs xml:id="jablonowski-1895-1898">
+        <title>Für das Jahr 1898</title>
+        <p>
+            Da die von Poisson, Green, Gauss, Dirichlet u. A. gegebene Theorie der dem Newton'schen Gesetze entsprechenden Kräfte einen der wichtigsten Theile der ganzen mathematischen Physik repräsentirt, andererseits aber die absolute Gültigkeit des Newton'schen Gesetzes (namentlich für sehr kleine und für sehr grosse Entfernungen) mancherlei Bedenken ausgesetzt ist, so liegt der Gedanke nahe, die Theorie der Fernwirkungen in grösserer Allgemeinheit zu entwickeln und dabei, neben dem Newton'schen, auch andere Gesetze der Fernwirkung in Betracht zu ziehen.
+        </p>
+        <p>
+            Ein solcher Versuch ist schon im Jahre 1832 von Green gemacht worden in seinen <articletitle>Mathematical Investigations concerning the Laws of the Equilibrium of Fluids analogous to the Electric Fluid</articletitle><!-- Original: footnote *) on page 319 --><fn xml:id="jablonowski-1895-fn-green"><pubtitle>Transactions of the Cambridge Philos. Society</pubtitle> 1833, wieder abgedruckt in den <pubtitle>Mathematical Papers of G. Green</pubtitle>, p. 117<ndash/>183.</fn>. Statt der Newton'schen Kräfte vom Gesetze <m>\frac{1}{r^2}</m> werden dort ganz allgemein Kräfte vom Gesetze <m>\frac{1}{r^n}</m> in Betracht gezogen. Doch zeigen sich in jener ebenso wichtigen wie scharfsinnigen Abhandlung mancherlei Lücken und Unklarheiten, auf welche Green zum Theil schon selbst aufmerksam gemacht hat. Auch sind daselbst gewisse Aufgaben (wie z. B. die Aufgabe der elektrischen Vertheilung in einem Ellipsoid oder in einer Kreisscheibe) nur ganz beiläufig besprochen worden. Demgemäss wünscht die Gesellschaft
+        </p>
+        <!-- Original: the prize question is set indented, in spaced-out (gesperrt) type. -->
+        <blockquote>
+            <p>
+                <em>eine wirkliche Lösung dieser von Green in seiner Abhandlung nur angedeuteten Aufgaben, so wie auch die Ausfüllung und Aufklärung der in der genannten Schrift vorhandenen Lücken und Dunkelheiten.</em>
+            </p>
+        </blockquote>
+        <p>
+            Preis 1000 Mark.
+        </p>
+    </paragraphs>
+
+    <!-- Original: a short centred rule. -->
     <p>
-        Not yet transcribed (printed pages 319-320).
+        Die anonym einzureichenden Bewerbungsschriften sind, wo nicht die Gesellschaft im besondern Falle ausdrücklich den Gebrauch einer
+        <!-- page 320 (PDF 324) -->
+        andern Sprache gestattet, in <em>deutscher</em>, <em>lateinischer</em> oder <em>französischer</em> Sprache zu verfassen, müssen deutlich geschrieben und <em>paginirt</em>, ferner mit einem <em>Motto</em> versehen und von einem <em>versiegelten Umschlage</em> begleitet sein, welcher auf der Aussenseite das Motto der Arbeit trägt, inwendig den Namen und Wohnort des Verfassers angiebt. Jede Bewerbungsschrift muss auf dem Titelblatte die Angabe einer Adresse enthalten, an welche die Arbeit für den Fall, dass sie nicht preiswürdig befunden wird, zurückzusenden ist. Die Zeit der Einsendung endet mit dem 30. <em>November des angegebenen Jahres</em>, und die Zusendung ist an den Sekretär der Gesellschaft zu richten. Die Resultate der Prüfung der eingegangenen Schriften werden durch die <pubtitle>Leipziger Zeitung</pubtitle> im März oder April des folgenden Jahres bekannt gemacht. Die gekrönten Bewerbungsschriften werden Eigenthum der Gesellschaft.
     </p>
 </chapter>
