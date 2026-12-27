@@ -1,0 +1,45 @@
+entry: holder-1895
+decisions:
+  - pdf_page: 326
+    where: "the word \"nichtcyklische\" (also PDF 367, 368, 370, 423)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page plainly prints \"nichtcyklische\" (printed p. 322, line 15). The \"nichteyklische\" the check counted elsewhere is OCR damage (c read as e), not the book's spelling."
+  - pdf_page: 337
+    where: "every \\geqq in the entry (first: § 6, \"n ≧ 5\")"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the sign with a double bar under it (≧), and so do PDF 349 and the other places. \\geqq is the exact glyph. The conventions only list doubtful glyphs, and this one isn't doubtful, so no new rule is needed."
+  - pdf_page: 366
+    where: "every \\leqq in the entry (e.g. § 23, \"1 ≦ β ≦ α − 1\")"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints ≦ with a double bar under it. \\leqq is the exact glyph, and it matches the \\geqq of the same font."
+  - pdf_page: 349
+    where: "§ 11, first display, upper row x_α"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the subscript is a small, badly inked glyph that looks somewhat like an italic u. The same substitution is printed again on PDF 364, where it is clearly x_α. The letter u appears nowhere in this context, and the lower row is a function of α. The sense is not in doubt, so the reading α stands. The file is unchanged."
+  - pdf_page: 403
+    where: "§ 48 heading, \"Ordnuug\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The heading really prints \"Ordnuug\" (a turned n). The file keeps it as printed, with a comment saying so, as the conventions ask for misprints."
+  - pdf_page: 409
+    where: "§ 51, system (90), first line, U^{-1}SU = STS^2TS^4"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The last exponent looks like a 1. But in (92), (93) and the table on PDF 422 the same broken superscript stands where 4 is meant and is read as 4. The isomorphism J' of § 49 also requires STS^2TS^4. So this is this font's damaged 4, not a printed misprint. The file already reads 4 and has a comment explaining it. Nothing changed."
+summary: "I checked all six findings on the page images and rejected them all: the transcription already matches the scan (nichtcyklische, Ordnuug kept as a misprint, ≧/≦ as \\geqq/\\leqq). The two doubtful glyphs, x_α on PDF 349 and the 4 in (90) on PDF 409, are settled by the same formulas printed clearly elsewhere. The entry file is unchanged."
