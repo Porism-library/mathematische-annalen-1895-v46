@@ -1,0 +1,52 @@
+entry: contents
+decisions:
+  - pdf_page: 3
+    where: "Netto entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dots after 'Satz' are the evenly spaced dot leaders; no title on the page ends in its own full stop (cf. Baur 'Functionenkörper . .'), and leaders are not transcribed"
+  - pdf_page: 3
+    where: "Second Noether entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dot after 'gehen' is the first dot leader, spaced like the rest; no separate full stop"
+  - pdf_page: 3
+    where: "First Picard entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dot after 'linéaires' is the first dot leader, spaced like the rest; no separate full stop"
+  - pdf_page: 4
+    where: "Preisaufgabe entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dot after 'Gesellschaft' starts the dot leaders that run to the page number 319; the list prints no terminal stops on titles"
+  - pdf_page: 4
+    where: "Reye entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dot after 'Gebilde' starts the dot leaders that run to the page number 423; no separate full stop"
+  - pdf_page: 4
+    where: "Runge entry, end of title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the dot after 'gleichungen' starts the dot leaders that run to the page number 167; no separate full stop"
+  - pdf_page: 4
+    where: "Taber entry, the word \"Automorphic\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page clearly prints the English title 'On the Automorphic Linear Transformation ...'; 'Automorphic' is correct, not OCR damage"
+summary: "All seven findings rejected after checking the page: the six 'missing full stops' are the first dots of the leader rows, and 'Automorphic' is printed as such in Taber's English title. The transcription is unchanged."

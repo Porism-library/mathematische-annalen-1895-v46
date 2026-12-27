@@ -1,7 +1,157 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="contents" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Inhalt des sechsundvierzigsten Bandes</title>
+    <!-- page III (PDF 3) -->
     <p>
-        Not yet transcribed (printed pages III-IV).
+        (In alphabetischer Ordnung.)
     </p>
+    <!-- The list is set as one table for each printed page.  The author's name is bold in   -->
+    <!-- the original (rendered with alert); the column "Seite" gives the article's first     -->
+    <!-- printed page, each linked to the article.  The original's ditto rules for a second   -->
+    <!-- article by the same author ("________ ________") are kept as two pairs of em dashes. -->
+    <tabular>
+        <col width="88%"/>
+        <col halign="right" width="12%"/>
+        <row>
+            <cell/>
+            <cell>Seite</cell>
+        </row>
+        <row>
+            <cell><alert>Baur, Ludwig,</alert> in Darmstadt. Aufstellung eines vollständigen Systems von Differentialen erster Gattung in einem cubischen Functionenkörper</cell>
+            <cell><xref ref="baur-1895" text="custom">31</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Beke, Emanuel,</alert> in Budapest. Ueber die allgemeinste Differentialresolvente der homogenen linearen Differentialgleichungen</cell>
+            <cell><xref ref="beke-1895" text="custom">557</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Cantor, Georg,</alert> in Halle a./S. Beiträge zur Begründung der transfiniten Mengenlehre</cell>
+            <cell><xref ref="cantor-1895" text="custom">481</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Enriques, Federigo,</alert> in Bologna. Sui sistemi lineari di superficie algebriche ad intersezioni variabili iperelittiche</cell>
+            <cell><xref ref="enriques-1895" text="custom">179</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Gordan, Paul,</alert> in Erlangen. Ueber unverzweigte lineare Differentialgleichungen der zweiten Ordnung auf ebenen Curven vierten Grades</cell>
+            <cell><xref ref="gordan-1895" text="custom">606</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Hilbert, David,</alert> in Göttingen. Ueber die gerade Linie als kürzeste Verbindung zweier Punkte</cell>
+            <cell><xref ref="hilbert-1895" text="custom">91</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Hoyer, P.,</alert> in Schnepfenthal bei Waltershausen. Verallgemeinerung zweier Sätze aus der Theorie der Substitutionengruppen</cell>
+            <cell><xref ref="hoyer-1895" text="custom">539</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Hölder, Otto,</alert> in Tübingen. Bildung zusammengesetzter Gruppen</cell>
+            <cell><xref ref="holder-1895" text="custom">321</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Hurwitz, A.,</alert> in Zürich. Ueber die Bedingungen, unter welchen eine Gleichung nur Wurzeln mit negativen reellen Theilen besitzt</cell>
+            <cell><xref ref="hurwitz-1895" text="custom">273</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Klein, Felix,</alert> in Göttingen. Autographirte Vorlesungshefte, II.</cell>
+            <cell><xref ref="klein-1895" text="custom">77</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Kohn, Gustav,</alert> in Wien. Ueber die Erweiterung eines Grundbegriffs der Geometrie der Lage</cell>
+            <cell><xref ref="kohn-1895" text="custom">285</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Krazer, A.,</alert> in Strassburg i./E. Die quadratische Transformation der Thetafunctionen</cell>
+            <cell><xref ref="krazer-1895" text="custom">442</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Netto, Eugen,</alert> in Giessen. Ueber einen Lüroth-Gordan'schen Satz</cell>
+            <cell><xref ref="netto-1895" text="custom">310</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Noether, M.,</alert> in Erlangen. Arthur Cayley</cell>
+            <cell><xref ref="noether-1895" text="custom">462</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/> <mdash/><mdash/> Note über die Siebensysteme von Kegelschnitten, welche durch die Berührungspunkte der Doppeltangenten einer ebenen Curve vierter Ordnung gehen</cell>
+            <cell><xref ref="noether-1895-2" text="custom">545</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Picard, Émile,</alert> in Paris. Sur les groupes de transformations des équations différentielles linéaires</cell>
+            <cell><xref ref="picard-1895" text="custom">161</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/> <mdash/><mdash/> Sur les points singuliers des équations différentielles du premier ordre</cell>
+            <cell><xref ref="picard-1895-2" text="custom">521</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Pochhammer, L.,</alert> in Kiel. Ueber die Differentialgleichungen der <m>F</m>-Reihen dritter Ordnung</cell>
+            <cell><xref ref="pochhammer-1895" text="custom">584</xref></cell>
+        </row>
+    </tabular>
+    <!-- page IV (PDF 4) -->
+    <tabular>
+        <col width="88%"/>
+        <col halign="right" width="12%"/>
+        <row>
+            <cell/>
+            <cell>Seite</cell>
+        </row>
+        <row>
+            <cell><alert>Preisaufgabe</alert> der Fürstlich Jablonowski'schen Gesellschaft</cell>
+            <cell><xref ref="jablonowski-1895" text="custom">319</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Réthy, M.,</alert> in Budapest. Strahlformen incompressibler reibungsloser Flüssigkeiten</cell>
+            <cell><xref ref="rethy-1895" text="custom">249</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Reye, Th.,</alert> in Strassburg i./E. Ueber die focalen Eigenschaften collinearer Gebilde</cell>
+            <cell><xref ref="reye-1895" text="custom">423</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Ritter, Ernst.</alert> †. Die Stetigkeit der automorphen Functionen bei stetiger Abänderung des Fundamentalbereichs</cell>
+            <cell><xref ref="ritter-1895" text="custom">200</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Runge, C.,</alert> in Hannover. Ueber die numerische Auflösung von Differentialgleichungen</cell>
+            <cell><xref ref="runge-1895" text="custom">167</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Schilling, Fritz,</alert> in Aachen. Die geometrische Theorie der Schwarz'schen <m>s</m>-Function für complexe Exponenten I</cell>
+            <cell><xref ref="schilling-1895" text="custom">62</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/> <mdash/><mdash/> Die geometrische Theorie der Schwarz'schen <m>s</m>-Function für complexe Exponenten II</cell>
+            <cell><xref ref="schilling-1895-2" text="custom">529</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Schröder, Ernst,</alert> in Karlsruhe. Note über die Algebra der binären Relative</cell>
+            <cell><xref ref="schroder-1895" text="custom">144</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Stäckel, Paul,</alert> in Halle a./S. Ueber arithmetische Eigenschaften analytischer Functionen</cell>
+            <cell><xref ref="stackel-1895" text="custom">513</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Taber, Henry,</alert> in Worcester, Mass. On the Automorphic Linear Transformation of an Alternate Bilinear Form</cell>
+            <cell><xref ref="taber-1895" text="custom">561</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Voss, A.,</alert> in Würzburg. Ueber isometrische Flächen</cell>
+            <cell><xref ref="voss-1895" text="custom">97</xref></cell>
+        </row>
+        <row>
+            <cell><mdash/><mdash/> <mdash/><mdash/> Ueber conforme Abbildung</cell>
+            <cell><xref ref="voss-1895-2" text="custom">133</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Weber, Eduard v.,</alert> in München. Die singulären Lösungen der partiellen Differentialgleichungen mit 3 Variabeln</cell>
+            <cell><xref ref="weber-1895" text="custom">1</xref></cell>
+        </row>
+        <row>
+            <cell><alert>Winston, M.,</alert> in Göttingen. Eine Bemerkung zur Theorie der hypergeometrischen Function</cell>
+            <cell><xref ref="winston-1895" text="custom">159</xref></cell>
+        </row>
+    </tabular>
 </preface>
