@@ -619,14 +619,14 @@
             <cell/>
             <cell/>
         </row>
-        <row bottom="minor">
+        <row bottom="major">
             <cell/>
             <cell>11</cell>
             <cell>20</cell>
             <cell/>
             <cell/>
         </row>
-        <row bottom="major">
+        <row>
             <cell>0.4</cell>
             <cell>1.0854</cell>
             <cell>0.4175</cell>
