@@ -454,8 +454,9 @@
                 <mrow xml:id="cantor-1895-s5-eq-5">E_\nu \amp = (E_{\nu-1}, e_\nu) = (e_0, e_1, \ldots e_\nu). \tag{5}</mrow>
             </md>
             Aus der Summendefinition in <xref ref="cantor-1895-s3" text="custom">§ 3</xref> folgt:
+            <!-- Misprint kept as printed: the page sets only one bar over E_{ν-1} on the right (a cardinal number, so two bars are meant). -->
             <md xml:id="cantor-1895-s5-eq-6">
-                \overline{\overline{E}}_\nu = \overline{\overline{E}}_{\nu-1} + 1, \tag{6}
+                \overline{\overline{E}}_\nu = \overline{E}_{\nu-1} + 1, \tag{6}
             </md>
             d. h. jede endliche Cardinalzahl (ausser 1) ist die Summe aus der nächst vorhergehenden und 1.
         </p>
@@ -1649,8 +1650,8 @@
                     Vergleichen wir ein Element <m>r</m> von <m>R</m> mit einem nicht zu <m>R</m> gehörigen Elemente <m>x_0</m> von <m>X</m>; die zugehörigen Elemente von <m>M</m> seien <m>s</m> und <m>m_0</m>.
                 </p>
                 <p>
-                    <!-- Signs as printed: straight < > between real numbers (r, x_0), curved ≺ ≻ between elements of M. -->
-                    Ist <m>r \lt x_0</m>, so giebt es eine steigende Fundamentalreihe <m>\{r_{\varkappa_\nu}\}</m>, welche von <m>x_0</m> begrenzt wird, und es ist von einem gewissen <m>\nu_0</m> an
+                    <!-- Signs as printed: straight < > between real numbers (r, x_0), curved ≺ ≻ between elements of M; but in "Ist r ≺ x_0" the page sets the narrow curved sign, as in "s ≺ m_0" below, so \prec is kept here as printed. -->
+                    Ist <m>r \prec x_0</m>, so giebt es eine steigende Fundamentalreihe <m>\{r_{\varkappa_\nu}\}</m>, welche von <m>x_0</m> begrenzt wird, und es ist von einem gewissen <m>\nu_0</m> an
                     <md>
                         r \lt r_{\varkappa_\nu} \quad \text{für} \quad \nu \geq \nu_0.
                     </md>
