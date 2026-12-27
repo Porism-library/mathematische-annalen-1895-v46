@@ -1,8 +1,233 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="beke-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 557 (PDF 561) -->
     <title>Ueber die allgemeinste Differentialresolvente der homogenen linearen Differentialgleichungen</title>
+    <!-- Byline as printed: "Von Emanuel Beke in Budapest." -->
     <author>Emanuel Beke</author>
+
     <p>
-        Not yet transcribed (printed pages 557-560).
+        Der Grundgedanke des Herrn Picard bei der gruppentheoretischen Behandlung der homogenen
+        linearen Differentialgleichungen liegt darin, dass man <mdash/> ebenso wie bei der
+        Galois<rsq/>schen Theorie der algebraischen Gleichungen <mdash/> eine Function der
+        Fundamentallösungen der Differentialgleichung bildet, welche <em>nur</em> die identische
+        Transformation der homogenen linearen Gruppe zulässt.<fn xml:id="beke-1895-fn-1">Picard,
+        <pubtitle>Comptes rendus</pubtitle> 1883. <pubtitle>Annales de Toulouse</pubtitle> 1887.
+        <pubtitle>Comptes rendus</pubtitle> 1894. <xref ref="picard-1895" text="custom">Annalen Bd. 46</xref>.</fn>
+    </p>
+
+    <p>
+        In der Theorie der algebraischen Gleichungen muss man beweisen, dass sich eine
+        Galois<rsq/>sche Function, d. h. eine rationale Function der Wurzeln einer ganz
+        beliebigen Gleichung, welche bei einer jeden Substitution ihren Werth verändert, immer
+        bilden lässt, wenn nur unter den Wurzeln keine zwei gleichwerthige
+        vorkommen<fn xml:id="beke-1895-fn-2">Ein einfacher Beweis dieses Satzes findet sich in
+        H. Webers <pubtitle>Algebra</pubtitle> p. 457.</fn>. Wir stellen uns hier die ähnliche
+        Aufgabe, welche als eine Ergänzung der gruppentheoretischen Auffassung der homogenen
+        linearen Differentialgleichung dienen soll. Wir wollen nämlich beweisen, dass sich immer
+        eine Function der Fundamentallösungen bilden lässt, welche bei einer jeden homogenen
+        linearen Transformation derselben Lösungen ihren Werth verändert. <mdash/>
+    </p>
+
+    <p>
+        Nehmen wir an, dass
+        <md xml:id="beke-1895-eq-1" number="yes">
+            x_1, x_2, \dots x_n
+        </md>
+        ein System von Fundamentallösungen der homogenen linearen Differentialgleichung
+        <md xml:id="beke-1895-eq-2" number="yes">
+            x^{(n)} + p_1 x^{(n-1)} + \cdots + p_n x = 0
+        </md>
+        darstellen. Wir müssen zeigen, dass man immer solche <m>n</m> Functionen
+        <md xml:id="beke-1895-eq-3" number="yes">
+            u_1 u_2 \dots u_n
+        </md>
+        <!-- page 558 (PDF 562) -->
+        der unabhängigen Veränderlichen <m>t</m> findet, dass die, von Herrn Picard benutzte
+        Resolvente<fn xml:id="beke-1895-fn-3">Eigentlich kommt die Resolvente in dieser Gestalt
+        zuerst bei Herrn Versiot vor. <pubtitle>Annales de l<rsq/>École normal</pubtitle> 1892.
+        Herr Picard betrachtet auch die Differentialquotienten der Fundamentallösungen.</fn>
+        <!-- "Versiot" and "normal" as printed (zoomed). -->
+        <md xml:id="beke-1895-eq-4" number="yes">
+            V = u_1 x_1 + u_2 x_2 + \cdots + u_n x_n
+        </md>
+        <em>wirklich</em> verschiedene Werthe annimmt, wenn man die Functionen <m>x</m>
+        verschiedenen linearen Substitutionen unterwirft.
+    </p>
+
+    <p>
+        Wenn man die Functionen <m>x_1 x_2 \dots x_n</m> zuerst der homogenen linearen
+        Transformation
+        <md>
+            <mrow>\bar{x}_i = a_{i1} x_1 + a_{i2} x_2 + \cdots + a_{in} x_n</mrow>
+            <mrow>(i = 1, 2, \dots n),</mrow>
+        </md>
+        dann der Transformation
+        <md>
+            \bar{\bar{x}}_i = a'_{i1} x_1 + a'_{i2} x_2 + \cdots + a'_{in} x_n
+        </md>
+        unterwirft, erhalten wir aus <m>V</m> zuerst die bilineare Form:
+        <!-- The sum is printed with limits 1 and n and with "i,k" set beside the sign at its upper right. -->
+        <md xml:id="beke-1895-eq-5" number="yes">
+            \overline{V} = \sum_{1}^{n}{}^{i,k} a_{ik} u_i x_k
+        </md>
+        dann wieder die Form:
+        <md>
+            \overline{\overline{V}} = \sum_{1}^{n}{}^{i,k} a'_{ik} u_i x_k .
+        </md>
+        Wir müssen also beweisen, dass sich die Functionen <xref ref="beke-1895-eq-3"/> so
+        bestimmen lassen, dass die Gleichung:
+        <md xml:id="beke-1895-eq-6" number="yes">
+            \sum u_i x_k (a_{ik} - a'_{ik}) = 0
+        </md>
+        nur dann bestehen kann, wenn einzeln:
+        <md>
+            <mrow xml:id="beke-1895-eq-7" number="yes">a_{ik} = a'_{ik}</mrow>
+            <mrow>(i, k = 1, 2, \dots n).</mrow>
+        </md>
+    </p>
+
+    <p>
+        Nehmen wir an, dass der Punkt <m>t = 0</m> ein gewöhnlicher Punkt der
+        Differentialgleichung <xref ref="beke-1895-eq-2"/> sei, was wir, wie bekannt, durch eine
+        Transformation der Gleichung <xref ref="beke-1895-eq-2"/> immer erreichen können. Dann
+        ist bekanntlich eine jede Lösung der Differentialgleichung in der Umgebung des Punktes
+        <m>t = 0</m> in eine gewöhnliche Potenzreihe entwickelbar in der Form:
+        <md>
+            <mrow xml:id="beke-1895-eq-8" number="yes">x_k = r_{k0} + r_{k1} t + r_{k2} t^2 + \cdots</mrow>
+            <mrow>(k = 1, 2, \dots n).</mrow>
+        </md>
+        Nehmen wir die Functionen <m>u</m> auch in Gestalt von Potenzreihen an:
+        <md>
+            <mrow xml:id="beke-1895-eq-9" number="yes">u_i = m_{i0} + m_{i1} t + m_{i2} t^2 + \cdots</mrow>
+            <mrow>(i = 1, 2, \dots n).</mrow>
+        </md>
+        <!-- page 559 (PDF 563) -->
+        Dann erhalten wir aus der Gleichung <xref ref="beke-1895-eq-6"/> ein unendliches
+        lineares Gleichungssystem für die <m>n^2</m> Grössen:
+        <md xml:id="beke-1895-eq-10" number="yes">
+            a_{ik} - a'_{ik} .
+        </md>
+    </p>
+
+    <p>
+        Nehmen wir an, dass nicht sämmtliche
+        <md>
+            r_{k0}
+        </md>
+        verschwinden, dann sind die ersten <m>n^2</m> Gleichungen:
+        <!-- The label (11) is printed beside the first row of dots. -->
+        <!-- Last row: the second term is printed m_{i1} r_{ks} (zoomed); kept as printed. -->
+        <md>
+            <mrow>\sum m_{i0} r_{k0} (a_{ik} - a'_{ik}) = 0,</mrow>
+            <mrow>\sum (m_{i0} r_{k1} + m_{i1} r_{k0}) (a_{ik} - a'_{ik}) = 0,</mrow>
+            <mrow xml:id="beke-1895-eq-11" number="yes">\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+            <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+            <mrow>\sum (m_{i0} r_{ks} + m_{i1} r_{ks} + \cdots + m_{is} r_{k0}) (a_{ik} - a'_{ik}) = 0,</mrow>
+        </md>
+        wo wir statt <m>n^2 - 1</m> der Kürze halber <m>s</m> setzten. <mdash/>
+    </p>
+
+    <p>
+        Um den angezeigten Satz zu beweisen, d. h. um zu zeigen, dass dieses Gleichungssystem
+        nur die Lösung
+        <md>
+            a_{ik} - a'_{ik} = 0
+        </md>
+        zulässt, müssen wir zeigen, dass die Determinante von <xref ref="beke-1895-eq-11"/>
+        nicht identisch d. h. nicht für eine jede Wahl der Grössen <m>m</m> verschwinden kann.
+        Zu diesem Zwecke zeigen wir, dass diese Determinante bei einer bestimmten Wahl der
+        Grösse <m>m</m> nicht verschwindet.
+    </p>
+
+    <p>
+        Wir setzen sämmtliche Coefficienten von <m>u_i</m> gleich 0, ausgenommen
+        <m>m_{i,(i-1)n}</m> welche wir von 0 verschieden annehmen.
+    </p>
+
+    <p>
+        Es sind also von 0 verschieden angenommen:
+        <!-- The label is printed "(12" without its closing parenthesis. -->
+        <md xml:id="beke-1895-eq-12" number="yes">
+            m_{10},\ m_{2n};\ m_{3\,2n},\ .\,.\,,\ m_{n,n^2-n} .
+        </md>
+        Wenn wir der Einfachheit halber diese Coefficienten gleich 1 setzen, dann reducirt sich
+        die Determinante des Gleichungssystems <xref ref="beke-1895-eq-11"/> auf die
+        <m>n^{\text{te}}</m> Potenz von
+        <md xml:id="beke-1895-eq-13" number="yes">
+            \begin{vmatrix}
+            r_{10}, &amp; r_{20}, &amp; \dots\ r_{n0}\\
+            r_{11}, &amp; r_{21}, &amp; \dots\ r_{n1}\\
+            r_{12}, &amp; r_{22}, &amp; \dots\ r_{n2}\\
+            \cdot\ , &amp; \cdot\ , &amp; \cdot\;\cdot\;\cdot\;\;\cdot\\
+            r_{1n-1}, &amp; r_{2n-1}, &amp; \dots\ r_{n,n-1}
+            \end{vmatrix} .
+        </md>
+        Nun ist aber diese Determinante von einem Zahlenfactor abgesehen, die Determinante des
+        Fundamentalsystems, d. h.:
+        <md>
+            \begin{vmatrix}
+            x_1 &amp; x_2 &amp; \dots\ x_n\\
+            x_1' &amp; x_2' &amp; \dots\ x_n'\\
+            \cdot &amp; \cdot &amp; \cdot\;\cdot\;\cdot\;\cdot\\
+            \cdot &amp; \cdot &amp; \cdot\;\cdot\;\cdot\;\cdot\\
+            x_1^{(n-1)} &amp; x_2^{(n-1)} &amp; \dots\ x_n^{(n-1)}
+            \end{vmatrix}
+        </md>
+        <!-- page 560 (PDF 564) -->
+        bei <m>t = 0</m>. Da aber der Punkt <m>t = 0</m> ein gewöhnlicher Punkt der Gleichung
+        <xref ref="beke-1895-eq-2"/> ist, so kann die Determinante, welche den Werth
+        <md>
+            C e^{-\int p_1\, dt}
+        </md>
+        hat, nur dann verschwinden, wenn <m>C = 0</m> ist. Dann wäre aber das System
+        <xref ref="beke-1895-eq-1"/> kein Fundamentalsystem. Die Determinante <m>R</m> ist also
+        von 0 verschieden. Damit haben wir bewiesen, dass die <m>n^2</m> Gleichungen
+        <xref ref="beke-1895-eq-7"/> bestehen müssen. <mdash/>
+    </p>
+
+    <p>
+        Die Functionen <m>u</m> haben in diesem speciellen Falle eine sehr einfache Form, da
+        <md>
+            u_k = t^{(k-1)n}
+        </md>
+        ist. <mdash/>
+    </p>
+
+    <p>
+        Wenn wir die Functionen <m>u</m> in dieser Gestalt wählen, dann können wir die homogene
+        lineare Differentialgleichung <m>n^{2\,\text{ter}}</m> Ordnung, der die Function
+        <m>V</m> genügt, und welche wir nach der, von Herrn F. Klein in seinen Vorlesungen
+        benutzten Bezeichnung <em>Differentialresolvente</em> nennen, wenigstens in den
+        einfachsten Fällen, leicht bilden. So ist diese Differentialresolvente im Falle
+        <m>n = 2</m>, wenn die lineare Differentialgleichung zweiter Ordnung diese Gestalt:
+        <md>
+            x'' = q x
+        </md>
+        hat, die Folgende:
+        <md>
+            \begin{vmatrix}
+            V &amp; 1 &amp; t^2 &amp; 0 &amp; 0\\
+            V' &amp; 0 &amp; 2t &amp; 1 &amp; t^2\\
+            V'' &amp; q &amp; 2 + t^2 q &amp; 0 &amp; 4t\\
+            V''' &amp; q' &amp; 6tq + t^2 q' &amp; q &amp; 6 + t^2 q\\
+            V^{\mathrm{IV}} &amp; q'' + q^2 &amp; 12q + 8tq' + t^2 q^2 + t^2 q'', &amp; 2q', &amp; 8tq + 2t^2 q'
+            \end{vmatrix} = 0,
+        </md>
+        oder ausgerechnet:
+        <md>
+            P_0 V^{\mathrm{IV}} + P_1 V''' + P_2 V'' + P_3 V' + P_4 V = 0
+        </md>
+        wo:
+        <md>
+            <mrow>P_0 = 3 - 4t^2 q,</mrow>
+            <mrow>P_1 = 4(2tq + t^2 q'),</mrow>
+            <mrow>P_2 = 4(t^2 q^2 - 9q - 3tq'),</mrow>
+            <mrow>P_3 = 2t^2 q q' - 4tq^2 - 3q',</mrow>
+            <mrow>P_4 = 6q^2 - 5tqq' - 4t^2 q'^2 - 3q'' + 4t^2 q q''.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Budapest, im März 1895.
     </p>
 </chapter>
