@@ -1,8 +1,353 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="stackel-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 513 (PDF 517) -->
     <title>Ueber arithmetische Eigenschaften analytischer Functionen</title>
+    <!-- Byline as printed: "Von Paul Stäckel in Halle a./S." -->
     <author>Paul Stäckel</author>
-    <p>
-        Not yet transcribed (printed pages 513-520).
-    </p>
+
+    <!-- The article is divided into two numbered parts with centred headings "1." and "2." and no titles; they are sections with empty titles.  Spaced-out (gesperrt) words and names are written as em.  The multiplication point printed on the baseline ("1 . 2", "u_ν . x_ν") is kept as a period. -->
+
+    <!-- Original: 1. -->
+    <section xml:id="stackel-1895-s1">
+        <title/>
+        <!-- Original: bold run-in heading "Theorem.", statement in italic, with spaced-out words. -->
+        <theorem xml:id="stackel-1895-theorem">
+            <statement>
+                <p>
+                    Es mögen <m>x_0, x_1, \ldots, x_\nu, \ldots</m> die Punkte einer beliebigen <em>abzählbaren</em> Punktmenge im Gebiete der unbeschränkt veränderlichen complexen Grösse <m>x</m> bezeichnen, während <m>Q</m> irgend eine in dieser Ebene <em>überalldichte</em> Punktmenge bedeuten soll. Dann giebt es stets unendlich viele <em>eindeutige analytische Functionen</em> <m>f(x)</m>, die für alle Argumente <m>x_0, x_1, \ldots</m> der Menge <m>P</m> nur Werthe aus der Menge <m>Q</m> annehmen.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: "Beweis." spaced out, run-in. -->
+        <proof>
+            <p>
+                Man bilde die ganzen rationalen Functionen:
+                <md>
+                    <mrow>\varphi_0(x) = 1,</mrow>
+                    <mrow>\varphi_1(x) = x - x_0,</mrow>
+                    <mrow>\varphi_2(x) = (x - x_0)(x - x_1),</mrow>
+                    <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+                    <mrow>\varphi_\nu(x) = (x - x_0)(x - x_1) \cdots (x - x_{\nu-1}),</mrow>
+                    <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+                </md>
+                und betrachte zunächst rein formal den Ausdruck:
+                <md>
+                    <mrow>f(x) = \sum_{\nu=0}^{\infty} u_\nu x^{\frac{1}{2}\nu(\nu+1)} \varphi_\nu(x);</mrow>
+                </md>
+                die Grössen <m>u_\nu</m> sind Constanten, über die noch verfügt werden darf.
+            </p>
+            <p>
+                Alsdann ist:
+                <md>
+                    <mrow>f(x_0) = u_0,</mrow>
+                </md>
+                daher setze man:
+                <md>
+                    <mrow>u_0 = y_0,</mrow>
+                </md>
+                wo <m>y_0</m> ein beliebiger Punkt der Menge <m>Q</m> ist. Ferner hat man:
+                <md>
+                    <mrow>f(x_1) = y_0 + u_1 x_1 (x_1 - x_0).</mrow>
+                </md>
+                Wird noch die Festsetzung getroffen, dass <m>x_0 = 0</m> ist, falls der Punkt <m>x = 0</m> der Menge <m>P</m> angehören sollte, so darf man:
+                <!-- page 514 (PDF 518) -->
+                <md>
+                    <mrow>u_1 = \frac{y_1 - y_0}{x_1 (x_1 - x_0)}</mrow>
+                </md>
+                setzen, wo <m>y_1</m> abermals ein beliebiger Punkt der Menge <m>Q</m> ist. Ebenso ergiebt sich:
+                <!-- In the fraction the second x_1 of the denominator is broken in the print; read as x_1, as u_1 above requires. -->
+                <md>
+                    <mrow>f(x_2) = y_0 + (y_1 - y_0) \frac{x_2 (x_2 - x_0)}{x_1 (x_1 - x_0)} + u_2 x_2^3 (x_2 - x_0)(x_2 - x_1),</mrow>
+                </md>
+                und man kann daher wiederum <m>u_2</m> so bestimmen, dass
+                <md>
+                    <mrow>f(x_2) = y_2</mrow>
+                </md>
+                wird, wo <m>y_2</m> ein beliebiger Punkt der Menge <m>Q</m> ist.
+            </p>
+            <p>
+                So geht es weiter, und nachdem <m>u_0, u_1, \ldots, u_{\nu-1}</m> bestimmt worden sind, hat man für <m>u_\nu</m> eine Gleichung der Form:
+                <!-- The second ν of the exponent is faint in the print; read as ν, as in the other exponents. -->
+                <md>
+                    <mrow>y_\nu = a_\nu + u_\nu \,.\, x_\nu^{\frac{1}{2}\nu(\nu+1)} (x_\nu - x_0)(x_\nu - x_1) \cdots (x_\nu - x_{\nu-1}),</mrow>
+                </md>
+                in der <m>a_\nu</m> eine bekannte rationale Function von <m>x_0, x_1, \ldots, x_{\nu-1}</m> und <m>y_0, y_1, \ldots, y_{\nu-1}</m> bedeutet, während <m>y_\nu</m> ein beliebiger Punkt der Menge <m>Q</m> ist.
+            </p>
+            <p>
+                Hieraus geht hervor, dass bei einer solchen Bestimmung der Constanten <m>u_\nu</m> der Ausdruck <m>f(x)</m>, rein formal betrachtet, die verlangte Eigenschaft besitzt, und es bleibt daher nur übrig zu untersuchen wie die noch willkürlichen Punkte <m>y_0, y_1, \ldots, y_\nu, \ldots</m> der Menge <m>Q</m> gewählt werden müssen, damit <m>f(x)</m> eine <em>beständig convergente Potenzreihe von <m>x</m></em> wird.
+            </p>
+            <p>
+                Führt man in dem Gliede:
+                <md>
+                    <mrow>u_\nu x^{\frac{1}{2}\nu(\nu+1)} \varphi_\nu(x)</mrow>
+                </md>
+                die Multiplicationen aus und ordnet nach steigenden Potenzen von <m>x</m>, so beginnt die Entwickelung mit dem Exponenten:
+                <md>
+                    <mrow>\tfrac{1}{2}\nu(\nu+1)</mrow>
+                </md>
+                und endet mit dem Exponenten:
+                <md>
+                    <mrow>\tfrac{1}{2}\nu(\nu+1) + \nu = \tfrac{1}{2}(\nu+1)(\nu+2) - 1.</mrow>
+                </md>
+                Mithin geht <m>f(x)</m> bei Ausführung der Multiplicationen <em>unmittelbar</em> in eine Potenzreihe von <m>x</m> über, die sich<!-- The h of "sich" is broken in the print. --> in der Form schreiben lässt:
+                <!-- As printed: upper limit ν - 1 of the inner sum. -->
+                <md>
+                    <mrow>f(x) = \sum_{\nu=0}^{\infty} \sum_{\alpha=0}^{\nu-1} u_\nu c_{\nu,\alpha} x^{\frac{1}{2}\nu(\nu+1)+\alpha};</mrow>
+                </md>
+                hierin bedeutet <m>c_{\nu,\alpha}</m> den Coefficienten von <m>x^\alpha</m> in <m>\varphi_\nu(x)</m>.
+            </p>
+            <p>
+                Gelingt es daher für jeden positiven ganzzahligen Werth von <m>\nu</m> die Ungleichheiten:
+                <!-- page 515 (PDF 519) -->
+                <!-- The relation is printed ≦ here and below; written \leq. -->
+                <md>
+                    <mrow>| u_\nu c_{\nu,\alpha} | \leq \frac{1}{\left[\frac{1}{2}\nu(\nu+1) + \alpha\right]!} \qquad (\alpha = 0, 1, 2, \cdots, \nu - 1)</mrow>
+                </md>
+                oder, was dasselbe ist:
+                <md>
+                    <mrow>\left| \frac{(y_\nu - a_\nu) c_{\nu,\alpha}}{x_\nu^{\frac{1}{2}\nu(\nu+1)} (x_\nu - x_0) \cdots (x_\nu - x_{\nu-1})} \right| \leq \frac{1}{\left[\frac{1}{2}\nu(\nu+1) + \alpha\right]!}</mrow>
+                </md>
+                zu befriedigen, so ist damit die beständige Convergenz jener Potenzreihe für <m>f(x)</m> gesichert. Das zu erreichen ist jedoch immer auf unendlich viele Arten möglich, weil <em>die Punkte der Menge <m>Q</m> die Ebene der complexen Veränderlichen <m>x</m> überalldicht erfüllen sollten</em>; denn aus diesem Grunde kann <m>y_\nu</m> so nahe an <m>a_\nu</m> gewählt werden, dass die absoluten Beträge der <m>\nu</m> Grössen:
+                <md>
+                    <mrow>(y_\nu - a_\nu) \cdot \frac{c_{\nu,\alpha} \left[\frac{1}{2}\nu(\nu+1) + \alpha\right]!}{x_\nu^{\frac{1}{2}\nu(\nu+1)} (x_\nu - x_0) \cdots (x_\nu - x_{\nu-1})} \qquad (\alpha = 0, 1, 2, \cdots, \nu - 1)</mrow>
+                </md>
+                alle kleiner als <em>eins</em> sind.
+            </p>
+            <p>
+                Mithin stellt der Ausdruck:
+                <md>
+                    <mrow>f(x) = \sum_{\nu=0}^{\infty} u_\nu x^{\frac{1}{2}\nu(\nu+1)} \varphi_\nu(x)</mrow>
+                </md>
+                eine eindeutige analytische Function von <m>x</m> mit der einen wesentlich singulären Stelle <m>x = \infty</m> dar, die für alle Argumente aus der <em>abzählbaren</em> Menge <m>P</m> nur Werthe aus der <em>überalldichten</em> Menge <m>Q</m> annimmt; dass nämlich die Constanten <m>u_\nu</m> von einem bestimmten Index an sämmtlich verschwinden, das lässt sich augenscheinlich immer durch geeignete Wahl der Punkte <m>y_\nu</m> verhüten.
+            </p>
+        </proof>
+        <!-- Original: "Zusatz." spaced out, run-in; statement in roman type. -->
+        <corollary xml:id="stackel-1895-zusatz">
+            <title>Zusatz</title>
+            <statement>
+                <p>
+                    Ein entsprechendes Theorem gilt, wenn die abzählbare Punktmenge <m>P</m> aus lauter <em>reellen</em> Punkten besteht, und die Punktmenge <m>Q</m> in der <em>reellen Axe</em> überalldicht ist.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="stackel-1895-s2">
+        <title/>
+        <p>
+            <em>Anwendungen.</em> Um von diesem allgemeinen Theoreme Anwendungen zu machen, will ich zunächst annehmen, dass die Menge <m>P</m> der Inbegriff aller <em>rationalen complexen Zahlen</em> ist, dass man also:
+            <md>
+                <mrow>x_\nu = x_\nu' + i x_\nu''</mrow>
+            </md>
+            hat, wo <m>x_\nu'</m> und <m>x_\nu''</m> reelle rationale Zahlen bedeuten. Die Menge <m>Q</m> möge <mdash/> was ja erlaubt ist <mdash/> mit der Menge <m>P</m> identisch sein. Dann gilt der Satz:
+        </p>
+        <!-- Original: unheaded statement, set in italic after "Dann gilt der Satz:", with "transcendente" spaced out.  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="stackel-1895-satz-rational">
+            <statement>
+                <p>
+                    Es giebt unendlich viele <em>transcendente</em> Functionen der complexen
+                    <!-- page 516 (PDF 520) -->
+                    Veränderlichen <m>x</m>, die für alle rationalen Werthe des Argumentes selbst lauter rationale Werthe annehmen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Diese Eigenschaft ist also <em>nicht</em> charakteristisch für die rationalen Functionen von <m>x</m> mit rationalen Coefficienten. Wohl aber gilt nach Herrn <em>Hilbert</em><!-- Original: footnote *) on page 516 --><fn xml:id="stackel-1895-fn-1"><pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>. Band 110 (1892). S. 129.</fn> der Satz:
+        </p>
+        <!-- Original: indented paragraph in roman type, in quotation marks; not set as a theorem. -->
+        <p>
+            <q>Wenn eine <em>algebraische</em> Function von <m>x</m> für alle rationalen in einem beliebig kleinen Intervall gelegenen Werthe stets selber rationale Werthe annimmt, so ist sie nothwendig eine rationale Function.</q>
+        </p>
+        <p>
+            Dass eine analytische Function, die für alle reellen rationalen Werthe des Argumentes selbst reelle rationale Werthe annimmt, nothwendig eine rationale Function sein müsse, hatte ein frühgestorbener, talentvoller Mathematiker, <em>Emil Strauss</em>, im Jahre 1886 zu beweisen versucht, war aber von Herrn <em>Weierstrass</em>, dem er seinen Beweisversuch mitgetheilt hatte, auf die Vergeblichkeit seiner Bemühungen aufmerksam gemacht worden. Herr <em>Weierstrass</em> construirte nämlich eine <em>transcendente</em> Function von <m>x</m>, der die verlangte Eigenschaft zukam.
+        </p>
+        <p>
+            Mit seiner gütigen Erlaubniss darf ich die betreffende Stelle aus seinem Briefe an <em>Strauss</em> vom 19. März 1886 im Folgenden mittheilen.<!-- Original: footnote **) on page 516 --><fn xml:id="stackel-1895-fn-2">Eine Abschrift dieses Briefes verdanke ich der Freundlichkeit von Frau <em>Mathilde Speyer</em> geb. <em>Strauss</em>, der ich auch an dieser Stelle meinen besten Dank aussprechen möchte.</fn>
+        </p>
+        <!-- Original: the letter (PDF 520-522) is set indented, opening with „ and closing with “; the marks are lq and rq, since q cannot span paragraphs. -->
+        <blockquote>
+            <p>
+                <lq/>Es werde gesetzt (für <m>n = 1, 2, 3, \ldots</m>):
+                <md>
+                    <mrow>\varphi_n(x) = \prod_{\nu=1}^{n} \left[1 - \left(\frac{n+1-\nu}{\nu}\right)^2 x^2\right],</mrow>
+                    <mrow>f_n(x) = \prod_{\nu=1}^{n} \varphi_\nu(x);</mrow>
+                </md>
+                dann sind <m>\varphi_n(x)</m>, <m>f_n(x)</m> ganze rationale Functionen von <m>x</m> mit lauter rationalen Zahlencoefficienten; der Grad der ersten ist <m>2n</m>, der Grad der andern gleich
+                <md>
+                    <mrow>2 + 4 + \cdots + 2n = n(n+1).</mrow>
+                </md>
+            </p>
+            <p>
+                Ferner werde gesetzt:
+                <md>
+                    <mrow>m_1 = 1,</mrow>
+                    <mrow>m_2 = m_1 + 1 \,.\, 2 + 1,</mrow>
+                    <mrow>m_3 = m_2 + 2 \,.\, 3 + 1,</mrow>
+                    <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+                    <mrow>m_{\nu+1} = m_\nu + \nu(\nu+1) + 1 \qquad (\nu = 1, 2, \ldots, \infty).</mrow>
+                    <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
+                </md>
+            </p>
+            <p>
+                Dann kann man eine unendliche Reihe rationaler Zahlen:
+                <!-- page 517 (PDF 521) -->
+                <md>
+                    <mrow>a_0, a_1, a_2, \ldots</mrow>
+                </md>
+                so bestimmen, dass der Ausdruck:
+                <md>
+                    <mrow>f(x) = a_0 + a_1 x^{m_1} f_1(x) + a_2 x^{m_2} f_2(x) + \cdots + a_n x^{m_n} f_n(x) + \cdots</mrow>
+                </md>
+                eine transcendente ganze Function von <m>x</m> und durch eine beständig convergente Potenzreihe von der Form:
+                <md>
+                    <mrow>c_0 + c_1 x + c_2 x^2 + \cdots,</mrow>
+                </md>
+                deren Coefficienten sämmtlich rationale Zahlen sind, darstellbar ist.
+            </p>
+            <p>
+                Zu dem Ende werde irgend eine beständig convergirende Potenzreihe von <m>x</m>:
+                <md>
+                    <mrow>C_0 + C_1 x + C_2 x^2 + \cdots</mrow>
+                </md>
+                mit lauter <em>positiven</em> Coefficienten angenommen, und dann (für jeden bestimmten Werth von <m>n</m>) <m>a_n</m> so gewählt, dass in der nach Potenzen von <m>x</m> entwickelten Function:
+                <md>
+                    <mrow>a_n x^{m_n} f_n(x)</mrow>
+                </md>
+                der Coefficient eines jeden Gliedes seinem absoluten Betrage nach kleiner ist als der Coefficient des dieselbe Potenz von <m>x</m> enthaltenden Gliedes der Reihe
+                <md>
+                    <mrow>C_0 + C_1 x + \cdots.</mrow>
+                </md>
+                Dann ist nicht nur der Ausdruck <m>f(x)</m> für jeden endlichen Werth von <m>x</m> convergent, sondern kann auch in eine beständig convergirende Potenzreihe von der angegebenen Beschaffenheit umgeformt werden. Zugleich erhellt, dass in dieser Reihe die Coefficienten von
+                <md>
+                    <mrow>x^{m_1}, x^{m_2}, \ldots x^{m_n}, \ldots</mrow>
+                </md>
+                beziehlich:
+                <md>
+                    <mrow>a_1, a_2, \ldots a_n,</mrow>
+                </md>
+                sind, und es ist daher, wenn man die Zahlen <m>a_1, a_2, a_3, \ldots</m> so annimmt, dass nicht von einer bestimmten Stelle an alle gleich Null sind,
+                <md>
+                    <mrow>c_0 + c_1 x + c_2 x^2 + \cdots</mrow>
+                </md>
+                eine <em>unendliche</em> Reihe und stellt demgemäss eine <em>transcendente</em> ganze Function von <m>x</m> dar.
+            </p>
+            <p>
+                Dies festgestellt, sei nun <m>x_0</m> eine beliebige, von Null verschiedene rationale Zahl, so bringe man dieselbe auf die Form:
+                <md>
+                    <mrow>\pm \frac{\lambda}{\mu},</mrow>
+                </md>
+                wo <m>\lambda</m>, <m>\mu</m> ganze positive Zahlen ohne gemeinschaftlichen Theiler sein sollen; dann ist
+                <!-- page 518 (PDF 522) -->
+                <md>
+                    <mrow>\varphi_{\lambda+\mu-1}(x_0) = 0;</mrow>
+                </md>
+                es verschwinden demnach für <m>x = x_0</m> sämmtliche Functionen <m>f_n(x)</m>, für die
+                <!-- The relation is printed as "=" set over ">"; written \geq. -->
+                <md>
+                    <mrow>n \geq \lambda + \mu - 1</mrow>
+                </md>
+                ist, und <m>f(x)</m> hat einen <em>rationalen</em> Werth. Dasselbe gilt für <m>x = 0</m>, und somit ist bewiesen:
+            </p>
+            <!-- Original: indented paragraph in roman type, with italic words; not set as a theorem. -->
+            <p>
+                Es existiren <em>transcendente</em> ganze Functionen einer Veränderlichen von der Beschaffenheit, dass sie für <em>jeden</em> rationalen Werth ihres Argumentes einen ebenfalls rationalen Werth haben.
+            </p>
+            <!-- Original: a row of five dashes and a full stop, marking an omission from the letter. -->
+            <p>
+                <mdash/> <mdash/> <mdash/> <mdash/> <mdash/>.
+            </p>
+            <p>
+                Ich bemerke noch, dass es auch (auf mannigfaltige Weise) möglich ist, eine <em>transcendente</em> ganze Function von <m>x</m> herzustellen, welche lauter rationale Coefficienten und für <em>jeden algebraischen</em> Werth von <m>x</m> einen ebenfalls algebraischen Werth hat.<rq/>
+            </p>
+        </blockquote>
+        <p>
+            Angeregt durch die letzte Bemerkung von Herrn <em>Weierstrass</em> hat <em>Strauss</em> versucht, eine solche transcendente Function von <m>x</m> herzustellen, und zwar verfuhr er folgendermassen<!-- Original: footnote *) on page 518 --><fn xml:id="stackel-1895-fn-3"><pubtitle>Berichte des Freien Deutschen Hochstiftes zu Frankfurt am Main</pubtitle>. Neue Folge. Dritter Band. Jahrgang 1890. S. 18<ndash/>29.</fn>.
+        </p>
+        <p>
+            Nach dem Vorgange von Herrn <em>G. Cantor</em><!-- Original: footnote **) on page 518 --><fn xml:id="stackel-1895-fn-4"><pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>, Bd. 77 (1873). S. 259.</fn> ordne man jeder irreduciblen ganzzahligen Function von <m>x</m>:
+            <md>
+                <mrow>a_0 x^n + a_1 x^{n-1} + \cdots + a_{n-1} x + a_n</mrow>
+            </md>
+            als <em>Höhe</em> die ganze positive Zahl:
+            <md>
+                <mrow>h = n - 1 + |a_0| + |a_1| + \cdots + |a_{n-1}| + |a_n|</mrow>
+            </md>
+            zu. Das Product aller Functionen derselben Höhe <m>h</m> ist eine ganze ganzzahlige durch <m>x</m> theilbare Function von <m>x</m>, die mit <m>f_n(x)</m><!-- As printed: f_n (zoomed at 600 dpi); the products g_h below use f_λ for the Höhe λ, so f_h is presumably meant. --> bezeichnet werde. Bildet man noch die Producte:
+            <md>
+                <mrow>g_h(x) = \prod_{\lambda=1}^{h} f_\lambda(x) \qquad (h = 1, 2, 3, \ldots, \infty),</mrow>
+            </md>
+            so hat der Ausdruck:
+            <md>
+                <mrow>G(x) = \sum_{h=1}^{\infty} x^{\mu_h} g_h(x);</mrow>
+            </md>
+            in welchem die <m>\mu_h</m> positive ganze Zahlen sein sollen, augenscheinlich die Eigenschaft, dass jedem algebraischen Werthe von <m>x</m> (im Convergenzbereiche) ein algebraischer Werth von <m>G(x)</m> zugehört.
+        </p>
+        <p>
+            Definirt man nun die Zahlen <m>\mu_h</m> durch die Gleichungen:
+            <!-- The condition is printed in small type on a line of its own under the equation. -->
+            <md>
+                <mrow>\mu_h = M_1 + M_2 + \cdots + M_h + (h-1)\lambda_1 + (h-2) \,.\, \lambda_2 + \cdots + 2 \,.\, \lambda_{h-1} + 1 \,.\, \lambda_h</mrow>
+                <mrow>(h = 1, 2, 3, \cdots, \infty),</mrow>
+            </md>
+            <!-- page 519 (PDF 523) -->
+            in denen <m>M_1, M_2, \ldots, M_h</m> den grössten der absoluten Beträge der Coefficienten und <m>\lambda_1, \lambda_2, \ldots, \lambda_h</m> den Grad beziehungsweise von <m>g_1, g_2, \ldots, g_h</m> bezeichnet, so wird <m>G(x)</m> eine Potenzreihe von <m>x</m>, die den <em>Einheitskreis</em> zum wahren Convergenzkreis hat.
+        </p>
+        <p>
+            Dass <m>G(x)</m> keine <em>rationale</em> Function von <m>x</m> darstellt, lässt sich leicht einsehen. Es hat nämlich die höchste Potenz von <m>x</m> in
+            <md>
+                <mrow>x^{\mu_{h-1}} g_{h-1}(x)</mrow>
+            </md>
+            den Exponenten <m>\mu_h - M_h</m>, die niedrigste Potenz von <m>x</m> in
+            <md>
+                <mrow>x^{\mu_h} g_h(x)</mrow>
+            </md>
+            dagegen den Exponenten <m>\mu_h + 1</m>, sodass die dazwischen liegenden <m>M_h</m> Potenzen von <m>x</m> den Coefficienten <em>Null</em> besitzen. Da nun die Grössen <m>M_h</m> mit wachsendem <m>h</m> jede endliche Grenze überschreiten, so kann keine Recursionsformel endlicher Ordnung zwischen den Coefficienten der Potenzreihe <m>G(x)</m> bestehen, wie es der Fall sein müsste, wenn diese Potenzreihe eine <em>rationale</em> Function von <m>x</m> darstellt.
+        </p>
+        <p>
+            Wenn jedoch <em>Strauss</em> hieraus schliesst, dass er in <m>G(x)</m> eine <em>transcendente</em> Function der verlangten Beschaffenheit erhalten hat, so übersieht er dabei die Möglichkeit, dass die Fortsetzung seiner Potenzreihe zwar keine <em>rationale</em> Function, wohl aber eine <em>algebraische</em> Function von <m>x</m> ergeben könnte. <em>Sein sonst recht scharfsinniger Beweis kann daher nicht als stichhaltig anerkannt werden.</em>
+        </p>
+        <p>
+            Allerdings lässt sich diese Lücke ausfüllen. Zu diesem Zwecke braucht man nämlich nur zu beachten, dass zu jedem <em>rationalen</em> Werthe von <m>x</m> (innerhalb des Einheitskreises) ein <em>rationaler</em> Werth von <m>G(x)</m> gehört, und sich den vorhin erwähnten Satz von Herrn <em>Hilbert</em> ins Gedächtniss zurückzurufen. Mithin stellt <m>G(x)</m> wirklich eine <em>transcendente</em> Function von <m>x</m> dar.
+        </p>
+        <p>
+            Aber selbst wenn man davon absehen wollte, dass das von <em>Strauss</em> angegebene Beispiel nicht die wünschenswerthe Einfachheit besitzt, so hat es doch folgenden wesentlichen Mangel. Es zeigt nur, dass jedem algebraischen Werthe von <m>x</m> <em>innerhalb des Einheitskreises</em> ein algebraischer Werth einer transcendenten Function zugehören kann, und es bleibt somit die Frage offen, ob es auch transcendente Functionen von <m>x</m> giebt, bei denen <em>jedem</em> algebraischen Argumente ein algebraischer Functionswerth entspricht.
+        </p>
+        <p>
+            <em>Dass diese Frage zu bejahen ist, ergiebt sich aus meinem allgemeinen Theoreme, wenn man als Menge <m>P</m> den Inbegriff aller algebraischen Zahlen nimmt und die Menge <m>Q</m> mit <m>P</m> identisch sein lässt.</em> Es bedarf kaum der Erwähnung, dass man auch bei geeigneter Anordnung der algebraischen Zahlen, welche die Menge <m>P</m> bilden, für <m>f(x)</m> eine beständig convergente Potenzreihe mit lauter <em>rationalen</em> Coefficienten erhalten kann.
+        </p>
+        <!-- page 520 (PDF 524) -->
+        <p>
+            Hat man übrigens eine solche <em>beständig convergente</em> Potenzreihe <m>f(x)</m>, so kann man auch sofort beliebig viele <em>beschränkt convergente</em> Potenzreihen mit derselben Eigenschaft angeben, die ebenfalls <em>transcendente</em> Functionen darstellen. Zu diesem Zwecke braucht man nur zu <m>f(x)</m> eine Potenzreihe <m>y</m> hinzuzufügen, die aus irgend einer ganzzahligen algebraischen Gleichung
+            <md>
+                <mrow>g(x, y) = 0</mrow>
+            </md>
+            entspringt.
+        </p>
+        <p>
+            Man kann sogar noch mehr erreichen. Wenn man annimmt, dass <m>P</m> aus allen <em>algebraischen</em> Zahlen und <m>Q</m> aus allen <em>rationalen</em> Zahlen besteht, so erhält man den Satz:
+        </p>
+        <!-- Original: unheaded statement, set in italic after "so erhält man den Satz:", with "algebraischen" and "rationale" spaced out.  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="stackel-1895-satz-algebraisch">
+            <statement>
+                <p>
+                    Es giebt unendlich viele transcendente Functionen von <m>x</m>, die für alle <em>algebraischen</em> Werthe des Argumentes selbst lauter <em>rationale</em> Werthe annehmen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dass es Functionen einer <em>reellen</em> Veränderlichen giebt, die für alle reellen algebraischen Werthe der Argumente selbst lauter reelle rationale Werthe annehmen, das hatte mir Herr <em>G. Cantor</em> mündlich mitgetheilt, und ich bin hierdurch angeregt worden, den entsprechenden Satz für Functionen einer <em>complexen</em> Veränderlichen zu beweisen.
+        </p>
+        <p>
+            Zum Schluss finde noch folgende Bemerkung Platz. Nach Herrn <em>Lindemann</em><!-- Original: footnote *) on page 520 --><fn xml:id="stackel-1895-fn-5"><pubtitle>Mathematische Annalen</pubtitle> Bd. 20 (1882), S. 224.</fn> besitzt die Function
+            <md>
+                <mrow>e^x</mrow>
+            </md>
+            die Eigenschaft, für alle <em>algebraischen</em> Werthe des Argumentes, <em>den Werth Null ausgenommen</em>, <em>transcendente</em> Werthe anzunehmen. Es giebt aber auch analytische Functionen von <m>x</m>, bei denen <em>ausnahmslos</em> jedem algebraischen Werthe des Argumentes ein transcendenter Functionswerth entspricht; denn man braucht dazu nur anzunehmen, dass die Menge <m>P</m> der Inbegriff aller algebraischen Zahlen, die Menge <m>Q</m> dagegen der Inbegriff aller transcendenten complexen Zahlen ist.
+        </p>
+        <!-- Place and date, with "Halle" letter-spaced. -->
+        <p>
+            Halle a./S., December 1894.
+        </p>
+    </section>
 </chapter>
