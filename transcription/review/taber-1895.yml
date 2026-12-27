@@ -1,0 +1,48 @@
+entry: taber-1895
+decisions:
+  - pdf_page: 566
+    where: "§ 1, footnote on Frobenius and § 1 last paragraph: \"his\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The article is in English: \"in his 'Memoir on Matrices'\" and \"in his memoir\". 'bis' is the German word that the rest of the volume uses; here 'his' is right."
+  - pdf_page: 566
+    pdf_pages: [566, 581, 584, 585]
+    where: "\"algebraic\" (§ 1 and § 7)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "An English word. In this type c and e look alike and the OCR reads c as e ('algebraie'). The page prints 'algebraic'."
+  - pdf_page: 569
+    pdf_pages: [569, 572]
+    where: "\"distinct\" (§ 1 and § 3)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "An English word. 'distinet' is the OCR reading c as e. The page prints 'distinct'."
+  - pdf_page: 571
+    pdf_pages: [571, 576, 577]
+    where: "\"multiplicity\" (§ 3, § 4, § 5)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "An English word. 'multiplieity' is the OCR reading c as e. The page prints 'multiplicity'."
+  - pdf_page: 582
+    where: "§ 7, \"(\\Upsilon being symmetric and such that ...)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "On the page image the last letter looks like the c used everywhere else in this type, which looks like e (the OCR reads 'algebraie', 'distinet' and so on through the whole article). It is a worn c, not a misprint, so 'symmetric' is right."
+  - pdf_page: 587
+    where: "§ 8, final theorem, display of the bilinear form"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page shows a bare x_2 where the subscript n has not printed. Every other place in the article has the same form with x_{2n}, and the reading does not change the mathematics. The file already reads 2n and has a comment saying what the page shows, as the standing rule for faint marks asks."
+summary: "No changes to the transcription. All six findings were rejected: four 'OCR damage' checks are correct English words that the OCR misread (c read as e, and 'his' taken for German 'bis'); the possible 'symmetrie' is a worn c; and the missing n in x_{2n} on PDF 587 is already supplied, with a comment."
