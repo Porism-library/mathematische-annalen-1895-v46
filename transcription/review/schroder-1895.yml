@@ -1,0 +1,24 @@
+entry: schroder-1895
+decisions:
+  - pdf_page: 156
+    where: "paragraph after display 4): 'sich rein als eine solche'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page sets 'rein' in italics; now <em>rein</em>"
+  - pdf_page: 156
+    where: "paragraph after display 7): 'als ein „System“'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "'System' is italic inside the quotation marks; now <q><em>System</em></q>"
+  - pdf_page: 156
+    where: "last paragraph: 'zugleich … identische Summe … relative Produkt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "the page italicises 'zugleich', 'identische Summe' and 'relative Produkt'; emphasis added"
+summary: "All three findings, each about italics dropped on PDF 156, were confirmed on the scan and fixed. No other errors were found on that page."

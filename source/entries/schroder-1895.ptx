@@ -246,7 +246,7 @@
         <md xml:id="schroder-1895-eq-ii-4">
             a_{ij} = \breve{\imath};a;j, \tag*{4)}
         </md>
-        sodass die Theorie der binären Relative sich rein als eine solche darstellen lässt, welche nur mit diesen und den 6 Spezies operirt.
+        sodass die Theorie der binären Relative sich <em>rein</em> als eine solche darstellen lässt, welche nur mit diesen und den 6 Spezies operirt.
     </p>
     <p>
         Als <q>Element</q> <m>i</m> des ersten Denkbereichs kann ein binäres Relativ <m>x</m> charakterisirt werden durch eine jede der drei äquivalenten Forderungen:
@@ -264,7 +264,7 @@
         <md xml:id="schroder-1895-eq-ii-7">
             (x;1 = x),\ = (x \relsum 0 = x) \tag*{7)}
         </md>
-        charakterisirt das Relativ <m>x</m> als ein <q>System</q> (Gebiet, Klasse) im <em>Dedekind</em>'schen Sinne, dazu
+        charakterisirt das Relativ <m>x</m> als ein <q><em>System</em></q> (Gebiet, Klasse) im <em>Dedekind</em>'schen Sinne, dazu
         <md xml:id="schroder-1895-eq-ii-8">
             x;1;x = x \qquad\vert\qquad x \relsum 0 \relsum x = x \tag*{8)}
         </md>
@@ -281,7 +281,7 @@
         </md>
     </p>
     <p>
-        Es gilt der bemerkenswerte Satz, dass jede Substitution zugleich die identische Summe ist ihrer Cyklen und das relative Produkt der
+        Es gilt der bemerkenswerte Satz, dass jede Substitution <em>zugleich</em> die <em>identische Summe</em> ist ihrer Cyklen und das <em>relative Produkt</em> der
         <!-- page 153 (PDF 157) -->
         zugehörigen Zirkular<em>substitutionen</em> <mdash/> unter einem <q>Cyklus</q> der dritten Ordnung (z. B.) ein Relativ der Form <m>A:B + B:C + C:A</m> verstanden, und ein jedes von der Substitution nicht versetzte Element als <q>Cyklus erster Ordnung</q> der Form <m>D:D</m> miteingerechnet. Die Cyklen aus denen eine Substitution <q>besteht</q> sind bekanntlich <q>elementefremde</q>, d. h. solche die kein kombinatorisches Element gemein haben. Der relative Modul <m>1'</m> ist die <q>identische Substitution</q> und muss die eigentliche Multiplikation der Substitutionen als eine relative, d. i. als deren Komposition aufgefasst werden.
     </p>
