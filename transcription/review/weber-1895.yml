@@ -1,0 +1,70 @@
+entry: weber-1895
+decisions:
+  - pdf_page: 9
+    pdf_pages: [9, 24, 32]
+    where: "the word \"identificirt\" (§ 1 Nr. 5; also PDF 24, 32)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"identificirt\" (period spelling). The text layer reads the printed \"c\" as \"e\" (it also gives \"Schnitteurve\" for the clear \"Schnittcurve\" on PDF 10), so the \"identifieirt\" count comes from OCR, not from the book."
+  - pdf_page: 10
+    where: "§ 1, Nr. 7, determinant (15), first row"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The entry after V_{a_1} is printed with a rounded subscript like 3, unlike the thin 1 of V_{a_1}: V_{a_3}, a misprint for V_{a_2}. It is now kept as printed, with a comment. The subscript is at the limit of the scan's resolution, but either way a_2 is meant."
+  - pdf_page: 10
+    pdf_pages: [10, 16, 18]
+    where: "the word \"Schnittcurve\" (also PDF 16, 18)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page clearly prints \"Schnittcurve\". \"Schnitteurve\" is an OCR misreading of c as e."
+  - pdf_page: 12
+    where: "§ 1, Nr. 10, displays (19)-(21), (23), (24) and \"worin Λ_v\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["v", "\\nu"]
+    note: "The root index of Λ and of B_i is round with a hooked left stroke, the same as the Greek ν in \"das ν^te\" on PDF 33, and not the pointed italic v (conventions: v / ν). Written Λ_ν and B_{iν} throughout. The italic \"r-Systems\" in the quoted definition really is an r on the page, so it stays as printed with its comment."
+  - pdf_page: 14
+    where: "§ 2, Nr. 12, determinant (3a), all three rows"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The printed determinant has three columns: the b-derivative expansion stands in its own column after the dots. A column boundary (\\amp) was added before ∂z_0/∂b, ∂p_0/∂b, ∂q_0/∂b. The dots stay at the end of the second column."
+  - pdf_page: 18
+    where: "§ 2, Nr. 16, display defining ξ after (14)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The first coefficient is printed as α₁ (open loop, no stem), unlike the a₂ directly below. It is a misprint for a_1, and is now kept as printed in the existing misprint comment."
+  - pdf_page: 19
+    where: "§ 2, final footnote, \"Nr. 27 und 28\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The footnote clearly prints \"Nr. 27 und 28\". Weber's \"Nr.\" always means his own numbered sections (on the same page he writes \"nach Nr. 13\"), so the links to this article's Nr. 27 and 28 say exactly what is printed. Whether Darboux's paper really covers those results is a historical question, not a transcription one."
+  - pdf_page: 21
+    pdf_pages: [21]
+    where: "the word \"explicite\" (§ 3)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The book prints \"explicite\". The text layer's \"explieite\" is the same OCR c/e confusion."
+  - pdf_page: 33
+    where: "§ 5, \"Identificirt man aber\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page image shows \"Identificirt\" at the head of the first line. The OCR read it as \"ie\"."
+summary: "Four fixes: the root index on PDF 12 is Greek ν (Λ_ν, B_{iν}); the column boundaries were added to determinant (3a); and two printed misprints are now kept with comments, V_{a_3} in (15) and α₁ in the ξ line on PDF 18. The Nr. 27/28 links and the four OCR-based spelling checks were rejected, because the page prints what the file has."

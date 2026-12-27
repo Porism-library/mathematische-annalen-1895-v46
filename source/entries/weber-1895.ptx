@@ -1,8 +1,1265 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="weber-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Die singulären Lösungen der partiellen Differentialgleichungen mit 3 Variabeln</title>
+    <!-- Byline as printed: "Von Eduard v. Weber in München." -->
     <author>Eduard v. Weber</author>
-    <p>
-        Not yet transcribed (printed pages 1-30).
-    </p>
+
+    <introduction>
+        <!-- page 1 (PDF 5) -->
+        <p>
+            Die Umhüllungsfläche einer zweigliedrigen Flächenschaar des gewöhnlichen Raums stellt bekanntlich eine singuläre Lösung derjenigen partiellen Differentialgleichung dar, welche jenes System von <m>\infty^2</m> Flächen zum vollständigen Integrale hat. Indem wir nun fragen, welche Gestalt die damit bezeichnete Theorie im Falle höherer partieller Differentialgleichungen annimmt, ergiebt sich das folgende Problem, welches den Gegenstand der vorliegenden Arbeit bildet: <em>Es sei ein vollständiges Integral einer partiellen Differentialgleichung <m>n</m>. O. gegeben; welcher, auf dasselbe anzuwendende Process ist als Verallgemeinerung desjenigen zu betrachten<!-- The e of "betrachten" is broken in the print and looks like c. -->, der im Falle <m>n = 1</m> zu der singulären Lösung der zugehörigen Gleichung I. O. führt?</em>
+        </p>
+        <p>
+            Unsere Behandlung dieser beiden Aufgaben stützt sich im Wesentlichen auf den Lie'schen Begriff des <em>Flächenelements.</em> Nachdem wir in dem vorbereitenden <xref ref="weber-1895-s1" text="custom">§ 1</xref> die Entwickelungen durchgeführt, die zur Verwerthung jener Begriffe für partielle Differentialgleichungen nöthig sind, geben wir in <xref ref="weber-1895-s2" text="custom">§ 2</xref> zunächst im Anschluss an die von Herrn Darboux<!-- Original: footnote *) on page 1 --><fn xml:id="weber-1895-fn-darboux">Solutions Singulières etc. <pubtitle>Savants Étrangers</pubtitle> XXVII 1883.</fn> erhaltenen Resultate, doch in theilweise neuer Form, einen Ueberblick über die Hauptsätze aus der Theorie der sing. Lösung einer Gleichung I. O. Beim Fortgang zu den Gleichungen höherer O. (<xref first="weber-1895-s3" last="weber-1895-s5" text="custom">§ 3<ndash/>5</xref>) zeigt es sich dann, dass in dieser Theorie dem Begriff des Flächenelements eine fundamentale Rolle zufällt: die Analogie zwischen den Fällen <m>n = 1</m> und <m>n \gt 1</m> lässt sich nämlich nur dann aufrecht erhalten, wenn wir nicht nach singulären Lösungen, sondern nach singulären Elementenschaaren fragen.
+        </p>
+        <!-- page 2 (PDF 6) -->
+        <!-- Original: centred heading "I. Theil." and, below it, "Vollständige und allgemeinere Lösungen.", standing over §§ 1-5 (the whole rest of the article; no second Theil is printed).  The §§ are kept as PreTeXt sections so that they keep their printed numbers, and the Theil heading is kept here as a line of its own. -->
+        <p xml:id="weber-1895-theil-1">
+            I. Theil. Vollständige und allgemeinere Lösungen.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="weber-1895-s1">
+        <title>Die Charakteristiken des vollständigen Integrals</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="weber-1895-nr-1">
+            <title>1</title>
+            <p>
+                In der vorliegenden Abhandlung werden die nachstehenden Abkürzungen gebraucht.
+            </p>
+            <p>
+                Sind <m>xyz</m> rechtwinkelige Coordinaten, und <m>z</m> eine Function von <m>x</m> und <m>y</m>, so setzen wir
+                <md>
+                    \alpha_i^{(k)} = \frac{\partial^k z}{\partial x^{k-i}\,\partial y^i};
+                </md>
+                doch benutzen wir statt <m>\alpha_0^{(0)} \dots \alpha_3^{(3)}</m> wie üblich die Bezeichnungen <m>z</m>, <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m>, <m>t</m>, <m>u</m>, <m>v</m>, <m>w</m>, <m>\varpi</m> bez.
+            </p>
+            <p>
+                Bedeutet ferner
+                <md xml:id="weber-1895-s1-eq-1">
+                    F^{(n)}(xyz\,p \dots \alpha_n^{(n)}) = 0 \tag{1}
+                </md>
+                eine partielle Differentialgleichung <m>n</m>. Ordnung, so schreiben wir
+                <md>
+                    A_i^{(k)} = \frac{\partial F^{(n)}}{\partial \alpha_i^{(k)}}, \quad X = \frac{\partial F^{(n)}}{\partial x} \quad \text{etc.}
+                </md>
+            </p>
+            <p>
+                Wir bezeichnen endlich mit <m>(f)_i^k</m> das Resultat, das erhalten wird, wenn man eine Function <m>f</m> von <m>xyz</m> <m>k - i</m> mal nach <m>x</m> und <m>i</m> mal nach <m>y</m> unter der Annahme differentirt, dass <m>z</m> eine Function von <m>x</m> und <m>y</m> sei. So ist
+                <md>
+                    (f)_0^0 = f, \dots (f)_2^2 = f_{yy} + 2qf_{yz} + q^2 f_{zz} + tf_z \quad \text{etc.}
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="weber-1895-nr-2">
+            <title>2</title>
+            <p>
+                Wir setzen <m>\tau_n = \frac{n(n+3)}{1\,.\,2}</m> und denken uns ein vollständiges Integral der partiellen Differentialgleichung <m>n</m>. O. <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> in der Form
+                <md xml:id="weber-1895-s1-eq-2">
+                    V(xyz\,a_1 a_2 \dots a_{\tau_n}) = 0 \tag{2}
+                </md>
+                gegeben, unter den <m>a_i</m> <m>\tau_n</m> wesentliche Parameter verstanden. Dabei machen wir natürlich die Annahme, dass diese Gleichung innerhalb eines endlichen Werthgebiets der <m>a_i</m> analytische Flächen darstelle. Die Gleichung <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> wird aus <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> erhalten, indem wir die <m>a_i</m> aus <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> und den <m>\tau_n</m> Gleichungen
+                <md xml:id="weber-1895-s1-eq-3">
+                    (V)_i^k = 0 \quad (i = 0, 1 \dots k;\ k = 1, 2 \dots n) \tag{3}
+                </md>
+                eliminiren. Die Möglichkeit dieser Elimination sowie das Auftreten einer einzigen resultirenden Gleichung <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> nehmen wir unter die Voraussetzungen über die Flächenschaar <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> auf.
+            </p>
+        </paragraphs>
+
+        <!-- page 3 (PDF 7) -->
+        <!-- Original: 3. -->
+        <paragraphs xml:id="weber-1895-nr-3">
+            <title>3</title>
+            <p>
+                Die Gleichungen
+                <md xml:id="weber-1895-s1-eq-4">
+                    (V)_i^{n+1} = 0 \quad (i = 0, 1 \dots n+1) \tag{4}
+                </md>
+                bestimmen zusammen mit <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref>, <xref ref="weber-1895-s1-eq-3" text="custom">(3)</xref> zu jedem Werthsystem der <m>x \dots \alpha_n^{(n)}</m>, das <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> befriedigt, ein einziges System der Grössen <m>\alpha_i^{(n+1)}, \dots \alpha_{n+1}^{(n+1)}</m><!-- The first subscript is printed i (read at 600 dpi), not 0. -->, welches wir uns somit in der Function jener Variabelen ausgedrückt denken können. Die Functionen <m>\alpha_i^{(n+1)}</m> befriedigen identisch die durch Differentiation von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> erhaltenen Gleichungen
+                <md xml:id="weber-1895-s1-eq-5">
+                    \left\{\begin{aligned} \amp M + \sum_{i=0}^{n} A_i^{(n)} \alpha_i^{(n+1)} = 0,\\ \amp N + \sum_{i=0}^{n} A_i^{(n)} \alpha_{i+1}^{(n+1)} = 0, \end{aligned}\right. \tag{5}
+                </md>
+                worin zur Abkürzung
+                <md>
+                    <mrow>M = X + \sum_{k=0}^{n-1} \sum_{i=0}^{k} A_i^{(k)} \alpha_i^{(k+1)},</mrow>
+                    <mrow>N = Y + \sum_{k=0}^{n-1} \sum_{i=0}^{k} A_i^{(k)} \alpha_{i+1}^{(k+1)}</mrow>
+                </md>
+                gesetzt ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="weber-1895-nr-4">
+            <title>4</title>
+            <p>
+                Haben die <m>\alpha_i^{(n+1)}</m> die in der vor. Nr. angegebene Bedeutung, so ist das Pfaff'sche System
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-6">d\alpha_i^{(k)} = \alpha_i^{(k+1)} dx + \alpha_{i+1}^{(k+1)} dy \tag{6}</mrow>
+                    <mrow>(i = 0, 1 \dots k;\ k = 0, 1 \dots n),</mrow>
+                </md>
+                worin die <m>x \dots \alpha_n^{(n)}</m> durch die Bedingung <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> aneinander gebunden sind, unbeschränkt integrabel; <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> stellt eben das Integral des Systems dar. Die Thatsache der Integrabilität drückt sich andererseits durch das identische Bestehen der Bedingungen:
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-7">D_x(\alpha_{k+1}^{(n+1)}) - D_y(\alpha_k^{(n+1)}) = 0 \tag{7}</mrow>
+                    <mrow>(k = 0, 1 \dots n)</mrow>
+                </md>
+                aus, wobei die Symbole:
+                <md>
+                    <mrow>D_x(f) = \frac{\partial f}{\partial x} + \sum_{k=0}^{n} \sum_{i=0}^{k} \alpha_i^{(k+1)} \frac{\partial f}{\partial \alpha_i^{(k)}},</mrow>
+                    <mrow>D_y(f) = \frac{\partial f}{\partial y} + \sum_{k=0}^{n} \sum_{i=0}^{k} \alpha_{i+1}^{(k+1)} \frac{\partial f}{\partial \alpha_i^{(k)}}</mrow>
+                </md>
+                gebraucht sind.
+            </p>
+            <p>
+                Aber auch das Umgekehrte ist richtig: Jedes in einem endlichen Werthebereich der Variabelen <m>x \dots \alpha_n^{(n)}</m> holomorphe Functionensystem
+                <!-- page 4 (PDF 8) -->
+                <m>\alpha_0^{(n+1)} \dots \alpha_{n+1}^{(n+1)}</m>, das die Relationen <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref>, <xref ref="weber-1895-s1-eq-7" text="custom">(7)</xref> identisch befriedigt, macht, in <xref ref="weber-1895-s1-eq-6" text="custom">(6)</xref> substituirt, dieses Pfaff'sche System unbeschränkt integrabel, und die Integration des letzteren liefert unter Berücksichtigung der Bedingung <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> ein vollständiges Integral der partiellen Differentialgleichung <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref>; zugleich erkennt man, dass <em>jedes</em> vollständige Integral von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> in dieser Weise erhalten wird.
+            </p>
+            <p>
+                Wir bemerken noch, dass jede unter den Gleichungen <xref ref="weber-1895-s1-eq-7" text="custom">(7)</xref> als eine Folge der <m>n</m> übrigen und der Relationen <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> erscheint; substituirt man also für 2 der <m>n + 2</m> Functionen <m>\alpha_i^{(n+1)}</m> ihre Werthe aus <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> in <xref ref="weber-1895-s1-eq-7" text="custom">(7)</xref>, so ersieht man, dass die Bestimmung eines vollst. Integrals von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> auf die Ermittelung einer particulären Lösung eines Systems von <m>n</m> linearen partiellen Differentialgleichungen 1. O. mit <m>n</m> unbekannten Functionen hinauskommt.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="weber-1895-nr-5">
+            <title>5</title>
+            <p>
+                Indem wir den Begriff des Flächenelements <m>n</m>. O. in diese Betrachtung einführen, können wir das durch <xref ref="weber-1895-s1-eq-6" text="custom">(6)</xref> gegebene Integrationsproblem so aussprechen: Jedem Elemente <m>E^{(n)}(x \dots \alpha_n^{(n)})</m>, das <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> genügt, soll ein Element <m>E^{(n+1)}(x \dots \alpha_n^{(n)}, \alpha_0^{(n+1)} \dots \alpha_{n+1}^{(n+1)})</m> so zugeordnet werden, dass sich die so erhaltenen <m>\infty^{\frac{1}{2} n\overline{n+3}+2}</m> Elemente <m>n + 1</m>. O. zu <m>\infty^{\frac{1}{2} n\overline{n+3}}</m> Flächen zusammenordnen lassen. Ist nun <m>E^{(n)}(x \dots \alpha^{(n)})</m> ein Element von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref>, so giebt es <m>\infty^1</m> benachbarte Elemente <m>x + \delta x \dots \alpha_n^{(n)} + \delta\alpha_n^{(n)}</m>, welche mit ihm vereinigt liegen, d. h. den Relationen:
+                <md>
+                    <mrow>\delta\alpha_i^{(k)} = \alpha_i^{(k+1)} \delta x + \alpha_{i+1}^{(k+1)} \delta y</mrow>
+                    <mrow>(i = 0, 1 \dots k;\ k = 0, n - 1)</mrow>
+                </md>
+                genügen und zugleich auf dem Element <m>n + 1</m>. O. gelegen sind, das dem <m>E^{(n)}</m> zugeordnet ist, also die Gleichungen
+                <md>
+                    <mrow>\delta\alpha_i^{(n)} = \alpha_i^{(n+1)} \delta x + \alpha_{i+1}^{(n+1)} \delta y</mrow>
+                    <mrow>(i = 0, 1 \dots n)</mrow>
+                </md>
+                befriedigen. Die Relationen <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> enthalten dann die Forderung, <em>dass diese <m>\infty^1</m> Elemente gleichfalls der Differentialgleichung genügen.</em>
+            </p>
+            <p>
+                Erinnern wir nun daran<!-- Original: footnote *) on page 4 --><fn xml:id="weber-1895-fn-flaechenelemente">Vgl. meine Arbeit: Theorie der Flächenelemente des Raumes von 3 Dimensionen (diese Annalen Bd. 44, pag. 458 ff.).<!-- XREF: Mathematische Annalen Bd. 44, not in this book --></fn>, dass 2 vereinigt liegende Flächenelemente <m>n</m>. O.
+                <md>
+                    E^{(n+1)}(x \dots \alpha_{n+1}^{(n+1)}) \quad \text{und} \quad \overline{E}^{(n+1)}(x + \delta x \dots \alpha_{n+1}^{(n+1)} + \delta\alpha_{n+1}^{(n+1)})
+                </md>
+                zusammen ein <m>n</m>-Tripel von Schnittrichtungen bestimmen, das durch die Gleichung
+                <!-- page 5 (PDF 9) -->
+                <md xml:id="weber-1895-s1-eq-8">
+                    \sum_{i=0}^{n+1} \binom{n+1}{i} \delta\alpha_i^{(n+1)}\, dx^{n+1-i}\, dy^i = 0 \tag{8}
+                </md>
+                gegeben ist. Jedem der oben betrachteten <m>\infty^1</m> Elemente <m>n</m>. O., die auf <m>(x \dots \alpha_{n+1}^{(n+1)})</m> gelegen sind, und mit <m>(x \dots \alpha_n^{(n)})</m> vereinigt liegen, entspricht ein Element <m>n + 1</m>. O., für das man hat:
+                <md>
+                    <mrow>\delta\alpha_i^{(n+1)} = D_x(\alpha_i^{(n+1)})\, \delta x + D_y(\alpha_i^{(n+1)})\, \delta y</mrow>
+                    <mrow>(i = 0, 1 \dots n + 1).</mrow>
+                </md>
+            </p>
+            <p>
+                Die Gleichung <xref ref="weber-1895-s1-eq-8" text="custom">(8)</xref> stellt dann zwischen der Fortschreitungsrichtung <m>\delta x : \delta y</m> und den Schnittrichtungen <m>dx : dy</m> eine Correspondenz <m>(n, 1)</m> her, und die Bedingungen <xref ref="weber-1895-s1-eq-7" text="custom">(7)</xref> enthalten offenbar die Forderung, dass diese Correspondenz eine Polarbeziehung sei, d. h. dass die Gleichung <xref ref="weber-1895-s1-eq-8" text="custom">(8)</xref> mit der ersten Polare der Richtung <m>\delta x : \delta y</m> in Bezug auf eine binäre Form <m>n + 1</m>. O. identificirt werden könne. Diese Auffassungsweise wird uns später von Nutzen sein.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="weber-1895-nr-6">
+            <title>6</title>
+            <p>
+                Um die Ideen zu fixiren, setzen wir <m>n = 2</m>, also <m>\tau_n = 5</m>. Die zu dem Integral
+                <md xml:id="weber-1895-s1-eq-2a">
+                    V(xyz\,a_1 a_2 \dots a_5) = 0 \tag{2a}
+                </md>
+                gehörige partielle Differentialgleichung <m>F^{(2)}(x \dots t) = 0</m> wird durch Elimination der <m>a_i</m> aus den Gleichungen <xref ref="weber-1895-s1-eq-2a" text="custom">(2a)</xref> und:
+                <md xml:id="weber-1895-s1-eq-9">
+                    V_x + pV_z = 0, \quad V_y + qV_z = 0, \tag{9}
+                </md>
+                <md xml:id="weber-1895-s1-eq-10">
+                    V_{xx} + \cdots + rV_z = 0, \quad V_{xy} + \cdots = 0, \quad V_{yy} + \cdots + tV_z = 0 \tag{10}
+                </md>
+                erhalten. Es giebt dann <m>\infty^4</m> Flächen unserer Schaar, die durch einen beliebigen Punkt <m>xyz</m> einer bestimmten Fläche <xref ref="weber-1895-s1-eq-2a" text="custom">(2a)</xref> mit den Parametern <m>a_1 \dots a_5</m> hindurchgehen, und insbesondere <m>\infty^3</m> zur letzteren benachbarte; die Parameter <m>a_i + da_i</m> derselben erfüllen die Relation
+                <md xml:id="weber-1895-s1-eq-11">
+                    \sum V_{a_i}\, da_i = 0. \tag{11}
+                </md>
+            </p>
+            <p>
+                Des Weiteren giebt es <m>\infty^2</m> Flächen, welche ein Element 1. O. <m>(xyzpq)</m> der Fläche <xref ref="weber-1895-s1-eq-2a" text="custom">(2a)</xref> enthalten, darunter <m>\infty^1</m> benachbarte; für sie hat man:
+                <md xml:id="weber-1895-s1-eq-12">
+                    \left\{\begin{aligned} \amp \sum (V_{a_i x} + pV_{a_i z})\, da_i = 0,\\ \amp \sum (V_{a_i y} + qV_{a_i z})\, da_i = 0, \end{aligned}\right. \tag{12}
+                </md>
+                worin <m>p</m> und <m>q</m> aus <xref ref="weber-1895-s1-eq-9" text="custom">(9)</xref> zu entnehmen sind.
+            </p>
+            <p>
+                Bezeichnen wir mit <m>\delta</m> die Variation einer auf <xref ref="weber-1895-s1-eq-2a" text="custom">(2a)</xref> bezüglichen Grösse beim Uebergang zu einer benachbarten Fläche, so folgt:
+                <!-- page 6 (PDF 10) -->
+                <md xml:id="weber-1895-s1-eq-13">
+                    \left\{\begin{aligned} \amp \sum (V_{a_i xx} + 2pV_{a_i xz} + p^2 V_{a_i zz} + rV_{a_i z})\, da_i + V_z \delta r = 0,\\ \amp \sum (V_{a_i xy} + \cdots \hphantom{{}+ 2pV_{a_i xz} + p^2 V_{a_i zz}} + sV_{a_i z})\, da_i + V_z \delta s = 0,\\ \amp \sum (V_{a_i yy} + \cdots \hphantom{{}+ 2pV_{a_i xz} + p^2 V_{a_i zz}} + tV_{a_i z})\, da_i + V_z \delta t = 0. \end{aligned}\right. \tag{13}
+                </md>
+            </p>
+            <p>
+                Die Elimination der <m>da_i</m> aus <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref>, <xref ref="weber-1895-s1-eq-12" text="custom">(12)</xref>, <xref ref="weber-1895-s1-eq-13" text="custom">(13)</xref> führt auf eine lineare Relation zwischen den <m>\delta r</m>, <m>\delta s</m>, <m>\delta t</m>, die mit
+                <md xml:id="weber-1895-s1-eq-14">
+                    R\,\delta r + S\,\delta s + T\,\delta t = 0 \tag{14}
+                </md>
+                äquivalent ist, wo <m>R</m> für <m>\frac{\partial F^{(2)}}{\partial r}</m> u. s. w. gesetzt ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="weber-1895-nr-7">
+            <title>7</title>
+            <p>
+                Verlangen wir <em>stationäre</em> Berührung zwischen den benachbarten Flächen, so hat man
+                <md>
+                    \delta r = y'^2\, \delta t, \quad \delta s = -\, y'\, \delta t,
+                </md>
+                wenn <m>y'</m> die Tangentenrichtung der stationären Berührung festlegt; die Elimination von <m>\delta t</m>, <m>da_1 \dots da_5</m> aus <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref>, <xref ref="weber-1895-s1-eq-12" text="custom">(12)</xref>, <xref ref="weber-1895-s1-eq-13" text="custom">(13)</xref> führt dann auf die folgende Gleichung für <m>y'</m>:
+                <md xml:id="weber-1895-s1-eq-15">
+                    0 = \begin{vmatrix} 0 \amp V_{a_1} \amp V_{a_3} \amp \cdots \amp V_{a_5}\\ 0 \amp V_{a_1 x} + pV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ 0 \amp V_{a_1 y} + qV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ y'^2 \amp V_{a_1 xx} + 2pV_{a_1 xz} + p^2 V_{a_1 zz} + rV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ -\, y' \amp V_{a_1 xy} + qV_{a_1 xz} + \cdots \amp \cdot \amp \cdot \amp \cdot\\ 1 \amp V_{a_1 yy} + \cdots \amp \cdot \amp \cdot \amp \cdot \end{vmatrix}. \tag{15}
+                </md>
+                <!-- The third entry of the first row is printed V_{a_3} (a_2 meant); the tiny subscript is at the limit of the scan's resolution. -->
+            </p>
+            <p>
+                Es giebt also 2 benachbarte Flächen, welche die ursprüngliche Fläche im Punkte <m>xyz</m> stationär berühren; die zugehörigen Richtungen <m>y'</m>, welche als Tangentenrichtungen der Schnittcurve unserer Fläche mit je einer der beiden benachbarten doppelt zählen, sind durch <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> oder auch durch
+                <md>
+                    Ry'^2 - Sy' + T = 0
+                </md>
+                gegeben und haben daher eine von der Wahl des vollständigen Integrals ganz unabhängige Bedeutung, die wir sogleich für partielle Differentialgleichungen <m>n</m>. O. aussprechen wollen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="weber-1895-nr-8">
+            <title>8</title>
+            <p>
+                Wir schicken voraus, dass 2 Elemente <m>n</m>. O.
+                <md>
+                    x \dots \alpha_{n-1}^{n-1}\, \alpha_0^{(n)} \dots \alpha_n^{(n)} \quad \text{und} \quad x \dots \alpha_{n-1}^{(n-1)}\, \overline{\alpha}_0^{(n)} \dots \overline{\alpha}_n^{(n)}
+                </md>
+                die 2 zwei aufeinanderfolgende Elemente <m>n - 1</m>. O. gemein haben, ein Schnitt-<m>n</m>-tupel
+                <md>
+                    \sum \binom{n}{i} (\alpha_i^{(n)} - \overline{\alpha}_i^{(n)})\, dx^{n-i}\, dy^i = 0
+                </md>
+                <!-- page 7 (PDF 11) -->
+                bestimmen, das eine vollständige <m>n^{\text{te}}</m> Potenz ist, und umgekehrt. In der That zieht jedes der beiden Gleichungssysteme
+                <md>
+                    <mrow>d\alpha_k^{(n-1)} = \alpha_k^{(n)}\, dx + \alpha_{k+1}^{(n)}\, dy = \overline{\alpha}_k^{(n)}\, dx + \overline{\alpha}_{k+1}^{(n)}\, dy</mrow>
+                    <mrow>(k = 0, 1 \dots n - 1)</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>(\alpha_{i-1}^{(n)} - \overline{\alpha}_{i-1}^{(n)})(\alpha_{i+1}^{(n)} - \overline{\alpha}_{i+1}^{(n)}) - (\alpha_i^{(n)} - \overline{\alpha}_i^{(n)})^2 = 0</mrow>
+                    <mrow>(i = 1, 2 \dots n - 1)</mrow>
+                </md>
+                das andere nach sich. Wir sagen in diesem Falle: die beiden Flächenelemente <m>n</m>. O. gehen miteinander eine <em>stationäre Berührung</em> ein.
+            </p>
+            <p>
+                Der in Aussicht genommene Satz lautet dann so:
+            </p>
+            <!-- Original: unnumbered Satz, page 7 (PDF 11), set in italic and opened with „ (no closing mark is printed) -->
+            <theorem xml:id="weber-1895-thm-stationaer">
+                <statement>
+                    <p>
+                        <lq/>Jedes<!-- The e of "Jedes" is broken in the print and looks like c. --> Element <m>E^{(n)}</m> der Gleichung <m>F^{(n)} = 0</m> geht mit <m>n</m> benachbarten Elementen derselben Gleichung eine stationäre Berührung ein. Die Richtungen der stat. Berührung heissen charakteristische Richtungen und sind gegeben durch
+                        <md xml:id="weber-1895-s1-eq-16">
+                            \sum_{i=0}^{n} (-1)^i A_i^{(n)}\, y'^{\,n-i} = 0. \tag{16}
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Beiläufig sei bemerkt, dass die Schnitt-<m>n</m>-tupel, die auf <m>E^{(n)}</m> durch alle benachbarten Elemente
+                <md>
+                    x \dots \alpha_{n-1}^{(n-1)}, \quad \alpha_0^{(n)} + \delta\alpha_0^{(n)} \dots \alpha_n^{(n)} + \delta\alpha_n^{(n)}
+                </md>
+                bestimmt werden, wegen
+                <md>
+                    \sum_{i=0}^{n} A_i^{(n)}\, \delta\alpha_i^{(n)} = 0
+                </md>
+                zu den charakteristischen Richtungen <em>apolar</em> sind.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="weber-1895-nr-9">
+            <title>9</title>
+            <p>
+                Ein etwas anderer Weg, Gleichung <xref ref="weber-1895-s1-eq-16" text="custom">(16)</xref> zu erhalten, ist folgender: Irgend 2 vereinigt liegenden Elementen <m>n - 1</m>. O. ordnet die Gleichung <m>F^{(n)} = 0</m> eine endliche Anzahl von Elementen <m>n</m>. O. zu, auf denen sie beide gelegen sind. Verlangt man nun, dass zwei dieser <m>E^{(n)}</m> unendlich benachbart seien, d. h. substituirt man in <m>F^{(n)} = 0</m> für die <m>\alpha_0^{(n)} \dots \alpha_{n-1}^{(n)}</m> ihre aus
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-17">d\alpha_i^{(n-1)} = \alpha_i^{(n)}\, dx + \alpha_{i+1}^{(n)}\, dy \tag{17}</mrow>
+                    <mrow>(i = 0, 1 \dots n - 1)</mrow>
+                </md>
+                entnommenen Werthe und differentiirt das Resultat nach der Variabelen <m>\alpha_n^{(n)}</m>, so ergiebt sich <xref ref="weber-1895-s1-eq-16" text="custom">(16)</xref>. Eliminirt man aus <m>F^{(n)} = 0</m> sowie aus <xref ref="weber-1895-s1-eq-16" text="custom">(16)</xref> und <xref ref="weber-1895-s1-eq-17" text="custom">(17)</xref> die Grössen <m>\alpha_i^{(n)}</m>, so kommt eine Relation der Form:
+                <md xml:id="weber-1895-s1-eq-18">
+                    \Phi\left(x \cdots \alpha_{n-1}^{(n-1)}, \frac{dy}{dx}, \frac{d\alpha_0^{(n-1)}}{dx}, \dots \frac{d\alpha_{n-1}^{(n-1)}}{dx}\right) = 0. \tag{18}
+                </md>
+            </p>
+            <p>
+                <!-- page 8 (PDF 12) -->
+                Es existiren also zu jedem Elemente <m>E^{(n-1)}</m> des Raumes <m>\infty^n</m> benachbarte mit ihm vereinigt liegende Elemente <m>n - 1</m>. O., deren jedes mit <m>E^{(n-1)}</m> zusammen 2 unendlich benachbarte <m>E^{(n)}</m> der Differentialgleichung bestimmt; die letzteren haben jene beiden benachbarten Elemente <m>n - 1</m>. O. gemein, berühren sich also stationär, was mit dem Vorigen übereinstimmt.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 10. -->
+        <paragraphs xml:id="weber-1895-nr-10">
+            <title>10</title>
+            <p>
+                Eine dritte Art der Ableitung ergiebt sich endlich durch die Frage nach Streifen <m>n</m>. O. <m>C^{(n)}</m> von der Beschaffenheit, dass alle <m>\infty^1</m> Elemente <m>E^{(n+1)}</m>, die 2 benachbarte Elemente <m>E^{(n)}</m> von <m>C^{(n)}</m> enthalten, der vorgelegten Gleichung, i. e. den Bedingungen <xref ref="weber-1895-s1-eq-3" text="custom">(3)</xref> <xref ref="weber-1895-s1" text="custom">§ 1</xref> Genüge leisten. Man erhält solcherweise<!-- Original: footnote *) on page 8 --><fn xml:id="weber-1895-fn-oben-citirt">Vgl. meine oben citirte Arbeit<!-- No full stop is printed. --><!-- XREF: Weber, Theorie der Flächenelemente, Mathematische Annalen Bd. 44, not in this book --></fn> als <q><em>Definitionsgleichungen der charakteristischen Streifen <m>C^{(n)}</m> des r-Systems</em></q><!-- "r-Systems" as printed (read at 600 dpi); the text elsewhere says "v. System". --> die folgenden:
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-19">\frac{dy}{dx} = \Lambda_\nu, \tag{19}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-20">\frac{d\alpha_i^{(k)}}{dx} = \alpha_i^{(k+1)} + \alpha_{i+1}^{(k+1)} \Lambda_\nu, \tag{20}</mrow>
+                    <mrow>(i = 0, \dots k;\ k = 0, \dots n - 1),</mrow>
+                </md>
+                <md xml:id="weber-1895-s1-eq-21">
+                    \left\{\begin{aligned} \amp M + \sum_{i=0}^{n-1} (-1)^i B_{i\nu}\, \frac{d\alpha_i^{(n)}}{dx} = 0,\\ \amp N + \sum_{i=0}^{n-1} (-1)^i B_{i\nu}\, \frac{d\alpha_{i+1}^{(n)}}{dx} = 0, \end{aligned}\right. \tag{21}
+                </md>
+                worin <m>\Lambda_\nu</m> eine Wurzel der Gleichung
+                <md xml:id="weber-1895-s1-eq-22">
+                    \varphi(\Lambda) \equiv \sum_{i=0}^{n} (-1)^i A_i^{(n)} \Lambda^{n-i} = 0 \tag{22}
+                </md>
+                bedeutet, und
+                <md xml:id="weber-1895-s1-eq-23">
+                    \frac{\varphi(\Lambda)}{\Lambda - \Lambda_\nu} \equiv \sum_{i=0}^{n-1} B_{i\nu} \Lambda^{n-1-i} \tag{23}
+                </md>
+                gesetzt ist.
+            </p>
+            <p>
+                Für <xref ref="weber-1895-s1-eq-21" text="custom">(21)</xref> können wir auch schreiben
+                <md>
+                    <mrow xml:id="weber-1895-s1-eq-24">\frac{d\alpha_i^{(n)}}{dx} = \alpha_i^{(n+1)} + \alpha_{i+1}^{(n+1)} \Lambda_\nu, \tag{24}</mrow>
+                    <mrow>(i = 0, 1 \dots n),</mrow>
+                </md>
+                unter den <m>\alpha_i^{(n+1)}</m> die <em>allgemeinsten</em> Functionen von <m>x \dots \alpha_n^{(n)}</m> verstanden, die <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> befriedigen. Bedeuten die <m>\alpha_i^{(n+1)}</m> jedoch insbesondere jene Grössen, welche durch successive Differentiationen der Gleichung <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> des vollst. Integrals als Functionen von <m>x \dots \alpha_n^{(n)}</m> erhalten werden, so definiren uns die Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> <q><em>die dem v. System <!-- page 9 (PDF 13) -->angehörenden charakteristischen Streifen <m>n</m>. O. oder kurzweg die Charakteristiken des vollständigen Integrals</em></q>; die <q>Trägercurven</q> dieser Streifen, oder, wie wir sagen wollen, die <em>charakteristischen Curven</em>, werden auf jeder Fläche <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> durch eine der Relation <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> ganz analog gebaute Differentialgleichung 1. O. und <m>n</m>. Grades bestimmt.<!-- Original: footnote *) on page 9 --><fn xml:id="weber-1895-fn-gl6">S. die Gl. (6) des § 6.<!-- XREF: Weber, Theorie der Flächenelemente, Mathematische Annalen Bd. 44, § 6, Gl. (6); probably that paper (this article has no § 6), not in this book --></fn>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 11. -->
+        <paragraphs xml:id="weber-1895-nr-11">
+            <title>11</title>
+            <p>
+                Aus diesen Ueberlegungen folgt der Satz:
+            </p>
+            <!-- Original: unnumbered Satz, page 9 (PDF 13), set in italic -->
+            <theorem xml:id="weber-1895-thm-beruehrung">
+                <statement>
+                    <p>
+                        Eine Fläche <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> des vollständigen Integrals wird längs einer jeden charakteristischen Curve von je einer benachbarten, ebenfalls dem vollständigen Integral angehörenden Fläche <m>n - 1</m>-fach berührt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Vermöge der Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> der Charakteristiken des vollständigen Integrals ist durch jedes Element <m>n</m>. O. von <m>F^{(n)} = 0</m> eine einzige Charakteristik des v. Systems festgelegt. Die Differentiation der <m>n</m> letzten unter den Relationen <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref> liefert
+                <md xml:id="weber-1895-s1-eq-25">
+                    \frac{d^2\alpha_i^{(n-1)}}{dx^2} = \frac{d\alpha_i^{(n)}}{dx} + \frac{d\alpha_{i+1}^{(n)}}{dx} \Lambda_i + \alpha_{i+1}^{(n)} \frac{d\Lambda_i}{dx}. \tag{25}
+                </md>
+                Ersetzen wir hierin die <m>\frac{d\alpha_i^{(n)}}{dx}</m> durch ihre Ausdrücke <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref>, ferner die <m>\alpha_i^{(n)}</m> durch ihre aus <m>F^{(n)} = 0</m> und den <m>n</m> letzten Gleichungen <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref> entnommenen Werthe (wobei nach Nr. <xref ref="weber-1895-nr-9" text="custom">9</xref> das doppeltzählende Werthsystem zu wählen ist), so stellen uns die Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-25" text="custom">(25)</xref>, sowie die noch nicht benutzten Relationen <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref> ein <em>System von Differentialgleichungen 2. O. für die Trägerstreifen <m>n - 1</m>. O. der Charakteristiken des v. Systems</em> dar, und man erkennt unmittelbar, dass durch 2 aufeinanderfolgende vereinigt liegende Flächenelemente <m>n - 1</m>. O., welche die Bedingung <xref ref="weber-1895-s1-eq-18" text="custom">(18)</xref> erfüllen, ein solcher Trägerstreifen eindeutig festgelegt ist. Bestimmen wir daher durch Integration des Gleichungensystems <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> zu 2 Elementen <m>n</m>. O., die sich stationär berühren, die zugehörigen Streifen <m>n</m>. O., so haben die letzteren einen Streifen <m>n - 1</m>. O. gemein, mit andern Worten: <q><em>Haben zwei benachbarte Flächen des vollständigen Integrals zwei aufeinanderfolgende <m>E^{(n-1)}</m> gemein, so haben sie längs einer Charakteristik die Elemente <m>E^{(n-1)}</m> gemein</em></q>, da doch jede von ihnen aus charakteristischen Streifen <m>n</m>. O. aufgebaut ist.
+            </p>
+            <p>
+                Die Gleichung <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref> stellt mithin ein Integral der gewöhnlichen Differentialgleichung <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> dar, wenn man die <m>da_i</m> aus <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref>, <xref ref="weber-1895-s1-eq-12" text="custom">(12)</xref>, <xref ref="weber-1895-s1-eq-13" text="custom">(13)</xref> für irgend ein specielles, der Relation <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> genügendes Werthsystem <m>x_0 y_0 y_0'</m> berechnet. Dieses Integral liegt freilich nicht in einfachster Form vor, da es die betr. charakteristische Curve doppelt zählend liefert.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 10 (PDF 14) -->
+    <!-- Original: § 2. -->
+    <section xml:id="weber-1895-s2">
+        <title>Die singulären Lösungen der partiellen Differentialgleichungen I. O.</title>
+
+        <!-- Original: 12. -->
+        <paragraphs xml:id="weber-1895-nr-12">
+            <title>12</title>
+            <p>
+                Ehe wir die Frage nach dem Vorhandensein singulärer Lösungen bei partiellen Differentialgleichungen höherer Ordnung in Angriff nehmen, wollen wir die wichtigsten Resultate zusammenstellen, die sich nach dieser Richtung für Gleichungen I. O. ergeben haben<!-- Original: footnote *) on page 10 --><fn xml:id="weber-1895-fn-darboux-theil">Vgl. Darboux l. c. I. Theil.</fn>.
+            </p>
+            <p>
+                Sei eine gegebene zweigliedrige Flächenschaar
+                <md xml:id="weber-1895-s2-eq-1">
+                    V(xyz\,ab) = 0 \tag{1}
+                </md>
+                ein vollständiges Integral der Gleichung
+                <md xml:id="weber-1895-s2-eq-2">
+                    F^{(1)}(xyz\,pq) = 0, \tag{2}
+                </md>
+                so sind die charakteristischen Curven auf jeder Fläche <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> durch die folgende gewöhnliche Differentialgleichung definirt: (vgl. <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> <xref ref="weber-1895-s1" text="custom">§ 1</xref>)
+                <md xml:id="weber-1895-s2-eq-3">
+                    \begin{vmatrix} 0 \amp V_a \amp V_b\\ y' \amp V_{ax} + pV_{az} \amp V_{bx} + pV_{bz}\\ -1 \amp V_{ay} + qV_{az} \amp V_{by} + qV_{bz} \end{vmatrix} = 0, \tag{3}
+                </md>
+                <!-- In the third row a speck follows the q of qV_{az}; read as q. -->
+                worin die Differentialquotienten von <m>V</m> wiederum durch untere Indices bezeichnet und die <m>p</m>, <m>q</m> durch ihre Werthe aus
+                <md xml:id="weber-1895-s2-eq-4">
+                    V_x + pV_z = 0, \quad V_y + qV_z = 0 \tag{4}
+                </md>
+                zu ersetzen sind.
+            </p>
+            <p>
+                Schreibt man <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> in der Form
+                <md xml:id="weber-1895-s2-eq-5">
+                    z - z_0 = p_0(x - x_0) + q_0(y - y_0) + \tfrac{1}{2} r_0(x - x_0)^2 + \cdots \tag{5}
+                </md>
+                wo <m>z_0, p_0, \dots</m> als Functionen von <m>a</m>, <m>b</m> aufzufassen sind, so wird <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref>
+                <md xml:id="weber-1895-s2-eq-3a">
+                    \begin{vmatrix} 0, \amp \frac{\partial z_0}{\partial a} + \frac{\partial p_0}{\partial a}(x - x_0) + \frac{\partial q_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial z_0}{\partial b} + \cdots\\ -y', \amp \frac{\partial p_0}{\partial a} + \frac{\partial r_0}{\partial a}(x - x_0) + \frac{\partial s_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial p_0}{\partial b} + \cdots\\ 1, \amp \frac{\partial q_0}{\partial a} + \frac{\partial s_0}{\partial a}(x - x_0) + \frac{\partial t_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial q_0}{\partial b} + \cdots \end{vmatrix} = 0. \tag{3a}
+                </md>
+                Hat man nun für einen Punkt <m>x_0 y_0 z_0</m>
+                <md xml:id="weber-1895-s2-eq-6">
+                    V_a = 0, \quad V_b = 0 \tag{6}
+                </md>
+                oder
+                <md>
+                    \frac{\partial z_0}{\partial a} = 0, \quad \frac{\partial z_0}{\partial b} = 0,
+                </md>
+                so erhält man für kleine Werthe von <m>x - x_0</m>, <m>y - y_0</m> aus <xref ref="weber-1895-s2-eq-3a" text="custom">(3a)</xref> in erster Annäherung:
+                <md>
+                    \left(\frac{\partial p_0}{\partial a} \frac{\partial q_0}{\partial b} - \frac{\partial p_0}{\partial b} \frac{\partial q_0}{\partial a}\right)[y'(x - x_0) - (y - y_0)] = 0.
+                </md>
+                <!-- page 11 (PDF 15) -->
+                Nach bekannten Sätzen über die singulären Stellen der gewöhnlichen Differentialgleichungen I. O. <em>gehen also durch einen Punkt der Fläche <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, der den Relationen <xref ref="weber-1895-s2-eq-6" text="custom">(6)</xref> Genüge leistet, einfach unendlich viele charakteristische Curven und zwar nach allen Richtungen hindurch.</em>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 13. -->
+        <paragraphs xml:id="weber-1895-nr-13">
+            <title>13</title>
+            <p>
+                Das Element 1. O. der Fläche <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, welches zu einem Punkt der besprochenen Art gehört, nennen wir ein <em>singuläres Element I. Art der Gleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref></em>.
+            </p>
+            <p>
+                Die singulären Elemente I. Art, welche somit durch die Relationen <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, <xref ref="weber-1895-s2-eq-4" text="custom">(4)</xref>, <xref ref="weber-1895-s2-eq-6" text="custom">(6)</xref> definirt sind, <em>bilden eine Fläche <m>U</m></em>, deren Punktgleichung durch Elimination von <m>a</m>, <m>b</m> aus <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> und <xref ref="weber-1895-s2-eq-6" text="custom">(6)</xref> erhalten wird; <m>U</m> ist die <em>Enveloppe</em> der Flächenschaar <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>.
+            </p>
+            <p>
+                Da die Gleichung <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref> mit
+                <md>
+                    Py' - Q = 0
+                </md>
+                äquivalent ist, und in einem singulären Element <m>E^{(1)}</m> 1. Art unabhängig von <m>y'</m> verschwindet, so muss man für <m>E^{(1)}</m> haben:
+                <md xml:id="weber-1895-s2-eq-7">
+                    P = 0, \quad Q = 0. \tag{7}
+                </md>
+                Nun wird die linke Seite von <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> mit der von <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> proportional, wenn man die <m>a</m>, <m>b</m> durch ihre aus <xref ref="weber-1895-s2-eq-4" text="custom">(4)</xref> entnommenen Werthe ersetzt denkt; daraus folgt mit Rücksicht auf <xref ref="weber-1895-s2-eq-6" text="custom">(6)</xref>, dass die Ableitungen <m>X</m>, <m>Y</m>, <m>Z</m> von <m>F^{(1)}</m> bez. den Grössen <m>V_x</m>, <m>V_y</m>, <m>V_z</m> proportional werden, so dass man hat:
+                <md xml:id="weber-1895-s2-eq-8">
+                    M \equiv X + Zp = 0, \quad N \equiv Y + Zq = 0, \tag{8}
+                </md>
+                ohne dass <m>X</m>, <m>Y</m>, <m>Z</m> im allgemeinen verschwinden.
+            </p>
+            <p>
+                Haben umgekehrt die Gleichungen <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref>, <xref ref="weber-1895-s2-eq-8" text="custom">(8)</xref> für alle Punkte einer Fläche <m>U</m> eine gemeinsame Lösung <m>p</m>, <m>q</m>, die <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> befriedigt, <em>ohne dass <m>Z</m> verschwindet</em>, so sind jene Grössen <m>p</m>, <m>q</m> die Ableitungen von <m>U</m><!-- Original: footnote *) on page 11 --><fn xml:id="weber-1895-fn-darboux-67">Darboux l. c. p. 67.</fn>, und von jedem Elemente dieser Fläche laufen <mdash/> und zwar nach allen Richtungen <mdash/> <m>\infty^1</m> Charakteristiken aus<!-- Original: footnote **) on page 11 --><fn xml:id="weber-1895-fn-darboux-153">l. c. p. 153 u. f.</fn>, welche eine Fläche bilden, so dass <m>U</m> als Enveloppe von <m>\infty^2</m> Integralflächen der Gleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> erscheint.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 14. -->
+        <paragraphs xml:id="weber-1895-nr-14">
+            <title>14</title>
+            <p>
+                Auf jedem singulären Element I. Art <m>E^{(1)}</m> <m>(\bar{x}\bar{y}\bar{z}\bar{p}\bar{q})</m> kann man in doppelter Weise ein Paar besonderer Richtungen definiren: erstens, die <q><em>Doppelberührungsrichtungen</em></q>, längs welcher <m>E^{(1)}</m> den Elementenkegel berührt, der dem Punkt <m>\bar{x}\bar{y}\bar{z}</m> vermöge <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> zugeordnet ist, und zweitens die <q><em>Schmiegungsrichtungen</em></q><!-- Original: footnote ***) on page 11 --><fn xml:id="weber-1895-fn-schmiegung">Ueber diese Bezeichnung vergl. meine <xref ref="weber-1895-fn-flaechenelemente" text="custom">p. 4</xref> citirte Arbeit.</fn>, d. h. die beiden Tangenten<!-- page 12 (PDF 16) -->richtungen, welche die Schnittcurve von <m>U</m> mit der zugehörigen Fläche <m>V</m> im Berührpunkt <m>\bar{x}\bar{y}\bar{z}</m> beider Flächen besitzt. <em>Diese beiden Paare von Richtungen sind aber identisch</em>, wie wir jetzt zeigen wollen.
+            </p>
+            <p>
+                Wir setzen die Gleichung von <m>V</m> wieder in der Form <xref ref="weber-1895-s2-eq-5" text="custom">(5)</xref> und die von <m>U</m> in folgender Gestalt voraus:
+                <md xml:id="weber-1895-s2-eq-9">
+                    z - \bar{z} = \bar{p}(x - \bar{x}) + \bar{q}(y - \bar{y} + \cdots \tag{9}
+                </md>
+                <!-- The closing bracket after y - \bar{y} is missing in the print. -->
+                Die Annahme <m>z_0 = \bar{z}</m>, <m>x_0 = \bar{x}</m>, <m>y_0 = \bar{y}</m> liefert dann die <m>\infty^1</m> Flächen <m>V</m>, welche durch den Punkt <m>\bar{x}\bar{y}\bar{z}</m> hindurchgehen. Ist <m>x, y, z</m> der Punkt, wo sich die Flächen <xref ref="weber-1895-s2-eq-5" text="custom">(5)</xref>, <xref ref="weber-1895-s2-eq-9" text="custom">(9)</xref> berühren, so folgt:
+                <md>
+                    <mrow>p_0(x - \bar{x}) + q_0(y - \bar{y}) + \cdots = \bar{p}(x - \bar{x}) + \bar{q}(y - \bar{y}) + \cdots,</mrow>
+                    <mrow>p_0 + r_0(x - \bar{x}) + s_0(y - \bar{y}) = \bar{p} + \bar{r}(x - \bar{x}) + \cdots,</mrow>
+                    <mrow>q_0 + s_0(x - \bar{x}) + t_0(y - \bar{y}) = \bar{q} + \bar{s}(x - \bar{x}) + \cdots.</mrow>
+                </md>
+                Sind nun die Werthe von <m>x - \bar{x}</m>, <m>y - \bar{y}</m> sehr klein, so können wir die Grössen <m>r_0 s_0 t_0</m> mit denjenigen identificiren, welche der im Punkte <m>\bar{x}\bar{y}\bar{z}</m> berührenden Fläche <m>V</m> zukommen, und es folgt:
+                <md>
+                    <mrow>(p - p_0)(x - \bar{x}) + (\bar{q} - q_0)(y - \bar{y}) = 0,</mrow>
+                    <mrow>(\bar{p} - p_0) + (\bar{r} - r_0)(x - \bar{x}) + (\bar{s} - s_0)(y - \bar{y}) = 0,</mrow>
+                    <mrow>(\bar{q} - q_0) + (\bar{s} - s_0)(x - \bar{x}) + (\bar{t} - t_0)(y - \bar{y}) = 0,</mrow>
+                </md>
+                und durch Elimination von <m>x - \bar{x}</m>, <m>y - \bar{y}</m> in erster Annäherung die Gleichung des dem Punkte <m>\bar{x}\bar{y}\bar{z}</m> zugeordneten Elementenkegels in der Form
+                <md>
+                    0 = (\bar{t} - t_0)(p - \bar{p})^2 - 2(\bar{s} - s_0)(p - \bar{p})(q - \bar{q}) + (\bar{r} - r_0)(q - \bar{q})^2
+                </md>
+                wo <m>p</m>, <m>q</m> für <m>p_0</m>, <m>q_0</m> geschrieben ist.
+            </p>
+            <p>
+                Daraus erhält man für die Doppelberührungsrichtungen des singulären Elements <m>\bar{x} \dots \bar{q}</m>:
+                <md>
+                    (\bar{r} - r_0)\, dx^2 + 2(s - s_0)\, dx\, dy + (\bar{t} - t_0)\, dy^2 = 0,
+                </md>
+                womit unsere Behauptung erwiesen ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 15. -->
+        <paragraphs xml:id="weber-1895-nr-15">
+            <title>15</title>
+            <p>
+                Auf jedem Element <m>\bar{x}\bar{y}\bar{z}\bar{p}\bar{q}</m> von <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> definirt die Gleichung
+                <md>
+                    M\, dx + N\, dy = 0
+                </md>
+                die <em>ausgezeichnete Richtung</em>, d. h. die Tangentenrichtung an jene Curve <m>K</m>, längs welcher die Ebene
+                <md xml:id="weber-1895-s2-eq-10">
+                    z - \bar{z} = \bar{p}(x - \bar{x}) + \bar{q}(y - \bar{y}) \tag{10}
+                </md>
+                mit Elementen der Gleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> belegt ist. Da <m>M</m>, <m>N</m> in einem sing. Element verschwinden, so entsteht die Frage nach dem Verhalten der Curve <m>K</m> an einer solchen Stelle.
+            </p>
+            <p>
+                <!-- page 13 (PDF 17) -->
+                Wir lösen sogleich das folgende allgemeinere Problem:
+            </p>
+            <p>
+                Bestimmt man die <m>\infty^1</m> Flächen der Schaar <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, die eine beliebige Fläche <m>U'</m> berühren, so bilden die zugehörigen Berührpunkte auf <m>U'</m> eine Curve, deren Beschaffenheit in der Nähe eines Berührpunkts <m>\bar{x}\bar{y}\bar{z}</m> von <m>U</m> und <m>U'</m> zu untersuchen ist.
+            </p>
+            <p>
+                Sei
+                <md>
+                    z - \bar{z} = \bar{p}(x - \bar{x}) + \bar{q}(y = \bar{y}) + \tfrac{1}{2} r'(x - \bar{x})^2 + \cdots
+                </md>
+                <!-- "(y = \bar{y})" as printed, with = for the minus sign. -->
+                die Gleichung von <m>U'</m>; sind dann <m>xyz</m>, <m>x_1 y_1 z_1</m> die Punkte, wo die Flächen <m>U\, U'</m> bez. von einer Fläche <m>V</m> berührt werden, so folgt, indem wir <m>x - \bar{x}</m>, <m>y - \bar{y}</m>, <m>x_1 - \bar{x}</m>, <m>y_1 - \bar{y}</m> bez. durch <m>\xi</m>, <m>\eta</m>, <m>\xi_1</m>, <m>\eta_1</m> ersetzen:
+                <md>
+                    <mrow>\bar{z} + \bar{p}\xi + \bar{q}\eta + \tfrac{1}{2}\bar{r}\xi^2 + \cdots \amp = z_0 + p_0\xi + q_0\eta + \tfrac{1}{2} r_0\xi^2 + \cdots,</mrow>
+                    <mrow>\bar{z} + \bar{p}\xi_1 + \bar{q}\eta_1 + \tfrac{1}{2}\bar{r}\xi_1^2 + \cdots \amp = z_0 + p_0\xi_1 + q_0\eta_1 + \tfrac{1}{2} r_0\xi_1^2 + \cdots,</mrow>
+                    <mrow>\bar{p} + \bar{r}\xi + \bar{s}\eta + \cdots \amp = p_0 + r_0\xi + s_0\eta + \cdots,</mrow>
+                    <mrow>\bar{p} + r'\xi_1 + s'\eta_1 + \cdots \amp = p_0 + r_0\xi_1 + s_0\eta_1 + \cdots,</mrow>
+                    <mrow>\bar{q} + s\xi + \bar{t}\eta + \cdots \amp = q_0 + r_0\xi + s_0\eta + \cdots,</mrow>
+                    <mrow>\bar{q} + s'\xi_1 + t'\eta_1 + \cdots \amp = q_0 + s^0\xi_1 + t_0\eta_1 + \cdots.</mrow>
+                </md>
+                <!-- Row 5 is printed "s\xi" (no bar) and "r_0\xi + s_0\eta"; row 6 prints "s^0" with a raised 0; all as printed. -->
+                Wiederum können wir für kleine <m>\xi \dots \eta_1</m> die Grössen <m>r_0 s_0 t_0</m> mit denjenigen Werthen identisch setzen, welche der in <m>\bar{x}\bar{y}\bar{z}</m> berührenden Fläche <m>V</m> zukommen. Schreiben wir dann <m>a_0 a_1 a_2</m> für <m>\bar{r} - r_0</m>, <m>\bar{s} - s_0</m>, <m>\bar{t} - t_0</m> und <m>b_0\, b_1\, b_2</m> für <m>r' - r_0</m> etc. so folgt aus den vorigen Relationen
+                <md>
+                    <mrow>a_0\xi^2 + 2a_1\xi\eta + a_2\eta^2 \amp = b_0\xi_1^2 + 2b_1\xi_1\eta_1 + b_2\eta_1^2,</mrow>
+                    <mrow>a_0\xi + a_2\eta \amp = b_0\xi_1 + b_1\eta_1,</mrow>
+                    <mrow>a_1\xi + a_2\eta \amp = b_1\xi_1 + b_2\eta_1.</mrow>
+                </md>
+                Setzen wir
+                <md>
+                    D_{11} = a_0 a_2 - a_1^2, \quad D_{12} = a_0 b_2 - 2a_1 b_1 + a_2 b_0, \quad D_{22} = b_0 b_2 - b_1^2,
+                </md>
+                so ergiebt die Elimination der <m>\xi\,\eta</m>, dass <m>\xi_1 : \eta_1</m> der folgenden quadratischen Gleichung genügt:
+                <md xml:id="weber-1895-s2-eq-11">
+                    (D_{12} - D_{11}) b_x^2 - D_{22} a_x^2 = 0. \tag{11}
+                </md>
+                Indem wir die Fläche <m>U'</m> durch die Ebene <xref ref="weber-1895-s2-eq-10" text="custom">(10)</xref> ersetzen, erhalten wir den Satz:
+            </p>
+            <!-- Original: unnumbered Satz, page 13 (PDF 17), set in italic; the quotation mark before "Schmiegungsrichtungen" is not closed in the print. -->
+            <theorem xml:id="weber-1895-thm-doppelpunkt">
+                <statement>
+                    <p>
+                        Ist das Element <m>\bar{x} \dots \bar{q}</m> singulär der I. Art, so hat die zur Ebene <xref ref="weber-1895-s2-eq-10" text="custom">(10)</xref> gehörige Curve <m>K</m> daselbst einen Doppelpunkt, dessen Tangentenrichtungen durch die Covariante <xref ref="weber-1895-s2-eq-11" text="custom">(11)</xref> der <lq/>Schmiegungsrichtungen <m>a_x^2 = 0</m> und der Asymptotenrichtungen <m>b_x^2 = 0</m> von <m>V = 0</m> dargestellt werden.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 16. -->
+        <paragraphs xml:id="weber-1895-nr-16">
+            <title>16</title>
+            <p>
+                Auf jeder Fläche <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> giebt es ausser den durch <xref ref="weber-1895-s2-eq-6" text="custom">(6)</xref> definirten Stellen noch eine andere Kategorie von Punkten, für welche die
+                <!-- page 14 (PDF 18) -->
+                Gleichung <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref> der charakteristischen Curven unabhängig von <m>y'</m> verschwindet, nämlich die durch
+                <md xml:id="weber-1895-s2-eq-12">
+                    \begin{Vmatrix} V_a \amp V_{ax} + pV_{az} \amp V_{ay} + qV_{az}\\ V_b \amp V_{bx} + pV_{bz} \amp V_{by} + qV_{bz} \end{Vmatrix} = 0 \tag{12}
+                </md>
+                d. h. durch das Verschwinden aller zweigliedrigen Determinanten der linksstehenden Matrix gegebenen. Die zugehörigen Elemente 1. O. von <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> bezeichnen wir als <em>die singulären Elemente II. Art</em> der Gleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref>. Die Fläche <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> wird in jedem ihrer sing. Elemente II. Art von je einer benachbarten Fläche derselben Schaar berührt, deren Parameter <m>a + da</m>, <m>b + db</m> z. B. aus
+                <md xml:id="weber-1895-s2-eq-13">
+                    V_a\, da + V_b\, db = 0 \tag{13}
+                </md>
+                bestimmt werden.
+            </p>
+            <p>
+                Ist <m>x_0 y_0 z_0</m> eine sing. Stelle unserer Art, so wird die Gleichung <xref ref="weber-1895-s2-eq-3a" text="custom">(3a)</xref> der Charakteristiken in erster Annäherung
+                <md xml:id="weber-1895-s2-eq-14">
+                    \xi y' + \eta = 0, \tag{14}
+                </md>
+                worin
+                <md>
+                    <mrow>\xi \equiv \alpha_1(x - x_0) + b_1(x - y_0),</mrow>
+                    <mrow>\eta \equiv a_2(x - x_0) + b_2(y - y_0),</mrow>
+                    <mrow>a_1 = b_2 = (z_0 s_0), \quad b_1 = (z_0 t_0), \quad a_2 = (x_0 r_0)</mrow>
+                </md>
+                <!-- "\alpha_1" (for a_1), "b_1(x - y_0)" and "(x_0 r_0)" as printed. -->
+                wenn allgemein <m>(f\varphi) = f_a \varphi_b - \varphi_a f_b</m> gesetzt wird.
+            </p>
+            <p>
+                Durch <xref ref="weber-1895-s2-eq-14" text="custom">(14)</xref> wird also zwischen den Fortschreitungsrichtungen <m>y'</m> und <m>\frac{y - y_0}{x - x_0}</m> eine <em>involutorische Beziehung</em> hergestellt; die Doppelstrahlen dieser Involution sind durch
+                <md xml:id="weber-1895-s2-eq-15">
+                    (z_0 t_0) y'^2 + 2(z_0 s_0) y' + (z_0 r_0) = 0 \tag{15}
+                </md>
+                gegeben; es sind dies augenscheinlich die Tangentenrichtungen der Schnittcurve, welche <m>V</m> mit der benachbarten sie berührenden Fläche <m>V + V_a\, da + V_b\, db = 0</m> bestimmt. Sind <m>y_1' y_2'</m> die Wurzeln von <xref ref="weber-1895-s2-eq-15" text="custom">(15)</xref>, so wird das allgemeine Integral von <xref ref="weber-1895-s2-eq-14" text="custom">(14)</xref>:
+                <md>
+                    \xi' \eta' = \text{const.}
+                </md>
+                wo
+                <md>
+                    <mrow>\xi' \equiv y - y_0 + y_1'(x - x_0),</mrow>
+                    <mrow>\eta' \equiv y - y_0 + y_2'(x - x_0).</mrow>
+                </md>
+                Im Falle reeller <m>y_1' y_2'</m> gehen also<!-- Original: footnote *) on page 14 --><fn xml:id="weber-1895-fn-poincare">Poincaré, <pubtitle>Liouville's J.</pubtitle> sér. III. t. 7, p. 390.</fn> durch <m>x_0 y_0 z_0</m> 2 charakteristische Curven, die daselbst die Geraden <m>\xi' = 0</m>, <m>\eta' = 0</m> bez. berühren; die übrigen verlaufen in der Nähe dieses Punktes ähnlich wie ein System von Hyperbeln, welche jene Geraden zu Asymptoten haben; im Falle complexer <m>y_1' y_2'</m> erhalten wir ein System concentrischer Ovale um den Nullpunkt.
+            </p>
+        </paragraphs>
+
+        <!-- page 15 (PDF 19) -->
+        <!-- Original: 17. -->
+        <paragraphs xml:id="weber-1895-nr-17">
+            <title>17</title>
+            <p>
+                Da die 2. Ableitungen <m>rst</m> der Fläche<!-- The final e of "Fläche" is damaged in the print. --> <m>V = 0</m> den Gleichungen
+                <md>
+                    <mrow>M + Pr + Qs = 0,</mrow>
+                    <mrow>N + Ps + Qt = 0</mrow>
+                </md>
+                genügen, so folgt wegen <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref> sofort:
+                <md xml:id="weber-1895-s2-eq-16">
+                    M = 0, \quad N = 0. \tag{16}
+                </md>
+                Suchen wir <m>XYZ</m> aus <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> zu berechnen, indem wir wieder die <m>a</m>, <m>b</m> durch ihre Werthe aus <xref ref="weber-1895-s2-eq-4" text="custom">(4)</xref> ersetzt denken, so kommen wir auf unbestimmte Ausdrücke. Nehmen wir aber der Einfachheit halber an, dass <m>V</m> eine ganze rationale Function seiner Argumente sei und verstehen wir unter <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> das Resultat der auf <em>rationalem</em> Wege auszuführenden Elimination der <m>a</m>, <m>b</m> aus <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, <xref ref="weber-1895-s2-eq-4" text="custom">(4)</xref>, so ist <m>F^{(1)}</m> ebenfalls ein ganzes rationales Polynom, dessen Ableitungen also bestimmte endliche Werthe besitzen; es ist leicht zu zeigen, dass für singuläre Elemente 2. Art diese Werthe mit Null identisch sind. Andernfalls wäre nach Nr. <xref ref="weber-1895-nr-13" text="custom">13</xref> die Fläche <m>W</m>, deren Gleichung die Elimination der <m>a</m>, <m>b</m> aus <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, <xref ref="weber-1895-s2-eq-12" text="custom">(12)</xref> folgt, ein singuläres Integral von <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> und sonach die linke Seite von <xref ref="weber-1895-s2-eq-14" text="custom">(14)</xref> mit <m>y'x - y</m> proportional, was nicht der Fall ist.
+            </p>
+            <p>
+                Indem wir die Hauptresultate dieses Paragraphen zusammenfassen, erhalten wir den Satz:
+            </p>
+            <!-- Original: unnumbered Satz, page 15 (PDF 19), set in italic -->
+            <theorem xml:id="weber-1895-thm-zerfaellt">
+                <statement>
+                    <p>
+                        Ist <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> eine Differentialgleichung, welche eine beliebig gegebene Flächenschaar <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> zum vollständigen Integrale hat, so zerfällt die Fläche, deren Gleichung durch Elimination von <m>p</m>, <m>q</m> aus <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref>, <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref> erhalten wird, in 2 Bestandtheile; der eine liefert das singuläre Integral <m>U</m>, und man hat für die Punkte desselben
+                        <md>
+                            P = Q = M = N = 0,
+                        </md>
+                        worin <m>p</m>, <m>q</m> die Ableitungen von <m>U</m> bedeuten; für die Punkte des andern Bestandtheils <m>W</m> hat man
+                        <md xml:id="weber-1895-s2-eq-17">
+                            X = Y = Z = P = Q = 0, \tag{17}
+                        </md>
+                        worin aber <m>p</m>, <m>q</m> nicht die Tangentenebenen von <m>W</m> definiren.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Ist die Differentialgleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> beliebig <em>vorgegeben</em>, so sind diese Sätze nicht richtig.
+            </p>
+            <p>
+                Es braucht kaum erwähnt zu werden, dass die Resultate dieses Paragraphen nur im Allgemeinen gelten; für specielle Flächenschaaren <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> kann es z. B. eintreten, dass die Gleichungen <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref>, <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref> in Bezug auf <m>p</m>, <m>q</m> nicht unabhängig sind. Bezüglich weiterer Details verweisen wir indess auf die schon citirte Abhandlung von Darboux.<!-- Original: footnote *) on page 15 --><fn xml:id="weber-1895-fn-daselbst">Daselbst finden sich die Ergebnisse der Nr. <xref ref="weber-1895-nr-27" text="custom">27</xref> und <xref ref="weber-1895-nr-28" text="custom">28</xref><!-- Probably this article's Nr. 27 and 28 (§ 4), whose results for n = 1 are the envelope theory. -->, sowie die Existenz von Elementen, die <xref ref="weber-1895-s2-eq-17" text="custom">(17)</xref> befriedigen, zuerst angegeben; die aus <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref> gezogenen Schlüsse, sowie die übrigen Resultate dieses Paragraphen, rühren vom Verf. her.</fn>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 16 (PDF 20) -->
+    <!-- Original: § 3. -->
+    <section xml:id="weber-1895-s3">
+        <title>Die singulären Elemente I. Art</title>
+
+        <!-- Original: 18. -->
+        <paragraphs xml:id="weber-1895-nr-18">
+            <title>18</title>
+            <p>
+                Wie in <xref ref="weber-1895-s1" text="custom">§ 1</xref> legen wir unserer Betrachtung eine <m>\tau_n</m>-gliedrige Flächenschaar
+                <md xml:id="weber-1895-s3-eq-1">
+                    V(xyz\,a_1 a_2 \dots a_{\tau_n}) = 0 \tag{1}
+                </md>
+                zu Grunde, die wir aber nunmehr ausdrücklich <em>nicht als vollständiges Integral einer gegebenen Differentialgleichung irgendwie bestimmt, sondern wie im vorigen Paragraphen selber willkürlich gewählt denken.</em> Dies berechtigt uns zu der Annahme, dass die Flächen <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> an allen den besondern Stellen, die wir im Folgenden betrachten werden, sich vollkommen regulär verhalten, eine Voraussetzung, die bei den Integralflächen einer gegebenen partiellen Differentialgleichung im Allgemeinen nicht zuträfe.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 19. -->
+        <paragraphs xml:id="weber-1895-nr-19">
+            <title>19</title>
+            <p>
+                Wir werfen nun die Frage auf:
+            </p>
+            <p>
+                <em>Welches ist der auf die <m>\tau_n</m>-gliedrige Flächenschaar anzuwendende Process, welcher der Enveloppenbildung im Falle <m>n = 1</m> entspricht?</em>
+            </p>
+            <p>
+                Durch eine sing. Stelle I. Art einer Fläche <m>V</m> der zweigliedrigen Schaar <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> <xref ref="weber-1895-s2" text="custom">§ 2</xref> gehen, wie wir sahen, einfach unendlich viele zu <m>V</m> benachbarte Flächen, während durch einen beliebigen Punkt von <m>V</m> nur <em>eine</em> benachbarte Fläche gelegt werden kann, d. h. die zu den singulären Elementen I. Art gehörigen Punkte von <m>V</m> sind dadurch charakterisirt, dass durch sie unendlichmal mehr benachbarte Flächen hindurchgehen, als durch einen beliebigen ihrer Punkte.
+            </p>
+            <p>
+                Betrachten wir nun eine Fläche <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> und die zu ihr benachbarten Flächen, welche ein Element <m>n - 1</m>. O. mit ihr gemein haben; es giebt deren im allgemeinen <m>\infty^{n-1}</m>; ihre Parameter <m>a_j + da_j</m> genügen den Gleichungen:
+                <md xml:id="weber-1895-s3-eq-2">
+                    \sum_{j=1}^{\tau_n} (V_{a_j})_i^k\, da_j = 0 \quad (i = 0, 1 \dots k;\ k = 0, 1 \dots n - 1). \tag{2}
+                </md>
+            </p>
+            <!-- Original: unnumbered definition, page 16 (PDF 20), set in italic -->
+            <definition xml:id="weber-1895-def-singulaer-1">
+                <statement>
+                    <p>
+                        Existirt nun auf der Fläche <m>V</m> ein Element <m>E^{(n-1)}</m>, durch das <m>n</m>-fach unendlich viele benachbarte Flächen der Schaar <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> hindurchgehen, für das also die Gleichungen <xref ref="weber-1895-s3-eq-2" text="custom">(2)</xref> von einander linear abhängig werden, so bezeichnen wir dasselbe, bez. das zugehörige Element <m>n</m>. O. der Fläche <m>V</m> als singuläres Element <m>E^{(n-1)}</m> bez. <m>E^{(n)}</m> I. Art der zur Schaar <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> gehörigen partiellen Differentialgleichung<!-- The e of "Differentialgleichung" is broken in the print and looks like c. -->
+                        <md xml:id="weber-1895-s3-eq-3">
+                            F^{(n)}(x \dots \alpha_n^{(n)}) = 0. \tag{3}
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Die singulären <m>E^{(n)}</m> I. Art sind also definirt durch die Bedingungen
+                <!-- page 17 (PDF 21) -->
+                <md xml:id="weber-1895-s3-eq-4">
+                    \begin{Vmatrix} V_{a_1} \amp V_{a_2} \amp \cdots \amp V_{a_{\tau_n}}\\ (V_{a_1})_0^1 \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_0^1\\ (V_{a_1})_1^1 \amp \amp \amp \\ \vdots \amp \amp \amp \\ (V_{a_1})_{n-1}^{n-1} \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_{n-1}^{n-1} \end{Vmatrix} = 0. \tag{4}
+                </md>
+                Diese Matrix besteht aus <m>\tau_n</m> Colonnen und <m>\tau_n - n</m> Zeilen; wegen der Allgemeinheit der Gleichung <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> dürfen wir also voraussetzen, dass die in <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> enthaltenen Gleichungen mit <m>n + 1</m> unabhängigen Bedingungen äquivalent sind, wenn es auch nicht gelingt, die letzteren explicite zu erhalten. Die Elimination der <m>xyz</m> zwischen <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> und <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> liefert dann <m>n - 1</m> Bedingungen zwischen den <m>a_i</m> allein, mit andern Worten:
+            </p>
+            <!-- Original: unnumbered Satz, page 17 (PDF 21), set in italic -->
+            <theorem xml:id="weber-1895-thm-singulaere-schaar">
+                <statement>
+                    <p>
+                        Innerhalb der Schaar <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> existirt eine besondere <m>\frac{n(n+1)}{1\,.\,2} + 1</m>-gliedrige Schaar von Flächen, die singuläre Elemente 1. Art enthalten; es giebt sonach <m>\frac{n(n+1)}{1\,.\,2} + 1</m>-fach unendlich viele solche Elemente; die zugehörigen <m>E^{(n-1)}</m> können wir durch eine Gleichung
+                        <md xml:id="weber-1895-s3-eq-5">
+                            F^{(n-1)}(x \dots \alpha_{n-1}^{(n-1)}) = 0 \tag{5}
+                        </md>
+                        gegeben denken, wenn es auch im allgemeinen nicht gelingt, dieselbe explicite darzustellen. Wir nennen <xref ref="weber-1895-s3-eq-5" text="custom">(5)</xref> die singuläre <m>F^{(n-1)}</m><!-- The letter in the superscript is damaged and looks like a (read at 600 dpi); read as n, as in (5) just above. --> der vorgelegten Gleichung <xref ref="weber-1895-s3-eq-3" text="custom">(3)</xref>.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 20. -->
+        <paragraphs xml:id="weber-1895-nr-20">
+            <title>20</title>
+            <p>
+                Wir gehen dazu über zu untersuchen, in wie weit die im vorigen Paragraphen aufgezählten Eigenschaften der singulären <m>E^{(1)}</m> I. Art einer <m>F^{(1)}</m> sich auf unsere singulären <m>E^{(n)}</m> übertragen lassen. Durch einen analogen Process wie in Nr. <xref ref="weber-1895-nr-7" text="custom">7</xref> erhalten wir als Definitionsgleichung der auf einer Fläche <m>V = 0</m> verlaufenden charakteristischen Curven:
+                <md xml:id="weber-1895-s3-eq-6">
+                    \begin{vmatrix} 0 \amp V_{a_1} \amp \cdots \amp V_{a_{\tau_n}}\\ 0 \amp (V_{a_1})_0^1 \amp \amp \\ \cdot \amp \cdot \amp \amp \\ 0 \amp (V_{a_1})_{n-1}^{n-1} \amp \cdots \amp \\ y'^{\,n} \amp (V_{a_1})_0^n \amp \cdots \amp \\ -y'^{\,n-1} \amp (V_{a_1})_1^n \amp \cdots \amp \\ \cdot \amp \cdot \amp \amp \\ (-1)^n \amp (V_{a_1})_n^n \amp \cdots \amp (V_{a_{\tau_n}})_n^n \end{vmatrix} = 0. \tag{6}
+                </md>
+                In dem sing. Element <m>E^{(n)}</m>, das wir betrachten, mögen nicht all<!-- "all" as printed, at the end of the line. --> Determinanten der Matrix
+                <md xml:id="weber-1895-s3-eq-7">
+                    \begin{Vmatrix} V_{a_1} \amp (V_{a_1})_0^1 \amp (V_{a_1})_1^1 \amp \cdots \amp (V_{a_1})_n^n\\ \vdots \amp \amp \amp \amp \vdots\\ V_{a_{\tau_n}} \amp (V_{a_{\tau_n}})_0^1 \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_n^n \end{Vmatrix} \tag{7}
+                </md>
+                <!-- page 18 (PDF 22) -->
+                verschwinden. Man erkennt sofort, dass die Gleichung <xref ref="weber-1895-s3-eq-6" text="custom">(6)</xref> in einem sing. Element <m>E^{(n)}</m> unabhängig von <m>y'</m> verschwindet, woraus sich mit Rücksicht auf <xref ref="weber-1895-s1-eq-16" text="custom">(16)</xref> <xref ref="weber-1895-s1" text="custom">§ 1</xref> sofort ergiebt, dass für ein solches Element die Gleichungen
+                <md xml:id="weber-1895-s3-eq-8">
+                    A_i^{(n)} = 0 \quad (i = 0, 1 \dots n) \tag{8}
+                </md>
+                gelten.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 21. -->
+        <paragraphs xml:id="weber-1895-nr-21">
+            <title>21</title>
+            <p>
+                Um die Beschaffenheit des Systems der Charakteristiken in der Nähe dieser singulären Stelle zu untersuchen, setzen wir <m>n = 2</m> und nehmen <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref> wieder in der Form an:
+                <md xml:id="weber-1895-s3-eq-9">
+                    z - z_0 = p_0(x - x_0) + q_0(y - y_0) + \cdots \tag{9}
+                </md>
+                wobei unter <m>z_0 p_0 \dots</m> Functionen von <m>a_1 \dots a_5</m> zu verstehen sind.
+            </p>
+            <p>
+                Die Gleichung <xref ref="weber-1895-s3-eq-6" text="custom">(6)</xref> wird dann
+                <md xml:id="weber-1895-s3-eq-10">
+                    0 = \begin{vmatrix} 0 \amp \frac{\partial z_0}{\partial a_1} + \frac{\partial p_0}{\partial a_1}(x - x_0) + \frac{\partial q_0}{\partial a_1}(y - y_0) + \cdots, \cdots\\ 0 \amp \frac{\partial p_0}{\partial a_1} + \frac{\partial r_0}{\partial a_1}(x - x_0) + \frac{\partial s_0}{\partial a_1}(y - y_0) + \cdots, \cdots\\ 0 \amp \frac{\partial q_0}{\partial a_1} + \frac{\partial s_0}{\partial a_1}(x - x_0) + \frac{\partial t_0}{\partial a_1}(y - y_0) + \cdots, \cdots\\ y'^2 \amp \frac{\partial r_0}{\partial a_1} + \frac{\partial u_0}{\partial a_1}(x - x_0) + \frac{\partial v_0}{\partial a_1}(y - y_0) + \cdots, \cdots\\ -y' \amp \frac{\partial s_0}{\partial a_1} + \frac{\partial v_0}{\partial a_1}(x - x_0) + \frac{\partial w_0}{\partial a_1}(y - y_0) + \cdots, \cdots\\ 1 \amp \frac{\partial t_0}{\partial a_1} + \frac{\partial w_0}{\partial a_1}(x - x_0) + \frac{\partial \varpi_0}{\partial a_1}(y - y_0) + \cdots, \cdots \end{vmatrix}. \tag{10}
+                </md>
+                Die Bedingungen <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> werden hier
+                <md xml:id="weber-1895-s3-eq-11">
+                    \begin{Vmatrix} \frac{\partial z_0}{\partial a_1} \amp \cdots \amp \frac{\partial z_0}{\partial a_5}\\ \frac{\partial p_0}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial q_0}{\partial a_1} \amp \cdots \amp \cdot \end{Vmatrix} = 0. \tag{11}
+                </md>
+                Setzt man zur Abkürzung
+                <md xml:id="weber-1895-s3-eq-12">
+                    (f_1 f_2 \dots f_k) = \begin{vmatrix} \frac{\partial f_1}{\partial a_1} \amp \cdots \amp \frac{\partial f_1}{\partial a_k}\\ \vdots \amp \amp \vdots\\ \frac{\partial f_k}{\partial a_1} \amp \cdots \amp \frac{\partial f_k}{\partial a_k} \end{vmatrix} \tag{12}
+                </md>
+                und lässt man in <xref ref="weber-1895-s3-eq-10" text="custom">(10)</xref> bei den Coefficienten der einzelnen Potenzen von <m>y'</m> die Glieder 2. und höherer Ordnung in <m>x</m>, <m>y</m> bei Seite, so ergiebt sich mit Rücksicht auf <xref ref="weber-1895-s3-eq-11" text="custom">(11)</xref> ein Resultat der Form
+                <md xml:id="weber-1895-s3-eq-13">
+                    (a_1 x + b_1 y) y'^2 + (a_2 x + b_2 y) y' + (a_3 x + b_3 y) = 0 \tag{13}
+                </md>
+                <!-- page 19 (PDF 23) -->
+                worin der Kürze wegen <m>x_0 = y_0 = 0</m> und
+                <md>
+                    <mrow>a_1 = (zrqst), \amp\qquad b_1 = 0.</mrow>
+                    <mrow>a_2 = (zpsrt), \amp\qquad b_2 = (zsqrt),</mrow>
+                    <mrow>a_3 = 0\phantom{(zpsrt)}, \amp\qquad b_3 = (zptrs)</mrow>
+                </md>
+                gesetzt ist. Statt <xref ref="weber-1895-s3-eq-13" text="custom">(13)</xref> können wir also auch schreiben:
+                <md xml:id="weber-1895-s3-eq-14">
+                    (y'x - y)[(zqrst) y' + (zprst)] = 0. \tag{14}
+                </md>
+                Da diese Ueberlegung sich für <m>n \gt 2</m> ganz analog gestaltet, so schliessen wir:
+            </p>
+            <!-- Original: unnumbered Satz, page 19 (PDF 23), set in italic -->
+            <theorem xml:id="weber-1895-thm-theilbar">
+                <statement>
+                    <p>
+                        In der Umgebung eines sing. Elements I. Art werden diejenigen Glieder der Charakteristikengleichung <xref ref="weber-1895-s3-eq-6" text="custom">(6)</xref>, welche in <m>x - x_0</m>, <m>y - y_0</m> von der 1. O. sind, durch <m>y'(x - x_0) - (y - y_0)</m> theilbar.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Da nun für ein solches Element die Gleichungen <xref ref="weber-1895-s3-eq-2" text="custom">(2)</xref> zusammen mit den folgenden
+                <md>
+                    \sum_{j=1}^{\tau_n} (V_{a_j})_i^n\, da_j + (-1)^i y'^{\,n-i}\, d\tau = 0 \quad (i = 0, 1 \dots n)
+                </md>
+                (wo <m>d\tau</m> der Homogeneität wegen eingeführt ist) für jeden Werth von <m>y'</m> nach den <m>da_j</m> auflösbar sind, so schliessen wir mit Hülfe der Ergebnisse des <xref ref="weber-1895-s1" text="custom">§ 1</xref> weiter:
+            </p>
+            <!-- Original: unnumbered Satz, page 19 (PDF 23), set in italic -->
+            <theorem xml:id="weber-1895-thm-charakteristik">
+                <statement>
+                    <p>
+                        Ist <m>E^{(n)}</m> ein sing. Element I. Art der Fläche <m>V</m>, so giebt es <m>\infty^1</m> benachbarte Flächen der Schaar <xref ref="weber-1895-s3-eq-1" text="custom">(1)</xref>, welche <m>V</m> längs einer Charakteristik <m>n - 1</m>-fach berühren und dabei das zu <m>E^{(n)}</m> gehörige Element <m>E^{(n-1)}</m> mit <m>V</m> gemein haben. Die zugehörigen charakteristischen Streifen <m>n - 1</m>. O. laufen von <m>E^{(n)}</m> nach allen Richtungen aus.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 22. -->
+        <paragraphs xml:id="weber-1895-nr-22">
+            <title>22</title>
+            <p>
+                Es gilt nun der Satz:
+            </p>
+            <!-- Original: unnumbered Satz, page 19 (PDF 23), set in italic, run in after "Es gilt nun der Satz:" -->
+            <theorem xml:id="weber-1895-thm-genuegt">
+                <statement>
+                    <p>
+                        Ist <m>E^{(n-1)}(x \dots \alpha_{n-1}^{(n-1)})</m> ein sing. Element I. Art, <m>E^{(n)}(x \dots \alpha_{n-1}^{(n-1)} \alpha_0^{(n)} \dots \alpha_n^{(n)})</m> das zugehörige Element <m>n</m>. O., so sind alle <m>\infty^1</m> Elemente <m>n - 1</m>. O., die zu <m>E^{(n-1)}</m> benachbart und auf <m>E^{(n)}</m> gelegen sind, ebenfalls sing. Elemente I. Art, oder, nach <xref ref="weber-1895-s1" text="custom">§ 1</xref>: <m>E^{(n)}</m> <q>genügt</q> der singulären <m>F^{(n-1)}</m> <xref ref="weber-1895-s3-eq-5" text="custom">(5)</xref>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Setzen wir wieder <m>n = 2</m> und seien
+                <md xml:id="weber-1895-s3-eq-15">
+                    A_1 = 0, \quad A_2 = 0, \quad A_3 = 0 \tag{15}
+                </md>
+                die 3 unabhängigen mit <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> äquivalenten Relationen.
+            </p>
+            <p>
+                Die singuläre Differentialgleichung <xref ref="weber-1895-s3-eq-5" text="custom">(5)</xref> kann durch
+                <md xml:id="weber-1895-s3-eq-16">
+                    V(xyz\,a_1 a_2 \dots a_5) = 0 \tag{16}
+                </md>
+                dargestellt werden, wenn man darin die <m>a_i</m> aus <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref> und:
+                <md xml:id="weber-1895-s3-eq-17">
+                    V_x + pV_z = 0, \quad V_y + qV_z = 0 \tag{17}
+                </md>
+                berechnet denkt.
+            </p>
+            <p>
+                Indem wir wie in <xref ref="weber-1895-s1" text="custom">§ 1</xref>
+                <md>
+                    D_x = \frac{\partial}{\partial x} + p\frac{\partial}{\partial z} + r\frac{\partial}{\partial p} + s\frac{\partial}{\partial q}; \quad D_y = \frac{\partial}{\partial y} + \cdots
+                </md>
+                <!-- page 20 (PDF 24) -->
+                setzen, die Gleichungen <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref>, <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref>, <xref ref="weber-1895-s3-eq-17" text="custom">(17)</xref> mit dem Symbol <m>D_x</m> differentiiren und die <m>D_x(a_i)</m> eliminiren, erhalten wir die Bedingung:
+                <md xml:id="weber-1895-s3-eq-18">
+                    D_x(F^{(1)}) = D_x(V) = 0 \tag{18}
+                </md>
+                in der Form
+                <md xml:id="weber-1895-s3-eq-19">
+                    \begin{vmatrix} 0 \amp V_{a_1} \amp \cdots \amp V_{a_5}\\ (V)_0^2 \amp (V_{a_1})_0^1 \amp \amp \cdot\\ (V)_1^2 \amp (V_{a_1})_1^1 \amp \amp \cdot\\ D_x(A_1) \amp \frac{\partial A_1}{\partial a_1} \amp \amp \cdot\\ D_x(A_2) \amp \frac{\partial A_2}{\partial a_1} \amp \amp \cdot\\ D_x(A_3) \amp \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix} = 0 \tag{19}
+                </md>
+                und eine ähnlich gebaute Determinante für die linke Seite von
+                <md xml:id="weber-1895-s3-eq-20">
+                    D_y(F^{(1)}) = 0. \tag{20}
+                </md>
+                Da nun für ein Element 2. O. der Fläche <m>V = 0</m> die Ausdrücke <m>(V)_0^2</m>, <m>(V)_1^2</m>, <m>(V)_2^2</m> identisch verschwinden, so erkennt man unmittelbar, dass ein sing. Element <m>E^{(2)}</m>, 1. Art den Relationen <xref ref="weber-1895-s3-eq-18" text="custom">(18)</xref>, <xref ref="weber-1895-s3-eq-20" text="custom">(20)</xref> Genüge leistet, womit unser Satz bewiesen ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 23. -->
+        <paragraphs xml:id="weber-1895-nr-23">
+            <title>23</title>
+            <p>
+                Die Gleichung <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref> kann auch mit der zu dem gegebenen vollständigen Integral gehörigen Differentialgleichung
+                <md xml:id="weber-1895-s3-eq-21">
+                    F^{(2)}(xy \dots t) = 0 \tag{21}
+                </md>
+                identificirt werden, wenn man die <m>a_i</m> aus
+                <md xml:id="weber-1895-s3-eq-22">
+                    (V)_0^1 = 0, \quad (V)_1^1 = 0, \quad (V)_0^2 = 0, \quad (V)_1^2 = 0, \quad (V)_2^2 = 0 \tag{22}
+                </md>
+                berechnet denkt. Man erhält dann durch Differentiation von <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref>, <xref ref="weber-1895-s3-eq-22" text="custom">(22)</xref> für <m>P \equiv \frac{\partial F^{(2)}}{\partial p}</m> folgende Gleichung:
+                <md xml:id="weber-1895-s3-eq-23">
+                    \begin{vmatrix} -P \amp V_{a_1} \amp \cdots \amp V_{a_5}\\ V_2 \amp (V_{a_1})_0^1 \amp \amp \\ 0 \amp (V_{a_1})_1^1 \amp \amp \\ \cdot \amp (V_{a_1})_0^2 \amp \amp \\ \cdot \amp (V_{a_1})_1^2 \amp \amp \\ \cdot \amp (V_{a_1})_2^2 \amp \cdots \amp (V_{a_5})_2^2 \end{vmatrix} = 0 \tag{23}
+                </md>
+                <!-- "V_2" in the first column is printed with a subscript 2 (read at 600 dpi), not the z of V_z. -->
+                und ähnliche Gleichungen für <m>Q</m>, <m>X</m>, <m>Y</m>, <m>Z</m>. Aus der Form dieser Gleichungen schliesst man leicht: Wenn für unser singuläres Element <m>E^{(2)}</m>, wie wir voraussetzen, nicht alle <m>\tau_n</m>-gliedrigen Determinanten der Matrix <xref ref="weber-1895-s3-eq-7" text="custom">(7]</xref><!-- "(7]" as printed. --> verschwinden, so wird keine der Ableitungen <m>XYZPQ</m> für <m>E^{(2)}</m> zu Null.
+            </p>
+            <p>
+                Da aber andererseits die Fläche <m>V</m> sich der Voraussetzung nach
+                <!-- page 21 (PDF 25) -->
+                bei <m>E^{(2)}</m> regulär verhält, also endliche 3. Ableitungen <m>uvw\varpi</m> besitzt, so folgt aus den selbstverständlichen Bedingungen
+                <md>
+                    <mrow>M + Ru + Sv + T\omega = 0,</mrow>
+                    <mrow>N + Rv + Tw + T\varpi = 0</mrow>
+                </md>
+                <!-- "T\omega" (an omega, not w) and the second "T" of the second line are as printed. -->
+                wegen <m>R = S = T = 0</m> sofort
+                <md>
+                    <mrow>M \equiv X + Zp + Pr + Qs = 0,</mrow>
+                    <mrow>N \equiv Y + Zq + Ps + Qt = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Indem wir die Ergebnisse der letzten Nummern zusammenfassen und verallgemeinern, erhalten wir den Satz:
+            </p>
+            <!-- Original: unnumbered Satz, page 21 (PDF 25), set in italic -->
+            <theorem xml:id="weber-1895-thm-kennzeichen">
+                <statement>
+                    <p>
+                        Die singulären Elemente I. Art der Gleichung <xref ref="weber-1895-s3-eq-3" text="custom">(3)</xref> sind dadurch gekennzeichnet, dass für sie die Gleichungen:
+                        <md>
+                            <mrow xml:id="weber-1895-s3-eq-24">A_i^{(n)} = 0 \quad (i = 0, 1 \dots n), \tag{24}</mrow>
+                            <mrow xml:id="weber-1895-s3-eq-25">M = 0, \quad N = 0 \tag{25}</mrow>
+                        </md>
+                        bestehen, worin <m>M</m>, <m>N</m> die in <xref ref="weber-1895-s1" text="custom">§ 1</xref> angegebenen Bedeutungen haben, ohne dass die Ableitungen
+                        <md>
+                            X, \ Y, \ A_i^{(k)} \quad (i = 0, 1 \dots k;\ k = 0, 1 \dots n - 1)
+                        </md>
+                        für sie im allgemeinen verschwinden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Man zeigt vermöge einer Ueberlegung, die der bekannten, von Darboux<!-- Original: footnote *) on page 21 --><fn xml:id="weber-1895-fn-darboux-68">l. c. p. 68 u. f.</fn> bei <m>n = 1</m> angewandten ganz analog ist, dass die Gleichungen <xref ref="weber-1895-s3-eq-25" text="custom">(25)</xref> für ein <em>beliebig vorgegebenes</em> <m>F^{(n)}</m> nicht eine Folge von <xref ref="weber-1895-s3-eq-24" text="custom">(24)</xref> sein können, und schliesst daraus, dass die Integralflächen einer willkürlich gewählten Gleichung <xref ref="weber-1895-s3-eq-3" text="custom">(3)</xref> in den durch <xref ref="weber-1895-s3-eq-24" text="custom">(24)</xref> definirten Elementen <m>n</m>. O. Singularitäten besitzen, deren Natur wir hier indess nicht weiter verfolgen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 24. -->
+        <paragraphs xml:id="weber-1895-nr-24">
+            <title>24</title>
+            <p>
+                Während so in der Theorie der <em>singulären Elemente</em> die Analogie zwischen den Fällen <m>n = 1</m> und <m>n \gt 1</m> eine vollkommene ist, tritt ein fundamentaler Unterschied zu Tage, sobald wir nach <em>singulären Lösungen</em> fragen. Sei nämlich
+                <md>
+                    E^{(n)}(x \dots \alpha_{n-1}^{(n-1)}\, \alpha_0^{(n)} \dots \alpha_n^{(n)})
+                </md>
+                ein sing. Element I. Art auf der Fläche <m>V = 0</m>, so ist jedem Element
+                <md>
+                    x + dx \dots \alpha_{n+1}^{(n-1)} + d\alpha_{n-1}^{(n-1)},
+                </md>
+                <!-- The subscript n+1 of the first alpha is as printed. -->
+                das auf <m>E^{(n)}</m> gelegen ist, nach Nr. 37<!-- "Nr. 37" as printed; the article has only Nr. 1-31 (probably Nr. 22 is meant), so no link is made. --> ein weiteres sing. Element <m>n</m>. O. zugeordnet, das mit <m>E^{(n)}</m> zusammen ein Schnitt-<m>n</m>-tupel bestimmt. Zwischen den Fortschreitungsrichtungen <m>dx : dy : dz</m> und den zugehörigen Schnitt-<m>n</m>-tupeln besteht solchergestalt eine Correspondenz <m>(1, n)</m>; es zeigt sich aber, dass dies keine Polarcorrespondenz ist (s. <xref ref="weber-1895-s1" text="custom">§ 1</xref>), mit anderen Worten:
+            </p>
+            <!-- page 22 (PDF 26) -->
+            <!-- Original: unnumbered Satz, page 22 (PDF 26), set in italic -->
+            <theorem xml:id="weber-1895-thm-nicht-flaechen">
+                <statement>
+                    <p>
+                        Die <m>\frac{n(n+1)}{1\,.\,2} + 1</m>-fach unendlich vielen singulären Elemente I. Art ordnen sich nicht zu <m>\frac{n(n+1)}{1\,.\,2} - 1</m>-fach unendlich vielen Flächen zusammen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Dazu wäre nämlich nach <xref ref="weber-1895-s1" text="custom">§ 1</xref> erforderlich, dass für unsere <m>\frac{n(n+1)}{1\,.\,2} + 1</m>-gliedrige Schaar von Elementen <m>n</m>. O. die Relationen
+                <md>
+                    <mrow xml:id="weber-1895-s3-eq-26">D_y(\alpha_i^{(n)}) - D_x(\alpha_{i+1}^{(n)}) = 0 \tag{26}</mrow>
+                    <mrow>(i = 0, 1 \dots n - 1)</mrow>
+                </md>
+                erfüllt seien. Sei wieder <m>n = 2</m> angenommen, so haben wir die Bedingungen
+                <md xml:id="weber-1895-s3-eq-27">
+                    \left\{\begin{aligned} \amp D_y(r) - D_x(s) = 0,\\ \amp D_y(s) - D_x(t) = 0. \end{aligned}\right. \tag{27}
+                </md>
+            </p>
+            <p>
+                Es sind nun <m>r</m>, <m>s</m> gegeben durch
+                <md>
+                    <mrow>V_{xx} + 2pV_{xz} + p^2 V_{zz} + rV_z = 0;</mrow>
+                    <mrow>V_{xy} + qV_{xz} + pV_{yz} + pqV_{zz} + sV_z = 0,</mrow>
+                </md>
+                worin die <m>a_i</m> durch ihre aus <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref>, <xref ref="weber-1895-s3-eq-17" text="custom">(17)</xref> entnommenen Werthe zu ersetzen sind. Differentiirt man die erste dieser Gleichungen mit <m>D_y</m>, die zweite mit <m>D_x</m> und subtrahirt, so folgt mit Rücksicht auf <xref ref="weber-1895-s3-eq-27" text="custom">(27)</xref>:
+                <md xml:id="weber-1895-s3-eq-28">
+                    \sum_{i=1}^{5} (V_{a_i})_0^2\, D_y(a_i) - \sum_{i=1}^{5} (V_{a_i})_1^2\, D_x(a_i) = 0. \tag{28}
+                </md>
+                <!-- In (28) and (29) the upper limit of both sums is faint (read as 5; it could be read as s).  In (28) a speck stands over the minus sign. -->
+                In ganz ähnlicher Weise erhält man noch die folgende Relation:
+                <md xml:id="weber-1895-s3-eq-29">
+                    \sum_{i=1}^{5} (V_{a_i})_1^2\, D_y(a_i) = \sum_{i=1}^{5} (V_{a_i})_2^2\, D_x(a_i) = 0. \tag{29}
+                </md>
+                <!-- The first "=" of (29) is as printed (where (28) has a minus sign). -->
+            </p>
+            <p>
+                Es ist nun nicht undenkbar, dass diese Relationen eine Folge von <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref>, <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref>, <xref ref="weber-1895-s3-eq-17" text="custom">(17)</xref> sind, so dass dann auch umgekehrt die Bedingungen <xref ref="weber-1895-s3-eq-27" text="custom">(27)</xref> für jedes sing. Element I. Art erfüllt wären. Wir wollen aber an einem speciellen Beispiel zeigen, dass dies nicht der Fall ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 25. -->
+        <paragraphs xml:id="weber-1895-nr-25">
+            <title>25</title>
+            <p>
+                Die Gleichung <xref ref="weber-1895-s3-eq-28" text="custom">(28)</xref> erfordert, dass die folgenden beiden Determinanten
+                <md xml:id="weber-1895-s3-eq-30">
+                    \begin{vmatrix} 0 \amp (V_{a_1})_0^2 \amp \cdots \amp (V_{a_5})_0^2\\ 0 \amp V_{a_1} \amp \cdots \amp V_{a_5}\\ 0 \amp (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1\\ D_y(A_1) \amp \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ D_y(A_2) \amp \frac{\partial A_2}{\partial a_1} \amp \cdots \amp \cdot\\ D_y(A_3) \amp \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix} \tag{30}
+                </md>
+                <!-- page 23 (PDF 27) -->
+                und
+                <md xml:id="weber-1895-s3-eq-31">
+                    \begin{vmatrix} 0 \amp (V_{a_1})_1^2 \amp \cdots \amp (V_{a_5})_1^2\\ 0 \amp V_{a_1} \amp \cdots \amp \cdot\\ 0 \amp (V_{a_1})_1^1 \amp \cdots \amp \cdot\\ D_x(A_1) \amp \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ D_x(A_2) \amp \amp \cdots \amp \cdot\\ D_x(A_3) \amp \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix} \tag{31}
+                </md>
+                einander gleich seien, vorausgesetzt, dass die aus ihnen durch Weglassen der 1. Zeile und Colonne hervorgehende Unterdeterminante nicht verschwindet. Wir betrachten nun die folgende 5-gliedrige Flächenschaar:
+                <md>
+                    <mrow>z = a_1 + (a_2^2 + a_3 a_4)\, x + (a_3^2 + a_2 a_5)\, y + a_2^2 x^2 + a_2 a_3 xy + a_3^2 y^2</mrow>
+                    <mrow>+ a_4 y(x + 1)^3 + a_5 x(y + 1)^3.</mrow>
+                </md>
+                Diese Flächen verhalten sich für jeden im Endlichen gelegenen Punkt regulär. Die Matrix <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> wird
+                <md>
+                    \begin{Vmatrix} 1, \amp 2a_2 x + a_5 y + 2a_2 x^2 + a_3 xy, \amp \cdot \amp \cdot \amp \cdot\\ 0, \amp 2a_2 + 4a_2 x + a_3 y \amp a_4 + a_2 y \amp a_3 + 3(x + 1)^2 \amp 0\\ 0, \amp a_5 + a_3 y \amp 2a_3 + a_2 x + 4a_3 y \amp 0 \amp a_2 + 3(y + 1)^2 \end{Vmatrix}.
+                </md>
+                Für
+                <md>
+                    <mrow>a_2 = -a_3 = 1,</mrow>
+                    <mrow xml:id="weber-1895-s3-eq-32">x = -1 + \sqrt{\tfrac{1}{3}}; \quad y = -2 + 4\sqrt{\tfrac{1}{3}} = -a_4 \tag{32}</mrow>
+                </md>
+                und beliebiges <m>a_5</m> verschwinden alle 3-gliedrigen Determinanten obiger Matrix; wählen wir für <m>A_1 A_2 A_3</m> diejenigen unter den letztern, welche die ersten 2 Colonnen enthalten, so ist die gemeinsame Unterdeterminante von <xref ref="weber-1895-s3-eq-30" text="custom">(30)</xref>, <xref ref="weber-1895-s3-eq-31" text="custom">(31)</xref> von Null verschieden und die genannten beiden Determinanten werden bez.:
+                <md>
+                    <mrow>-4(a_5 - x)^2 \bigl(1 + 3(y + 1)^2\bigr)^2</mrow>
+                    <mrow>\text{und} \quad -(a_5 - x) \bigl(1 + 3(y + 1)^2\bigr) \bigl(6(x + 1)(y + 4x + 2) - 4\bigr),</mrow>
+                </md>
+                worin für <m>x</m>, <m>y</m> ihre Werthe <xref ref="weber-1895-s3-eq-32" text="custom">(32)</xref> einzusetzen sind. Da diese beiden Ausdrücke nicht für jeden Werth von <m>a_5</m> identisch sind, so sehen wir, dass bei unserer speciellen Flächenschaar die Relationen <xref ref="weber-1895-s3-eq-26" text="custom">(26)</xref> in einem singulären Element I. Art nicht erfüllt sind. Sie können es also auch im Allgemeinen nicht sein, womit unsere Behauptung erwiesen ist.
+            </p>
+            <p>
+                Indem wir das Ergebniss dieser Untersuchung noch einmal zusammenfassen, können wir sagen:
+            </p>
+            <!-- Original: unnumbered Satz, pages 23-24 (PDF 27-28), set in italic -->
+            <theorem xml:id="weber-1895-thm-elementenschaaren">
+                <statement>
+                    <p>
+                        Auch bei denjenigen partiellen Differentialgleichungen <m>n</m>. O., welche durch Elimination der Constanten aus einem gegebenen vollständigen <!-- page 24 (PDF 28) -->Integral erhalten werden, treten singuläre Lösungen in dem bei <m>n = 1</m> geläufigen Sinne nicht auf, sondern nur <q>singuläre Elementenschaaren.</q>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Aus diesem Grunde stehen auch den Sätzen der Nr. <xref ref="weber-1895-nr-14" text="custom">14</xref> und <xref ref="weber-1895-nr-15" text="custom">15</xref> in den höhern Fällen keine analogen zur Seite.
+            </p>
+            <p>
+                Wir werden mit Rücksicht auf das Folgende die <m>\frac{n(n+1)}{1\,.\,2} + 1</m>-fach ausgedehnte Mannigfaltigkeit der singulären <m>E^{(n)}</m> I. Art als die <q><em>erste derivirte Elementenschaar</em></q> des vorgelegten vollst. Integrals oder der zugehörigen partiellen Differentialgleichung bezeichnen.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="weber-1895-s4">
+        <title>Die derivirten Elementenschaaren</title>
+
+        <!-- Original: 26. -->
+        <paragraphs xml:id="weber-1895-nr-26">
+            <title>26</title>
+            <p>
+                Betrachten wir wiederum die Gleichung <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> als diejenige der singulären <m>F^{(1)}</m>, welche zu <xref ref="weber-1895-s3-eq-21" text="custom">(21)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> gehört, indem wir die <m>a_i</m> durch ihre aus <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref>, <xref ref="weber-1895-s3-eq-17" text="custom">(17)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> folgenden Werthe ersetzt denken, und substituiren wir in die rechten Seiten der Gleichungen
+                <md>
+                    \frac{\partial F^{(1)}}{\partial p} = \sum_{1}^{5} V_{a_i} \frac{\partial a_i}{\partial p}; \quad \frac{\partial F^{(1)}}{\partial q} = \sum_{1}^{5} V_{a_i} \frac{\partial a_i}{\partial q}
+                </md>
+                für die <m>\frac{\partial a_i}{\partial p}</m>, <m>\frac{\partial a_i}{\partial q}</m> jene Werthe, welche sich durch Differentiation von <xref ref="weber-1895-s3-eq-15" text="custom">(15)</xref>, <xref ref="weber-1895-s3-eq-17" text="custom">(17)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> ergeben, so findet man mit Rücksicht auf die Relationen
+                <md xml:id="weber-1895-s4-eq-1">
+                    0 = \begin{Vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1 \end{Vmatrix} \tag{1}
+                </md>
+                die folgenden Beziehungen
+                <md>
+                    -D \cdot \frac{\partial F^{(1)}}{\partial p} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_2} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_3} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
+                </md>
+                <md>
+                    -D \cdot \frac{\partial F^{(1)}}{\partial q} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
+                </md>
+                <!-- Both determinants as printed: the first column of the first reads dA_1/da_1, dA_1/da_2, dA_1/da_3; the second has four rows. -->
+                <!-- page 25 (PDF 29) -->
+                worin <m>D</m> die im Allgemeinen nicht verschwindende Determinante:
+                <md>
+                    \begin{vmatrix} (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ (V_{a_1})_1^1 \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
+                </md>
+                bedeutet. Bemerken wir nun, dass für die Elemente unserer sing. <m>F^{(1)}</m> die 2-gliedrigen Determinanten der Matrix, die aus <xref ref="weber-1895-s4-eq-1" text="custom">(1)</xref> durch Streichung der zweiten Zeile hervorgeht, mit den entsprechenden Determinanten jener Matrix proportional sind, die ebenso durch Weglassung der 3. Zeile entsteht, so ergiebt sich aus den obigen Gleichungen, dass
+                <md>
+                    -\frac{\partial F^{(1)}}{\partial q} \quad \text{und} \quad \frac{\partial F^{(1)}}{\partial p}
+                </md>
+                bez. mit
+                <md>
+                    \begin{vmatrix} V_{a_1} \amp V_{a_2}\\ (V_{a_1})_0^1 \amp (V_{a_2})_0^1 \end{vmatrix} \quad \text{und} \quad \begin{vmatrix} V_{a_1} \amp V_{a_2}\\ (V_{a_1})_1^1 \amp (V_{a_2})_1^1 \end{vmatrix}
+                </md>
+                propotional<!-- "propotional" as printed. --> sind. Der negative Quotient dieser beiden Determinanten, der somit die charakteristische Richtung der singulären <m>F^{(1)}</m> auf einem beliebigen ihrer Elemente 1. O. definirt, ist aber mit demjenigen identisch, welcher sich für <m>y'</m> durch Nullsetzen des zweiten Factors auf der linken Seite von <xref ref="weber-1895-s3-eq-14" text="custom">(14)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> ergiebt.
+            </p>
+            <p>
+                Durch leichte Verallgemeinerung der soeben durchgeführten Ueberlegung erhalten wir die folgende Ergänzung des Theorems der Nr. <xref ref="weber-1895-nr-21" text="custom">21</xref>:
+            </p>
+            <!-- Original: unnumbered Satz, page 25 (PDF 29), set in italic -->
+            <theorem xml:id="weber-1895-thm-zerfaellt-polynom">
+                <statement>
+                    <p>
+                        Ist <m>x_0 y_0 z_0</m> eine singuläre Stelle I. Art auf einer Fläche <m>V = 0</m> des vollständigen Integrals, und lässt man aus der Differentialgleichung, die auf der Fläche <m>V</m> die charakteristischen Curven definirt, die Glieder 2. und höherer O. in <m>x - x_0</m>, <m>y - y_0</m> weg, so zerfällt das rückbleibende Polynom <m>n</m>. Grades in <m>y'</m> in 2 Factoren: der eine ist mit <m>y'(x - x_0) - (y - y_0)</m> identisch; der andere stellt, gleich Null gesetzt, die <m>n - 1</m> charakteristischen Richtungen der singulären <m>F^{(n-1)}</m> dar.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 27. -->
+        <paragraphs xml:id="weber-1895-nr-27">
+            <title>27</title>
+            <p>
+                Betrachten wir nun die Punkte der Fläche <m>U = 0</m>, deren Gleichung sich durch Elimination der <m>a_i</m> aus
+                <md>
+                    V = 0, \quad V_{a_1} = 0 \dots V_{a_5} = 0
+                </md>
+                ergiebt. Man erkennt sofort, dass die <m>\infty^2</m> Flächen <m>V = 0</m>, welche je einen Punkt von <m>U</m> enthalten, diese Fläche daselbst einfach berühren. Es ergiebt sich ferner für die Elemente 1. O. von <m>U</m>:
+                <md>
+                    \frac{\partial F^{(1)}}{\partial p} = \frac{\partial F^{(1)}}{\partial q} = 0;
+                </md>
+                <!-- page 26 (PDF 30) -->
+                da endlich <m>\frac{\partial F^{(1)}}{\partial x}</m>, <m>\frac{\partial F^{(1)}}{\partial y}</m>, <m>\frac{\partial F^{(1)}}{\partial z}</m> zufolge leichter Rechnung bez. in <m>V_x</m>, <m>V_y</m>, <m>V_z</m> übergehen, so hat man für die Elemente von <m>U</m> identisch
+                <md>
+                    \frac{\partial F^{(1)}}{\partial x} + p\frac{\partial F^{(1)}}{\partial z} = 0, \quad \frac{\partial F^{(1)}}{\partial y} + q\frac{dF^{(1)}}{\partial z} = 0,
+                </md>
+                <!-- The d (not \partial) in the numerator of the last fraction is as printed. -->
+                ohne dass <m>\frac{\partial F^{(1)}}{\partial z}</m> verschwindet; die Fläche <m>U</m> ist also eine <em>singuläre Lösung</em> der singulären <m>F^{(1)}</m>; wir bezeichnen die Gesammtheit ihrer Elemente 1. O. als die <em>zweite derivirte Elementenschaar</em> der vorgelegten Flächenschaar <m>V = 0</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 28. -->
+        <paragraphs xml:id="weber-1895-nr-28">
+            <title>28</title>
+            <p>
+                Die Ergebnisse der vorigen Nr. lassen sich leicht verallgemeinern. Verstehen wir wieder unter der symbolischen Gleichung:
+                <md xml:id="weber-1895-s4-eq-2">
+                    \begin{Vmatrix} V_{a_1} \amp V_{a_2} \amp \cdots \amp V_{a_{\tau_n}}\\ (V_{a_1})_0^1 \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_0^1\\ (V_{a_1})_1^1 \amp \cdot \amp \cdots \amp \cdot\\ \cdot \amp \cdot \amp \cdots \amp \cdot\\ (V_{a_1})_{n-k}^{n-k} \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_{n-k}^{n-k} \end{Vmatrix} = 0 \tag{2}
+                </md>
+                die Gesammtheit der Relationen, die sich durch Nullsetzen der <m>\frac{(n-k+1)(n-k+2)}{1\,.\,2}</m>-gliedrigen Determinanten der links stehenden Matrix ergeben, so erhält man aus <xref ref="weber-1895-s4-eq-2" text="custom">(2)</xref> <m>\tau_n - \frac{(n-k+1)(n-k+2)}{1\,.\,2} + 1</m> unabhängige Gleichungen, welche zusammen mit
+                <md xml:id="weber-1895-s4-eq-3">
+                    V = 0, \quad (V)_i^j = 0 \quad (i = 0, 1 \dots j;\ j = 1, 2 \dots n - k + 1) \tag{3}
+                </md>
+                eine Schaar von <m>\frac{(n-k+1)(n-k+2)}{1\,.\,2} + 1</m>-fach unendlich vielen Elementen <m>n - k + 1</m>. O., <q><em>die <m>k^{\text{te}}</m> derivirte Elementenschaar</em></q>, definiren; die zugehörigen Elemente <m>n - k</m>. O. können wir durch eine <q>singuläre Gleichung <m>F^{(n-k)} = 0</m></q> bestimmt denken, der auch die singulären <m>E^{(n-k+1)}</m> in dem oft erläuterten Sinne genügen, ohne sich jedoch zu Flächen zusammenzuordnen. Man erhält durch eine Ueberlegung, welche der in der vor. Nr. durchgeführten ganz analog ist, das Resultat:
+            </p>
+            <!-- Original: unnumbered Satz, pages 26-27 (PDF 30-31), set in italic -->
+            <theorem xml:id="weber-1895-thm-derivirte">
+                <statement>
+                    <p>
+                        Die <m>n - k - 1^{\text{te}}</m> derivirte Elementenschaar ist die erste derivirte der <m>n - k^{\text{ten}}</m>, in dem Sinne, dass für alle Elemente <m>n - k</m>. O., welche nach dem Obigen durch <m>F^{(n-k-1)} = 0</m> bestimmt sind, die Beziehungen
+                        <md>
+                            M^{n-k)} = 0, \quad N^{(n-k)} = 0, \quad \frac{\partial F^{(n-k)}}{\partial \alpha_i^{(n-k)}} = 0 \quad (i = 0, 1 \dots n - k)
+                        </md>
+                        <!-- "M^{n-k)}" with its opening bracket missing, as printed. -->
+                        bestehen, wenn <m>M^{(n-k)}</m>, <m>N^{(n-k)}</m> aus <m>F^{(n-k)}</m> ebenso gebildet sind, wie <m>M</m> und <m>N</m> aus <m>F^{(n)}</m>; dabei wird für die genannten Elemente keine der Ableitungen
+                        <!-- page 27 (PDF 31) -->
+                        <md>
+                            <mrow>\frac{\partial F^{(n-k)}}{\partial x}, \quad \frac{\partial F^{(n-k)}}{\partial y}, \quad \frac{\partial F^{(n-k)}}{\partial a_i^{(j)}}</mrow>
+                            <mrow>(i = 0, \dots j;\ j = 0, 1 \dots n - k - 1)</mrow>
+                        </md>
+                        <!-- The letter in the denominator of the last fraction is printed as a Latin a here (compare the alpha of the display above). -->
+                        im Allgemeinen zu Null.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die <m>n^{\text{te}}</m> Derivirte besteht solchergestalt aus den <m>\infty^2</m> Elementen 1. O. der Fläche, deren Gleichung sich durch Elimination der <m>a_i</m> aus
+                <md>
+                    V = 0, \quad V_{a_i} = 0 \quad (i = 1, 2 \dots \tau_n)
+                </md>
+                ergiebt, und ist eine singuläre Lösung der singulären <m>F^{(1)}</m>.
+            </p>
+            <p>
+                Es sei hervorgehoben, dass das Auftreten <em>aller</em> singulären <m>F^{(n-k)}</m> nur einen Normalfall bildet, von dem in speciellen Fällen die mannigfachsten Abweichungen stattfinden können. Bestehen z. B. zwischen den Gleichungen <xref ref="weber-1895-s4-eq-2" text="custom">(2)</xref> noch andere Abhängigkeiten, als durch ihre Determinantennatur allein bedingt ist, so ist es möglich, dass eine Gleichung <m>F^{(n-k)} = 0</m> nicht existirt, dass vielmehr zu <em>jedem</em> Element <m>n - k</m>. O. des Raumes singuläre Elemente <m>n - k + 1</m>. O. gehören.
+            </p>
+            <p>
+                Schliesslich wollen wir nicht unerwähnt lassen, dass die Principien dieses Paragraphen sich zum Theil auch auf andere als <m>\tau_n</m>-gliedrige Flächenschaaren anwenden lassen.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="weber-1895-s5">
+        <title>Die singulären Elemente II. Art</title>
+
+        <!-- Original: 29. -->
+        <paragraphs xml:id="weber-1895-nr-29">
+            <title>29</title>
+            <p>
+                Ausser für die sing. Elemente I. Art der Gleichung <xref ref="weber-1895-s3-eq-3" text="custom">(3)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> sind die Bedingungen
+                <md xml:id="weber-1895-s5-eq-1">
+                    A_i^{(n)} = 0 \quad (i = 0, 1 \dots n) \tag{1}
+                </md>
+                auch für jene Elemente <m>n</m>. O. erfüllt, welche durch die symbolische Gleichung:
+                <md xml:id="weber-1895-s5-eq-2">
+                    \begin{Vmatrix} V_{a_1} \amp (V_{a_1})_0^1 \amp (V_{a_1})_1^1 \amp \cdots \amp (V_{a_1})_n^n\\ V_{a_1} \amp (V_{a_2})_0^1 \amp \cdot \amp \cdots \amp \cdot\\ \cdot \amp \cdot \amp \cdot \amp \cdots \amp \cdot\\ \cdot \amp \cdot \amp \cdot \amp \cdots \amp \cdot\\ V_{a_{\tau_n}} \amp (V_{a_{\tau_n}})_0^1 \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_n^n \end{Vmatrix} = 0 \tag{2}
+                </md>
+                <!-- The first entry of the second row is printed V_{a_1}, as here. -->
+                auf jeder Fläche <m>V = 0</m> definirt werden; wir bezeichnen sie als <em>die singulären Elemente II. Art</em>. Da die Relationen <xref ref="weber-1895-s5-eq-2" text="custom">(2)</xref> mit 2 unabhängigen Gleichungen äquivalent sind, so enthält jede Integralfläche <m>V = 0</m> eine discrete Anzahl derselben; durch jedes Element <m>n - 1</m>. O. des Raums sind also <m>\infty^{n-2}</m> sing. Elemente II. Art bestimmt.
+            </p>
+        </paragraphs>
+
+        <!-- page 28 (PDF 32) -->
+        <!-- Original: 30. -->
+        <paragraphs xml:id="weber-1895-nr-30">
+            <title>30</title>
+            <p>
+                Ist <m>x_0 y_0 z_0</m> eine auf der Fläche <m>V</m> gelegene singuläre Stelle II. Art und setzen wir <m>V = 0</m> wieder in der Form <xref ref="weber-1895-s3-eq-9" text="custom">(9)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> und ausserdem der Kürze halber <m>x_0 = y_0 = 0</m> voraus, so erhält die Differentialgleichung der auf <m>V = 0</m> gelegenen charakteristischen Curven unter Weglassung von Gliedern 2. und höherer Ordnung in <m>x</m> und <m>y</m> die Form
+                <md xml:id="weber-1895-s5-eq-3">
+                    \sum_{i=0}^{n} (a_i x + b_i y)\, y'^{\,n-i} = 0 \tag{3}
+                </md>
+                wo die linke Seite für <m>\frac{y}{x} = y'</m> im Allgemeinen nicht identisch verschwindet. Im Falle <m>n = 1</m> wird durch diese Gleichung, wie wir in <xref ref="weber-1895-s2" text="custom">§ 2</xref> gesehen haben, eine involutorische Beziehung zwischen den Richtungen <m>\frac{y}{x}</m> und <m>y'</m> hergestellt; es ist nun leicht zu zeigen, dass sich diese Eigenschaft auf die höhern Fälle nicht übertragen lässt, dass also für <m>n \gt 1</m> die linke Seite der Gleichung <xref ref="weber-1895-s5-eq-3" text="custom">(3)</xref> nicht mit der ersten Polare der Richtung <m>\frac{y}{x}</m> in Bezug auf eine binäre Form <m>n + 1</m>. O. in <m>y'</m> identificirt werden kann.
+            </p>
+            <p>
+                Auf jeder Fläche der Schaar:
+                <md>
+                    z = a_1 + a_2 x + a_3 y + 2a_4 a_5 xy + a_4^3 x(y + 1)^2 + a_5^3 y(x + 1)^2
+                </md>
+                bestimmt der Punkt <m>x = 0</m>, <m>y = 0</m>, <m>z = a_1</m> ein sing. Element II. Art. Die Gleichung <xref ref="weber-1895-s5-eq-3" text="custom">(3)</xref> wird hier
+                <md>
+                    y'^2 x(a_4^3 + 3a_4^2 a_5^2) + y(a_5^3 + 3a_4^2 a_5^2) = 0,
+                </md>
+                was offenbar keine Polarcorrespondenz darstellt; die gedachte Eigenschaft kann also auch im allgemeinen Falle nicht eintreten.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 31. -->
+        <paragraphs xml:id="weber-1895-nr-31">
+            <title>31</title>
+            <p>
+                Die Bedingungen <xref ref="weber-1895-s5-eq-2" text="custom">(2)</xref> drücken aus, dass die Gleichungen
+                <md>
+                    <mrow>\sum_{i=1}^{\tau_n} V_{a_i}\, da_i = 0, \qquad \sum_{i=1}^{\tau_n} (V_{a_i})_j^k\, da_i = 0</mrow>
+                    <mrow>(j = 0, \dots k;\ k = 1, 2, \dots n)</mrow>
+                </md>
+                miteinander verträglich seien. In jedem ihrer singulären Elemente II. Art wird also die Fläche <m>V = 0</m> von einer unendlich benachbarten <m>n</m>-fach berührt.
+            </p>
+            <p>
+                Da <m>V</m> sich nach der Voraussetzung in der Umgebung eines solchen Elements regulär verhält, so führt die Betrachtung der Relationen <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> <xref ref="weber-1895-s1" text="custom">§ 1</xref> wegen <xref ref="weber-1895-s5-eq-1" text="custom">(1)</xref> wieder zu dem Schlusse, dass auch für sing. Elemente II. Art die Beziehungen
+                <md>
+                    M = 0, \quad N = 0
+                </md>
+                <!-- page 29 (PDF 33) -->
+                erfüllt sein müssen. Identificirt man aber <m>F^{(n)} = 0</m> mit <m>V = 0</m>, indem man die <m>a_i</m> aus
+                <md xml:id="weber-1895-s5-eq-4">
+                    (V)_i^k = 0 \quad (i = 0, \dots k;\ k = 1, \dots n) \tag{4}
+                </md>
+                entnommen denkt, so ergeben sich für die Ableitungen <m>X \dots A_{n-1}^{(n-1)}</m> unbestimmte Werthe. Diese Thatsache erklärt sich leicht. Nehmen wir nämlich der Einfachheit halber an, dass die linke Seite der Gleichung
+                <md xml:id="weber-1895-s5-eq-5">
+                    V(xyz\,a_1 \dots a_{\tau_n}) = 0 \tag{5}
+                </md>
+                eine ganze rationale Function ihrer Argumente sei, und dass sich aus den <m>\tau_n</m> Gleichungen <xref ref="weber-1895-s5-eq-4" text="custom">(4)</xref> für jedes <em>beliebige</em> Werthsystem der <m>xy \dots \alpha_n^{(n)}</m> <m>\mu</m> Systeme
+                <md>
+                    a_1^{(1)} a_2^{(1)} \dots a_{\tau_n}^{(1)}, \quad \dots \quad a_1^{(\mu)} a_2^{(\mu)} \dots a_{\tau_n}^{(\mu)}
+                </md>
+                der Parameter <m>a_i</m> bestimmen lassen; indem wir dann <xref ref="weber-1895-s5-eq-5" text="custom">(5)</xref> für <m>F^{(n)} = 0</m> gebrauchen, denken wir uns ein <em>bestimmtes</em>, etwa das <m>\nu^{\text{te}}</m> dieser <m>\mu</m> Werthsysteme in <xref ref="weber-1895-s5-eq-5" text="custom">(5)</xref> eingesetzt. Eliminiren wir aber nach der Poisson'schen Methode die <m>a_i</m> aus <xref ref="weber-1895-s5-eq-4" text="custom">(4)</xref>, <xref ref="weber-1895-s5-eq-5" text="custom">(5)</xref>, so erhalten wir:
+                <md>
+                    0 = \overline{F}^{(n)} \equiv \prod_{k=1}^{\mu} V(xyz\,a_1^{(k)} \dots a_{\tau_n}^{(k)}),
+                </md>
+                worin <m>\overline{F}</m> eine ganze rationale Function der <m>x \dots \alpha_n^{(n)}</m> bezeichnet; bedeutet daher <m>\beta</m> irgend eine dieser Grössen, so folgt für jedes Element, das <m>\overline{F}^{(n)} = 0</m> befriedigt:
+                <md>
+                    \frac{\partial V(xyz\,a_1^{(\nu)} \dots a_{\tau_n}^{(\nu)})}{\partial \beta} = \frac{\frac{\partial \overline{F}^{(n)}}{\partial \beta}}{\prod_{k=1}^{\nu-1} V(xyz\,a_1^{(k)} \dots) \prod_{k=\nu-1}^{n} V(xyz\,a_1^{(k)} \dots)}.
+                </md>
+                <!-- The limits of the second product, k = \nu - 1 and n, are as printed (read at 600 dpi). -->
+            </p>
+            <p>
+                Für sing. Elemente II. Art unterscheidet sich nun nach der zu Anfang dieser Nr. gemachten Bemerkung eines der Werthsysteme <m>a_1^{(k)} \dots a_{\tau_n}^{(k)}</m> unendlich wenig von dem Systeme <m>a_1^{(\nu)} \dots a_{\tau_n}^{(\nu)}</m>; der Nenner des rechts stehenden Bruches verschwindet mithin, und da die linke Seite dem Vorigen zufolge unter der Form <m>\frac{0}{0}</m> erscheint, so muss man haben
+                <md>
+                    \frac{\partial \overline{F}^{(n)}}{\partial \beta} = 0
+                </md>
+                für
+                <md>
+                    \beta = x \dots \alpha_n^{(n)}.
+                </md>
+            </p>
+            <p>
+                Indem wir der Möglichkeit Raum geben, dass für specielle Flächenschaaren die Relationen <xref ref="weber-1895-s5-eq-2" text="custom">(2)</xref> weniger als 2 unabhängige Bedingungen darstellen, können wir sagen:
+            </p>
+            <!-- page 30 (PDF 34) -->
+            <!-- Original: unnumbered Satz, page 30 (PDF 34), set in italic -->
+            <theorem xml:id="weber-1895-thm-schluss">
+                <statement>
+                    <p>
+                        Eine Differentialgleichung
+                        <md>
+                            F^{(n)} = 0,
+                        </md>
+                        welche durch Elimination der Constanten aus einem gegebenen vollständigen Integral <xref ref="weber-1895-s5-eq-5" text="custom">(5)</xref> durch Anwendung der gewöhnlichen Eliminationsregeln erhalten wird, besitzt wenigstens <m>\infty^{\tau_n}</m> Elemente <m>n</m>. O., für welche die Relationen
+                        <md>
+                            X = 0, \quad Y = 0, \quad A_i^{(k)} = 0, \quad (i = 0, 1 \dots k;\ k = 0, 1 \dots n)
+                        </md>
+                        erfüllt sind.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Closing line: place and date, as printed. -->
+            <p>
+                München, den 10. März 1894.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
