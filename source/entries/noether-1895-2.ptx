@@ -1,8 +1,474 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="noether-1895-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 545 (PDF 549) -->
     <title>Note über die Siebensysteme von Kegelschnitten, welche durch die Berührungspunkte der Doppeltangenten einer ebenen Curve vierter Ordnung gehen</title>
+    <!-- Byline as printed: "Von M. Noether in Erlangen." -->
     <author>M. Noether</author>
-    <p>
-        Not yet transcribed (printed pages 545-556).
-    </p>
+
+    <!-- Notation: a Fraktur K (a conic in general) is \mathfrak{K}; an italic K (a particular conic) is K.  The dot between the pairs of indices of a conic (12 . 34 . 56 . 78) and in products of numbers (315 . 6) is written \cdot; the page prints it on the baseline or, here and there, raised, with the same meaning.  Words printed letter-spaced (gesperrt) are em. -->
+
+    <introduction>
+        <p>
+            Für die 315 Kegelschnitte<!-- Original: footnote *) on the title; a title holds no footnote, so it is hung here. --><fn xml:id="noether-1895-2-fn-sitzungsber">Auszugsweise mitgetheilt in den <pubtitle>Sitzungsber. der bayer. Akad.</pubtitle> vom 9. Febr. 1895.</fn>, welche eine Curve vierter Ordnung in den Berührungspunkten von vier ihrer Doppeltangenten treffen, hat O. Hesse zuerst angegeben (<pubtitle>Crelle's J.</pubtitle> Bd. 40, S. 260<!-- XREF: Crelle's Journal, not in this book -->), dass man aus ihnen 7-Systeme bilden kann, die je durch die Berührungspunkte aller 28 Doppeltangenten hindurchgehen; und ein specielles solches System wird von ihm (<pubtitle>Cr. J.</pubtitle> Bd. 49, S. 332<!-- XREF: Crelle's Journal, not in this book -->) und eines von Salmon (<pubtitle>Higher plane curves</pubtitle>, 1. Ausg. 1852) mitgetheilt. Auf die von Ersterem gestellte Frage nach <em>allen</em> derartigen 7-Systemen bin ich in Bd. 15 dieser Annalen<!-- Original: footnote **) --><fn xml:id="noether-1895-2-fn-math-ann-15"><articletitle>Ueber die Gleichungen achten Grades und ihr Auftreten in der Theorie der Curven vierter Ordnung,</articletitle><!-- Printed in quotation marks, with the comma inside them. --></fn><!-- XREF: Math. Ann. Bd. 15, not in this book --> soweit eingegangen, dass ich einmal 135 7-Systeme nachwies, welche je zu irreductibeln Gleichungen mit <q>Tripeleigenschaft</q> und mit einer Gruppe von 168 Substitutionen gehören; sodann dass ich <m>315 \cdot 6</m> und <m>315 \cdot 18</m> <q>uneigentliche</q> Systeme construirte, in welchen je <em>einer</em> der Kegelschnitte ausgezeichnet auftrat. Aus Anlass der von der bayer. Akad. demnächst erfolgenden Herausgabe der gesammelten Abhandlungen Hesse's will ich die Frage hier vollständig beantworten, indem ich alle möglichen 7-Systeme aufstelle und durch ihre, für die Substitutionsgruppe der Doppeltangenten invarianten Eigenschaften charakterisire. Es ergiebt sich insbesondere eine zweite Art von irreductibeln Systemen, welche je auf eine <em>Galois'sche</em> Gleichung <m>7^{\text{ten}}</m> Grades führen, an Zahl <m>120 \cdot 288</m>; und <mdash/> eingeschlossen die schon genannten beiden Arten von uneigentlichen Systemen <mdash/> im Ganzen fünf verschiedene Arten reductibler Systeme.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s1">
+        <title>Bezeichnungen</title>
+        <!-- page 546 (PDF 550) -->
+        <p>
+            Ich bediene mich für die Doppeltangenten (oder <q>Dtn</q>) der Hesse'schen Bezeichnung <m>(ik)</m>, wo die Indices <m>i</m> und <m>k</m> von <m>1, 2, \ldots 8</m> gehen, <m>k \neq i</m> und <m>(ki) = (ik)</m> ist. Von den in <pubtitle>Math. Ann.</pubtitle> 15<!-- XREF: Math. Ann. Bd. 15, not in this book --> auseinandergesetzten Rechenregeln gebrauche ich hier folgende: Es werden Combinationen zu irgend einer Ordnung <m>\mu</m> gebildet: <m>i_1 k_1 i_2 k_2 \ldots i_\mu k_\mu</m>, wobei die Anordnung aller Indices gleichgültig ist und zwei gleiche Indices sich gegegenseitig<!-- As printed: "gegegenseitig". --> aufheben. Ist <m>\mu</m> gerade, so gelangt man hierbei zu den <q>Steiner'schen Gruppen</q> (oder: <q>St. Gn</q>), von welchen 63 gleichberechtigte <m>[ik]</m>, <m>[iklm] \equiv [i'k'l'm']</m>, wo <m>iklmi'k'l'm'</m> irgend eine Permutation der Zahlen <m>1, 2, \ldots 8</m> vorstellt, existiren; die Combination <m>[12345678]</m> ist hierbei als <m>\equiv 0</m> betrachtet. Ist <m>\mu</m> ungerade, so gelangt man zu den 28 obigen Zeichen: <m>(ik)</m>, und zu den 36 unter einander gleichberechtigten Zeichen (für Schaaren von Berührungscurven <m>3^{\text{ter}}</m> Ordnung erster Art): <m>(iklm)</m>, <m>(12345678)</m>.
+        </p>
+        <p>
+            Irgend eine St. G. <m>[a]</m> lässt sich auf sechs Arten in Paare der Art <m>i_1 k_1 \cdot i_2 k_2</m> zerlegen; und jede der <m>2 \cdot 6</m> entstehenden Dtn <m>(i_1 k_1), \ldots</m> heisst: <q>in <m>[a]</m> enthalten</q>, insofern eben <m>a i_1 k_1 \equiv i_2 k_2</m> wieder von der Form <m>ik</m> wird. Zwei St. Gn <m>[a]</m>, <m>[b]</m> heissen <q>syzygetisch</q> (Ausdruck von Frobenius), wenn <m>[b]</m> sich gegen die beiden Dtn eines (und dann eines jeden) Paars von <m>[a]</m> gleichmässig verhält, d. h. beide enthält oder beide nicht enthält. Drei syzygetische St. Gn <m>[a]</m>, <m>[b]</m>, <m>[c]</m>, für welche die Combination <m>[abc] \equiv 0</m>, also <m>[c] \equiv [ab]</m> ist, mögen ein <q>Steiner'sches Tripel</q> heissen; sie enthalten vier Dtn
+            <md>
+                (i_1 k_1), \quad (i_2 k_2), \quad (i_3 k_3), \quad (i_4 k_4)
+            </md>
+            gemeinsam, für welche die Combination
+            <md>
+                [i_1 k_1 i_2 k_2 i_3 k_3 i_4 k_4] \equiv 0
+            </md>
+            ist, d. h. deren Berührungspunkte auf einem Kegelschnitte
+            <md>
+                \mathfrak{K} = i_1 k_1 \cdot i_2 k_2 \cdot i_3 k_3 \cdot i_4 k_4
+            </md>
+            liegen; und es wird
+            <md>
+                [a] = [i_1 k_1 i_2 k_2], \quad [b] = [i_1 k_1 i_3 k_3], \quad [c] = [i_1 k_1 i_4 k_4].
+            </md>
+            Die 315 gleichberechtigten Kegelschnitte <m>\mathfrak{K}</m> und die 315 gleichberechtigten Steiner'schen Tripel entsprechen einander also ein-eindeutig: zu jedem <m>\mathfrak{K}</m> <q>gehören</q> die drei Gruppen des entsprechenden Steiner'schen Tripels.
+        </p>
+        <p>
+            Die verschiedenen Kegelschnitte und St. Gn lassen sich aus einander ableiten, indem man die Substitutionen der Art <m>\{ik\}</m>, <m>\{iklm\}</m>, welche die Gruppe der Ordnung <m>8!\,36</m> der Doppeltangentengleichung erzeugen, wiederholt anwendet. Eine solche Substitution <m>\{a\}</m> führt eine Dt. <m>(ik)</m> in <m>(aik)</m> über, oder lässt sie unverändert, je nachdem <m>(ik)</m> in <m>[a]</m> enthalten ist, oder nicht; sie ändert also eine zu <m>[a]</m> syzygetische St. G. <m>[b]</m> nicht, und führt die übrigen St. Gn <m>[b]</m> in <m>[ab]</m> über.
+        </p>
+    </section>
+
+    <!-- Original: 2. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s2">
+        <title>Die beiden Arten von Beziehungen zwischen den Kegelschnitten <m>\mathfrak{K}</m></title>
+        <!-- page 547 (PDF 551) -->
+        <p>
+            Die möglichen Beziehungen zweier Kegelschnitte <m>\mathfrak{K}</m> gegen einander sind von mir in <pubtitle>Math. Ann.</pubtitle> 15<!-- XREF: Math. Ann. Bd. 15, not in this book --> gegeben worden, ausführlicher auf demselben Wege von Hrn. Pascal<!-- Original: footnote *) --><fn xml:id="noether-1895-2-fn-pascal"><pubtitle>Rend. d. R. Accad. dei Lincei</pubtitle>, 1892, Nr. 11, 12; 1893, Nr. 1.</fn>, der auch die Beziehungen zwischen je dreien der <m>\mathfrak{K}</m> daraus abgeleitet hat. Was davon hier zu benutzen ist, sei zunächst angeführt.
+        </p>
+        <p>
+            Die Substitutionsgruppe, welche einen Kegelschnitt <m>\mathfrak{K}</m> unverändert lässt, besteht aus den <m>12 \cdot 64</m> Substitutionen, die durch diejenigen <m>\{a\}</m> erzeugt werden, für welche <m>[a]</m> syzygetisch ist zu den drei zu <m>\mathfrak{K}</m> gehörigen St. Gn, verbunden mit 6 Substitutionen, welche diese drei St. Gn in einander überführen.
+        </p>
+        <p>
+            Die Gruppirung der Dtn gegenüber einem <m>\mathfrak{K}</m>, etwa
+            <md>
+                K = 12 \cdot 34 \cdot 56 \cdot 78,
+            </md>
+            ergiebt sich aus dessen <q>Zerlegungsschema</q>, welches seinen drei St. Gn entspricht und alle nicht in <m>K</m> vorkommenden Dtn enthält:
+            <md>
+                <mrow>[1234] \amp = 13 \cdot 24, \quad 14 \cdot 23, \quad 57 \cdot 68, \quad 58 \cdot 67,</mrow>
+                <mrow>[1256] \amp = 15 \cdot 26, \quad 16 \cdot 25, \quad 37 \cdot 48, \quad 38 \cdot 47,</mrow>
+                <mrow>[1278] \amp = 17 \cdot 28, \quad 18 \cdot 27, \quad 35 \cdot 46, \quad 36 \cdot 45.</mrow>
+            </md>
+        </p>
+        <p>
+            Danach zerfallen die <m>\mathfrak{K}</m>, welche keine Dt. mit <m>K</m> gemeinsam haben, in zwei Arten:
+        </p>
+        <p>
+            1) <m>K'</m>, <em>erster Art gegen <m>K</m></em>, in Zeichen <m>(KK')_1</m>. Ein <m>K'</m> ist gebildet durch zwei Paare derselben St. G. von <m>K</m>; und solcher <m>K'</m> giebt es 18. Z. B. <m>K' = 13 \cdot 24 \cdot 14 \cdot 23</m>.
+        </p>
+        <p>
+            2) <m>K''</m>, <em>zweiter Art gegen <m>K</m></em>, in Zeichen <m>(KK'')_2</m>. Ein <m>K''</m> entsteht, indem man aus zweien der St. Gn von <m>K</m> je zwei Dtn, von der Gesammtcombination <m>\equiv 0</m>, nimmt. Solcher <m>K''</m> giebt es 144. Z. B. <m>K'' = 13 \cdot 14 \cdot 37 \cdot 47</m>.
+        </p>
+        <p>
+            Vermöge der Substitutionsgruppe von <m>K</m> sind sowohl die 18 <m>K'</m> unter einander, als die 144 <m>K''</m> unter einander, <m>K</m> gegenüber, gleichwerthig. Die charakterisirende Eigenschaft lässt sich auch so aussprechen:
+        </p>
+        <p>
+            <q>Zwei Kegelschnitte <m>\mathfrak{K}</m> und <m>\mathfrak{K}_1</m>, welche eine<!-- As printed: "eine"; the sense, after "keine Dt. mit K gemeinsam" above, seems to want "keine". --> Dt. gemeinsam haben, stehen <em>in Beziehung erster Art</em> <m>(\mathfrak{K}\mathfrak{K}_1)_1</m> oder <em>zweiter Art</em> <m>(\mathfrak{K}\mathfrak{K}_1)_2</m>, je nachdem die beiden zu <m>\mathfrak{K}</m> und <m>\mathfrak{K}_1</m> gehörigen Steiner'schen Tripel eine St. G. gemeinsam haben oder nicht.</q>
+        </p>
+        <p>
+            Man kann noch hinzufügen, dass für <m>(\mathfrak{K}\mathfrak{K}_1)_1</m> die nicht gemeinsamen St. Gn von <m>\mathfrak{K}</m> und <m>\mathfrak{K}_1</m> gegeneinander syzygetisch sind; dass aber für <m>(\mathfrak{K}\mathfrak{K}_1)_2</m> in <m>\mathfrak{K}</m> eine St. G. ausgezeichnet ist, indem sie gegen alle drei St. Gn von <m>\mathfrak{K}_1</m> syzygetisch ist und keine der vier Dtn von <m>\mathfrak{K}_1</m> enthält, während die übrigen beiden St. Gn von <m>\mathfrak{K}</m> nur gegen <em>eine</em> Gruppe von <m>\mathfrak{K}_1</m>
+            <!-- page 548 (PDF 552) -->
+            syzygetisch sind; und umgekehrt ist die letztere Gruppe von <m>\mathfrak{K}_1</m> ebenso <m>\mathfrak{K}</m> gegenüber ausgezeichnet. Im obigen Beispiel ist die gemeinsame St. G. von <m>K</m> und <m>K'</m>: <m>[1234]</m>; und die ausgezeichneten St. Gn von <m>K</m> und <m>K''</m> sind bezw. <m>[1278]</m>, <m>[34]</m>.
+        </p>
+        <p>
+            Zwei Kegelschnitte <m>\mathfrak{K}</m> und <m>\mathfrak{K}_1</m>, für welche <m>(\mathfrak{K}\mathfrak{K}_1)_1</m> gilt, lassen sich durch einen bestimmten <m>\mathfrak{K}_2</m> zu einem <em>Tripel erster Art</em> <m>(\mathfrak{K}\mathfrak{K}_1\mathfrak{K}_2)_1</m> ergänzen, indem man auch noch die letzten zwei Zerlegungen der gemeinsamen St. Gn von <m>\mathfrak{K}</m> und <m>\mathfrak{K}_1</m> zu einem Kegelschnitt <m>\mathfrak{K}_2</m> zusammenfasst. Die drei Glieder eines solchen Tripels sind also einer und derselben St. G. zugeordnet, sie gehen gleichartig ein und stehen gegenseitig in Beziehung erster Art. Umgekehrt gehören zu jeder St. G., den verschiedenen Zusammenfassungen ihrer sechs Zerlegungen entsprechend, 15 verschiedene Tripel erster Art, von denen es daher <m>63 \cdot 15</m> giebt. Einem <m>\mathfrak{K}</m> gegenüber bestehen die 18 <m>\mathfrak{K}'</m>, wo <m>(\mathfrak{K}\mathfrak{K}')_1</m> gilt, somit aus 9 <em>Paaren</em> erster Art; ein solches Paar zu
+            <md>
+                K = 12 \cdot 34 \cdot 56 \cdot 78
+            </md>
+            ist z. B.
+            <md>
+                K_1' = 13 \cdot 24 \cdot 14 \cdot 23, \quad K_2' = 57 \cdot 68 \cdot 58 \cdot 67.
+            </md>
+        </p>
+        <p>
+            Auch die 144 Kegelschnitte <m>\mathfrak{K}''</m>, welche zu einem gegebenen <m>\mathfrak{K}</m> die Beziehung zweiter Art <m>(\mathfrak{K}\mathfrak{K}'')_2</m> haben, treten <m>\mathfrak{K}</m> gegenüber in 72 <em>Paaren</em> auf, <m>\mathfrak{K}_1''</m> und <m>\mathfrak{K}_2''</m>, für welche jeweils <m>(\mathfrak{K}_1''\mathfrak{K}_2'')_1</m> gilt; indem nämlich <m>\mathfrak{K}_2''</m> jene vier Dtn enthält, welche die vier Dtn von <m>\mathfrak{K}_1''</m> in den Zerlegungen der beiden St. Gn von <m>\mathfrak{K}''</m><!-- As printed, with the double prime. -->, aus denen <m>\mathfrak{K}_1''</m> genommen ist, ergänzen. Z. B.
+            <md>
+                K = 12 \cdot 34 \cdot 56 \cdot 78, \quad K_1'' = 13 \cdot 14 \cdot 37 \cdot 47, \quad K_2'' = 24 \cdot 23 \cdot 48 \cdot 38.
+            </md>
+        </p>
+        <p>
+            Zwei Kegelschnitten <m>\mathfrak{K}</m>, <m>\mathfrak{K}''</m>, für welche <m>(\mathfrak{K}\mathfrak{K}'')_2</m> gilt, ist ein bestimmter Kegelschnitt <m>\mathfrak{K}'</m> <em>conjugirt</em>, nämlich der der vier Dtn, welche in den nach dem Obigen ausgezeichneten, gegen einander syzygetischen, beiden St. Gn von <m>\mathfrak{K}</m> und <m>\mathfrak{K}''</m> gemeinsam enthalten sind. Dieser <m>\mathfrak{K}'</m> hat gegen die beiden <m>\mathfrak{K}</m> und <m>\mathfrak{K}''</m>, zu welchen er conjugirt ist, die Beziehungen <m>(\mathfrak{K}\mathfrak{K}')_1</m>, <m>(\mathfrak{K}''\mathfrak{K}')_1</m>; und diese letztere Eigenschaft charakterisirt <m>\mathfrak{K}'</m> ebenfalls eindeutig. Auch hat man die Eigenschaft, dass, wenn <m>\mathfrak{K}_1''</m> und <m>\mathfrak{K}_2''</m> eines der <em>Paare</em>, zweiter Art gegenüber <m>\mathfrak{K}</m>, bilden, der zu <m>\mathfrak{K}</m>, <m>\mathfrak{K}_1''</m> conjugirte Kegelschnitt <m>\mathfrak{K}'</m> identisch ist mit demjenigen Kegelschnitt, welcher <m>\mathfrak{K}_1''</m> und <m>\mathfrak{K}_2''</m> zu einem Tripel erster Art ergänzt.
+        </p>
+        <p>
+            So ist zu <m>K = 12 \cdot 34 \cdot 56 \cdot 78</m>, <m>K_1'' = 13 \cdot 14 \cdot 37 \cdot 47</m> conjugirt: der zu <m>[1278]</m> und <m>[34]</m> gehörige Kegelschnitt <m>K' = 35 \cdot 36 \cdot 45 \cdot 46</m>; und dieser bildet auch mit <m>K_1''</m> und <m>K_2'' = 24 \cdot 23 \cdot 48 \cdot 38</m> ein Tripel erster Art, der St. G. <m>[34]</m> entsprechend.
+        </p>
+        <p>
+            Noch sei bemerkt, dass, wenn man einen Kegelschnitt <m>\mathfrak{K}</m> aus zwei St. Gn von <m>\mathfrak{K}</m> zu Tripeln erster Art <m>(\mathfrak{K}\mathfrak{K}_1\mathfrak{K}_2)_1</m> und <m>(\mathfrak{K}\mathfrak{K}_1'\mathfrak{K}_2')_1</m> ergänzt, die beiden Kegelschnitte <m>\mathfrak{K}_1</m>, <m>\mathfrak{K}_2</m> gegen die beiden Kegelschnitte
+            <!-- page 549 (PDF 553) -->
+            <m>\mathfrak{K}_1'\mathfrak{K}_2'</m> sich gleichmässig verhalten, d. h. nur zu Beziehungen erster, oder nur zu solchen zweiter Art führen. Durch das erste Tripel ist das zweite im ersten Fall eindeutig, im zweiten Fall zweideutig bestimmt. Im ersten Falle ergänzen sich zwei Kegelschnitte, wie <m>\mathfrak{K}_1</m>, <m>\mathfrak{K}_1'</m>, je durch einen bestimmten aus der dritten St. G. von <m>\mathfrak{K}</m> zu einem Tripel erster Art <m>(\mathfrak{K}_1\mathfrak{K}_1'\mathfrak{K}_1'')_1</m>. Im zweiten Falle ist der zu <m>(\mathfrak{K}_1\mathfrak{K}_1')_2</m> conjugirte Kegelschnitt eben <m>\mathfrak{K}</m> selbst.
+        </p>
+    </section>
+
+    <!-- Original: 3. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s3">
+        <title>Die eigentlichen 7-Systeme erster Art (Tripelsysteme)</title>
+        <p>
+            Ein solches System entsteht aus einem Kegelschnitt <m>\mathfrak{K}</m>, indem man <m>\mathfrak{K}</m> aus jeder seiner St. Gn zu einem Tripel erster Art ergänzt, aber so, dass nur Beziehungen erster Art vorkommen. Nach <xref ref="noether-1895-2-s2" text="custom">Nr. 2</xref> ist durch das erste Tripel <m>(\mathfrak{K}\mathfrak{K}_1\mathfrak{K}_2)_1</m> des<!-- As printed: "des". --> Quadrupel der vier übrigen Kegelschnitte <m>(\mathfrak{K}_3\mathfrak{K}_4, \mathfrak{K}_5\mathfrak{K}_6)_1</m> eindeutig bestimmt, wenn man von <m>\mathfrak{K}</m> ausgeht; und man gelangt zum selben Quadrupel, nur in anderer Paartheilung, wenn man <m>\mathfrak{K}_1</m> oder <m>\mathfrak{K}_2</m> im Tripel <m>(\mathfrak{K}\mathfrak{K}_1\mathfrak{K}_2)_1</m> auszeichnet. Umgekehrt führt ein Quadrupel <m>(\mathfrak{K}_3\mathfrak{K}_4\mathfrak{K}_5\mathfrak{K}_6)_1</m> durch Theilung <m>\mathfrak{K}_3\mathfrak{K}_4</m>, <m>\mathfrak{K}_5\mathfrak{K}_6</m> auf zwei syzygetische St. Gn, also auf <m>\mathfrak{K}</m>, und durch andere Theilung auf <m>\mathfrak{K}_1</m>, <m>\mathfrak{K}_2</m>. Somit entsprechen sich die Tripel und Quadrupel gegenseitig eindeutig, und bilden je zusammen ein <em>Siebentripelsystem</em>. Solcher giebt es, indem <m>63 \cdot 15</m> Tripel erster Art existiren, im Ganzen
+            <md>
+                \frac{63 \cdot 15}{7} = 135.
+            </md>
+        </p>
+        <p>
+            So z. B.
+            <md>
+                <mrow>K \amp = 12 \cdot 34 \cdot 56 \cdot 78, \quad K_1 = 13 \cdot 24 \cdot 57 \cdot 68, \quad K_2 = 14 \cdot 23 \cdot 58 \cdot 67,</mrow>
+                <mrow>K_3 \amp = 15 \cdot 26 \cdot 37 \cdot 48, \quad K_4 = 16 \cdot 25 \cdot 38 \cdot 47, \quad K_5 = 17 \cdot 28 \cdot 35 \cdot 46,</mrow>
+                <mrow>\amp \phantom{15 \cdot 26 \cdot 37 \cdot 48, \quad} K_6 = 18 \cdot 27 \cdot 36 \cdot 45,</mrow>
+            </md>
+            mit den Tripeln:
+            <md>
+                <mrow>(KK_1K_2), (KK_3K_4), (KK_5K_6), (K_1K_3K_5), (K_1K_4K_6),</mrow>
+                <mrow>(K_2K_3K_6), (K_2K_4K_5).</mrow>
+            </md>
+        </p>
+        <p>
+            Jedem der sieben <m>\mathfrak{K}</m>-Tripel eines Systems gehört <em>eine</em> St. G. zu, was sieben gegeneinander syzygetische St. Gn liefert; und zu jeder dieser St. Gn gehört <em>ein</em> <m>\mathfrak{K}</m>-Tripel des Systems. Ferner entspricht jedem einzelnen der sieben Kegelschnitte des Systems <em>ein</em> Steiner'sches Tripel aus diesen sieben Gruppen, und umgekehrt. D. h.
+        </p>
+
+        <!-- Original: unnumbered statement in quotation marks, indented, no heading -->
+        <theorem xml:id="noether-1895-2-thm-tripel">
+            <statement>
+                <p>
+                    <q>Einem Tripelkegelschnittsystem entspricht eindeutig ein Tripelsystem von sieben Steiner'schen, zu einander syzygetischen, Gruppen; und zwar je den Elementen des einen Systems die Tripel des anderen</q>. (Vgl. System <m>S</m> in <pubtitle>Math. Ann.</pubtitle> 15, pag. 95<!-- XREF: Math. Ann. Bd. 15, p. 95, not in this book -->.)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Im obigen Beispiel besteht das neue System aus den St. Gn
+            <md>
+                [1234], [1256], [1278], [1357], [1368], [1458], [1467].
+            </md>
+        </p>
+        <!-- page 550 (PDF 554) -->
+        <p>
+            Man erhält alle Tripelsysteme von St. Gn, wenn man von irgend drei St. Gn <m>[a]</m>, <m>[b]</m>, <m>[c]</m> ausgeht, welche in syzygetischer Beziehung zu einander stehen und deren Combination <m>[abc]</m> nicht <m>\equiv 0</m> ist, indem man alle Combinationen derselben bildet, in:
+            <md>
+                [a], [b], [c], [ab], [ac], [bc], [abc],
+            </md>
+            mit den Tripeln:
+            <md>
+                <mrow>[a], [b], [ab]; \quad [a], [c], [ac]; \quad [b], [c], [bc];</mrow>
+                <mrow>[a], [bc], [abc]; \quad [b], [ac], [abc]; \quad [c], [ab], [abc]; \quad [ab][ac][bc].</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der Gruppe von <m>64 \cdot 168</m> Substitutionen, welche die sieben St. Gn des Systems in einander überführen, erhält man diejenige von 64 Substitutionen, welche alle sieben St. Gn unverändert lassen, hier als Product der sechs vertauschbaren Substitutionsgruppen zweiter Ordnung (wobei <m>\{0\}</m> die identische Substitution bedeutet):
+            <md>
+                <mrow>\{0\}, \{a\}; \quad \{0\}, \{b\}; \quad \{0\}, \{ab\};</mrow>
+                <mrow>\{0\}, \{c\}; \quad \{0\}, \{ac\}; \quad \{0\}, \{bc\};</mrow>
+            </md>
+            während
+            <md>
+                \{abc\} \equiv \{a\}\{b\}\{c\}\{ab\}\{ac\}\{bc\}
+            </md>
+            ist. Nach Lösung einer Tripelgleichung hat man also zur Aufsuchung der Dtn nur noch sechs quadratische Gleichungen zu lösen. Die Gruppe von <m>64 \cdot 168</m> Substitutionen selbst erhält man durch Verbindung der angegebenen 64 mit einem Product <m>STUVW</m>, wo man unter <m>S, T, U, V, W</m> im oben angegebenen Beispiel etwa bezw. die Potenzen von folgenden Substitutionen <m>7^{\text{ter}}</m>, <m>2^{\text{ter}}</m>, <m>3^{\text{ter}}</m>, <m>2^{\text{ter}}</m>, <m>2^{\text{ter}}</m> Ordnung verstehen kann:
+            <!-- As printed: the substitutions are named with lower-case s, t, u, v, w. -->
+            <md>
+                <mrow>s \amp = \{71\}\{73\}\{72\}\{76\}\{75\}\{74\}, \amp t \amp = \{12\}\{56\},</mrow>
+                <mrow>u \amp = \{13\}\{15\}\{24\}\{26\}, \amp v \amp = \{12\}\{34\},</mrow>
+                <mrow>w \amp = \{13\}\{24\};</mrow>
+            </md>
+            eine Substitutionsgruppe, welche aus der von <m>64 \cdot 168</m> dadurch herausgenommen ist, dass sie zugleich die Dtn des Aronhold'schen 7-Systems
+            <md>
+                (81), (82), \ldots, (87)
+            </md>
+            in einander überführt.
+        </p>
+    </section>
+
+    <!-- Original: 4. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s4">
+        <title>Die eigentlichen 7-Systeme zweiter Art</title>
+        <p>
+            Man kann irreductible Systeme zweiter Art aufstellen, d. h. solche, deren sieben Kegelschnitte alle in Beziehung zweiter Art zu einander stehen. Ein solches ist z. B.
+            <md>
+                <mrow>K_0 \amp = 12 \cdot 34 \cdot 56 \cdot 78, \quad K_1 = 14 \cdot 27 \cdot 35 \cdot 68, \quad K_2 = 15 \cdot 36 \cdot 47 \cdot 28,</mrow>
+                <mrow>K_3 \amp = 16 \cdot 24 \cdot 57 , 38,<!-- As printed: a comma between 57 and 38, checked at 480 dpi. --> \quad K_4 = 13 \cdot 25 \cdot 67 \cdot 48, \quad K_5 = 26 \cdot 37 \cdot 45 \cdot 18,</mrow>
+                <mrow>\amp \phantom{16 \cdot 24 \cdot 57 \cdot 38, \quad} K_6 = 17 \cdot 23 \cdot 46 \cdot 58.</mrow>
+            </md>
+        </p>
+        <p>
+            Um die Eigenschaften dieses Systems zu erkennen, combinire man die sieben Kegelschnitte desselben auf alle Weisen zu Paaren und
+            <!-- page 551 (PDF 555) -->
+            bestimme zu jedem der Paare die nach <xref ref="noether-1895-2-s2" text="custom">Nr. 2</xref> darin ausgezeichneten beiden St. Gn und den conjugirten Kegelschnitt. Dies liefert die Tabelle:
+        </p>
+
+        <!-- Original: table without caption, introduced by "Dies liefert die Tabelle:".  A double rule above and below the head; vertical rules between the columns. -->
+        <tabular halign="center" top="major">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row header="yes">
+                <cell>Paar</cell>
+                <cell colspan="2">Ausgez. St. G. in</cell>
+                <cell>Conjugirter</cell>
+                <cell>Zugeordneter</cell>
+            </row>
+            <row header="yes" bottom="major">
+                <cell><m>K_l K_m</m></cell>
+                <cell><m>K_l</m></cell>
+                <cell><m>K_m</m></cell>
+                <cell><m>K_{l,m}</m></cell>
+                <cell><m>K_n</m></cell>
+            </row>
+            <row><cell><m>K_0 K_1</m></cell><cell><m>[1256]</m></cell><cell><m>[1468]</m></cell><cell><m>16 \cdot 25 \cdot 37 \cdot 48</m></cell><cell><m>K_4</m></cell></row>
+            <row><cell><m>K_0 K_2</m></cell><cell><m>[1234]</m></cell><cell><m>[1457]</m></cell><cell><m>14 \cdot 23 \cdot 57 \cdot 68</m></cell><cell><m>K_1</m></cell></row>
+            <row><cell><m>K_0 K_3</m></cell><cell><m>[1278]</m></cell><cell><m>[1368]</m></cell><cell><m>27 \cdot 36 \cdot 45 \cdot 18</m></cell><cell><m>K_5</m></cell></row>
+            <row><cell><m>K_0 K_4</m></cell><cell><m>[1278]</m></cell><cell><m>[1367]</m></cell><cell><m>17 \cdot 36 \cdot 45 \cdot 28</m></cell><cell><m>K_2</m></cell></row>
+            <row><cell><m>K_0 K_5</m></cell><cell><m>[1234]</m></cell><cell><m>[1458]</m></cell><cell><m>14 \cdot 23 \cdot 67 \cdot 58</m></cell><cell><m>K_6</m></cell></row>
+            <row><cell><m>K_0 K_6</m></cell><cell><m>[1256]</m></cell><cell><m>[1467]</m></cell><cell><m>16 \cdot 25 \cdot 47 \cdot 38</m></cell><cell><m>K_3</m></cell></row>
+            <row><cell><m>K_1 K_2</m></cell><cell><m>[1468]</m></cell><cell><m>[1258]</m></cell><cell><m>25 \cdot 37 \cdot 46 \cdot 18</m></cell><cell><m>K_5</m></cell></row>
+            <row><cell><m>K_1 K_3</m></cell><cell><m>[1345]</m></cell><cell><m>[1567]</m></cell><cell><m>15 \cdot 34 \cdot 67 \cdot 28</m></cell><cell><m>K_2</m></cell></row>
+            <row><cell><m>K_1 K_4</m></cell><cell><m>[1247]</m></cell><cell><m>[1367]</m></cell><cell><m>17 \cdot 24 \cdot 36 \cdot 58</m></cell><cell><m>K_6</m></cell></row>
+            <row><cell><m>K_1 K_5</m></cell><cell><m>[1247]</m></cell><cell><m>[1378]</m></cell><cell><m>17 \cdot 24 \cdot 38 \cdot 56</m></cell><cell><m>K_3</m></cell></row>
+            <row><cell><m>K_1 K_6</m></cell><cell><m>[1345]</m></cell><cell><m>[1578]</m></cell><cell><m>15 \cdot 26 \cdot 34 \cdot 78</m></cell><cell><m>K_0</m></cell></row>
+            <row><cell><m>K_2 K_3</m></cell><cell><m>[1258]</m></cell><cell><m>[1246]</m></cell><cell><m>12 \cdot 37 \cdot 46 \cdot 58</m></cell><cell><m>K_6</m></cell></row>
+            <row><cell><m>K_2 K_4</m></cell><cell><m>[1457]</m></cell><cell><m>[1348]</m></cell><cell><m>14 \cdot 26 \cdot 57 \cdot 38</m></cell><cell><m>K_3</m></cell></row>
+            <row><cell><m>K_2 K_5</m></cell><cell><m>[1356]</m></cell><cell><m>[1378]</m></cell><cell><m>13 \cdot 24 \cdot 56 \cdot 78</m></cell><cell><m>K_0</m></cell></row>
+            <row><cell><m>K_2 K_6</m></cell><cell><m>[1356]</m></cell><cell><m>[1237]</m></cell><cell><m>13 \cdot 27 \cdot 56 \cdot 48</m></cell><cell><m>K_4</m></cell></row>
+            <row><cell><m>K_3 K_4</m></cell><cell><m>[1246]</m></cell><cell><m>[1235]</m></cell><cell><m>12 \cdot 35 \cdot 46 \cdot 78</m></cell><cell><m>K_0</m></cell></row>
+            <row><cell><m>K_3 K_5</m></cell><cell><m>[1567]</m></cell><cell><m>[1458]</m></cell><cell><m>15 \cdot 23 \cdot 67 \cdot 48</m></cell><cell><m>K_4</m></cell></row>
+            <row><cell><m>K_3 K_6</m></cell><cell><m>[1368]</m></cell><cell><m>[1237]</m></cell><cell><m>13 \cdot 27 \cdot 45 \cdot 68</m></cell><cell><m>K_1</m></cell></row>
+            <row><cell><m>K_4 K_5</m></cell><cell><m>[1235]</m></cell><cell><m>[1268]</m></cell><cell><m>12 \cdot 35 \cdot 47 \cdot 68</m></cell><cell><m>K_1</m></cell></row>
+            <row><cell><m>K_4 K_6</m></cell><cell><m>[1348]</m></cell><cell><m>[1578]</m></cell><cell><m>26 \cdot 34 \cdot 57 \cdot 18</m></cell><cell><m>K_5</m></cell></row>
+            <row bottom="minor"><cell><m>K_5 K_6</m></cell><cell><m>[1268]</m></cell><cell><m>[1467]</m></cell><cell><m>16 \cdot 35 \cdot 47 \cdot 28</m></cell><cell><m>K_2</m></cell></row>
+        </tabular>
+
+        <p>
+            Hiernach führt jedes Paar <m>K_l K_m</m> zunächst auf einen ganz bestimmten weiteren Kegelschnitt <m>K_n</m> des Systems, nämlich auf den, welcher mit dem zum Paar conjugirten Kegelschnitt <m>K_{l,m}</m> <em>zwei</em> Dtn gemeinsam hat. Irgend ein Kegelschnitt <m>K_n</m> wird auf diese Weise aus drei verschiedenen Paaren erhalten; und diese drei Paare sind zugleich den drei St. Gn von <m>K_n</m> einzeln zugeordnet, insofern die Combination aus den beiden ausgezeichneten St. Gn des Paars die zugehörige St. G. von <m>K_n</m>, welche jene zwei Dtn gepaart enthält, liefert. Dieselbe St. G. tritt auch in den Paaren <m>K_n K_l</m> und <m>K_n K_m</m> ausgezeichnet auf.
+        </p>
+        <p>
+            Weiter zeigt die Tabelle, dass, wenn das Paar <m>K_l K_m</m> auf <m>K_n</m> und das Paar <m>K_l K_n</m> auf <m>K_p</m> führt, das Paar <m>K_l K_p</m> wieder zurück auf <m>K_m</m> führt.
+            <!-- page 552 (PDF 556) -->
+            Einem Kegelschnitt <m>K_l</m> des Systems gegenüber ordnen sich also die sechs übrigen Kegelschnitte nicht nur zu drei Paaren, sondern auch zu zwei Ternen, von denen jede <em>einen</em> Cykel <m>K_m K_n K_p</m> bildet. Hier treten in den drei Paaren <m>K_l K_m</m>, <m>K_l K_n</m>, <m>K_l K_p</m> die drei verschiedenen St. Gn von <m>K_l</m> ausgezeichnet auf.
+        </p>
+        <p>
+            Das Schema dieser Zuordnungen schreibt sich:
+            <md>
+                <mrow>\left.\begin{matrix} K_1 K_6 \\ K_4 K_3 \\ K_2 K_5 \end{matrix}\right\} K_0, \quad \left.\begin{matrix} K_2 K_0 \\ K_5 K_4 \\ K_3 K_6 \end{matrix}\right\} K_1, \quad \left.\begin{matrix} K_3 K_1 \\ K_6 K_5 \\ K_4 K_0 \end{matrix}\right\} K_2,</mrow>
+                <mrow>\left.\begin{matrix} K_4 K_2 \\ K_0 K_6 \\ K_5 K_1 \end{matrix}\right\} K_3, \quad \left.\begin{matrix} K_5 K_3 \\ K_1 K_0 \\ K_6 K_2 \end{matrix}\right\} K_4, \quad \left.\begin{matrix} K_6 K_4 \\ K_2 K_1 \\ K_0 K_3 \end{matrix}\right\} K_5, \quad \left.\begin{matrix} K_0 K_5 \\ K_3 K_2 \\ K_1 K_4 \end{matrix}\right\} K_6;</mrow>
+            </md>
+            d. h.: <m>K_0</m> gegenüber hat man die drei Paare <m>K_1 K_6</m>, <m>K_4 K_3</m>, <m>K_2 K_5</m> und die zwei cyklischen Ternen <m>K_1 K_4 K_2</m>, <m>K_6 K_3 K_5</m>; etc.
+        </p>
+        <p>
+            Hiernach ist die Gleichung <m>7^{\text{ten}}</m> Grades, welche die sieben <m>\mathfrak{K}</m> des Systems liefert, irreductibel, und aus irgend zwei ihrer Wurzeln ergeben sich alle übrigen eindeutig. Die Gleichung ist eine <em>Galois'sche</em>, mit der metacyklischen Substitutionsgruppe für die Indices <m>l</m> der sieben Kegelschnitte:
+            <md>
+                <mrow>(l \mid \alpha l + \beta)</mrow>
+                <mrow>[l = 0, 1, \ldots 6;\ \alpha = 1, 2, \ldots 6;\ \beta = 0, 1, \ldots 6 \ (\text{mod.}\ 7)],</mrow>
+            </md>
+            und ist als solche mittelst Ausziehens einer quadratischen, einer cubischen und einer siebenten Wurzel algebraisch lösbar.
+        </p>
+        <p>
+            In den Substitutionen für die Dtn ausgedrückt, schreibt sich dieselbe Gruppe der Ordnung <m>7 \cdot 6</m> als Product der sieben Potenzen der Substitution
+            <md>
+                \sigma = \{76\}\{72\}\{73\}\{74\}\{71\}\{75\}
+            </md>
+            mit den sechs Potenzen der Substitution
+            <md>
+                \tau = \{61\}\{64\}\{65\}\{62\}\{63\},
+            </md>
+            d. h. mit den sechs Substitutionen:
+            <md>
+                <mrow>\{0\}, \tau, \tau^2 = \{64\}\{62\}\{53\}\{51\}, \tau^3 = \{12\}\{34\}\{56\},</mrow>
+                <mrow>\tau^4 = \{62\}\{64\}\{51\}\{53\}, \tau^{-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Während in dem 7-System die drei St. Gn jedes der sieben <m>\mathfrak{K}</m> gleichwerthig auftreten, ist dies mit dessen vier Dtn nicht der Fall, sondern es ist jeweils eine vor den übrigen drei ausgezeichnet. In der That enthalten die drei Kegelschnitte <m>K_{1,6}</m>, <m>K_{4,3}</m>, <m>K_{2,5}</m>, welche zu den drei <m>K_0</m> zugeordneten Paaren conjugirt sind, sämmtlich die eine Dt. <m>(78)</m> von <m>K_0</m>, aber immer nur <em>je</em> eine der übrigen drei Dtn; und ferner kommt in den übrigen achtzehn conjugirten <m>K_{l,m}</m> die Dt. <m>(78)</m> überhaupt
+            <!-- page 553 (PDF 557) -->
+            nicht vor, die übrigen drei Dtn von <m>K_0</m> aber je zweimal. Auf diese Weise sind in den sieben Kegelschnitten des Systems bezw. die folgenden Dtn ausgezeichnet:
+            <md>
+                (78), \quad (68), \quad (28), \quad (38), \quad (48), \quad (18), \quad (58).
+            </md>
+            Dieselben bilden ein <em>Aronhold'sches</em> 7-System von Dtn, nämlich eines der acht zur Combination <m>(12345678)</m> gehörigen.
+        </p>
+        <p>
+            Da durch ein Aronhold'sches 7-System sämmtliche Dtn der Curve bestimmt sind, so schliesst man, dass durch Bestimmung der sieben Kegelschnitte des 7-<m>\mathfrak{K}</m>-Systems ebenfalls die 28 Dtn von einander isolirt sind. Indem also hierdurch die Gruppe der Doppeltangentengleichung, von der Ordnung <m>8!\,36</m>, auf die identische Substitution reducirt ist, das 7-<m>\mathfrak{K}</m>-System aber eine Gruppe von der Ordnung <m>7 \cdot 6</m> hat, so folgt sogleich weiter:
+        </p>
+
+        <!-- Original: unnumbered statement in quotation marks, indented, no heading -->
+        <theorem xml:id="noether-1895-2-thm-zweite-art">
+            <statement>
+                <p>
+                    <q>dass von den charakterisirten Systemen zweiter Art im Ganzen <m>\frac{8!\,36}{7 \cdot 6} = 120 \cdot 8 \cdot 36</m> gleichwerthige existiren, und dass dieselben den <m>8 \cdot 36</m> Aronhold'schen 7-Systemen von Dtn je zu 120 zugeordnet sind.</q>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Man kann dies auch so ausdrücken: Für die allgemeine Gleichung <m>7^{\text{ten}}</m> Grades, welche die sieben Dtn des obigen Aronhold'schen Systems liefert, mit einer Gruppe von der Ordnung <m>7!</m>, stellt eine symmetrische Function der Kegelschnitte des 7-<m>\mathfrak{K}</m>-Systems eine <q>metacyklische</q> Function vor, die noch <m>5!</m> Werthe annehmen kann; die Adjunction eines dieser Werthe bringt jene Gleichung auf die des 7-<m>\mathfrak{K}</m>-Systems zurück.
+        </p>
+        <p>
+            Um aus dem obigen 7-<m>\mathfrak{K}</m>-System alle übrigen 7-<m>\mathfrak{K}</m>-Systeme abzuleiten, kann man zunächst alle Vertauschungen der Dtn-Indices <m>1, 2, \ldots 5</m> vornehmen, was auf die 120 zu dem obigen Aronhold'schen 7-Dtn-System gehörigen Systeme führt; alsdann die sieben Substitutionen <m>\{87\}, \{86\}, \ldots, \{81\}</m> auf dieselben ausüben, was die <m>120 \cdot 8</m> zu <m>(12 \ldots 8)</m> gehörigen Systeme ergiebt; und endlich auf die letzteren noch die 35 Substitutionen der Art <m>\{iklm\}</m>; mit anderen Worten: man hat nur unter dem obigen 7-System <m>(78), (68), (28), \ldots, (58)</m> irgend eines der Aronhold'schen 7-Systeme, in irgend einer Reihenfolge genommen, zu verstehen.
+        </p>
+        <p>
+            Bildet man ein 7-<m>\mathfrak{K}</m>-System nur nach der Eigenschaft, dass seine Glieder zu einander in Beziehung zweiter Art stehen sollen, indem man etwa aus dem Zerlegungsschema von <m>K_0</m> successive die möglichen <m>K_1</m>, <m>K_4</m>, <m>K_2</m>, <m>K_6</m>, <m>K_3</m>, <m>K_5</m> dazu aufstellt, so findet man ebenfalls
+            <md>
+                \frac{315 \cdot 144 \cdot 8 \cdot 4}{7 \cdot 6} = 5!\,8 \cdot 36
+            </md>
+            Systeme; d. h. auch die bezeichnete Eigenschaft definirt die Systeme vollständig (vgl. <xref ref="noether-1895-2-s6" text="custom">Nr. 6</xref>, <xref ref="noether-1895-2-nr6-zeta1" text="custom"><m>\zeta_1</m></xref>).
+        </p>
+    </section>
+
+    <!-- Original: 5. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s5">
+        <title>Die uneigentlichen 7-Systeme</title>
+        <!-- page 554 (PDF 558) -->
+        <p>
+            Es mögen zunächst fünf verschiedene Arten solcher, unter sich gleichwerthiger, Systeme aufgestellt, nachher aber bewiesen werden, dass keine weiteren Arten existiren.
+        </p>
+        <!-- Original: a) -->
+        <p xml:id="noether-1895-2-nr5-a">
+            a) Man ergänze, wie in <xref ref="noether-1895-2-s3" text="custom">Nr. 3</xref>, einen Kegelschnitt <m>K</m> aus den Zerlegungen von jeder seiner drei St. Gn zu einem <em>Tripel erster Art</em>; aber so, dass die drei Paare
+            <md>
+                (A_1 A_2)_1, \quad (B_1 B_2)_1, \quad (C_1 C_2)_1,
+            </md>
+            gegen einander nur Beziehungen <em>zweiter</em> Art bilden. In einem solchen System zeigt dann <m>K</m> ein besonderes Verhalten, tritt also ausgezeichnet vor den sechs übrigen <m>\mathfrak{K}</m> des Systems auf. Nach Schluss von <xref ref="noether-1895-2-s2" text="custom">Nr. 2</xref> giebt es zum ersten Tripel <m>KA_1A_2</m> bei Auswahl von <m>K</m> aus der zweiten St. G. von <m>K</m> dann noch zwei verschiedene der Bedingung genügende Paare für <m>B_1 B_2</m>, aus der dritten St. G. von <m>K</m> alsdann nur noch ein Paar für <m>C_1 C_2</m>. Es existiren also <m>315 \cdot 6</m> derartige Systeme. Z. B.
+            <md>
+                <mrow>K = 12 \cdot 34 \cdot 56 \cdot 78, \quad A_1 \amp = 13 \cdot 24 \cdot 57 \cdot 68, \quad A_2 = 14 \cdot 23 \cdot 67 \cdot 58,</mrow>
+                <mrow>B_1 \amp = 15 \cdot 26 \cdot 47 \cdot 38, \quad B_2 = 16 \cdot 25 \cdot 37 \cdot 48,</mrow>
+                <mrow>C_1 \amp = 17 \cdot 28 \cdot 27 \cdot 18, \quad C_2 = 35 \cdot 46 \cdot 36 \cdot 45.</mrow>
+            </md>
+        </p>
+        <!-- Original: c) (as printed; the case is the second, cited below as "b)") -->
+        <p xml:id="noether-1895-2-nr5-b">
+            c)<!-- As printed: "c)" for the second case, which the text below calls "b)"; checked at 800 dpi. --> Man verfahre wie in <xref ref="noether-1895-2-nr5-a" text="custom">a)</xref>, nur dass von den drei Paaren zwei gegeneinander in Beziehung <em>erster</em> Art, gegen das dritte in Beziehung <em>zweiter</em> Art stehen sollen. Auch in einem solchen System ist dann <m>K</m> ausgezeichnet. Aus <m>K</m> ergeben sich noch 18 Möglichkeiten, die drei übrigen Paare nach den Bedingungen zu wählen, so dass <m>315 \cdot 18</m> derartige Systeme existiren. Z. B.
+            <md>
+                <mrow>K = 12 \cdot 34 \cdot 56 \cdot 78, \quad A_1 \amp = 13 \cdot 24 \cdot 57 \cdot 68, \quad A_2 = 14 \cdot 23 \cdot 67 \cdot 58,</mrow>
+                <mrow>B_1 \amp = 15 \cdot 26 \cdot 37 \cdot 48, \quad B_2 = 16 \cdot 25 \cdot 38 \cdot 47,</mrow>
+                <mrow>C_1 \amp = 17 \cdot 28 \cdot 27 \cdot 18, \quad C_2 = 35 \cdot 46 \cdot 36 \cdot 45.</mrow>
+            </md>
+        </p>
+        <p>
+            Hier ist <m>(A_1 A_2 B_1 B_2)</m><!-- As printed: no subscript after the parenthesis. -->, eines der am Anfang von <xref ref="noether-1895-2-s3" text="custom">Nr. 3</xref> erwähnten Quadrupel, aber nicht das zum Tripel <m>(KC_1C_2)_1</m> gehörige.
+        </p>
+        <p>
+            In <xref ref="noether-1895-2-nr5-a" text="custom">a)</xref> und <xref ref="noether-1895-2-nr5-b" text="custom">b)</xref> hat man die schon in <pubtitle>Math. Ann.</pubtitle> 15<!-- XREF: Math. Ann. Bd. 15, not in this book --> angegebenen uneigentlichen Systeme.
+        </p>
+        <!-- Original: c) -->
+        <p xml:id="noether-1895-2-nr5-c">
+            c) Zu <m>K</m> nehme man sechs Kegelschnitte, welche sämmtlich zu <m>K</m> in Beziehung <em>zweiter</em> Art stehen und zugleich, <m>K</m> gegenüber, drei <em>Paare</em> bilden (s. <xref ref="noether-1895-2-s2" text="custom">Nr. 2</xref>): <m>(A_1 A_2)_1</m>, <m>(B_1 B_2)_1</m>, <m>(C_1 C_2)_1</m>. Die drei Paare stehen dann gegeneinander nur in Beziehung zweiter Art; und in dem System tritt wiederum <m>K</m> ausgezeichnet auf.
+        </p>
+        <p>
+            Man kann dabei das Paar <m>A_1</m>, <m>A_2</m> aus der zweiten und dritten St. G. von <m>K</m> auf 24 verschiedene Weisen, dann <m>B_1</m>, <m>B_2</m> aus der ersten und dritten St. G. von <m>K</m> auf vier Weisen, endlich <m>C_1</m>, <m>C_2</m> aus der ersten und zweiten St. G. auf zwei Weisen wählen. Es existiren also <m>315 \cdot 24 \cdot 4 \cdot 2 = 315 \cdot 192</m> derartige Systeme. Zu denselben gehört auch das von Hesse <pubtitle>Cr. J.</pubtitle> 49<!-- XREF: Crelle's Journal, not in this book --> angeführte. Z. B.
+            <!-- page 555 (PDF 559) -->
+            <md>
+                <mrow>K = 12 \cdot 34 \cdot 56 \cdot 78, \quad A_1 \amp = 16 \cdot 38 \cdot 27 \cdot 45, \quad A_2 = 18 \cdot 36 \cdot 25 \cdot 47,</mrow>
+                <mrow>B_1 \amp = 14 \cdot 67 \cdot 28 \cdot 35, \quad B_2 = 17 \cdot 46 \cdot 23 \cdot 58,</mrow>
+                <mrow>C_1 \amp = 13 \cdot 57 \cdot 26 \cdot 48, \quad C_2 = 15 \cdot 37 \cdot 24 \cdot 68.</mrow>
+            </md>
+        </p>
+        <!-- Original: d) -->
+        <p xml:id="noether-1895-2-nr5-d">
+            d) Zu <m>K</m> nehme man ein Paar <m>(A_1 A_2)_1</m>, das mit <m>K</m> ein Tripel erster Art bilde; für <m>B_1</m>, <m>B_2</m> zwei, <m>K</m> gegenüber nicht gepaarte, Kegelschnitte, in Beziehung erster Art zu einander und zu <m>K</m>, zweiter Art zu <m>A_1</m> und <m>A_2</m>; für <m>C_1</m>, <m>C_2</m> endlich noch zwei Kegelschnitte, die <m>K</m> gegenüber in Beziehung zweiter Art und gepaart sind, und die alsdann zugleich <m>A_1</m>, <m>A_2</m>, <m>B_1</m>, <m>B_2</m> gegenüber in Beziehung zweiter Art stehen werden. Auch hierbei ist <m>K</m> ausgezeichnet. Z. B.
+            <md>
+                <mrow>K = 12 \cdot 34 \cdot 56 \cdot 78, \quad A_1 \amp = 13 \cdot 24 \cdot 57 \cdot 68, \quad A_2 = 14 \cdot 23 \cdot 67 \cdot 58,</mrow>
+                <mrow>B_1 \amp = 15 \cdot 26 \cdot 47 \cdot 38, \quad B_2 = 17 \cdot 28 \cdot 36 \cdot 45,</mrow>
+                <mrow>C_1 \amp = 16 \cdot 48 \cdot 18 \cdot 46, \quad C_2 = 25 \cdot 37 \cdot 27 \cdot 35.</mrow>
+            </md>
+        </p>
+        <p>
+            Dabei ist <m>A_1</m>, <m>A_2</m> auf <m>3 \cdot 3</m>, dann <m>B_1</m>, <m>B_2</m> auf <m>4 \cdot 2</m>, <m>C_1</m>, <m>C_2</m> auf 2 Weisen wählbar; so dass <m>315 \cdot 144</m> derartige Systeme existiren.
+        </p>
+        <!-- Original: e) -->
+        <p xml:id="noether-1895-2-nr5-e">
+            e) Man verbinde wieder ein Tripel erster Art <m>(KK_1K_2)_1</m> mit einem der am Anfang von <xref ref="noether-1895-2-s3" text="custom">Nr. 3</xref> erwähnten Quadrupel <m>(A_1A_2A_3A_4)_1</m>, aber mit einem solchen, dessen Kegelschnitte zu denen des Tripels alle in Beziehung <em>zweiter</em> Art stehen. In einem solchen System ist dann ein Tripel erster Art ausgezeichnet.
+        </p>
+        <p>
+            Zu jedem Tripel lassen sich hierbei acht der Bedingung genügende Quadrupel aufstellen, so dass <m>63 \cdot 15 \cdot 8</m> derartige Systeme existiren. Z. B.
+            <md>
+                <mrow>K = 12 \cdot 34 \cdot 56 \cdot 78, \quad K_1 \amp = 13 \cdot 24 \cdot 57 \cdot 68, \quad K_2 = 14 \cdot 23 \cdot 67 \cdot 58,</mrow>
+                <mrow>A_1 \amp = 15 \cdot 38 \cdot 27 \cdot 46, \quad A_2 = 18 \cdot 35 \cdot 26 \cdot 47,</mrow>
+                <mrow>A_3 \amp = 16 \cdot 37 \cdot 28 \cdot 45.<!-- As printed: a full stop after 45, checked at 464 dpi. --> \quad A_4 = 17 \cdot 36 \cdot 25 \cdot 48.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 6. (run-in italic heading) -->
+    <section xml:id="noether-1895-2-s6">
+        <title>Sämmtliche 7-Systeme</title>
+        <p>
+            Um den Beweis zu führen, dass die in <xref ref="noether-1895-2-s3" text="custom">Nr. 3</xref>, <xref ref="noether-1895-2-s4" text="custom">4</xref> und <xref ref="noether-1895-2-s5" text="custom">5</xref> angegebenen 7-Systeme sämmtliche existirenden erschöpfen, kann man folgenden Weg einschlagen. Man geht, an der Hand des Zerlegungsschema eines bestimmten Kegelschnitts <m>K</m>, von allen möglichen <em>Ternen</em> von drei Kegelschnitten aus und sucht dieselben zu 7-Systemen zu ergänzen; was in systematischer Weise und unter Bezeichnung der Kegelschnitte mit <m>K</m>; <m>A_1</m>, <m>A_2</m>; <m>B_1</m>, <m>B_2</m>; <m>C_1</m>, <m>C_2</m>, leicht so ausgeführt werden kann:
+        </p>
+        <!-- The cases are run-in paragraphs; the sub-cases (beta_1 and so on) are indented one step further in the original. -->
+        <p xml:id="noether-1895-2-nr6-alpha">
+            <m>\alpha</m>) <m>(KA_1A_2)_1</m> und <m>(KB_1B_2)_1</m> bilden Tripel erster Art; führt auf <xref ref="noether-1895-2-s3" text="custom">Nr. 3</xref> oder <xref ref="noether-1895-2-s5" text="custom">Nr. 5</xref>, <xref ref="noether-1895-2-nr5-a" text="custom">a)</xref>, <xref ref="noether-1895-2-nr5-b" text="custom">b)</xref>.
+        </p>
+        <p xml:id="noether-1895-2-nr6-beta">
+            <m>\beta</m>) <m>(KA_1A_2)_1</m> bilden ein Tripel erster Art:
+        </p>
+        <p xml:id="noether-1895-2-nr6-beta1">
+            <m>\beta_1</m>) <m>B_1</m>, <m>B_2</m> erster Art, aber nicht gepaart gegen <m>K</m>; dann, wenn nicht Fall <xref ref="noether-1895-2-nr6-alpha" text="custom"><m>\alpha</m>)</xref>, nur gegenüber <m>A_1</m> oder <m>A_2</m>, eintreten soll: entweder <m>(B_1B_2)</m> gegenüber <m>(A_1A_2)</m> in Beziehung zweiter Art, und <m>(B_1B_2)_1</m>, was nur zu <xref ref="noether-1895-2-s5" text="custom">Nr. 5</xref>, <xref ref="noether-1895-2-nr5-d" text="custom">d)</xref> führt. Oder <m>(B_1A_1)_1</m>, <m>(B_1A_2)_1</m>, <m>(B_2A_1)_2</m>, <m>(B_2A_2)_2</m>, was keine <m>C_1</m>, <m>C_2</m> zulässt.
+        </p>
+        <!-- page 556 (PDF 560) -->
+        <p xml:id="noether-1895-2-nr6-beta2">
+            <m>\beta_2</m>) <m>B_1</m> erster, <m>B_2</m>, <m>C_1</m>, <m>C_2</m> zweiter Art gegen <m>K</m>: existirt nicht.
+        </p>
+        <p xml:id="noether-1895-2-nr6-beta3">
+            <m>\beta_3</m>) <m>B_1</m>, <m>B_2</m>, <m>C_1</m>, <m>C_2</m> zweiter Art gegen <m>K</m>, <m>A_1</m> und <m>A_2</m>: giebt nur <xref ref="noether-1895-2-s5" text="custom">Nr. 5</xref>, <xref ref="noether-1895-2-nr5-e" text="custom">e)</xref>.
+        </p>
+        <p xml:id="noether-1895-2-nr6-gamma">
+            <m>\gamma</m>) <m>K</m>, <m>A_1</m>, <m>A_2</m> gegeneinander erster Art, aber kein Tripel erster Art bildend, und kein Tripel erster Art kommt im System vor:
+        </p>
+        <p xml:id="noether-1895-2-nr6-gamma1">
+            <m>\gamma_1</m>) <m>(KB_1)_1</m>, <m>(A_1B_1)_1</m>, <m>(A_2B_1)_1</m>. Dann bilden die übrigen drei <m>\mathfrak{K}</m> ein Tripel erster Art, gegen die Voraussetzung.
+        </p>
+        <p xml:id="noether-1895-2-nr6-gamma2">
+            <m>\gamma_2</m>) <m>(KB_1)_1</m>, <m>(A_1B_1)_1</m>, <m>(A_2B_1)_2</m>: existirt nicht.
+        </p>
+        <p xml:id="noether-1895-2-nr6-gamma3">
+            <m>\gamma_3</m>) <m>(KB_1)_1</m>, <m>(A_1B_1)_2</m>, <m>(A_2B_1)_1</m>: die übrigen drei <m>\mathfrak{K}</m>, die zweiter Art gegen <m>K</m> sein sollen, existiren nicht.
+        </p>
+        <p xml:id="noether-1895-2-nr6-gamma4">
+            <m>\gamma_4</m>) <m>B_1</m>, <m>B_2</m>, <m>C_1</m>, <m>C_2</m> zweiter Art gegen <m>K</m>: existirt wieder nicht.
+        </p>
+        <p xml:id="noether-1895-2-nr6-delta">
+            <m>\delta</m>) <m>(KA_1)_1</m>, <m>(KA_2)_1</m>, <m>(A_1A_2)_2</m>:
+        </p>
+        <p xml:id="noether-1895-2-nr6-delta1">
+            <m>\delta_1</m>) <m>(KB_1)_1</m>. Dann, wenn nicht Fall <xref ref="noether-1895-2-nr6-gamma" text="custom"><m>\gamma</m>)</xref> eintreten soll: <m>(A_1B_1)_2</m>, <m>(A_2B_1)_2</m>, was keinen <m>B_2</m> liefert.
+        </p>
+        <p xml:id="noether-1895-2-nr6-delta2">
+            <m>\delta_2</m>) <m>B_1</m>, <m>B_2</m>, <m>C_1</m>, <m>C_2</m> zweiter Art gegen <m>K</m>; liefert wieder nichts.
+        </p>
+        <p xml:id="noether-1895-2-nr6-epsilon">
+            <m>\varepsilon</m>) <m>(KA_1)_1</m>. Die übrigen fünf <m>\mathfrak{K}</m> zweiter Art gegen <m>K</m> und <m>A_1</m>. Dies führt auf Fall <xref ref="noether-1895-2-s5" text="custom">Nr. 5</xref>, <xref ref="noether-1895-2-nr5-c" text="custom">c)</xref>; nur wird nicht, wie dort, <m>K</m>, sondern einer der letzteren fünf <m>\mathfrak{K}</m> im System ausgezeichnet.
+        </p>
+        <p xml:id="noether-1895-2-nr6-zeta">
+            <m>\zeta</m>) Alle sieben <m>\mathfrak{K}</m> des Systems zweiter Art gegen einander:
+        </p>
+        <p xml:id="noether-1895-2-nr6-zeta1">
+            <m>\zeta_1</m>) Wenn vier der <m>\mathfrak{K}</m>: <m>K</m>, <m>A</m>, <m>B</m>, <m>C</m>, so gegeben sind, dass <m>B</m> mit dem zu <m>(KA)_2</m> conjugirten <m>\mathfrak{K}'</m> zwei Dtn und <m>C</m> mit dem zu <m>(KB)_2</m> conjugirten <m>\mathfrak{K}''</m> zwei Dtn gemeinsam hat, so gelangt man nur zu drei bestimmten weiteren <m>A_1</m>, <m>B_1</m>, <m>C_1</m>, und das System wird von der Art der in <xref ref="noether-1895-2-s4" text="custom">Nr. 4</xref> angegebenen.
+        </p>
+        <p xml:id="noether-1895-2-nr6-zeta2">
+            <m>\zeta_2</m>) Wenn <m>K</m>, <m>A</m>, <m>B</m> so gegeben sind, dass <m>B</m> mit dem zu <m>(KA)_2</m> conjugirten <m>\mathfrak{K}'</m> zwei Dtn gemeinsam hat, während jeder der vier übrigen <m>C</m>, <m>A_1</m>, <m>B_1</m>, <m>C_1</m> mit dem zu <m>(KB)_2</m> conjugirten <m>\mathfrak{K}''</m> höchstens eine, und dann wirklich je eine, Dt. gemeinsam haben soll, so erhält man kein System.
+        </p>
+        <p xml:id="noether-1895-2-nr6-zeta3">
+            <m>\zeta_3</m>) Wenn <m>K</m>, <m>A</m> gegeben sind und keiner der weiteren fünf <m>\mathfrak{K}</m> des Systems mit dem zu <m>(KA)_2</m> conjugirten <m>\mathfrak{K}'</m> zwei Dtn gemeinsam haben soll, d. h. wenn <m>B</m>, <m>C</m>, <m>A_1</m>, <m>B_1</m> je eine Dt., <m>C_1</m> keine Dt. von <m>\mathfrak{K}'</m> enthalten sollen, so können schon die Bedingungen für <m>B</m>, <m>C</m>, <m>A_1</m>, <m>B_1</m> nicht erfüllt werden.
+        </p>
+
+        <!-- Original: dateline, indented, the place letter-spaced -->
+        <p>
+            Erlangen, Februar 1895.
+        </p>
+    </section>
 </chapter>
