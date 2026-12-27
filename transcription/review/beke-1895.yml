@@ -1,0 +1,23 @@
+entry: beke-1895
+decisions:
+  - pdf_page: 561
+    where: "byline below the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The book keeps only the name in <author> and records the full printed byline ('Von Emanuel Beke in Budapest.') in a comment, as in weber-1895; the chapter author element has no place for the place of residence."
+  - pdf_page: 563
+    where: "display (12), label"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints '(12' without the closing parenthesis; PreTeXt's automatic numbering cannot reproduce a broken label, and the misprint is already recorded in a comment."
+  - pdf_page: 564
+    where: "paragraph 'Die Functionen u haben in diesem speciellen Falle', line 1"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the second l is broken and looks like 'specielien'; 'in' on the same line is broken in the same way and looks like 'ii'. This is damaged type, and 'speciellen' is right. The word is unchanged; a comment now records what the scan shows."
+summary: "Three findings, all minor. The byline and the '(12' label are rejected: the book's byline practice settles the first, and PreTeXt cannot print a broken label. For the 'speciellen' reading, the scan shows damaged type, so the word stays and a comment now says so. No open questions."
