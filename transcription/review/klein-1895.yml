@@ -1,0 +1,24 @@
+entry: klein-1895
+decisions:
+  - pdf_page: 82
+    where: "Einleitung 2) and 2b), the word \"Periodicität\" (also on PDF 88)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints Periodicität with a c; the check's \"Periodieität\" is the OCR's usual c/e confusion, not a German word."
+  - pdf_page: 82
+    where: "footnote *) to § I, \"zu gebenden Entwickelungen\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoom shows \"hier zu gebenden Entwickelungen\" with a clear b; \"zu gebenden\" (to be given) is also the sense."
+  - pdf_page: 84
+    where: "§ I, \"Wir projiciren diese Curve\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "projiciren is the period spelling; the check's \"projieiren\" is OCR c/e confusion, not a word."
+summary: "The Claude reviewer found nothing; the three worker checks (Periodicität, gebenden, projiciren) all suggested OCR-damaged forms, and the scan confirms the transcription in each case. No changes to the entry."
