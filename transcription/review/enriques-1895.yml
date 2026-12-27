@@ -1,0 +1,54 @@
+entry: enriques-1895
+decisions:
+  - pdf_page: 184
+    where: "footnote *) on page 180, \"Dato un sistema lineare ∞^r (r > 2)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["r", "n"]
+    note: "At 300 dpi the exponent is plainly n (two humps, unlike the r in the bracket beside it), which agrees with the S_n a line later. Now ∞^n, kept as printed with a comment that the bracket says (r > 2)."
+  - pdf_page: 184
+    where: "the word \"semplici\" (also PDF 185, 194, 195, 196, 198, 201, 202, 203)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"semplici\" (PDF 184, italic in the text). \"sempliei\" is the text layer's OCR misreading of c as e."
+  - pdf_page: 185
+    where: "every \\geq in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sign is the ordinary ≥ with a single bar (PDF 187 \"≥ n − 2\", PDF 192 \"(≥ 0)\"). \\geq is correct, and no other sign is in play, so it needs no rule."
+  - pdf_page: 187
+    where: "the word \"Rivolgiamoci\" (also PDF 190, 202)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Rivolgiamoci\" (PDF 187, nº 6). \"Rivolgiamoei\" is OCR damage in the text layer."
+  - pdf_page: 188
+    where: "every \\leq in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sign is the ordinary ≤ with a single bar (PDF 188 \"≤ 3\", \"≤ 4\"). \\leq is correct and needs no rule."
+  - pdf_page: 192
+    where: "nº 7, first line of page 188: \"certo numero v > 1\" and \"g_v^2\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["v", "\\nu"]
+    note: "At 300 dpi both letters are round, with a hooked left stroke and a curved base. That is the Greek ν described in conventions.md, so both are now \\nu."
+  - pdf_page: 196
+    where: "the word \"rivolgiamoci\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "This is the same word as on PDF 187, correctly spelled. \"rivolgiamoei\" is the text layer's OCR."
+summary: "I made two glyph fixes: Greek ν for Latin v on PDF 192, and the footnote exponent on PDF 184, which is n on the page (the bracket after it says r), now kept as printed with a comment. I rejected the five automated checks. The OCR spellings are not on the page, and ≥ and ≤ are the ordinary signs."
