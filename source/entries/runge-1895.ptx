@@ -1,8 +1,966 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="runge-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 167 (PDF 171) -->
     <title>Ueber die numerische Auflösung von Differentialgleichungen</title>
+    <!-- Byline as printed: "Von C. Runge in Hannover." (the surname in small capitals) -->
     <author>C. Runge</author>
+
+    <!-- The article has no divisions.  Its equation numbers (1), (2), (3), (4) are PreTeXt's run; (3a) and the repeated labels (1), (2), (3) of the expansions on page 169 are written by hand. -->
     <p>
-        Not yet transcribed (printed pages 167-178).
+        Die numerische Berechnung irgend einer Lösung einer gegebenen Differentialgleichung, deren analytische Lösung man nicht kennt, hat, wie es scheint, die Aufmerksamkeit der Mathematiker bisher wenig in Anspruch genommen, wenn man von der Berechnung der speciellen Störungen absieht, wo besondere Umstände die Rechnung auf Quadraturen zurückzuführen erlauben. Es scheint nicht bekannt zu sein, dass sich die Methoden für die numerische Berechnung von Integralen verallgemeinern lassen, so dass sie mit ähnlichem Erfolge auf jede beliebige Differentialgleichung angewendet werden können. Ich habe im Folgenden eine Verallgemeinerung der bekannten Simpson'schen Regel gegeben, deren Anwendung mir besonders brauchbar scheint, womit ich aber nicht sagen will, dass nicht auch die andern Methoden mechanischer Quadratur brauchbare Verallgemeinerungen geben können.
+    </p>
+    <p>
+        <!-- "bemerkt": the second e is printed raised (a displaced letter); read as "bemerkt". -->
+        Euler bemerkt in seiner Introductio, dass man eine Lösung einer Differentialgleichung <m>\frac{dy}{dx} = f(x y)</m> näherungsweise berechnen könne, indem man ausgehend von einem Werthepaar <m>x_0 y_0</m> zunächst für eine kleine Aenderung <m>\Delta x</m> von <m>x</m> die zugehörige Aenderung <m>\Delta y</m> von <m>y</m> gleich <m>f(x_0 y_0)\Delta x</m> nimmt. In dem neuen so gefundenen Punkte <m>x_1 = x_0 + \Delta x</m>, <m>y_1 = y_0 + \Delta y</m> berechnet man von Neuem die einer kleinen Aenderung <m>\Delta x</m> von <m>x</m> entsprechende Aenderung von <m>y</m>, indem man sie gleich <m>f(x_1 y_1)\Delta x</m> setzt. Indem man so fortführt, erhält man eine gebrochene Linie, die beliebig genau mit einer Lösung der Differentialgleichung übereinstimmt, wenn nur die einzelnen Aenderungen von <m>x</m> und <m>y</m> hinreichend klein sind. Es hat später Cauchy hierfür den strengen Beweis geliefert unter gewissen Voraussetzungen, auf die ich hier nicht näher eingehen will. Dieses Euler'sche Verfahren besitzt nur einen geringen Grad von Genauigkeit, wie man sofort einsieht, wenn man es auf die Berechnung eines Integrals <m>\int_{x_0}^{x} f(x)\, dx</m> anwendet, das ja
+        <!-- page 168 (PDF 172) -->
+        auch als die Lösung einer Differentialgleichung <m>\frac{dy}{dx} = f(x)</m> aufgefasst werden kann. Das Euler'sche Verfahren würde nämlich den Näherungswerth
+        <md>
+            f(x_0)\,(x_1 - x_0) + f(x_1)\,(x_2 - x_1) + \cdots
+        </md>
+        ergeben, dessen Abweichung vom wahren Werth, wie man geometrisch unmittelbar erkennt, im Allgemeinen eine Grösse derselben Ordnung wie die Intervalle <m>x_1 - x_0</m>, <m>x_2 - x_1 \ldots</m> ist. Viel besser ist bekanntlich der Näherungswerth
+        <md>
+            f\left(\frac{x_0 + x_1}{2}\right)(x_1 - x_0) + f\left(\frac{x_1 + x_2}{2}\right)(x_2 - x_1) + \cdots
+        </md>
+        oder auch der Näherungswerth
+        <md>
+            \frac{f(x_0) + f(x_1)}{2}\,(x_1 - x_0) + \frac{f(x_1) + f(x_2)}{2}\,(x_2 - x_1) + \cdots,
+        </md>
+        deren Abweichungen vom wahren Werth von der zweiten Ordnung gegen die Grösse der Intervalle sind. Der erste stellt sich geometrisch als die Summe der Tangententrapeze dar, das heisst, der Trapeze, die oben von der über dem Mittelpunkt des Intervalls berührenden Tangente begrenzt sind. Der zweite Näherungswerth ist die Summe der Sehnentrapeze d. h. der Trapeze, die oben von den zwei benachbarte Punkte verbindenden Sehnen begrenzt sind. Bezeichnet man den ersten Näherungswerth mit <m>N_1</m>, den zweiten mit <m>N_2</m>, so stellt
+        <md>
+            N_1 + \frac{1}{3}(N_2 - N_1)
+        </md>
+        einen noch besseren Näherungswerth dar, dessen geometrische Bedeutung die Summe der Parabelstreifen ist, d. h. Streifen, oben begrenzt von Parabelbögen, die je drei Punkte mit der Curve gemein haben, die drei Punkte, deren Abscissen die beiden Endpunkte und die Mitte des Intervalls sind. Dieser Näherungswerth ist es, den die <q>Simpson'sche Regel</q> liefert, und seine Abweichung vom wahren Werth ist von der vierten Ordnung gegen die Grösse der Intervalle.
+    </p>
+    <p>
+        Eine ähnliche Ueberlegung führt nun auch für die Differentialgleichungen zu einer wesentlichen Verbesserung des Euler'schen Verfahrens. Ich will mich zunächst auf Differentialgleichungen erster Ordnung beschränken.
+    </p>
+    <p>
+        Statt
+        <!-- Original: (1) -->
+        <md xml:id="runge-1895-eq-1" number="yes">
+            \Delta y = f(x_0 y_0)\,\Delta x \text{ u. s. w.}
+        </md>
+        ist es schon viel besser wenn man
+        <!-- Original: (2); "u. s. w." is set centred on a line of its own under the formula. -->
+        <md>
+            <mrow xml:id="runge-1895-eq-2" number="yes">\Delta y = f\bigl(x_0 + \tfrac{1}{2}\Delta x,\ y_0 + \tfrac{1}{2} f(x_0 y_0)\,\Delta x\bigr)\,\Delta x</mrow>
+            <mrow>\text{u. s. w.}</mrow>
+        </md>
+        setzt. Diese Art der Berechnung entspricht dem aus der Summe der
+        <!-- page 169 (PDF 173) -->
+        Tangententrapeze gebildeten Näherungswerthe eines Integrals und deckt sich völlig damit, wenn <m>f(xy)</m> von <m>y</m> unabhängig vorausgesetzt wird.
+    </p>
+    <p>
+        Oder man kann der Summe der Sehnentrapeze entsprechend setzen:
+        <!-- Original: (3); "u. s. w." centred on a line of its own. -->
+        <md>
+            <mrow xml:id="runge-1895-eq-3" number="yes">\Delta y = \frac{f(x_0 y_0) + f\bigl(x_0 + \Delta x,\ y_0 + f(x_0 y_0)\,\Delta x\bigr)}{2}\,\Delta x</mrow>
+            <mrow>\text{u. s. w.}</mrow>
+        </md>
+        Vergleicht man nämlich den wahren Werth von <m>\Delta y</m>, den man sich ja in eine nach Potenzen von <m>\Delta x</m> fortschreitende Reihe entwickelt denken kann, mit den von den Näherungsverfahren gelieferten Werthen, die man ebenfalls nach Potenzen von <m>\Delta x</m> entwickelt, so erkennt man, dass bei dem primitiven von Euler gegebenen Verfahren der Unterschied der beiden Werthe von <m>\Delta y</m> von der zweiten Ordnung, bei den andern beiden Verfahren dagegen von der dritten Ordnung ist.
+    </p>
+    <p>
+        Für den wahren Werth von <m>\Delta y</m> ist nämlich
+        <md>
+            <mrow>\Delta y = f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2!}</mrow>
+            <mrow>\qquad + \bigl(f_{11} + 2f_{12}f + f_{22}f^2 + f_2(f_1 + f_2 f)\bigr)\frac{\Delta x^3}{3!} + \cdots</mrow>
+        </md>
+        wo <m>f_1</m> und <m>f_2</m> die partiellen Differentialquotienten erster Ordnung von <m>f(xy)</m>, <m>f_{11} f_{12} f_{22}</m> diejenigen zweiter Ordnung nach der bekannten Schreibweise bedeuten.
+    </p>
+    <p>
+        Die Näherungsverfahren dagegen liefern für <m>\Delta y</m>:
+        <!-- Original: the labels (1), (2), (3) of the procedures above are printed again at the left of their expansions; written by hand here. -->
+        <md>
+            <mrow xml:id="runge-1895-exp-1">f\Delta x, \tag{1}</mrow>
+            <mrow xml:id="runge-1895-exp-2">f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2} + (f_{11} + 2f_{12}f + f_{22}f^2)\frac{\Delta x^3}{8} + \cdots, \tag{2}</mrow>
+            <mrow xml:id="runge-1895-exp-3">f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2} + (f_{11} + 2f_{12}f + f_{22}f^2)\frac{\Delta x^3}{4} + \cdots, \tag{3}</mrow>
+        </md>
+        Wenn man nach der Analogie der Simpson'schen Regel die letzten beiden Näherungswerthe so combinirt, dass man zu <xref ref="runge-1895-exp-2" text="custom">(2)</xref> den dritten Theil des Unterschiedes zwischen <xref ref="runge-1895-exp-2" text="custom">(2)</xref> und <xref ref="runge-1895-exp-3" text="custom">(3)</xref> addirt, so erhält man den neuen Näherungswerth
+        <md>
+            f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2} + (f_{11} + 2f_{12}f + f_{22}f^2)\frac{\Delta x^3}{6} + \cdots,
+        </md>
+        der in dem Falle, wo <m>f(xy)</m> von <m>y</m> unabhängig ist, wo also <m>f_2 = 0</m>, zwar auch in dem Gliede dritter Ordnung mit dem wahren Werthe übereinstimmt, aber in dem hier betrachteten allgemeinen Falle nicht. Die Analogie der Simpson'schen Regel kann also in dieser Form nicht festgehalten werden. Aber man kann ihr eine andere Form geben. An die Stelle des Näherungswerthes <xref ref="runge-1895-eq-3" text="custom">(3)</xref> soll ein anderer treten, der ebenfalls in das Sehnentrapez übergeht, wenn <m>f(xy)</m> von <m>y</m> unabhängig ist.
+    </p>
+    <!-- page 170 (PDF 174) -->
+    <p>
+        Es sei nämlich der Näherungswerth von <m>\Delta y</m> gleich
+        <md>
+            \frac{\Delta' y + \Delta''' y}{2},
+        </md>
+        wo <m>\Delta' y = f(x_0 y_0)\Delta x</m> und <m>\Delta''' y</m> mit <m>\Delta' y</m> durch die Gleichungen
+        <md>
+            <mrow>\Delta'' y = f(x_0 + \Delta x,\ y_0 + \Delta' y)\,\Delta x,</mrow>
+            <mrow>\Delta''' y = f(x_0 + \Delta x,\ y_0 + \Delta'' y)\,\Delta x</mrow>
+        </md>
+        zusammenhängt. Dieser Näherungswerth giebt nach Potenzen von <m>\Delta x</m> entwickelt, die Reihe
+        <!-- Original: (3a) -->
+        <md>
+            <mrow xml:id="runge-1895-eq-3a">f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2} \tag{3a}</mrow>
+            <mrow>\qquad + \bigl(f_{11} + 2f_{12}f + f_{22}f^2 + 2f_2(f_1 + f_2 f)\bigr)\frac{\Delta x^3}{4} + \cdots.</mrow>
+        </md>
+        Der Unterschied zwischen <xref ref="runge-1895-eq-3a" text="custom">(3a)</xref> und <xref ref="runge-1895-exp-2" text="custom">(2)</xref> ist nun
+        <!-- As printed: f_1 (single subscript) as the first term in the parentheses, where (3a) and (2) have f_11.  The display ends in three dots and a full stop with a faint speck beside them. -->
+        <md>
+            \left[\frac{1}{8}(f_1 + 2f_{12}f + f_{22}f^2) + \frac{1}{2}f_2(f_1 + f_2 f)\right]\Delta x^3 + \cdots.
+        </md>
+        Und wenn man nun den dritten Theil dieses Unterschiedes zu <xref ref="runge-1895-exp-2" text="custom">(2)</xref> hinzufügt, so erhält man einen neuen Näherungswerth
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="runge-1895-eq-4" number="yes">f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2}</mrow>
+            <mrow>\qquad + \bigl(f_{11} + 2f_{12}f + f_{22}f^2 + f_2(f_1 + f_2 f)\bigr)\frac{\Delta x^3}{6} + \cdots,</mrow>
+        </md>
+        der auch in den Gliedern dritter Ordnung noch mit der Entwicklung des wahren Werthes übereinstimmt.
+    </p>
+    <p>
+        Was sonst noch für die practische Anwendung zu bemerken ist, lässt sich besser an einem Beispiele ausführen.
+    </p>
+    <p>
+        Es sei die Differentialgleichung
+        <md>
+            \frac{dy}{dx} = \frac{y - x}{y + x}
+        </md>
+        gegeben und die Lösung gesucht, die für <m>x = 0</m> <m>y = 1</m> ergiebt. Man kann diese Lösung analytisch angeben. Mit Polarcoordinaten geschrieben wird nämlich die Differentialgleichung die Form erhalten
+        <md>
+            d\varphi = -\frac{dr}{r},
+        </md>
+        woraus, wenn für <m>r = 1</m> <m>\varphi = \frac{\pi}{2}</m> sein soll, sich ergiebt
+        <md>
+            r = e^{\frac{\pi}{2} - \varphi}.
+        </md>
+        Durch diese Formel kann man unser Verfahren controliren.
+    </p>
+
+    <!-- page 171 (PDF 175) -->
+    <!-- Original: a table without caption, headed by the formula below.  Double rule above the heads; a heavy vertical rule between the halves, thin rules between x and y.  An underlined number (the increment, added to the value above it) is underlined here too.  A bracket with an arrowhead at each end joins 0.2 and 0.140 in the right-hand half (the two values averaged in the formula under the table); it is shown by an arrow after each of the two numbers.  A reader's pencil notes in the table (K', K'', K''' and a formula in the margin) are not transcribed. -->
+    <p>
+        <md>
+            f(xy) = \frac{y - x}{y + x}
+        </md>
+    </p>
+    <tabular halign="center" top="major">
+        <col halign="center" right="minor"/>
+        <col halign="right" right="major"/>
+        <col halign="center" right="minor"/>
+        <col halign="right"/>
+        <row header="yes" bottom="minor">
+            <cell colspan="2">Dem Tangententrapez entsprechend</cell>
+            <cell colspan="2">Dem Sehnentrapez entsprechend</cell>
+        </row>
+        <row header="yes" bottom="major">
+            <cell halign="center"><m>x</m></cell>
+            <cell halign="center"><m>y</m></cell>
+            <cell halign="center"><m>x</m></cell>
+            <cell halign="center"><m>y</m></cell>
+        </row>
+        <row>
+            <cell>0</cell>
+            <cell>1</cell>
+            <cell>0</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell><m>\Delta x = \underline{0.1}</m></cell>
+            <cell><m>f(0, 1)\,\Delta x = \underline{0.1}</m></cell>
+            <cell><m>\Delta x = \underline{0.2}</m></cell>
+            <cell><m>f(0, 1)\,\Delta x = \underline{0.2} \leftarrow</m></cell>
+        </row>
+        <row>
+            <cell>0.1</cell>
+            <cell>1.1</cell>
+            <cell>0.2</cell>
+            <cell>1.2</cell>
+        </row>
+        <row>
+            <cell><m>\Delta x = \underline{0.2}</m></cell>
+            <cell><m>f(0.1, 1.1)\,\Delta x = \underline{0.167}</m></cell>
+            <cell/>
+            <cell><m>f(0.2, 1.2)\,\Delta x = \underline{0.143}</m></cell>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1.167</cell>
+            <cell/>
+            <cell>1.143</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell/>
+            <cell bottom="minor"/>
+            <cell bottom="minor"><m>f(0.2, 1.143)\,\Delta x = 0.140 \leftarrow</m></cell>
+        </row>
+    </tabular>
+    <p>
+        <md>
+            \frac{f(0,1) + f(0.2, 1.143)}{2}\,\Delta x = \frac{0.2 + 0.140}{2} = 0.170.
+        </md>
+    </p>
+    <p>
+        Wir erhalten also dem Tangententrapez entsprechend:
+        <md>
+            y = 1.167,
+        </md>
+        dem Sehnentrapez entsprechend:
+        <md>
+            y = 1.170.
+        </md>
+        Ein Drittel der Differenz ist zu dem ersten Werth zu addiren, so dass wir demnach
+        <md>
+            y = 1.168
+        </md>
+        zu setzen haben. Wenn man sich die Reihenfolge der Operationen gemerkt hat, wird man nicht Alles so ausführlich hinzuschreiben brauchen, wie hier geschehen ist. Ich will noch zwei weitere Schritte rechnen, die nunmehr ohne Erläuterung verständlich sein werden
+    </p>
+    <!-- Original: two step tables without rules except the underlines (an underlined number is added to the value above it) and a rule across between the two steps.  The left pair of columns is the step "dem Tangententrapez entsprechend", the right pair "dem Sehnentrapez entsprechend"; the right pair is headed x only.  Brackets with arrowheads join 0.212 and 0.134, and 0.228 and 0.092 (the values averaged); shown by an arrow after each number. -->
+    <tabular halign="right">
+        <col/>
+        <col/>
+        <col halign="left"/>
+        <col/>
+        <col/>
+        <row header="yes">
+            <cell halign="center"><m>x</m></cell>
+            <cell halign="center"><m>y</m></cell>
+            <cell/>
+            <cell halign="center"><m>x</m></cell>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1.168</cell>
+            <cell/>
+            <cell>0.2</cell>
+            <cell>1.168</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.15</cell>
+            <cell bottom="minor">0.106</cell>
+            <cell/>
+            <cell bottom="minor">0.3</cell>
+            <cell bottom="minor">0.212 <m>\leftarrow</m></cell>
+        </row>
+        <row>
+            <cell>0.35</cell>
+            <cell>1.274</cell>
+            <cell/>
+            <cell>0.5</cell>
+            <cell>1.380</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.3</cell>
+            <cell bottom="minor">0.170</cell>
+            <cell/>
+            <cell/>
+            <cell bottom="minor">0.140</cell>
+        </row>
+        <row>
+            <cell>0.5</cell>
+            <cell>1.338</cell>
+            <cell>Tangententrapez</cell>
+            <cell/>
+            <cell>1.308</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">1.341</cell>
+            <cell>Sehnentrapez</cell>
+            <cell/>
+            <cell bottom="minor">0.134 <m>\leftarrow</m></cell>
+        </row>
+        <row>
+            <cell/>
+            <cell>0.003</cell>
+            <cell/>
+            <cell/>
+            <cell>0.346</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell bottom="minor">0.173</cell>
+        </row>
+        <row bottom="minor">
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell/>
+            <!-- The decimal point of 1.341 has not printed: "1 341". -->
+            <cell>1.341</cell>
+        </row>
+        <row>
+            <cell>0.5</cell>
+            <cell>1.339</cell>
+            <cell/>
+            <cell>0.5</cell>
+            <!-- As printed: 2.339 (the value carried over is 1.339, as in the left-hand column and in the sums below). -->
+            <cell>2.339</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.25</cell>
+            <cell bottom="minor">0.114</cell>
+            <cell/>
+            <cell bottom="minor">0.5</cell>
+            <cell bottom="minor">0.228 <m>\leftarrow</m></cell>
+        </row>
+        <row>
+            <cell>0.75</cell>
+            <cell>1.453</cell>
+            <cell/>
+            <cell>1</cell>
+            <cell>1.567</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.5</cell>
+            <cell bottom="minor">0.160</cell>
+            <cell/>
+            <cell/>
+            <cell bottom="minor">0.110</cell>
+        </row>
+        <row>
+            <cell>1</cell>
+            <cell>1.499</cell>
+            <cell>Tangententrapez</cell>
+            <cell/>
+            <cell>1.449</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell>1.499</cell>
+            <cell>Sehnentrapez</cell>
+            <cell/>
+            <cell bottom="minor">0.092 <m>\leftarrow</m></cell>
+        </row>
+        <row>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell>0.320</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell/>
+            <!-- The page prints "0,160", the point as a comma. -->
+            <cell bottom="minor">0.160</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell/>
+            <cell>1.499</cell>
+        </row>
+    </tabular>
+    <!-- page 172 (PDF 176) -->
+    <p>
+        Die Schritte sind grösser gemacht als der erste. Die nahe Uebereinstimmung zwischen den beiden Werthen, die dem Tangententrapez und dem Sehnentrapez entsprechen, verbürgt, dass der Fehler nicht wesentlich grösser als die Einheit der dritten Stelle sein wird.
+    </p>
+    <p>
+        In der That findet man aus der Formel
+        <md>
+            r = e^{\frac{\pi}{2} - \varphi},
+        </md>
+        dass für <m>x = 1</m> <m>y</m> zwischen <m>1.498</m> und <m>1.499</m> liegt.
+    </p>
+    <p>
+        <!-- The relation sign after dy/dx is a < with a fainter bar under it; read as \leq (see the notes). -->
+        Bei allen drei Schritten ist <m>\frac{dy}{dx} \leq 1</m>. Darnach ist <m>x</m> als unabhängige Variable gewählt. Wird <m>\frac{dy}{dx} \gt 1</m> so muss man <m>x</m> und <m>y</m> ihre Rollen vertauschen lassen. Die Genauigkeit des Verfahrens beruht nämlich darauf, dass die Entwicklung von <m>\Delta y</m> nach Potenzen von <m>\Delta x</m> convergirt. Nähert man sich nun einer Stelle, wo <m>\frac{dy}{dx}</m> unendlich wird, so wird die Convergenz schwächer und hört an der Stelle selbst ganz auf. Diese Schwierigkeit wird aber dadurch beseitigt, dass man immer die schneller sich ändernde Coordinate zur Unabhängigen macht.
+    </p>
+    <p>
+        Das Verfahren lässt sich ohne Schwierigkeit auch auf Differentialgleichungen höherer Ordnung anwenden. Ich will es nur für Differentialgleichungen zweiter Ordnung hinschreiben. Jede Differentialgleichung <m>n^{\text{ter}}</m> Ordnung kann man bekanntlich auch als ein System von <m>n</m> simultanen Differentialgleichungen erster Ordnung schreiben, indem man für die <m>n - 1</m> ersten Differentialquotienten besondere Buchstaben schreibt. Ich will mein Verfahren gleich für ein System von simultanen Differentialgleichungen aussprechen, weil dabei seine Symmetrie besser hervortritt. Es sei gegeben
+        <md>
+            <mrow>\frac{dy}{dx} = f(xyz),</mrow>
+            <mrow>\frac{dz}{dx} = g(xyz).</mrow>
+        </md>
+        Wir können dies System als eine Richtungsvorschrift im Raume auffassen, analog der Differentialgleichung erster Ordnung, die als eine Richtungsvorschrift in der Ebene gelten kann, und können nun ähnlich wie oben, von einem Punkte ausgehend, Näherungswerthe berechnen. Nach dem Euler'schen Verfahren würde man setzen
+        <md>
+            \Delta y = f(xyz)\Delta x, \quad \Delta z = g(xyz)\Delta x,
+        </md>
+        wenn <m>x</m> zur unabhängigen Veränderlichen gewählt ist. Dem Tangententrapez entsprechend würde man setzen
+        <md>
+            <mrow>\Delta y = f\bigl(x + \tfrac{1}{2}\Delta x,\quad y + \tfrac{1}{2}f\Delta x,\quad z + \tfrac{1}{2}g\Delta x\bigr)\Delta x,</mrow>
+            <mrow>\Delta z = g\bigl(x + \tfrac{1}{2}\Delta x,\quad y + \tfrac{1}{2}f\Delta x,\quad z + \tfrac{1}{2}g\Delta x\bigr)\Delta x.</mrow>
+        </md>
+        <!-- page 173 (PDF 177) -->
+        Und dem Sehnentrapez entsprechend würde man setzen
+        <!-- In the first line a small broken mark follows the f of Delta'' y; read as f. -->
+        <md>
+            <mrow>\Delta' y = f(x, y, z)\Delta x, \quad \amp \Delta'' y = f(x + \Delta x,\ y + \Delta' y,\ z + \Delta' z)\Delta x,</mrow>
+            <mrow>\amp \Delta''' y = f(x + \Delta x,\ y + \Delta'' y,\ z + \Delta'' z)\Delta x,</mrow>
+            <mrow>\Delta' z = g(x, y, z)\Delta x, \quad \amp \Delta'' z = g(x + \Delta x,\ y + \Delta' y,\ z + \Delta' z)\Delta x,</mrow>
+            <mrow>\amp \Delta''' z = g(x + \Delta x,\ y + \Delta'' y,\ z + \Delta'' z)\Delta x,</mrow>
+        </md>
+        <md>
+            <mrow>\Delta y = \frac{\Delta' y + \Delta''' y}{2},</mrow>
+            <mrow>\Delta z = \frac{\Delta' z + \Delta''' z}{2}.</mrow>
+        </md>
+        Wenn man diese beiden Systeme von Näherungswerthen nach der Analogie der Simpson'schen Regel combinirt, so lässt sich zeigen, dass die resultirenden Näherungswerthe von <m>\Delta y</m> und <m>\Delta z</m> nach Potenzen von <m>\Delta x</m> entwickelt in den Gliedern erster, zweiter und dritter Ordnung mit den Entwicklungen, der wahren Werthe übereinstimmen. Man kann sich davon durch directe Entwicklung überzeugen. Es ist aber wünschenswerth den Beweis so anzuordnen, dass er sich ohne Schwierigkeit auch für den Fall von Differentialgleichungen <m>n^{\text{ter}}</m> Ordnung verallgemeinern lässt.
+    </p>
+    <p>
+        Es ist
+        <md>
+            <mrow>f(x + \Delta x,\ y + \Delta y,\ z + \Delta z) \amp = f + f_1\Delta x + f_2\Delta y + f_3\Delta z</mrow>
+            <mrow>\amp \quad + \frac{1}{2}(f_{11}\Delta x^2 + f_{22}\Delta y^2 + f_{33}\Delta z^2 + 2f_{12}\Delta x\Delta y</mrow>
+            <mrow>\amp \qquad + 2f_{23}\Delta y\Delta z + 2f_{13}\Delta x\Delta z) + \cdots.</mrow>
+        </md>
+        Wenn man hier für <m>\Delta y</m> und <m>\Delta z</m> ihre wahren Werthe, nach Potenzen von <m>\Delta x</m> entwickelt, einsetzt:
+        <md>
+            <mrow>\Delta y \amp = f\Delta x + (f_1 + f_2 f + f_3 g)\frac{\Delta x^2}{2} + \cdots,</mrow>
+            <mrow>\Delta z \amp = g\Delta x + (g_1 + g_2 f + g_3 g)\frac{\Delta x^2}{2} + \cdots,</mrow>
+        </md>
+        so erhält man eine Entwicklung von <m>f(x + \Delta x,\ y + \Delta y,\ z + \Delta z)</m> nach Potenzen von <m>\Delta x</m>.
+        <md>
+            <mrow>f(x + \Delta x,\ y + \Delta y,\ z + \Delta z) \amp = f + (f_1 + f_2 f + f_3 g)\Delta x</mrow>
+            <mrow>\amp \quad + \frac{1}{2}f_2(f_1 + f_2 f + f_3 g)\Delta x^2</mrow>
+            <mrow>\amp \quad + \frac{1}{2}f_3(g_1 + g_2 f + g_3 g)\Delta x^2</mrow>
+            <mrow>\amp \quad + \frac{1}{2}(f_{11} + f_{22}f^2 + f_{33}g^2 + 2f_{12}f + 2f_{23}fg</mrow>
+            <mrow>\amp \qquad\qquad + 2f_{13}g)\Delta x^2</mrow>
+            <mrow>\amp \quad + \text{Glieder höherer Ordnung.}</mrow>
+        </md>
+    </p>
+    <!-- page 174 (PDF 178) -->
+    <p>
+        Der Einfachheit wegen mögen <m>U</m> und <m>V</m> für die beiden Ausdrücke
+        <md>
+            <mrow>U = f_2(f_1 + f_2 f + f_3 g) + f_3(g_1 + g_2 f + g_3 g),</mrow>
+            <mrow>V = f_{11} + f_{22}f^2 + f_{33}g^2 + 2f_{12}f + 2f_{23}fg + 2f_{13}g</mrow>
+        </md>
+        geschrieben werden, so dass
+        <md>
+            f(x + \Delta x, y + \Delta y, z + \Delta z) = f + (f_1 + f_2 f + f_3 g)\Delta x + U\frac{\Delta x^2}{2} + V\frac{\Delta x^2}{2} + \cdots.
+        </md>
+        Wenn man die Entwicklung für den dem Sehnentrapez entsprechenden Näherungswerth machen will, so ist
+        <!-- As printed: a full stop, not a comma, after Delta'' y. -->
+        <md>
+            f\frac{\Delta x}{2} + f(x + \Delta x,\ y + \Delta'' y.\ z + \Delta'' z)\frac{\Delta x}{2}
+        </md>
+        zu bilden, wo
+        <md>
+            <mrow>\Delta'' y = f(x + \Delta x, y + f\Delta x, z + g\Delta x)\Delta x = f\Delta x + (f_1 + f_2 f + f_3 g)\Delta x^2 + \cdots,</mrow>
+            <mrow>\Delta'' z = g(x + \Delta x, y + f\Delta x, z + g\Delta x)\Delta x = g\Delta x + (g_1 + g_2 f + g_3 g)\Delta x^2 + \cdots.</mrow>
+        </md>
+        Folglich ergiebt sich für den Näherungswerth von <m>\Delta y</m> die Entwicklung
+        <md>
+            f\Delta x + (f_1 + f_2 f + f_3 g)\frac{\Delta x^2}{2} + U\frac{\Delta x^3}{2} + V\frac{\Delta x^3}{4} + \cdots.
+        </md>
+        Für den Näherungswerth der dem Tangententrapez entspricht, hat man
+        <md>
+            <mrow>\amp f\bigl(x + \tfrac{1}{2}\Delta x,\ y + \tfrac{1}{2}f\Delta x,\ z + \tfrac{1}{2}g\Delta x)\,\Delta x</mrow>
+            <mrow>\amp = f\Delta x + (f_1 + f_2 f + f_3 g)\frac{\Delta x^2}{2} + V\frac{\Delta x^3}{8} + \cdots,</mrow>
+        </md>
+        Zieht man diesen von jenem ab, so erhält man
+        <md>
+            U\frac{\Delta x^3}{2} + V\frac{\Delta x^3}{8} + \cdots.
+        </md>
+        Und der dritte Theil dieser Differenz zu dem letzten addirt giebt
+        <md>
+            f\Delta x + (f_1 + f_2 f + f_3 g)\frac{\Delta x^2}{2} + U\frac{\Delta x^3}{6} + V\frac{\Delta x^3}{6} + \cdots.
+        </md>
+        Die hingeschriebenen Glieder stimmen sämmtlich mit den entsprechenden Gliedern des wahren Werthes von <m>\Delta y</m> überein. Denn es ist
+        <!-- As printed: the integrand ends in Delta x (no d).  The denominators "2 . 3" are printed with a low dot, written \cdot. -->
+        <md>
+            <mrow>\Delta y = \int_0^{\Delta x} f(x + \Delta x,\ y + \Delta y,\ z + \Delta z)\,\Delta x \amp = f\Delta x + (f_1 + f_2 f + f_3 g)\frac{\Delta x^2}{2}</mrow>
+            <mrow>\amp \qquad + U\frac{\Delta x^3}{2 \cdot 3} + V\frac{\Delta x^3}{2 \cdot 3} + \cdots.</mrow>
+        </md>
+        Das gleiche gilt von dem Näherungswerth von <m>\Delta z</m>. Der Beweis ist derselbe, nur dass <m>y</m> und <m>z</m>, so wie <m>f</m> und <m>g</m> ihre Rollen vertauschen.
+    </p>
+    <p>
+        Zu der practischen Benutzung des Verfahrens ist nur noch zu bemerken, dass man am Besten diejenige Variable zur Unabhängigen macht, von der man die convergentesten Reihenentwicklungen vermuthet. Man wird also im Allgemeinen die unabhängige Variable wechseln, wenn die Differentialquotienten gross werden.
+    </p>
+    <!-- page 175 (PDF 179) -->
+    <p>
+        Als Beispiel will ich die Differentialgleichung behandeln, welche die Gestalt eines Tropfens oder einer Blase bestimmt und analytisch bisher nicht hat gelöst werden können.
+    </p>
+    <p>
+        Es ist hier bekanntlich die mittlere Krümmung eine lineare Function der senkrechten Coordinate. Bei richtiger Annahme der horizontalen Coordinatenebene kann also die mittlere Krümmung der senkrechten Coordinate proportional gesetzt werden. Der Tropfen soll auf einer horizontalen Grundlage ruhen. Er wird dann eine Symmetrieachse besitzen, die zur <m>z</m>-Axe genommen wird mit der positiven Richtung abwärts. Bei einer Blase, die von unten gegen eine horizontale Fläche drückt, wird ebenso die Symmetrieaxe zur <m>z</m>-Axe gemacht aber mit der positiven Richtung nach oben. Die Differentialgleichung lautet dann:
+        <md>
+            z = \frac{a^2}{2}(K_1 + K_2),
+        </md>
+        wo <m>K_1</m> und <m>K_2</m> die beiden Hauptkrümmungen und <m>a</m> eine von der Natur der Flüssigkeit abhängige Constante (von der Dimension einer Länge) bedeuten. Der eine Hauptkrümmungsradius ist bei einer Rotationsfläche immer gleich der Länge der Normalen zwischen der Fläche und der Rotationsaxe.
+    </p>
+    <p>
+        Der andere Hauptkrümmungsradius ist gleich dem der Meridiancurve. Bezeichnet <m>r</m> den Abstand eines Punktes von der <m>z</m>-Axe, <m>s</m> die Bogenlänge und <m>\varphi</m> den Winkel, den die Meridiancurve dort mit der Horizontalebene bildet, so hat man also
+        <md>
+            2z = a^2\left(\frac{\sin\varphi}{r} + \frac{d\varphi}{ds}\right).
+        </md>
+        <!-- As printed: no full stop after "ist" before "Es lässt". -->
+        Statt <m>\frac{d\varphi}{ds}</m> kann man auch schreiben <m>\frac{d(\sin\varphi)}{dr}</m> oder <m>\frac{d(-\cos\varphi)}{dz}</m>, da ja <m>\frac{dr}{ds} = \cos\varphi</m> <m>\frac{dz}{ds} = \sin\varphi</m> ist Es lässt sich daher die Differentialgleichung durch eins der beiden folgenden Systeme von simultanen Differentialgleichungen ersetzen:
+        <md>
+            \left.\begin{aligned} \frac{dz}{dr} \amp = \tan\varphi, \\ \frac{d(\sin\varphi)}{dr} \amp = \frac{2z}{a^2} - \frac{\sin\varphi}{r}, \end{aligned}\right\} \quad\text{oder}\quad \left\{\begin{aligned} \frac{dr}{dz} \amp = \cot\varphi, \\ \frac{d(\cos\varphi)}{dz} \amp = -\frac{2z}{a^2} + \frac{\sin\varphi}{r}. \end{aligned}\right.
+        </md>
+        Wenn <m>|\tan\varphi| \lt 1</m> ist, werde ich das erste System, wenn <m>|\tan\varphi| \gt 1</m>, das zweite gebrauchen. Alle Tropfen und Blasen haben in der Rotationsaxe eine horizontale Tangentialebene. Ich beschränke mich daher auf diesen Fall, dass für <m>r = 0</m> auch <m>\varphi = 0</m> ist. Dann folgt für <m>r = \varphi = 0</m>, da hier <m>\frac{\sin\varphi}{r} = \frac{d(\sin\varphi)}{dr}</m> ist, dass <m>\frac{d(\sin\varphi)}{dr} = \frac{2z}{a^2} - \frac{d(\sin\varphi)}{dr}</m>, dass mithin die Krümmung in der Rotationsaxe gleich <m>\frac{z}{a^2}</m> ist. Je nach dem für den Werth von <m>z</m> in der Rotationsaxe angenommenen Werthe
+        <!-- page 176 (PDF 180) -->
+        erhält man andere und andere Lösungen der Differentialgleichung. Es würde genügen für einen festen Werth von <m>a</m> die Schaar der Lösungen zu berechnen. Denn da <m>a</m> die Dimension einer Länge hat, so würde irgend eine Lösung je nach der Wahl der Längeneinheit jedem beliebigen Werthe von <m>a</m> entsprechen. Es ist daher keine wesentliche Beschränkung der Allgemeinheit, wenn ich <m>a = 1</m> annehme.
+    </p>
+    <p>
+        Sei nun zum Beispiel für <m>r = 0</m> <m>z = 1</m>, so würde sich die Rechnung so gestalten:
+    </p>
+    <!-- Original: one table printed sideways on the page, its two halves side by side (left "Dem Tangententrapez entsprechend", right "Dem Sehnentrapez entsprechend"); here the halves follow one another.  Double rule above the heads, thin rules between the columns, a heavy rule between the two steps.  Underlined numbers (increments) are underlined here; the rule under the Sehnentrapez values in the left half is the rule of the subtraction.  In the right half, brackets with arrowheads join each pair of values that are averaged; shown by an arrow after each number. -->
+    <tabular halign="right" top="major">
+        <col halign="left" right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col halign="left" right="minor"/>
+        <col/>
+        <row header="yes" bottom="minor">
+            <cell colspan="5" halign="center">Dem Tangententrapez entsprechend</cell>
+        </row>
+        <row header="yes" bottom="major">
+            <cell halign="center"><m>r</m></cell>
+            <cell halign="center"><m>z</m></cell>
+            <cell halign="center"><m>\sin\varphi</m></cell>
+            <cell halign="center"><m>\tan\varphi</m></cell>
+            <cell halign="center"><m>2z - \frac{\sin\varphi}{r}</m></cell>
+        </row>
+        <row>
+            <cell>0</cell>
+            <cell>1</cell>
+            <cell>0</cell>
+            <cell halign="right">0</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.1</cell>
+            <cell bottom="minor">0</cell>
+            <cell bottom="minor">0.1</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.1</cell>
+            <cell>1</cell>
+            <cell>0.1</cell>
+            <cell halign="right">0.1005</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.2</cell>
+            <cell bottom="minor">0.0201</cell>
+            <cell bottom="minor">0.2</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1.0201</cell>
+            <cell>0.2</cell>
+            <cell>Tangententrapez</cell>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">1.0204</cell>
+            <cell bottom="minor">0.2082</cell>
+            <cell>Sehnentrapez</cell>
+            <cell/>
+        </row>
+        <row>
+            <cell>Differenz</cell>
+            <cell><m>+0.0003</m></cell>
+            <cell><m>+0.0082</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell><m>\frac{1}{3}</m> Differenz</cell>
+            <cell><m>+0.0001</m></cell>
+            <cell><m>+0.0027</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1.0202</cell>
+            <cell>0.2027</cell>
+            <cell halign="right">0.2070</cell>
+            <cell>1.027</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.1</cell>
+            <cell bottom="minor">0.0207</cell>
+            <cell bottom="minor">0.1027</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.3</cell>
+            <cell>1.0409</cell>
+            <cell>0.3054</cell>
+            <cell halign="right">0.3207</cell>
+            <cell>1.064</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.2</cell>
+            <cell bottom="minor">0.0641</cell>
+            <cell bottom="minor">0.2128</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.4</cell>
+            <cell>1.0843</cell>
+            <cell>0.4155</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">1.0876</cell>
+            <cell bottom="minor">0.4215</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell>33</cell>
+            <cell>60</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="minor">
+            <cell/>
+            <cell>11</cell>
+            <cell>20</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell>0.4</cell>
+            <cell>1.0854</cell>
+            <cell>0.4175</cell>
+            <cell/>
+            <cell/>
+        </row>
+    </tabular>
+    <tabular halign="right" top="major">
+        <col halign="left" right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row header="yes" bottom="minor">
+            <cell colspan="5" halign="center">Dem Sehnentrapez entsprechend</cell>
+        </row>
+        <row header="yes" bottom="major">
+            <cell halign="center"><m>r</m></cell>
+            <cell halign="center"><m>z</m></cell>
+            <cell halign="center"><m>\sin\varphi</m></cell>
+            <cell halign="center"><m>\tan\varphi</m></cell>
+            <cell halign="center"><m>2z - \frac{\sin\varphi}{r}</m></cell>
+        </row>
+        <row>
+            <cell>0</cell>
+            <cell>1</cell>
+            <cell>0</cell>
+            <cell>0</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.2</cell>
+            <cell bottom="minor">0 <m>\leftarrow</m></cell>
+            <cell bottom="minor">0.2 <m>\leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1</cell>
+            <cell>0.2</cell>
+            <cell>0.2041</cell>
+            <cell>1</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">0.0408</cell>
+            <cell bottom="minor">0.2</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell>1.0408</cell>
+            <cell>0.2</cell>
+            <cell>0.2041</cell>
+            <cell>1.0816</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">0.0408 <m>\leftarrow</m></cell>
+            <cell bottom="minor">0.2163 <m>\leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell>0.0408</cell>
+            <cell>0.4163</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell/>
+            <cell>0.0204</cell>
+            <cell>0.2082</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2</cell>
+            <cell>1.0202</cell>
+            <cell>0.2027</cell>
+            <cell>0.2070</cell>
+            <cell>1.027</cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.2</cell>
+            <cell bottom="minor">0.0414 <m>\leftarrow</m></cell>
+            <cell bottom="minor">0.2054 <m>\leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.4</cell>
+            <cell>1.0616</cell>
+            <cell>0.4081</cell>
+            <cell>0.4470</cell>
+            <cell>1.103</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">0.0894</cell>
+            <cell bottom="minor">0.2206</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell>1.1096</cell>
+            <cell>0.4233</cell>
+            <cell>0.4672</cell>
+            <cell>1.161</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell bottom="minor">0.0934 <m>\leftarrow</m></cell>
+            <cell bottom="minor">0.2322 <m>\leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell/>
+            <cell>0.1348</cell>
+            <cell>0.4376</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell/>
+            <cell>0.0674</cell>
+            <cell>0.2188</cell>
+            <cell/>
+            <cell/>
+        </row>
+    </tabular>
+    <p>
+        Der nächste Schritt in derselben Weise ausgeführt bringt uns zu den Werthen
+        <!-- page 177 (PDF 181) -->
+        <md>
+            \begin{array}{cccc} r \amp z \amp \sin\varphi \amp \tan\varphi \\ 0.6 \amp 1.2145 \amp 0.6614 \amp 0.8819 \end{array}
+        </md>
+        Und da bei dem nächsten Schritt <m>\tan\varphi</m> erheblich grösser als 1 werden würde, so ziehe ich es vor, schon jetzt <m>z</m> zur unabhängigen Veränderlichen zu machen und das zweite System von simultanen Differentialgleichungen
+        <md>
+            <mrow>\frac{dr}{dz} = \cot\varphi,</mrow>
+            <mrow>\frac{d(\cos\varphi)}{dz} = -2z + \frac{\sin\varphi}{r}</mrow>
+        </md>
+        zu Grunde zu legen:
+    </p>
+    <!-- Original: a table printed sideways in the right-hand part of the page, with the following paragraphs set in a narrow column beside it.  Its two halves (no headings are printed; left the step after the tangent trapezium, right after the chord trapezium, as on the page before) follow one another here.  Rules and arrows as in the table before. -->
+    <tabular halign="right" top="major">
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row header="yes" bottom="major">
+            <cell halign="center"><m>r</m></cell>
+            <cell halign="center"><m>z</m></cell>
+            <cell halign="center"><m>\sin\varphi</m></cell>
+            <cell halign="center"><m>\cos\varphi</m></cell>
+            <cell halign="center"><m>\cot\varphi</m></cell>
+            <cell halign="center"><m>-2z + \frac{\sin\varphi}{r}</m></cell>
+        </row>
+        <row>
+            <cell>0.6</cell>
+            <cell>1.2145</cell>
+            <cell>0.6614</cell>
+            <cell>0.7500</cell>
+            <cell>1.134</cell>
+            <cell><m>-1.327</m></cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.0907</cell>
+            <cell bottom="minor">0.08</cell>
+            <cell/>
+            <cell bottom="minor"><m>-0.1061</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.6907</cell>
+            <cell>1.2945</cell>
+            <cell/>
+            <cell>0.6439</cell>
+            <cell>0.8416</cell>
+            <cell><m>-1.484</m></cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.1348</cell>
+            <cell bottom="minor">0.16</cell>
+            <cell/>
+            <cell bottom="minor"><m>-0.2375</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.7348</cell>
+            <cell>1.3745</cell>
+            <cell/>
+            <cell>0.5125</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell bottom="minor">0.7349</cell>
+            <cell bottom="minor"/>
+            <cell bottom="minor"/>
+            <cell bottom="minor">0.5238</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>1</cell>
+            <cell/>
+            <cell/>
+            <cell>113</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell>0</cell>
+            <cell/>
+            <cell/>
+            <cell>38</cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell>0.7348</cell>
+            <cell>1.3745</cell>
+            <cell/>
+            <cell>0.5163</cell>
+            <cell/>
+            <cell/>
+        </row>
+    </tabular>
+    <tabular halign="right" top="major">
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row header="yes" bottom="major">
+            <cell halign="center"><m>r</m></cell>
+            <cell halign="center"><m>z</m></cell>
+            <cell halign="center"><m>\cos\varphi</m></cell>
+            <cell halign="center"><m>\cot\varphi</m></cell>
+            <cell halign="center"><m>-2z + \frac{\sin\varphi}{r}</m></cell>
+        </row>
+        <row>
+            <cell>0.6</cell>
+            <cell>1.2145</cell>
+            <cell>0.7500</cell>
+            <cell>1.134</cell>
+            <cell><m>-1.327</m></cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.1815 <m>\leftarrow</m></cell>
+            <cell bottom="minor">0.16</cell>
+            <cell bottom="minor"><m>-0.2123 \leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.7815</cell>
+            <cell>1.3745</cell>
+            <cell>0.5377</cell>
+            <cell>0.6378</cell>
+            <cell><m>-1.669</m></cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.1020</cell>
+            <cell/>
+            <cell bottom="minor"><m>-0.2672</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.7020</cell>
+            <cell/>
+            <cell>0.4828</cell>
+            <cell>0.5513</cell>
+            <cell><m>-1.501</m></cell>
+        </row>
+        <row>
+            <cell bottom="minor">0.0882 <m>\leftarrow</m></cell>
+            <cell bottom="minor"/>
+            <cell bottom="minor"><m>-0.2402 \leftarrow</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row>
+            <cell>0.2697</cell>
+            <cell/>
+            <cell><m>-0.4525</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+        <row bottom="major">
+            <cell>0.1349</cell>
+            <cell/>
+            <cell><m>-0.2262</m></cell>
+            <cell/>
+            <cell/>
+        </row>
+    </tabular>
+    <p>
+        Man kann auch <m>\cos\varphi</m> zur unabhängigen Veränderlichen machen. Dann berechnet man aus der Aenderung von <m>\cos\varphi</m> zuerst die von <m>z</m> und daraus die Aenderung von <m>r</m>. Geht man so zwei Schritte weiter und lässt <m>\cos\varphi</m> beim zweiten Schritt Null werden, so ergiebt sich
+        <md>
+            \begin{array}{ccc} r \amp z \amp \cos\varphi \\ 0.8169 \amp 1.6565 \amp 0.0000. \end{array}
+        </md>
+        Die vierte Decimale ist nicht mehr zuverlässig. Auch habe ich bei der Rechnung mich des Rechenschiebers bedient, wodurch bei der Grösse der Schritte die vierte Stelle fehlerhaft werden kann. Mit halb so grossen Schritten lieferte die Rechnung
+        <!-- "vierte Stelle": a short hairline between the two words, read as a speck, not a hyphen. -->
+        <md>
+            \begin{array}{ccc} r \amp z \amp \cos\varphi \\ 0.8180 \amp 1.6568 \amp 0.0000, \end{array}
+        </md>
+        woraus ich schliessen zu dürfen glaube, dass für den Rand des Tropfens oder der Blase
+        <md>
+            r = 0.818, \quad z = 1.657
+        </md>
+        mit der Genauigkeit von einer Einheit der dritten Decimalen gesetzt werden kann.
+    </p>
+    <p>
+        Man kann übrigens auch mathematisch die Genauigkeit
+        <!-- page 178 (PDF 182) -->
+        des Verfahrens bestimmen. Ich glaube indessen, dass ein practischer Rechner sich meistens mit der geringeren Sicherheit begnügen wird, die er aus der Uebereinstimmung seiner Resultate für grössere und kleinere Schritte gewinnt.
+    </p>
+    <p>
+        Die Werthe von <m>\tan\varphi</m> oder <m>\cot\varphi</m>, die zu gegebenen Werthen von <m>\sin\varphi</m> oder <m>\cos\varphi</m> gehören, kann man aus einer Tabelle entnehmen. Ich habe zuerst die Coordinaten- und Tangenten-Tafeln von C. Dittmann benutzt. Sie sind für diesen Zweck nicht besonders geeignet, und ich habe mir deshalb selbst eine kleine Tabelle angelegt, die für die Zahlen <m>u = 0.001</m> bis <m>0.710</m> die Werthe von <m>\frac{u}{\sqrt{1 - u^2}}</m> auf vier Decimalen genau angiebt. Die Tabelle lässt sich auf drei Quartseiten schreiben, aus denen ohne umzublättern sogleich der Werth von <m>\tan\varphi</m> entnommen wird, wenn <m>\sin\varphi</m> gegeben ist, oder von <m>\cot\varphi</m>, wenn <m>\cos\varphi</m> gegeben ist.
+    </p>
+    <!-- Original: dateline, indented; "Potsdam" letter-spaced (written as em). -->
+    <p>
+        <em>Potsdam</em>, im September 1894.
     </p>
 </chapter>
