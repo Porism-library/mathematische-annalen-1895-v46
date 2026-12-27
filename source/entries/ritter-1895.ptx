@@ -1,8 +1,1849 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="ritter-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 200 (PDF 204) -->
+    <!-- Original title, centred: "Die Stetigkeit der automorphen Functionen bei stetiger Abänderung des Fundamentalbereichs."; below the byline the centred heading "Theil II." and the bold heading "Allgemeine Fundamentalbereiche.".  "Theil II" is kept in the title, as the book's contents need it; the second heading is the introduction's line. -->
     <title>Die Stetigkeit der automorphen Functionen bei stetiger Abänderung des Fundamentalbereichs. Theil II</title>
+    <!-- Byline as printed: "Von Ernst Ritter in Göttingen." -->
     <author>Ernst Ritter</author>
-    <p>
-        Not yet transcribed (printed pages 200-248).
-    </p>
+
+    <!-- The article is divided into §§ 1-12 with centred headings and bold titles; they are sections, numbered as printed.  Part I (Theil I) is in Math. Ann. Bd. 45, not in this book.  Notation: ζ is the complex variable, ξ the variable of integration, η the zero of Γ (the three are distinct glyphs on the page); S, S' the two fundamental regions (italic S), Σ the comparison region; Γ (printed in a sans-serif upright form) the Green's function of Σ; ε (printed in the curly form) is written \varepsilon; the open-tailed rho is \varrho; the sans-serif Z of p. 203 ff. is written \mathsf{Z}.  The product point, printed on the baseline or raised, is written \cdot. -->
+    <introduction>
+        <p xml:id="ritter-1895-theil-2">
+            Allgemeine Fundamentalbereiche.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="ritter-1895-s1">
+        <title>Der Fundamentalbereich und seine Abänderung</title>
+        <p>
+            Es sei in der Ebene einer complexen Variabeln <m>\zeta</m> der Fundamentalbereich eines Systems automorpher Functionen gegeben, mit einer endlichen Anzahl von Kantenpaaren bezw. erzeugenden Substitutionen, aber sonst vom allgemeinsten functionentheoretisch zulässigen Charakter. Der Bereich darf sowohl für sich, wie vermöge seiner analytischen Fortsetzungen die <m>\zeta</m>-Ebene beliebig oft überdecken. Die Substitutionen, welche die Kantenpaare zusammenordnen, mögen beliebig elliptisch, hyperbolisch, parabolisch oder loxodromisch sein, oder auch auf blosse ein- oder mehrmalige Umläufe sich reduciren.
+        </p>
+        <p>
+            In Folge der Zulassung dieser letzten Art von Kantenzusammenordnungen kann ich das Vorkommen von Windungspunkten im Innern des Bereichs von vornherein ausschliessen, indem ich einfach nach jedem solchen Windungspunkte hin einen Einschnitt gelegt denke, dessen beide Ufer ich mit zur Begrenzung rechne.
+        </p>
+        <p>
+            Selbstverständlich sollen diejenigen functionentheoretisch unzulässigen Vorkommnisse ausgeschlossen sein, welche Herr Klein als <q>hyperbolische Zipfel</q> bezeichnet<!-- Original: footnote *) on page 200 --><fn xml:id="ritter-1895-fn-1"><pubtitle>Math. Ann.</pubtitle> Bd. 40, p. 130 ff.</fn>. Ferner will ich der Einfachheit halber solche Ecken, in denen Windungspunkte unendlich hoher Ordnung liegen, sowie solche Ecken ausschliessen, die in unendlich oft umlaufende Kreisbänder mit hyperbolischer Zuordnung der Ränder
+            <!-- page 201 (PDF 205) -->
+            ausgeartet sind. (Kreisbänder mit loxodromischer Kantenzuordnung dagegen kann man immer durch erlaubte Abänderung des Bereichs in eigentliche Ecken mit loxodromischer Kantenzuordnung verwandelt denken).
+        </p>
+        <p>
+            Ein specieller Fall eines solchen Fundamentalbereiches, wie ich ihn eben geschildert habe, ist eine gewöhnliche geschlossene Riemann'sche Fläche, die man sich hier nur mit einem solchen Einschnittsystem versehen zu denken hat, dass jeder Verzweigungspunkt auf dem Schnittsystem liegt.
+        </p>
+        <p>
+            Zwei Fundamentalbereiche heissen nun unendlich wenig verschieden von der Ordnung <m>\varepsilon</m>, wenn sowohl die Fixpunkte wie die Amplituden (absolut bestimmt, nicht nur mod. <m>2\pi</m>) der die Kanten zusammenordnenden Substitutionen sich bloss um Grössen unterscheiden, welche mit <m>\varepsilon</m> stetig wenigstens in der ersten Ordnung verschwinden, und wenn zugleich bei beiden Bereichen dieselben Zusammenhangsverhältnisse vorliegen. Man kann dann die Begrenzungen der beiden Bereiche, die ja an sich noch in hohem Grade willkürlich sind, so wählen, dass die Kanten des einen Bereichs unendlich nahe an den Kanten des andern Bereichs verlaufen.
+        </p>
+        <p>
+            Irgend eine Ecke <m>\alpha</m> des Bereichs <m>S</m> soll also von der entsprechenden Ecke <m>\alpha'</m> des andern Bereichs <m>S'</m> immer um weniger als <m>\varepsilon\varrho</m> entfernt sein, unter <m>\varrho</m> eine angebbare endliche Strecke verstanden, und wenn eine erzeugende Substitution des Bereichs <m>S</m> durch das Schema
+            <md>
+                <mrow>T = \begin{pmatrix} \alpha, \amp \beta \\ \gamma, \amp \delta \end{pmatrix}, \quad \alpha\delta - \beta\gamma = 1</mrow>
+            </md>
+            gegeben ist, so soll die entsprechende Substitution des Bereichs <m>S'</m> die Form
+            <md>
+                <mrow>T' = \begin{pmatrix} \alpha + \varepsilon\alpha', \amp \beta + \varepsilon\beta' \\ \gamma + \varepsilon\gamma', \amp \delta + \varepsilon\delta' \end{pmatrix}, \quad (\alpha + \varepsilon\alpha')(\delta + \varepsilon\delta') - (\beta + \varepsilon\beta')(\gamma + \varepsilon\gamma') = 1</mrow>
+            </md>
+            haben, wobei <m>\alpha', \beta', \gamma', \delta'</m> dem absoluten Werthe nach unterhalb angebbarer endlicher Grenzen bleiben.
+        </p>
+        <p>
+            <m>\varepsilon</m> soll dabei immer ein reeller positiver Zahlencoefficient sein, welcher beliebig klein gemacht werden kann, entsprechend einem stetigen Uebergang des Bereichs <m>S'</m> in den Bereich <m>S</m>.
+        </p>
+        <p>
+            Durch Reproduction des Bereiches <m>S</m> vermittelst der zu ihm gehörigen Substitutionen <m>T</m> entsteht ein Bereichnetz <m>S</m>, aus dem Bereich <m>S'</m> durch die Substitutionen <m>T'</m> ein Bereichnetz <m>S'</m>. Zwei Punkte im Bereichnetz <m>S</m> sehe ich als <em>identisch in Bezug auf das Netz <m>S</m></em> an, wenn sie an entsprechenden Stellen in verschiedenen Bereichen des Netzes liegen; desgleichen nenne ich zwei Punkte <em>identisch in Bezug auf das Netz <m>S'</m></em>, wenn sie an entsprechenden Stellen von Bereichen des zweiten
+            <!-- page 202 (PDF 206) -->
+            Netzes liegen. In demselben Sinne spreche ich von Linienelementen <m>d\zeta</m>, welche, sei es in Bezug auf das Netz <m>S</m>, sei es in Bezug auf <m>S'</m> miteinander identisch sind.
+        </p>
+        <p>
+            Ich will nun sofort den Satz beweisen:
+        </p>
+        <!-- Original: unheaded statement, set in italic after "den Satz beweisen:".  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-satz-linienelemente">
+            <statement>
+                <p>
+                    Zwei Linienelemente, welche in Bezug auf das Bereichnetz <m>S'</m> mit einander identisch sind, z. B. zwei entsprechende Randelemente des Bereiches <m>S'</m>, sind in Bezug auf das Bereichnetz <m>S</m> nach Ort, Grösse und Richtung nur um eine mit <m>\varepsilon</m> stetig in der ersten Ordnung verschwindende Grösse verschieden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es sei <m>T'</m> diejenige Transformation des Bereiches <m>S'</m>, welche das erste der beiden fraglichen Linienelemente in das zweite überführt, <m>T</m> die entsprechende Transformation des Bereiches <m>S</m>. Dann ist nur zu zeigen, dass das Linienelement <m>d\zeta'</m>, welches aus <m>d\zeta</m> entsteht, wenn man erst die Transformation <m>T'</m>, dann die Transformation <m>T^{-1}</m> anwendet, nach Ort, Grösse und Richtung nur unendlich wenig von <m>d\zeta</m> abweicht.
+        </p>
+        <p>
+            Aus
+            <md>
+                <mrow>T = \begin{pmatrix} \alpha, \amp \beta \\ \gamma, \amp \delta \end{pmatrix}, \quad T' = \begin{pmatrix} \alpha + \varepsilon\alpha', \amp \beta + \varepsilon\beta' \\ \gamma + \varepsilon\gamma', \amp \delta + \varepsilon\delta' \end{pmatrix}</mrow>
+            </md>
+            erhält man:
+            <!-- As printed: the first row's first entry ends in a comma, the second row's first entry has none. -->
+            <md>
+                <mrow>T' T^{-1} = \begin{pmatrix} 1 + \varepsilon(\delta\alpha' - \gamma\beta'), \amp \varepsilon(\alpha\beta' - \beta\alpha') \\ \varepsilon(\delta\gamma' - \gamma\delta') \amp 1 + \varepsilon(\alpha\delta' - \beta\gamma') \end{pmatrix},</mrow>
+            </md>
+            und also, wenn ich
+            <md>
+                <mrow>\zeta T' T^{-1} = \zeta', \quad d\zeta T' T^{-1} = d\zeta'</mrow>
+            </md>
+            setze:
+            <md>
+                <mrow>\zeta' - \zeta = \varepsilon\, \frac{(\alpha\beta' - \beta\alpha') + \zeta(\delta\alpha' - \alpha\delta' + \beta\gamma' - \gamma\beta') + \zeta^2(\gamma\delta' - \delta\gamma')}{1 + \varepsilon\bigl((\alpha\delta' - \beta\gamma') + \zeta(\delta\gamma' - \gamma\delta')\bigr)} = \frac{\varepsilon p}{1 + \varepsilon q}.</mrow>
+                <mrow>\frac{d\zeta'}{d\zeta} = \frac{1}{\bigl\{1 + \varepsilon\bigl((\alpha\delta' - \beta\gamma') + \zeta(\delta\gamma' - \gamma\delta')\bigr)\bigr\}^2} = \frac{1}{(1 + \varepsilon q)^2}.</mrow>
+            </md>
+            Hierin bleiben <m>p</m> und <m>q</m>, wie man sieht, für jeden Werth von <m>\zeta</m>, dessen absoluter Werth unterhalb einer angebbaren endlichen Grenze bleibt, selbst ihrem absoluten Werthe nach unterhalb einer angebbaren endlichen Grenze.
+        </p>
+        <p>
+            So lange also <m>d\zeta</m> im Endlichen liegt, <mdash/> und hierauf kann ich mich immer beschränken<!-- Original: footnote *) on page 202 --><fn xml:id="ritter-1895-fn-2">Vergl. die Bemerkung im ersten Theil, <pubtitle>Math. Ann.</pubtitle> Bd. 45, S. 529.<!-- XREF: Theil I (Math. Ann. Bd. 45), not in this book --></fn> <mdash/>, ist der Satz thatsächlich bewiesen. Er erleidet offenbar auch dann keine Ausnahme, wenn <m>d\zeta</m> in der unmittelbaren Nähe eines Fixpunktes von <m>T</m> oder <m>T'</m> liegt.
+        </p>
+    </section>
+
+    <!-- page 203 (PDF 207) -->
+    <!-- Original: § 2. -->
+    <section xml:id="ritter-1895-s2">
+        <title>Construction des Vergleichsbereichs</title>
+        <p>
+            Es wird später darauf ankommen, die Functionen der beiden Bereiche <m>S</m> und <m>S'</m> in einem solchen Gebiete miteinander zu vergleichen, in dem sie beide unverzweigt sind.
+        </p>
+        <p>
+            Wenn der eine Bereich, etwa <m>S'</m>, sich vollständig auf den Bereich <m>S</m> legen lässt, kann man <m>S'</m> selbst als solches Gebiet benutzen, um etwa die Werthe der zum Bereich <m>S</m> gehörigen Green'schen Function <m>G</m> innerhalb von <m>S'</m> mit <m>G'</m> zu vergleichen. Im Allgemeinen ist aber ein solches Aufeinanderlegen nicht möglich, besonders dann nicht, wenn der Bereich Ecken besitzt, die sich mehrfach herumwinden.
+        </p>
+        <p>
+            In allen solchen Fällen muss man einen <q><em>Vergleichsbereich</em></q> erst eigens construiren, und zwar so, dass er sowohl von <m>S</m>, wie von <m>S'</m> nur unendlich wenig abweicht, und dass er sich sowohl in das Bereichnetz <m>S</m>, wie in das Netz <m>S'</m> ohne Collision mit den Ecken einlegen lässt.
+        </p>
+        <p>
+            Die zweckmässigste Construction des Vergleichsbereichs, den ich <m>\Sigma</m> nennen will, ist wohl die folgende:
+        </p>
+        <p>
+            Irgend eine Ecke <m>\alpha'</m> des Bereichs <m>S'</m> bildet für sich oder mit anderen Ecken zusammen einen <q>Cyklus</q><!-- Original: footnote *) on page 203 --><fn xml:id="ritter-1895-fn-3">Vgl. Poincaré, <pubtitle>Acta math.</pubtitle> I. S. 14 ff.</fn>. Wenn der Cyklus etwa aus <m>\nu</m> Ecken besteht, so gehört jede von der Ecke <m>\alpha'</m> im Bereichnetz <m>S'</m> ausgehende Kante mit der im Uhrzeigersinn folgenden <m>\nu^{\text{ten}}</m> weiteren von derselben Ecke ausgehenden Kante durch eine loxodromische, elliptische oder parabolische <mdash/> nur nicht hyperbolische <mdash/> Substitution zusammen, welche einen ihrer Fixpunkte in der Ecke <m>\alpha'</m> hat, während der andere Fixpunkt <m>\beta'</m> sein möge.
+        </p>
+        <p>
+            Den Fall einer parabolischen Substitution will ich vorerst einmal ausschliessen, da er eine etwas abweichende Behandlungsweise erfordert.
+        </p>
+        <p>
+            Die Amplitude der Transformation mit den Fixpunkten <m>\alpha'</m>, <m>\beta'</m> sei, absolut bestimmt,
+            <md>
+                <mrow>\lambda' \cdot 2\pi = (\lambda_1' + i\lambda_2') 2\pi,</mrow>
+            </md>
+            die Winkelsumme des Cyklus also <m>\lambda_1' \cdot 2\pi</m>.
+        </p>
+        <p>
+            Ich denke mir nun die Schar der Bahncurven dieser Substitution in der Nähe der Ecke <m>\alpha'</m> construirt, d. h. die Curven, längs deren die Function
+            <md>
+                <mrow>\mathsf{Z} = \left(\frac{\zeta - \alpha'}{\zeta - \beta'}\right)^{\frac{1}{\lambda'}}</mrow>
+            </md>
+            constanten absoluten Werth besitzt; die genau entsprechenden Bahncurven denke ich mir um die andern Ecken desselben Cyklus herum construirt. Unter allen diesen Curven wähle ich mir die engste aus,
+            <!-- page 204 (PDF 208) -->
+            welche der Bedingung genügt, dass der durch sie und die ihr entsprechenden Curven an den Ecken des Cyklus abgestutzte Bereich <m>S'</m> sich in der Umgebung dieser Ecken den entsprechenden Ecken des Bereichs <m>S</m> nirgend um mehr, als auf eine kleine Entfernung <m>\varepsilon\varrho_1</m> nähert, unter <m>\varrho_1</m> eine beliebig vorzugebende endliche Strecke verstanden. Die Minimalentfernung der Abstutzungscurven von den Ecken <m>\alpha</m> des Bereichs <m>S</m> ist dann <m>\varepsilon\varrho_1</m>, diejenige von den Ecken <m>\alpha'</m> des Bereichs <m>S'</m> jedenfalls nicht grösser als <m>\varepsilon(\varrho + \varrho_1)</m>, beide Minimalentfernungen verschwinden also mit <m>\varepsilon</m> stetig von der ersten Ordnung. Da kein hyperbolischer Zipfel vorliegt, ist auch die Maximalentfernung der Abstutzungscurven sowohl von den Ecken <m>\alpha</m> wie <m>\alpha'</m> unterhalb einer geometrisch leicht angebbaren mit <m>\varepsilon</m> in der ersten Ordnung verschwindenden Grenze gelegen.
+        </p>
+        <p>
+            Diese beschriebene Abstutzung denke ich mir an allen Ecken des Bereiches <m>S'</m> vorgenommen, welche beim Auflegen von <m>S'</m> auf <m>S</m> mit den Ecken des letzteren Bereichs collidiren. Den so aus <m>S'</m> zu gewinnenden Bereich nenne ich <m>\Sigma</m>, den Vergleichsbereich.
+        </p>
+        <p>
+            Eine Modification des Verfahrens zur Herstellung von <m>\Sigma</m> ist nöthig, wenn die zu einem Cyklus gehörige Substitution parabolisch ist.
+        </p>
+        <p>
+            Die Substitution möge in der Gestalt
+            <md>
+                <mrow>\frac{(\zeta'\beta')}{(\zeta'\alpha')} = \frac{(\zeta\beta')}{(\zeta\alpha')} + 2\pi i</mrow>
+            </md>
+            geschrieben sein und die Amplitude <m>\lambda 2\pi</m> (<m>\lambda = 0, 1, 2, \ldots</m>) haben.
+        </p>
+        <p>
+            <!-- As printed: "wenn λ = 1 ist", although the next case is "λ ≧ 1" and the text below names "λ = 0"; read at 600 dpi. -->
+            Ich setze dann, wenn <m>\lambda = 1</m> ist:
+            <md>
+                <mrow>\frac{(\zeta\beta')}{(\zeta\alpha')} = \log \mathsf{Z},</mrow>
+            </md>
+            wenn <m>\lambda \geqq 1</m> ist
+            <md>
+                <mrow>\frac{(\zeta\beta')}{(\zeta\alpha')} = \pm \frac{1}{\lambda} \mathsf{Z}^{-\lambda} + \log \mathsf{Z},</mrow>
+            </md>
+            mit <m>+</m> oder <m>-</m>, je nachdem man es mit einer parabolischen Ecke der ersten oder der zweiten Art zu thun hat, d. h. je nachdem der zweite Randkreis links oder rechts vom ersten Randkreis liegt (cf. I. Theil, S. 505<!-- XREF: Theil I (Math. Ann. Bd. 45), page 505, not in this book -->). Zur Abstutzung der Ecken dienen mir dann die Curven <m>|\mathsf{Z}| = \text{Const.}</m>, welche nur im Falle <m>\lambda = 0</m> zugleich Bahncurven der Substitution sind.
+        </p>
+        <p>
+            Immer, mögen parabolische Ecken vorliegen oder nicht, ist der Vergleichsbereich <m>\Sigma</m> von einer gewissen Anzahl durch die Substitutionen <m>T'</m> des Bereichs <m>S'</m> einander paarweise Punkt für Punkt zugeordneter Curvenstücke, und durch eine Anzahl unendlich kleiner Bogenstücke begrenzt, welche die Ecken abstutzen, und welche keinem andern Randstück zugeordnet sind.
+        </p>
+    </section>
+
+    <!-- page 205 (PDF 209) -->
+    <!-- Original: § 3. -->
+    <section xml:id="ritter-1895-s3">
+        <title>Formulirung der Aufgabe</title>
+        <p>
+            Die automorphen Functionen kann man bekanntlich alle aus Integralen des Bereichs, z. B. aus denen zweiter Gattung mit einer Unendlichkeitsstelle aufbauen. Es wird also die Hauptaufgabe sein, nachzuweisen, dass ein solches Integral zweiter Gattung so eingerichtet werden kann, dass es sich stetig ändert, wenn man den Fundamentalbereich stetig abändert.
+        </p>
+        <p>
+            Wir werden dieses Integral so normiren, dass es nur rein imaginäre Perioden besitzt, dass also sein reeller Theil ein automorphes logarithmisches Potential vorstellt, d. h. ein solches logarithmisches Potential, welches an entsprechenden Stellen verschiedener Fundamentalbereiche des Netzes immer genau die gleichen Werthe besitzt.
+        </p>
+        <p>
+            Geben wir noch die Art des Unendlichwerdens an der Unstetigkeitsstelle <m>\xi</m> vor, etwa, dass es sich dort verhalte wie
+            <md>
+                <mrow>\frac{\cos(\varphi - \varphi_0)}{r},</mrow>
+            </md>
+            so ist dieses Potential bis auf eine additive Constante völlig bestimmt, und diese letztere legen wir schliesslich durch die Bedingung fest, dass in der Reihenentwicklung des Potentials in der Umgebung der Stelle <m>\xi</m>:
+            <md>
+                <mrow>\frac{\cos(\varphi - \varphi_0)}{r} + a_0 + \begin{matrix} a_1 r \cos\varphi + a_2 r^2 \cos 2\varphi + \cdots \\ b_1 r \sin\varphi + b_2 r^2 \sin 2\varphi + \cdots \end{matrix}</mrow>
+            </md>
+            das constante Glied
+            <md>
+                <mrow>a_0 = 0</mrow>
+            </md>
+            sein soll.
+        </p>
+        <p>
+            Das hierdurch eindeutig bestimmte Potential denken wir uns sowohl für den Bereich <m>S</m>, wie für den Bereich <m>S'</m> construirt, und nennen das erste <m>G</m>, das zweite <m>G'</m>; dass die Construction desselben immer möglich ist, folgt aus den bekannten Methoden von Schwarz und Neumann.
+        </p>
+        <p>
+            <m>G</m> und <m>G'</m> sollen an der im Innern von <m>S</m> bezw. <m>S'</m> gelegenen Stelle <m>\xi</m> beide das gleiche Unstetigkeitsverhalten zeigen. Dann ist
+            <md>
+                <mrow>\delta = G - G'</mrow>
+            </md>
+            ein logarithmisches Potential, welches im Innern des ganzen Bereiches <m>\Sigma</m>, des Vergleichsbereichs, holomorph ist. Wir werden nun versuchen, die Werthe von <m>\delta</m> im Innern von <m>\Sigma</m> aus den Werthen am Rande dieses Gebiets abzuschätzen, und zwar folgendermassen:
+        </p>
+        <p>
+            Es mögen die Begrenzungsstücke von <m>\Sigma</m>, welche zugleich der Begrenzung von <m>S'</m> angehören, und welche zugleich durch die zu <m>S'</m>
+            <!-- page 206 (PDF 210) -->
+            gehörigen Substitutionen paarweise zusammengeordnet sind, mit <m>s</m> und <m>s'</m> bezeichnet werden, und zwar möge von jedem Paare solcher Randcurven immer die eine mit <m>s</m>, die andere mit <m>s'</m> benannt sein. Die unendlich kleinen Begrenzungsstücke von <m>\Sigma</m>, durch welche die Ecken abgestutzt werden, sollen <m>\sigma</m> heissen.
+        </p>
+        <p>
+            Es werde nun, <mdash/> was nach dem Schwarz'schen Verfahren ebenfalls ohne Schwierigkeit möglich ist <mdash/>, für den Bereich <m>\Sigma</m> eine <q>Green'sche Function</q> <m>\Gamma^{\zeta,\zeta_0}_{\xi,\eta}</m>, d. h. ein logarithmisches Potential von folgender Beschaffenheit hergestellt: <m>\Gamma</m> soll an der Stelle <m>\xi</m> unstetig werden wie <m>+\log\frac{1}{r}</m>, an der Stelle <m>\eta</m> wie <m>-\log\frac{1}{r}</m> und soll an der Stelle <m>\zeta_0</m> verschwinden; längs der Randstücke <m>\sigma</m> soll <m>\frac{\partial\Gamma}{\partial n} = 0</m> sein, und längs der Curvenpaare <m>s</m> und <m>s'</m> soll <m>\Gamma</m> den bekannten automorphen Randbedingungen genügen, nämlich
+            <md>
+                <mrow>\Gamma(\xi) = \Gamma(\xi'), \quad \frac{\partial\Gamma}{\partial n_\xi}\, ds + \frac{\partial\Gamma}{\partial n_\xi'}\, ds' = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Green'sche Function <m>\Gamma</m> gestattet Vertauschung von Argumenten und Parametern, so dass man sie ebensowohl als ein Potential mit der laufenden Variablen <m>\xi</m>, der 0-Stelle <m>\eta</m>, der positiven logarithmischen Unstetigkeitsstelle <m>\zeta</m> und der negativen Unendlichkeitsstelle <m>\zeta_0</m> auffassen kann.
+        </p>
+        <p>
+            Nach einem bekannten allgemeinen Satze ist nun
+            <md>
+                <mrow>\delta(\zeta) - \delta(\zeta_0) = \frac{1}{2\pi} \int \left(\frac{\partial\delta}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta} - \delta\, \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\right) ds_\xi,</mrow>
+            </md>
+            das Integral mit der Integrationsvariablen <m>\xi</m> über irgend eine geschlossene die Punkte <m>\zeta</m> und <m>\zeta_0</m> umschliessende Curve erstreckt, die Normale <m>n_\xi</m> nach Aussen gerichtet gedacht.
+        </p>
+        <p>
+            Als Integrationscurve wähle ich jetzt die Berandung des Vergleichsbereichs <m>\Sigma</m>. Dabei fasse ich jedes auf ein Element <m>ds</m> bezügliche Integralelement mit demjenigen zusammen, welches sich auf das entsprechende Randelement <m>ds'</m> bezieht. Ich bekomme so eine Summe von Theilintegralen:
+            <!-- As printed: in the second line the first denominator is "∂π_ξ" (π for n); read at 600 dpi. -->
+            <md>
+                <mrow>\sum \frac{1}{2\pi} \int \frac{\partial\delta}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, ds_\xi + \frac{\partial\delta}{\partial n_\xi'} \Gamma^{\zeta\zeta_0}_{\xi'\eta}\, ds_\xi'</mrow>
+                <mrow>- \sum \frac{1}{2\pi} \int \delta(\xi) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial\pi_\xi}\, ds_\xi + \delta(\xi') \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi'\eta}}{\partial n_\xi'}\, ds_\xi'</mrow>
+                <mrow>+ \sum \frac{1}{2\pi} \int \frac{\partial\delta}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, d\sigma_\xi.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 207 (PDF 211) -->
+            Nun ist aber
+            <md>
+                <mrow>\Gamma^{\zeta\zeta_0}_{\xi'\eta} = \Gamma^{\zeta\zeta_0}_{\xi\eta}, \quad \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi'\eta}}{\partial n_\xi'}\, ds_\xi' = -\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi,</mrow>
+            </md>
+            so dass wir erhalten
+            <md>
+                <mrow>\sum \frac{1}{2\pi} \int \left(\frac{\partial\delta}{\partial n_\xi}\, ds_\xi + \frac{\partial\delta}{\partial n_\xi'}\, ds_\xi'\right) \Gamma^{\zeta\zeta_0}_{\xi\eta}</mrow>
+                <mrow>+ \sum \frac{1}{2\pi} \int \bigl(\delta(\xi') - \delta(\xi)\bigr) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi</mrow>
+                <mrow>+ \sum \frac{1}{2\pi} \int \frac{\partial\delta}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, d\sigma_\xi.</mrow>
+            </md>
+            Hierin setze ich wieder für <m>\delta</m> den Werth <m>G - G'</m>, und bedenke, dass <m>G'</m> längs der Curvenpaare <m>s</m> und <m>s'</m> den Gleichungen
+            <md>
+                <mrow>G'(\xi') = G'(\xi), \quad \frac{\partial G'}{\partial n_\xi'}\, ds_\xi' = -\frac{\partial G'}{\partial n_\xi}\, ds_\xi</mrow>
+            </md>
+            genügt, und ich bekomme also für <m>\delta</m> schliesslich folgende Summe von Integralen:
+            <md>
+                <mrow xml:id="ritter-1895-eq-integral-s207">\delta(\zeta) - \delta(\zeta_0) = \amp \sum \frac{1}{2\pi} \int \bigl(G(\xi') - G(\xi)\bigr) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi</mrow>
+                <mrow>\amp + \sum \frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta} \cdot ds_\xi</mrow>
+                <mrow>\amp + \sum \frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n_\xi} - \frac{\partial G'}{\partial n_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta} \cdot d\sigma_\xi.</mrow>
+            </md>
+        </p>
+        <p>
+            Als Punkt <m>\zeta_0</m> kann man die gemeinsame Unstetigkeitsstelle der beiden Functionen <m>G</m> und <m>G'</m> wählen; da hier <m>G - G'</m> verschwindet, stellt die Integralsumme dann <m>\delta(\zeta)</m> selbst dar.
+        </p>
+        <p>
+            Der Unstetigkeitspunkt <m>\eta</m> von <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> fällt aus dem Integral heraus, weil <m>\int \frac{\partial\delta}{\partial n_\xi}\, ds_\xi</m>, um die ganze Begrenzung von <m>\Sigma</m> herum erstreckt, verschwindet.
+        </p>
+        <p>
+            <!-- As printed: the second denominator of the second expression is n_ξ, unprimed (the display above has n'_ξ); read at 600 dpi. -->
+            Die Aufgabe ist also jetzt die, für die einzelnen Bestandtheile unter den Integralzeichen, also für <m>G(\xi') - G(\xi)</m>, <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi} \frac{ds_\xi'}{ds_\xi}</m>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m>, <m>\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}</m> längs der Curven <m>s</m>, und für <m>\frac{\partial G}{\partial n_\xi}</m>, <m>\frac{\partial G'}{\partial n_\xi}</m>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> längs der Curvenstücke <m>\sigma</m> obere Grenzen des absoluten Werthes abzuschätzen.
+        </p>
+    </section>
+
+    <!-- page 208 (PDF 212) -->
+    <!-- Original: § 4. -->
+    <section xml:id="ritter-1895-s4">
+        <title>Abschätzung von <m>G</m>, <m>G'</m>, <m>\Gamma</m> im Innern ihrer Bereiche</title>
+        <p>
+            Um die zu Ende des vorigen Paragraphen näher bezeichnete Aufgabe lösen zu können, ist es vor allen Dingen nothwendig, für <m>G</m>, <m>G'</m>, <m>\Gamma</m> selbst längs irgend welcher die Unstetigkeitspunkte vermeidenden Curven endliche obere Grenzen des absoluten Werthes angeben zu können.
+        </p>
+        <p>
+            Für <m>G</m> und <m>G'</m> brauchen wir uns zu dem Zwecke nur auf das Schwarz'sche Grenzverfahren zu berufen, mit Hülfe dessen man die Function überhaupt construirt.
+        </p>
+        <p>
+            Es sei jetzt <m>s</m> die Begrenzung des Bereiches <m>S</m> bezw. <m>S'</m>. <m>s_2</m> sei ein möglichst grosser, aber noch ganz im Bereich gelegener Kreis mit dem Unstetigkeitspunkt von <m>G</m> als Centrum, <m>r_2</m> sei sein Radius; <m>s_1</m> sei ein kleinerer concentrischer Kreis, dessen Radius <m>r_1 \lt \frac{1}{3} r_2</m> sein soll. Mit <m>S_1</m> werde das zwischen <m>s</m> und <m>s_1</m> gelegene mehrfach zusammenhängende Gebiet bezeichnet, mit <m>S_2</m> das Innere des Kreises <m>s_2</m>, mit <m>S_0</m> das den Gebieten <m>S_1</m> und <m>S_2</m> gemeinsame von <m>s_1</m> und <m>s_2</m> begrenzte kreisringförmige Gebiet.
+        </p>
+        <p>
+            Man construirt nun zuerst ein Potential <m>u_1</m>, welches in <m>S_1</m> holomorph ist, längs <m>s</m> die automorphen Grenzbedingungen befriedigt und längs <m>s_1</m> die Werthe <m>\frac{\cos(\varphi - \varphi_0)}{r_1}</m> besitzt. Die Werthe von <m>u_1</m> längs <m>s_2</m> heissen <m>u_1''</m>.
+        </p>
+        <p>
+            Dann bildet man ein in <m>S_2</m> holomorphes Potential <m>u_2</m>, das längs <m>s_2</m> die Werthe <m>u_1'' - \frac{\cos(\varphi - \varphi_0)}{r_2}</m> hat; die Werthe desselben längs <m>s_1</m> sollen <m>u_2'</m> heissen.
+        </p>
+        <p>
+            <!-- As printed: "ein in s₁ holomorphes Potential" with a small s (the other steps have the regions S₁, S₂). -->
+            Darauf stellt man ein in <m>s_1</m> holomorphes Potential <m>u_3</m> her, längs <m>s</m> den automorphen Grenzbedingungen genügend, längs <m>s_1</m> in Uebereinstimmung mit <m>u_2' + \frac{\cos(\varphi - \varphi_0)}{r_1}</m>. Seine Werthe längs <m>s_2</m> heissen <m>u_3''</m>.
+        </p>
+        <p>
+            <m>u_4</m> ist dann wieder ein in <m>S_2</m> holomorphes Potential mit den Werthen <m>u_3'' - \frac{\cos(\varphi - \varphi_0)}{r_2}</m> längs <m>s_2</m> u. s. w.
+        </p>
+        <p>
+            Das gesuchte Potential <m>G</m> ist dann im Gebiete <m>S_1</m> durch die Reihe
+            <md>
+                <mrow>G = u_1 + (u_3 - u_1) + (u_5 - u_3) + \cdots,</mrow>
+            </md>
+            im Gebiet <m>S_2</m> durch
+            <md>
+                <mrow>G = \frac{\cos(\varphi - \varphi_0)}{r} + u_2 + (u_4 - u_2) + (u_6 - u_4) + \cdots,</mrow>
+            </md>
+            im Gebiet <m>S_0</m> und auf den Linien <m>s_1</m>, <m>s_2</m> durch beide Reihen zugleich gegeben.
+        </p>
+        <p>
+            <!-- page 209 (PDF 213) -->
+            Die einzelnen Terme z. B. der ersten Reihe genügen <mdash/> wie man des Genaueren bei Schwarz, <pubtitle>Ges. Abh.</pubtitle> II, S. 168 ff. nachlesen mag <mdash/> längs <m>s_1</m> den Ungleichungen:
+            <md>
+                <mrow>|u_1'| \amp\leqq \frac{1}{r_1},</mrow>
+                <mrow>|u_3' - u_1'| \amp\lt \left(\frac{1}{r_1} + \frac{1}{r_2}\right) \cdot \frac{2r_1}{r_2 - r_1},</mrow>
+                <mrow>|u_5' - u_3'| \amp\lt \left(\frac{1}{r_1} + \frac{1}{r_2}\right) \cdot \left(\frac{2r_1}{r_2 - r_1}\right)^2,</mrow>
+                <mrow>|u_7' - u_5'| \amp\lt \left(\frac{1}{r_1} + \frac{1}{r_2}\right) \cdot \left(\frac{2r_1}{r_2 - r_1}\right)^3,</mrow>
+                <mrow>\vdots \amp \qquad\qquad \vdots</mrow>
+            </md>
+            so dass also längs der Kreislinie <m>s_1</m>
+            <md>
+                <mrow>|G| \lt \frac{1}{r_1} + \left(\frac{1}{r_1} + \frac{1}{r_2}\right) \left\{\frac{2r_1}{r_2 - r_1} + \left(\frac{2r_1}{r_2 - r_1}\right)^2 + \left(\frac{2r_1}{r_2 - r_1}\right)^3 + \cdots\right\}</mrow>
+            </md>
+            ist. Da hierin <m>r_1 \lt \frac{1}{3} r_2</m>, folglich <m>\frac{2r_1}{r_2 - r_1} \lt 1</m> ist, so ist die Reihe summirbar und es ergiebt sich
+            <md>
+                <mrow>|G| \lt \frac{2r_1^2 - r_1 r_2 + r_2^2}{r_1 r_2 (r_2 - 3r_1)}.</mrow>
+            </md>
+            Dieselbe obere Grenze für <m>|G|</m>, wie längs <m>s_1</m>, gilt a fortiori für alle ausserhalb <m>s_1</m> liegenden Punkte des Bereichs <m>S</m>. Für einen Punkt, oder eine Curve, die sich dem Unstetigkeitspunkt von <m>G</m> auf eine Entfernung <m>r \lt r_1</m> nähert, ist <m>|G|</m> immer noch kleiner als der kleinere der beiden Werthe:
+            <md>
+                <mrow>\frac{1}{r} + \frac{2(r_2 + r)}{r_2(r_2 - 3r)}, \qquad \frac{1}{r} + \frac{2(r_1 + r_2)}{r_2(r_2 - 3r_1)} \cdot \frac{2r}{r_1 - r}.</mrow>
+            </md>
+            Genau ebenso, wie für <m>|G|</m>, findet man eine obere Grenze für <m>|G'|</m> in einem vom Unstetigkeitspunkt verschiedenen Punkte des Bereichs <m>S'</m>.
+        </p>
+        <p>
+            <!-- The e of "denke" is damaged in the print (a blot). -->
+            Um jedoch <m>\Gamma</m> abzuschätzen, denke ich mir nach dem Schwarz'schen Verfahren zuerst nicht <m>\Gamma</m> selbst hergestellt, sondern ein Potential, welches zwar denselben Randbedingungen wie <m>\Gamma</m> genügt, im Innern aber nur an einer Stelle <m>\xi</m> in der Art unstetig wird wie <m>\frac{\cos(\varphi - \alpha)}{r}</m>. Dieses Potential heisse <m>\Gamma^{\zeta}_{\xi\alpha}</m>.
+        </p>
+        <p>
+            Dasselbe lässt sich genau in derselben Weise abschätzen, wie <m>G</m> und <m>G'</m>. <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> selbst gewinnt man aus <m>\Gamma^{\zeta}_{\xi\alpha}</m> durch Integration:
+            <md>
+                <mrow>\Gamma^{\zeta\zeta_0}_{\xi\eta} = \int_\eta^\xi \left(\Gamma^{\zeta}_{\xi\alpha} - \Gamma^{\zeta_0}_{\xi\alpha}\right) ds_\xi,</mrow>
+            </md>
+            wobei <m>ds_\xi</m> das Element irgend eines von <m>\eta</m> bis <m>\xi</m> ganz im Innern
+            <!-- page 210 (PDF 214) -->
+            des Bereichs verlaufenden Weges, <m>\alpha</m> die Richtung dieses Elementes bezeichnet.
+        </p>
+        <p>
+            Man kann daher leicht, <mdash/> was ich nicht näher ausführen will, <mdash/> eine obere Grenze für den Werth von <m>\left|\Gamma^{\zeta\zeta_0}_{\xi\eta}\right|</m> abschätzen, wenn <m>\xi</m>, <m>\eta</m> irgendwie fest im Innern des Bereichs vorgegeben sind und <m>\zeta</m>, <m>\zeta_0</m> in angebbaren Entfernungen von den Punkten <m>\xi</m>, <m>\eta</m> bleiben.
+        </p>
+        <p>
+            Da nun immer <m>\Gamma^{\zeta\zeta_0}_{\xi\eta} = \Gamma^{\xi\eta}_{\zeta\zeta_0}</m> ist, so ist damit zugleich eine obere Grenze für <m>\left|\Gamma^{\zeta\zeta_0}_{\xi\eta}\right|</m> als Function von <m>\xi</m> und <m>\eta</m> gefunden, wenn man <m>\zeta</m>, <m>\zeta_0</m> vorgegeben sein lässt und <m>\xi</m>, <m>\eta</m> in endlicher Entfernung von <m>\zeta</m>, <m>\zeta_0</m> variirt, z. B. wenn man <m>\zeta</m>, <m>\zeta_0</m>, <m>\eta</m> im Innern des Bereichs festhält und <m>\xi</m> längs des Randes bewegt.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="ritter-1895-s5">
+        <title>Abschätzung von <m>G(\xi') - G(\xi)</m></title>
+        <p>
+            In den Integralen
+            <md>
+                <mrow>\int \bigl(G(\xi') - G(\xi)\bigr) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi,</mrow>
+                <mrow>\int \left(\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta}\, ds_\xi</mrow>
+            </md>
+            <!-- As printed: "dsξ das entsprechende Randelement an der Stelle ξ'" without a prime on ds; read at 600 dpi. -->
+            bedeutet <m>\xi</m> einen auf einer Randcurve <m>s</m> des Bereiches <m>\Sigma</m>, also auch auf dem Rande von <m>S'</m> gelegenen Punkt, <m>\xi'</m> den ihm zugeordneten auf der Randcurve <m>s'</m> gelegenen Punkt; <m>ds_\xi</m> ist ein an der Stelle <m>\xi</m> gelegenes Randelement, <m>ds_\xi</m> das entsprechende Randelement an der Stelle <m>\xi'</m>; <m>\partial n_\xi</m> bedeutet eine Differentiation normal zum Randelement <m>ds_\xi</m>, <m>\partial n_\xi'</m> eine solche normal zu <m>ds_\xi'</m>, beidemal nach aussen gerichtet.
+        </p>
+        <p>
+            Für <m>G</m> ist <m>\xi</m> bezw. <m>\xi'</m> jetzt laufende Variable, während die irgendwo im Innern festliegende Unstetigkeitsstelle von <m>G</m> mit <m>\zeta_0</m> bezeichnet ist.
+        </p>
+        <p>
+            Da <m>G</m> an solchen Stellen der <m>\zeta</m>-Ebene, welche in Bezug auf das Bereichnetz <m>S</m> identisch sind, genau dieselben Werthe besitzt, so kann man in den Integralen die Punkte und Elemente <m>\xi'</m> und <m>ds_\xi'</m> durch irgend welche bezüglich <m>S</m> mit ihnen identische Punkte und Elemente ersetzen, z. B. durch diejenigen Punkte und Elemente, welche nach <xref ref="ritter-1895-s1" text="custom">§ 1</xref> den Punkten und Elementen <m>\xi</m>, <m>ds_\xi</m> unendlich benachbart sind. Diese Ersetzung denken wir uns im Folgenden immer vorgenommen.
+        </p>
+        <p>
+            Ich beweise hiernach zuerst folgende beiden Sätze:
+        </p>
+        <!-- Original: the first of "folgende beiden Sätze", italic, with no label (the second is labelled "2)"). -->
+        <theorem xml:id="ritter-1895-s5-satz-1">
+            <statement>
+                <p>
+                    Für jeden Randpunkt <m>\xi</m>, der sich in angebbarer nicht unendlich kleiner Entfernung von der nächsten im selben Blatt gelegenen Bereichecke befindet, lässt sich eine endliche Grösse <m>g</m> angeben, von der Art, dass die Ungleichung besteht:
+                    <md>
+                        <mrow>|G(\xi') - G(\xi)| \lt \varepsilon g.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 211 (PDF 215) -->
+            Eine Ungleichung derselben Art gilt a fortiori in der Umgebung einer Ecke mit der Amplitude <m>\lambda \cdot 2\pi = (\lambda_1 + i\lambda_2) 2\pi</m>, <mdash/> ich will die Amplitude der Substitution, welche in der Ecke ihren einen Fixpunkt hat, kurz Amplitude der Ecke nennen <mdash/>, wenn <m>\lambda_1 \leqq 1</m> ist.
+        </p>
+        <!-- Original: 2) -->
+        <theorem xml:id="ritter-1895-s5-satz-2">
+            <title>2)</title>
+            <statement>
+                <p>
+                    In der Umgebung einer Ecke <m>\alpha</m> des Bereichs <m>S</m> mit der Amplitude <m>\lambda \cdot 2\pi = (\lambda_1 + i\lambda_2) 2\pi</m> lässt sich eine endliche Grösse <m>g</m> angeben, von der Bedeutung, dass
+                    <md>
+                        <mrow>|G(\xi') - G(\xi)| \lt \varepsilon \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g</mrow>
+                    </md>
+                    ist, unter <m>\varrho</m> die Entfernung von der Ecke <m>\alpha</m> verstanden.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis dieser beiden Sätze ist ganz analog dem Beweis der entsprechenden Sätze des symmetrischen Falls, den ich im ersten Theil (<pubtitle>Math. Ann.</pubtitle> Bd. 45, S. 491<ndash/>512<!-- XREF: Theil I (Math. Ann. Bd. 45), pages 491-512, not in this book -->) ausführlich discutirt habe; ich kann mich daher jetzt kürzer fassen, und ich will nur als Beispiel für die Beweismethode auf den Beweis des Satzes <xref ref="ritter-1895-s5-satz-2" text="custom">2)</xref> für nichtparabolische Ecken etwas näher eingehen.
+        </p>
+        <p>
+            Sei <m>\alpha</m> die betreffende Ecke des Bereichs <m>S</m>, <m>\beta</m> sei der andere Fixpunkt der zugehörigen Substitution, <m>\lambda \cdot 2\pi = (\lambda_1 + i\lambda_2) 2\pi</m> ihre Amplitude, absolut bestimmt, so dass <m>\lambda_1 \cdot 2\pi</m> die Winkelsumme des Cyklus ist. <m>\lambda_1</m> ist also eine wesentlich positive Grösse
+        </p>
+        <p>
+            Es werde
+            <md>
+                <mrow>\left(\frac{\zeta - \alpha}{\zeta - \beta}\right)^{\frac{1}{\lambda}} = \mathsf{Z} = r e^{i\varphi}</mrow>
+            </md>
+            gesetzt, so dass <m>r = \text{const.}</m> eine Loxodrome, eine Bahncurve der Transformation ist.
+        </p>
+        <p>
+            Nun sei <m>r_0</m> ein endlicher Werth von der Eigenschaft, dass die Loxodrome <m>r = r_0</m> von dem Bereich <m>S</m> nur die eine Ecke <m>\alpha</m> abschneidet, und dass weder auf ihr, noch zwischen ihr und der Ecke <m>\alpha</m> im Bereichnetz ein Unstetigkeitspunkt der Function <m>G</m> liegt. Dann kann man für <m>|G|</m> längs dieser Loxodrome nach dem vorigen Paragraphen eine obere Grenze <m>M</m> abschätzen.
+        </p>
+        <p>
+            <m>G</m> gestattet eine Entwicklung
+            <md>
+                <mrow xml:id="ritter-1895-eq-reihe-s211">G = \Re(c_0 + c_1 \mathsf{Z} + c_2 \mathsf{Z}^2 + c_3 \mathsf{Z}^3 + \cdots),</mrow>
+            </md>
+            oder, wenn ich
+            <md>
+                <mrow>c_\nu = a_\nu + i b_\nu</mrow>
+            </md>
+            setze:
+            <md>
+                <mrow>G = a_0 \begin{matrix} + a_1 r \cos\varphi + a_2 r^2 \cos 2\varphi + \cdots \\ - b_1 r \sin\varphi - b_2 r^2 \sin 2\varphi - \cdots. \end{matrix}</mrow>
+            </md>
+            Hierbei ist
+            <md>
+                <mrow>|a_0| \lt M, \quad |a_\nu| \lt \frac{2M}{r_0^\nu}, \quad |b_\nu| \lt \frac{2M}{r_0^\nu}, \quad (\nu = 1, 2, 3, \ldots),</mrow>
+            </md>
+            <!-- page 212 (PDF 216) -->
+            folglich für <m>\nu \geqq 1</m>:
+            <md>
+                <mrow>|c_\nu| \lt \frac{M \cdot 2\sqrt{2}}{r_0^\nu}.</mrow>
+            </md>
+        </p>
+        <p>
+            Der nach irgend einer Richtung <m>t</m> der <m>\zeta</m>-Ebene genommene Differentialquotient <m>\frac{\partial G}{\partial t}</m> ist seinem absoluten Werthe nach
+            <md>
+                <mrow>\leqq |c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots| \cdot \left|\frac{d\mathsf{Z}}{d\zeta}\right|.</mrow>
+            </md>
+            Hierin ist
+            <md>
+                <mrow>|c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots| \lt M \cdot 2\sqrt{2} \cdot \frac{r_0}{(r_0 - r)^2},</mrow>
+                <mrow>\frac{d\mathsf{Z}}{d\zeta} = \mathsf{Z} \cdot \frac{\alpha - \beta}{\lambda(\zeta - \beta)} \cdot \frac{1}{\zeta - \alpha}.</mrow>
+            </md>
+            Hieraus geht hervor, wenn man sich nur auf eine hinreichend kleine endliche Umgebung der Ecke, z. B. <m>r \leqq \frac{1}{2} r_0</m> beschränkt, dass dann in dem ganzen Gebiet
+            <!-- As printed: "3c₂Z²" in the first line (3c₃Z² above). -->
+            <md>
+                <mrow>|c_1 + 2c_2 \mathsf{Z} + 3c_2 \mathsf{Z}^2 + \cdots| \lt g_1,</mrow>
+                <mrow>\left|\frac{d\mathsf{Z}}{d\zeta}\right| \lt \frac{r}{\varrho} \cdot g_2, \quad (\varrho = |\zeta - \alpha|),</mrow>
+            </md>
+            also
+            <md>
+                <mrow>\left|\frac{\partial G}{\partial t}\right| \lt \frac{r}{\varrho} g_1 g_2</mrow>
+            </md>
+            ist, unter <m>g_1</m>, <m>g_2</m> angebbare endliche Grössen verstanden.
+        </p>
+        <p>
+            Um nun noch <m>r</m> als Function von <m>\varrho</m> abzuschätzen, setze ich
+            <md>
+                <mrow>\frac{\zeta - \alpha}{\zeta - \beta} = \varrho \cdot c e^{i\psi}.</mrow>
+            </md>
+            <m>c</m> und <m>\psi</m> liegen hierbei in der ganzen in Betracht kommenden Umgebung von <m>\alpha</m> innerhalb angebbarer endlicher Grenzen.
+        </p>
+        <p>
+            Es ist dann
+            <md>
+                <mrow>r = \left|\left(\frac{\zeta - \alpha}{\zeta - \beta}\right)^{\frac{1}{\lambda_1 + i\lambda_2}}\right| = \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} \cdot e^{\frac{\lambda_1 \log c + \lambda_2 \psi}{\lambda_1^2 + \lambda_2^2}},</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>r \leqq \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} \cdot g_3,</mrow>
+            </md>
+            und also
+            <md>
+                <mrow>\left|\frac{\partial G}{\partial t}\right| \lt \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g_1 g_2 g_3.</mrow>
+            </md>
+        </p>
+        <p>
+            Mit Hülfe dieses Resultates findet man eine obere Grenze für <m>|G(\xi') - G(\xi)|</m> in folgender Weise:
+        </p>
+        <p>
+            Ich verbinde die beiden unendlich benachbarten Punkte <m>\xi</m> und <m>\xi'</m> durch ein Curvenstück <m>t</m>, etwa durch eine gerade Linie; dann ist
+            <md>
+                <mrow>G(\xi') - G(\xi) = \int^{\xi'} \frac{\partial G}{\partial t}\, dt.</mrow>
+            </md>
+            <!-- page 213 (PDF 217) -->
+            Hierin ist <m>\left|\frac{\partial G}{\partial t}\right|</m> unterhalb der oben angegebenen Grenze gelegen. Es ist noch die Länge des Integrationsweges <m>t</m> abzuschätzen. Nach <xref ref="ritter-1895-s1" text="custom">§ 1</xref> ist
+            <!-- As printed: "ξ − ξ" (no prime on the first ξ) and "1 − εq" in the denominator (§ 1 has 1 + εq); read at 600 dpi. -->
+            <md>
+                <mrow>\xi - \xi = \frac{\varepsilon p}{1 - \varepsilon q},</mrow>
+            </md>
+            wo <m>p</m>, <m>q</m> ihrem absoluten Werthe nach unterhalb angebbarer endlicher Grenzen liegen. Setze ich nun nur <m>\varepsilon \lt \left|\frac{1}{2q}\right|</m> voraus, so wird
+            <md>
+                <mrow>|\xi' - \xi| \lt \varepsilon |2p|,</mrow>
+            </md>
+            und also
+            <md>
+                <mrow>|G(\xi') - G(\xi)| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g_1 g_2 g_3 |2p|,</mrow>
+            </md>
+            womit meine Behauptung bewiesen ist.
+        </p>
+        <p>
+            Für parabolische Ecken bleibt der Satz ebenso richtig, wenn auch der Beweis etwas modificirt werden muss, ähnlich wie im symmetrischen Falle, worauf ich hier nicht näher eingehe.
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="ritter-1895-s6">
+        <title>Abschätzung von <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</m></title>
+        <p>
+            Für die Abschätzung von
+            <md>
+                <mrow>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</mrow>
+            </md>
+            haben wir nicht nur den Unterschied der Argumente <m>\xi</m> und <m>\xi'</m>, sondern auch den Unterschied in den Differentiationsrichtungen <m>\partial n_\xi</m> und <m>\partial n_\xi'</m> und in den Längen der Elemente <m>ds_\xi</m> und <m>ds_\xi'</m> zu beachten.
+        </p>
+        <p>
+            Nach <xref ref="ritter-1895-s1" text="custom">§ 1</xref> ist
+            <md>
+                <mrow>\xi' - \xi = \frac{\varepsilon p}{1 + \varepsilon q}, \quad \frac{d\xi'}{d\xi} = \frac{1}{(1 + \varepsilon q)^2}.</mrow>
+            </md>
+            Ich setze
+            <md>
+                <mrow>\xi = \xi_1 + i\xi_2, \quad \xi' = \xi_1' + i\xi_2',</mrow>
+                <mrow>d\xi = e^{i\alpha} \cdot ds_\xi, \quad d\xi' = e^{i\alpha'} \cdot ds_\xi',</mrow>
+            </md>
+            so dass <m>\alpha</m> und <m>\alpha'</m> die Richtungswinkel der Elemente <m>ds_\xi</m>, <m>ds_\xi'</m> sind. Ferner schreibe ich zur Abkürzung
+            <md>
+                <mrow>\frac{\partial G(\xi)}{\partial \xi_1} = G_1(\xi), \quad \frac{\partial G(\xi')}{\partial \xi_1'} = G_1(\xi'),</mrow>
+                <mrow>\frac{\partial G(\xi)}{\partial \xi_2} = G_2(\xi), \quad \frac{\partial G(\xi')}{\partial \xi_2'} = G_2(\xi').</mrow>
+            </md>
+            Dann ist
+            <!-- page 214 (PDF 218) -->
+            <md>
+                <mrow>\frac{\partial G}{\partial n_\xi} \amp = -G_1(\xi) \sin\alpha + G_2(\xi) \cos\alpha,</mrow>
+                <mrow>\frac{\partial G}{\partial n_\xi'} \amp = +G_1(\xi') \sin\alpha' - G_2(\xi') \cos\alpha',</mrow>
+                <mrow>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi} \amp = \bigl(G_1(\xi') - G_1(\xi)\bigr) \sin\alpha - \bigl(G_2(\xi') - G_2(\xi)\bigr) \cos\alpha</mrow>
+                <mrow>\amp \quad + \left(\frac{ds_\xi'}{ds_\xi} - 1\right) \bigl(G_1(\xi') \sin\alpha - G_2(\xi') \cos\alpha\bigr)</mrow>
+                <mrow>\amp \quad + (\sin\alpha' - \sin\alpha)\, G_1(\xi') \frac{ds_\xi'}{ds_\xi}</mrow>
+                <mrow>\amp \quad - (\cos\alpha' - \cos\alpha)\, G_2(\xi') \frac{ds_\xi'}{ds_\xi}.</mrow>
+            </md>
+        </p>
+        <p>
+            Ich setze nun, wie schon zu Ende des vorigen Paragraphen, um mit bestimmten Vorstellungen zu rechnen, voraus, dass <m>\varepsilon \lt \left|\frac{1}{2q}\right|</m> sei, was ich gewiss darf, da ja <m>|q|</m> eine endliche obere, <m>\left|\frac{1}{2q}\right|</m> also eine von 0 verschiedene untere Grenze besitzt. Setze ich <m>q = q' + iq''</m>, so ist dann <m>\varepsilon</m> zugleich auch <m>\lt \left|\frac{1}{2q'}\right|</m> und <m>\lt \left|\frac{1}{2q''}\right|</m>.
+        </p>
+        <!-- Original: italic, run on in the paragraph after "und < |1/2q''|."; marked up as a claim. -->
+        <claim xml:id="ritter-1895-s6-behauptung">
+            <statement>
+                <p>
+                    Ich behaupte, dass unter der eben gemachten Voraussetzung über die Kleinheit von <m>\varepsilon</m>
+                    <md>
+                        <mrow>\left|\frac{ds_\xi'}{ds_\xi} - 1\right| \lt \varepsilon |6q|,</mrow>
+                        <mrow>|\sin\alpha' - \sin\alpha| \lt \varepsilon |8q''|,</mrow>
+                        <mrow>|\cos\alpha' - \cos\alpha| \lt \varepsilon |8q''|</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </claim>
+        <p>
+            Es ist nämlich erstens
+            <md>
+                <mrow>\frac{ds_\xi'}{ds_\xi} = \frac{1}{|1 + \varepsilon q|^2},</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>\frac{1}{(1 + \varepsilon |q|)^2} \leqq \frac{ds_\xi'}{ds_\xi} \leqq \frac{1}{(1 - \varepsilon |q|)^2},</mrow>
+                <mrow>1 - \varepsilon |2q| \left\{2\left(\frac{1}{2}\right) + 3\left(\frac{1}{2}\right)^2 + \cdots\right\} \lt \frac{ds_\xi'}{ds_\xi} \lt 1 + \varepsilon |2q| \left\{2\left(\frac{1}{2}\right) + 3\left(\frac{1}{2}\right)^2 + \cdots\right\},</mrow>
+                <mrow>1 - \varepsilon |6q| \lt \frac{ds_\xi'}{ds_\xi} \lt 1 + \varepsilon |6q|,</mrow>
+            </md>
+            womit die erste Behauptung bewiesen ist.
+        </p>
+        <p>
+            Was die folgenden Ungleichungen betrifft, so gehe ich davon aus, dass
+            <md>
+                <mrow>\frac{d\xi'}{d\xi} = \frac{ds_\xi'}{ds_\xi} \cdot e^{i(\alpha' - \alpha)} = \frac{1}{(1 + \varepsilon q)^2}</mrow>
+            </md>
+            <!-- page 215 (PDF 219) -->
+            ist. Setze ich <m>q = q' + iq''</m>, so folgt hieraus
+            <md>
+                <mrow>(1 + \varepsilon q') + i\varepsilon q'' = \sqrt{\frac{ds_\xi}{ds_\xi'}} \left(\cos\frac{\alpha' - \alpha}{2} - i \sin\frac{\alpha' - \alpha}{2}\right),</mrow>
+                <mrow>\operatorname{tg} \frac{\alpha' - \alpha}{2} = -\frac{\varepsilon q''}{1 + \varepsilon q'},</mrow>
+                <mrow>|\alpha' - \alpha| \lt 2 \left|\operatorname{tg} \frac{\alpha' - \alpha}{2}\right| = \frac{\varepsilon |2q''|}{1 + \varepsilon q'},</mrow>
+            </md>
+            und da <m>\varepsilon \lt \left|\frac{1}{2q'}\right|</m> ist:
+            <md>
+                <mrow>|\alpha' - \alpha| \lt \varepsilon |4q''|.</mrow>
+            </md>
+            Ferner ist
+            <md>
+                <mrow>|\sin\alpha' - \sin\alpha| \lt |\alpha' - \alpha| + \frac{1}{2} |\alpha' - \alpha|^2,</mrow>
+                <mrow>|\cos\alpha' - \cos\alpha| \lt |\alpha' - \alpha| + \frac{1}{2} |\alpha' - \alpha|^2,</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>|\sin\alpha' - \sin\alpha| \lt \varepsilon |4q''| (1 + \varepsilon |2q''|),</mrow>
+                <mrow>|\cos\alpha' - \cos\alpha| \lt \varepsilon |4q''| (1 + \varepsilon |2q''|).</mrow>
+            </md>
+        </p>
+        <p>
+            Da <m>\varepsilon \lt \left|\frac{1}{2q''}\right|</m> ist, so ist in der That die rechte Seite jeder dieser beiden Ungleichungen <m>\lt \varepsilon |8q''|</m>, wie oben behauptet.
+        </p>
+        <p>
+            Es sind nun in dem Ausdruck für <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</m> obere Grenzen für <m>G_1(\xi')</m>, <m>G_2(\xi')</m>, sowie für <m>G_1(\xi') - G_1(\xi)</m> und <m>G_2(\xi') - G_2(\xi)</m> zu finden.
+        </p>
+        <p>
+            <m>G_1(\xi')</m> und <m>G_2(\xi')</m> sind nur specielle Fälle des im vorigen Paragraphen bereits abgeschätzten <m>\frac{\partial G}{\partial t}</m>. Wir wissen also:
+        </p>
+        <!-- Original: italic, unheaded, restating the result of § 5; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s6-satz-1">
+            <statement>
+                <p>
+                    <m>G_1(\xi')</m> und <m>G_2(\xi')</m> besitzen für Punkte, die sich in angebbarer nicht verschwindender Entfernung von der nächsten im selben Blatt gelegenen Ecke befinden, eine endliche obere Grenze <m>g</m> ihres absoluten Werthes.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s6-satz-2">
+            <statement>
+                <p>
+                    In der Umgebung einer Ecke mit der Amplitude <m>\lambda \cdot 2\pi = (\lambda_1 + i\lambda_2) 2\pi</m> besitzen <m>G_1(\xi')</m>, <m>G_2(\xi')</m> eine angebbare obere Grenze von der Gestalt
+                    <md>
+                        <mrow>\varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Diese Sätze mit den für <m>\left|\frac{ds_\xi'}{ds_\xi} - 1\right|</m>, <m>|\sin\alpha' - \sin\alpha|</m>, <m>|\cos\alpha' - \cos\alpha|</m> gefundenen zusammen führen zu folgendem Ergebniss:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s6-satz-3">
+            <statement>
+                <p>
+                    Die drei letzten Zeilen in dem Ausdruck für <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</m> besitzen dem absoluten Werthe nach für jeden nicht in der Umgebung einer Ecke liegenden Randpunkt <m>\xi</m> eine angebbare obere Grenze von der Form
+                    <md>
+                        <mrow>\varepsilon g,</mrow>
+                    </md>
+                    <!-- page 216 (PDF 220) -->
+                    in der Umgebung einer Ecke mit der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> eine obere Grenze von der Gestalt
+                    <!-- As printed: the base of the power looks like an italic g at 600 dpi, where the corresponding bounds elsewhere have ϱ; a speck stands above the ε. -->
+                    <md>
+                        <mrow>\varepsilon \cdot g^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es kommt also jetzt nur noch darauf an, eine obere Grenze für die absoluten Werthe von <m>G_1(\xi') - G_1(\xi)</m> und von <m>G_2(\xi') - G_2(\xi)</m> abzuschätzen.
+        </p>
+        <p>
+            Bedeutet <m>H</m> die zu <m>G</m> conjugirte Potentialfunction, <m>G + iH</m> also die schon auf <xref ref="ritter-1895-eq-reihe-s211" text="custom">S. 211</xref> benutzte Reihe:
+            <md>
+                <mrow>G + iH = c_0 + c_1 \mathsf{Z} + c_2 \mathsf{Z}^2 + c_3 \mathsf{Z}^3 + \cdots, \qquad |c_\nu| \lt \frac{M \cdot 2\sqrt{2}}{r_0^\nu} (\nu \geqq 1),</mrow>
+            </md>
+            so ist <m>G_1(\zeta)</m> der reelle Theil, <m>G_2(\zeta)</m> der mit <m>i</m> behaftete Theil, negativ genommen, der Function
+            <md>
+                <mrow>\frac{d(G + iH)}{d\zeta} = (c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots) \frac{d\mathsf{Z}}{d\zeta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hierin ist, wenn es sich um einen gewöhnlichen Randpunkt <m>\xi</m> handelt, <m>\mathsf{Z} = \zeta - \xi</m> zu setzen, wenn es sich um die Umgebung einer Ecke <m>\alpha</m> handelt
+            <md>
+                <mrow>\mathsf{Z} = \left(\frac{\zeta - \alpha}{\zeta - \beta}\right)^{\frac{1}{\lambda}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Der Differentialquotient von <m>G_1(\zeta)</m> sowohl, wie der von <m>G_2(\zeta)</m> nach irgend einer beliebigen Richtung <m>t</m> der <m>\zeta</m>-Ebene ist daher dem absoluten Werthe nach höchstens gleich
+            <md>
+                <mrow>\left|\frac{d^2(G + iH)}{d\zeta^2}\right| = \amp |2 \cdot 1 \cdot c_2 + 3 \cdot 2 \cdot c_3 \mathsf{Z} + 4 \cdot 3 \cdot c_4 \mathsf{Z}^2 + \cdots| \left|\frac{d\mathsf{Z}}{d\zeta}\right|^2</mrow>
+                <mrow>\amp + |c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots| \left|\frac{d^2\mathsf{Z}}{d\zeta^2}\right|.</mrow>
+            </md>
+            <!-- The Z of "indem man Z = ζ − ξ setzt" is set in the ordinary italic, not in the sans-serif form used everywhere else; kept as printed. -->
+            Daraus folgt, indem man <m>Z = \zeta - \xi</m> setzt, für die Umgebung eines gewöhnlichen Randpunktes, dass
+            <md>
+                <mrow>\left|\frac{\partial G_1}{\partial t}\right|, \ \left|\frac{\partial G_2}{\partial t}\right| \lt g_1,</mrow>
+            </md>
+            also
+            <md>
+                <mrow>|G_1(\xi') - G_1(\xi)| \lt \varepsilon g,</mrow>
+                <mrow>|G_2(\xi') - G_2(\xi)| \lt \varepsilon g</mrow>
+            </md>
+            ist, unter <m>g_1</m>, <m>g</m> angebbare endliche Grössen verstanden.
+        </p>
+        <p>
+            In der Umgebung einer Ecke ist
+            <md>
+                <mrow>\mathsf{Z} = \left(\frac{\zeta - \alpha}{\zeta - \beta}\right)^{\frac{1}{\lambda}} = r e^{i\varphi},</mrow>
+            </md>
+            <!-- page 217 (PDF 221) -->
+            <md>
+                <mrow>\left|\frac{d\mathsf{Z}}{d\zeta}\right|^2 \lt \frac{r^2}{\varrho^2} \cdot g_1,</mrow>
+                <mrow>\left|\frac{d^2\mathsf{Z}}{d\zeta^2}\right| \lt \frac{r}{\varrho^2} \cdot g_2,</mrow>
+                <mrow>r \leqq \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} \cdot g_3.</mrow>
+            </md>
+            <!-- Original: footnote *) on page 217, its mark printed in the display after "g₂" (before the comma); PreTeXt allows no footnote in mathematics, so it hangs here, after the display. --><fn xml:id="ritter-1895-fn-4">Wenn man <m>\lambda \gtrless 1</m> voraussetzt; der Fall einer parabolischen Ecke mit <m>\lambda = 1</m> erheischt andere Formeln, doch das Resultat bleibt dasselbe, wie im allgemeinen Fall.</fn>
+            und folglich
+            <md>
+                <mrow>\left|\frac{\partial G_1}{\partial t}\right|, \ \left|\frac{\partial G_2}{\partial t}\right| \lt \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g_4,</mrow>
+            </md>
+            und hiernach
+            <!-- As printed: "G₁'(ξ)" with a prime after the subscript in the first line; read at 600 dpi. -->
+            <md>
+                <mrow>|G_1(\xi') - G_1'(\xi)| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g,</mrow>
+                <mrow>|G_2(\xi') - G_2(\xi)| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g.</mrow>
+            </md>
+        </p>
+        <p>
+            Das Gesammtresultat der Betrachtungen dieses Paragraphen ist also folgendes:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s6-satz-4">
+            <statement>
+                <p>
+                    Für jeden Randpunkt <m>\xi</m>, der in nicht verschwindender angebbarer Entfernung von den Ecken liegt, lässt sich eine endliche Grösse <m>g</m> finden von der Art, dass
+                    <md>
+                        <mrow>\left|\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right| \lt \varepsilon g</mrow>
+                    </md>
+                    ist, für jeden in der Umgebung einer Ecke <m>\alpha</m> des Bereiches <m>S</m> mit einer Substitution von der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> in der Entfernung <m>\varrho</m> von derselben gelegenen Punkt <m>\xi</m> dagegen lässt sich eine endliche Grösse <m>g</m> angeben, so dass
+                    <!-- As printed: "∂s_ξ" in the last denominator; read at 600 dpi. -->
+                    <md>
+                        <mrow>\left|\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{\partial s_\xi}\right| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Auf die Besonderheiten, welche sich bei dem Beweise dieses Satzes für die Umgebung parabolischer Ecken einstellen, will ich hier der Kürze halber nicht eingehen.
+        </p>
+        <p>
+            Ich will nur noch kurz hinzufügen, was über die Werthe von <m>\frac{\partial G}{\partial n_\xi}</m> und <m>\frac{\partial G'}{\partial n_\xi}</m> in den auf die Bogenstücke <m>\sigma</m> bezüglichen Integralen zu sagen ist.
+        </p>
+        <p>
+            Längs eines solchen Bogenstückes ist, wie wir jetzt wissen,
+            <!-- page 218 (PDF 222) -->
+            <md>
+                <mrow>\frac{\partial G}{\partial n_\xi} \lt \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g,</mrow>
+            </md>
+            resp.
+            <md>
+                <mrow>\frac{\partial G'}{\partial n_\xi} \lt \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g_1',</mrow>
+            </md>
+            unter <m>\varrho</m> die Entfernung von der Ecke <m>\alpha</m> des Bereichs <m>S</m>, unter <m>\varrho'</m> diejenige von der Ecke <m>\alpha'</m> des Bereichs <m>S'</m> verstanden.
+        </p>
+        <p>
+            Nun besitzt <m>\varrho</m> sowohl wie <m>\varrho'</m> längs <m>\sigma</m> eine mit <m>\varepsilon</m> in der ersten Ordnung verschwindende angebbare obere sowohl als untere Grenze; indem man die erste oder die zweite einsetzt, je nachdem der Exponent positiv oder negativ ist, bekommt man
+            <md>
+                <mrow>\frac{\partial G}{\partial n_\xi} \lt \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g,</mrow>
+                <mrow>\frac{\partial G'}{\partial n_\xi} \lt \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g'</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="ritter-1895-s7">
+        <title>Abschätzung von <m>\Gamma</m> und <m>\frac{\partial\Gamma}{\partial n}</m></title>
+        <p>
+            Da sich für die Werthe von <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> als Function von <m>\xi</m> längs irgend einer die beiden Punkte <m>\zeta</m> und <m>\zeta_0</m> vermeidenden Curve eine obere Grenze des absoluten Werthes angeben lässt, so kann man auch <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> und <m>\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}</m> für Randpunkte <m>\xi</m> dem absoluten Werthe nach abschätzen. Es ergeben sich so ohne Weiteres die Sätze:
+        </p>
+        <!-- Original: 1) -->
+        <theorem xml:id="ritter-1895-s7-satz-1">
+            <title>1)</title>
+            <statement>
+                <p>
+                    Längs des ganzen Randes von <m>\Sigma</m>, sowohl längs der Stücke <m>s</m>, wie längs der Stücke <m>\sigma</m> lässt sich eine endliche Grösse <m>g</m> angeben, derart, dass überall
+                    <md>
+                        <mrow>\left|\Gamma^{\zeta\zeta_0}_{\xi\eta}\right| \lt g</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: 2) -->
+        <theorem xml:id="ritter-1895-s7-satz-2">
+            <title>2)</title>
+            <statement>
+                <p>
+                    Für jeden in angebbarer nicht unendlich kleiner Entfernung von der nächsten Ecke liegenden Randpunkt <m>\xi</m> lässt sich eine endliche Grösse <m>g</m> angeben, so dass
+                    <md>
+                        <mrow>\left|\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\right| \lt g</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es bleibt also nur noch übrig, auch für diejenigen Punkte <m>\xi</m> der Randcurven <m>s</m>, welche in der Umgebung von Ecken liegen, eine obere Grenze für <m>\frac{\partial\Gamma}{\partial n_\xi}</m> zu finden.
+        </p>
+        <p>
+            <!-- page 219 (PDF 223) -->
+            Wenn die Ecke <m>\alpha'</m> des Bereichs <m>S'</m> einem Cyklus angehört, so ergeben die Ecken des Cyklus, wenn man sie alle vermittelst der geeigneten Substitutionen an die Ecke <m>\alpha'</m> überträgt, dort zusammen einen Winkelraum, dessen Schenkelcurven <m>s</m> und <m>s'</m> durch die zur Ecke gehörige Substitution von der Amplitude <m>\lambda' 2\pi = (\lambda_1' + i\lambda_2') 2\pi</m> zusammengehören.
+        </p>
+        <p>
+            Führt man ebendieselbe Uebertragung bei dem Bereich <m>\Sigma</m> aus, so erhält man denselben Winkelraum mit derselben Zuordnung der Schenkel, nur dass der Scheitel des Winkels durch eine sehr enge Loxodrome abgestutzt ist, welche vom Punkte <m>\alpha'</m> eine mit <m>\varepsilon</m> in angebbarer Weise in der ersten Ordnung verschwindende Minimal- sowohl, wie Maximalentfernung besitzt.
+        </p>
+        <p>
+            Die Function
+            <md>
+                <mrow>\Xi = \left(\frac{\xi - \alpha'}{\xi - \beta'}\right)^{\frac{1}{\lambda}} = r e^{i\varphi}</mrow>
+            </md>
+            bildet diesen abgestutzten Winkelraum derart auf das Aeussere eines verschwindend kleinen Kreises ab, dass die abstutzende Loxodrome <m>\sigma</m> genau durch die volle Peripherie des kleinen Kreises wiedergegeben wird, und dass die beiden Schenkelcurven <m>s</m>, <m>s'</m> mit ihren entsprechenden Punkten in der <m>\Xi</m>-Ebene sich genau als die Ufer eines von dem kleinen Kreis nach aussen verlaufenden Einschnittes zusammenfügen.
+        </p>
+        <p>
+            Der Radius des kleinen Kreises, welcher aus der Loxodrome <m>\sigma</m> entsteht, heisse <m>r_1</m>; <m>r_1</m> verschwindet mit <m>\varepsilon</m> stetig in der Ordnung <m>\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}</m> mit angebbarem Coefficienten.
+        </p>
+        <p>
+            <m>\Gamma</m> muss nun, da es längs <m>s</m> und <m>s'</m> automorphe Grenzbedingungen befriedigt, eine Entwicklung folgender Art gestatten:
+            <md>
+                <mrow>\Gamma = \Re(\cdots + c_{-2} \Xi^{-2} + c_{-1} \Xi^{-1} + c_0 + c_1 \Xi + c_2 \Xi^2 + \cdots + c \log \Xi),</mrow>
+            </md>
+            oder, wenn ich <m>c_\nu = a_\nu + i b_\nu</m> schreibe:
+            <!-- As printed: "a₂r² cos φ" (not cos 2φ) at the end of the first line; read at 600 dpi.  The two series are set one over the other after "Γ =", as written here with a matrix. -->
+            <md>
+                <mrow>\Gamma = \begin{matrix} \cdots + a_{-2} r^{-2} \cos 2\varphi + a_{-1} r^{-1} \cos\varphi + a_0 + a_1 r \cos\varphi + a_2 r^2 \cos\varphi + \cdots \\ \cdots + b_{-2} r^{-2} \sin 2\varphi + b_{-1} r^{-1} \sin\varphi \qquad - b_1 r \sin\varphi - b_2 r^2 \sin 2\varphi + \cdots \\ + a \log r - b \varphi. \end{matrix}</mrow>
+            </md>
+            Dabei muss wegen <m>\left(\frac{\partial\Gamma}{\partial r}\right)_{r = r_1} = 0</m>
+            <md>
+                <mrow>a_{-\nu} = a_\nu \cdot r_1^{2\nu}, \quad b_{-\nu} = -b_\nu r_1^{2\nu}, \quad a = 0</mrow>
+            </md>
+            und wegen der automorphen Randbedingungen <m>b = 0</m> sein.
+        </p>
+        <p>
+            Bedeutet <m>r = r_0</m>, wie in <xref ref="ritter-1895-s5" text="custom">§ 5</xref>, eine Loxodrome, welche von dem Bereich die Ecke sammt einer endlichen Umgebung, doch ohne eine weitere Ecke und ohne einen Unstetigkeitspunkt <m>\zeta</m> oder <m>\zeta_0</m> der Function
+            <!-- page 220 (PDF 224) -->
+            <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> abschneidet, und bedeutet <m>\bar{\Gamma}</m> die Werthe von <m>\Gamma</m> als Function von <m>\xi</m> längs dieser Curve, so ist
+            <md>
+                <mrow>a_0 = \frac{1}{2\pi} \int_0^{2\pi} \bar{\Gamma} \cdot d\varphi, \qquad \begin{aligned} a_\nu r_0^\nu + a_{-\nu} r_0^{-\nu} \amp= \frac{1}{\pi} \int_0^{2\pi} \bar{\Gamma} \cos\nu\varphi \cdot d\varphi, \\ -b_\nu r_0^\nu + b_{-\nu} r_0^{-\nu} \amp= \frac{1}{\pi} \int_0^{2\pi} \bar{\Gamma} \sin\nu\varphi \cdot d\varphi. \end{aligned}</mrow>
+            </md>
+            Hieraus folgen die Ungleichungen:
+            <md>
+                <mrow>|a_0| \lt M, \qquad \begin{aligned} |a_\nu|, |b_\nu| \amp\lt \frac{2M}{r_0^\nu} \cdot \frac{1}{1 + \left(\frac{r_1}{r_0}\right)^{2\nu}} \lt \frac{2M}{r_0^\nu}, \\ |a_{-\nu}|, |b_{-\nu}| \amp\lt \frac{2M}{r_0^\nu} \cdot \frac{r_1^{2\nu}}{1 + \left(\frac{r_1}{r_0}\right)^{2\nu}} \lt \frac{2M}{r_0^\nu} \cdot r_1^{2\nu}, \end{aligned}</mrow>
+            </md>
+            und hieraus für <m>\nu \geqq 1</m>:
+            <md>
+                <mrow>|c_\nu| \lt \frac{M \cdot 2\sqrt{2}}{r_0^\nu}, \qquad |c_{-\nu}| \lt \frac{M \cdot 2\sqrt{2}}{r_0^\nu} \cdot r_1^{2\nu}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nun ist, unter <m>\partial t</m> eine Differentiation in irgend einer beliebigen Richtung verstanden:
+            <md>
+                <mrow>\left|\frac{\partial\Gamma}{\partial t}\right| \leqq |\cdots - 2c_{-2} \Xi^{-3} - c_{-1} \Xi^{-2} + c_1 + 2c_2 \Xi + \cdots| \cdot \left|\frac{d\Xi}{d\xi}\right|.</mrow>
+            </md>
+            Für <m>\left|\frac{d\Xi}{d\xi}\right|</m> findet man, wie früher, eine obere Grenze
+            <!-- The subscripts of the λ' in the denominator of the exponent are blurred on the page (they look alike); read as λ₁', λ₂' as in the other bounds. -->
+            <md>
+                <mrow>\left|\frac{d\Xi}{d\xi}\right| \lt \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g,</mrow>
+            </md>
+            unter <m>\varrho'</m> den Abstand von der Ecke <m>\alpha'</m> verstanden, und wenn man dies, sowie die für <m>c_\nu</m>, <m>c_{-\nu}</m> angegebenen Ungleichungen benutzt, wird
+            <!-- As printed: (1 + r/r₀)² in the second line, (1 − r/r₀)² in the next display. -->
+            <md>
+                <mrow>\left|\frac{\partial\Gamma}{\partial t}\right| \amp\lt M \cdot g \cdot 2\sqrt{2} \left(\cdots + \frac{2r_1^4}{r_0^2 r^3} + \frac{r_1^2}{r_0 r^2} + \frac{1}{r_0} + \frac{2r}{r_0^2} + \cdots\right) \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1}</mrow>
+                <mrow>\amp = \frac{M \cdot g \cdot 2\sqrt{2}}{r_0} \left(\frac{1}{\left(1 + \frac{r}{r_0}\right)^2} + \frac{\left(\frac{r_1}{r}\right)^2}{\left(1 - \frac{r_1^2}{r_0 r}\right)^2}\right) \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1}.</mrow>
+            </md>
+            Da für das ganze in Betracht kommende Gebiet <m>r \geqq r_1</m> ist, so kann ich auch schreiben
+            <md>
+                <mrow>\left|\frac{\partial\Gamma}{\partial t}\right| \lt \frac{M g 2\sqrt{2}}{r_0} \left(\frac{1}{\left(1 - \frac{r}{r_0}\right)^2} + \frac{1}{\left(1 - \frac{r_1}{r_0}\right)^2}\right) \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Ich kann nun gewiss <m>\varepsilon</m> so klein annehmen, dass <m>r_1</m>, welches ja
+            <!-- page 221 (PDF 225) -->
+            mit <m>\varepsilon</m> stetig verschwindet, <m>\lt \frac{1}{2} r_0</m> ist. Beschränke ich mich überdies nur auf die jedenfalls endliche Umgebung der Ecke, welche durch <m>r_1 \leqq r \leqq \frac{1}{2} r_0</m> repräsentirt ist, so wird der Klammerausdruck <m>\lt 8</m>, und man bekommt
+            <md>
+                <mrow>\left|\frac{\partial\Gamma}{\partial t}\right| \lt \frac{M \cdot g \cdot 16\sqrt{2}}{r_0} \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1},</mrow>
+            </md>
+            womit wir schliesslich den Satz gewonnen haben:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s7-satz-3">
+            <statement>
+                <p>
+                    In der Nähe einer Ecke <m>\alpha'</m> mit der Amplitude <m>\lambda' 2\pi = (\lambda_1' + i\lambda_2') 2\pi</m> des Bereichs <m>S'</m> d. h. längs der Curven <m>\sigma</m> und in ihrer Nachbarschaft lässt sich immer eine endliche Grösse <m>g</m> angeben von der Art, dass
+                    <md>
+                        <mrow>\left|\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\right| \lt \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g</mrow>
+                    </md>
+                    ist, unter <m>\varrho'</m> die Entfernung des Punktes <m>\xi</m> von der Ecke des Bereichs <m>S'</m> verstanden.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="ritter-1895-s8">
+        <title>Abschätzung des Integrals</title>
+        <p>
+            Wir haben jetzt alle Mittel zusammen, um das auf <xref ref="ritter-1895-eq-integral-s207" text="custom">Seite 207</xref> aufgestellte Integral für <m>\delta(\zeta)</m> abschätzen zu können.
+        </p>
+        <p>
+            Wir theilen das Gesammtintegral in eine Summe einzelner Theilintegrale
+            <md>
+                <mrow>\delta = \delta_0 + \delta_1 + \delta_2 + \cdots + \delta_n,</mrow>
+            </md>
+            so dass der Integrationsweg für <m>\delta_0</m> alle solchen Randpunkte umfasst, welche weiter als in einer gewissen endlichen, wenn auch beliebig kleinen Entfernung von den Ecken liegen, während <m>\delta_1, \delta_2, \ldots \delta_n</m> immer nur die Umgebung je einer einzelnen Ecke umfassen.
+        </p>
+        <p>
+            Im Integral <m>\delta_0</m>, welches keine auf die Curvenstücke <m>\sigma</m> bezüglichen Elemente enthält, ist nach den Ergebnissen der Paragraphen <xref first="ritter-1895-s5" last="ritter-1895-s7" text="custom">5<ndash/>7</xref> der Integrand seinem absoluten Werthe nach durchweg <m>\lt \varepsilon g</m>, unter <m>g</m> eine angebbare endliche Grösse verstanden. Da man auch die Länge des Integrationsweges als endlich voraussetzen kann <mdash/> denn ein Hindurchziehen der Begrenzung von <m>S</m> durch <m>\infty</m> kann man immer, sei es durch erlaubte Abänderung, sei es durch eine lineare Transformation vermeiden <mdash/> so ist damit der Satz bewiesen:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s8-satz-1">
+            <statement>
+                <p>
+                    Es lässt sich stets eine endliche Grösse <m>g_0</m> angeben, so dass
+                    <md>
+                        <mrow>|\delta_0| \lt \varepsilon g_0</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 222 (PDF 226) -->
+            Nunmehr betrachten wir genauer den Theil des Integrals <m>\delta</m>, welcher sich auf die Umgebung einer einzelnen Ecke bezieht, z. B. das Integral <m>\delta_1</m>.
+        </p>
+        <p>
+            Die Begrenzung von <m>\Sigma</m> in der Umgebung der Ecke <m>\alpha_1</m> besteht aus einem kleinen Curvenstück <m>\sigma</m>, dessen Länge mit <m>\varepsilon</m> in der ersten Ordnung verschwindet, und aus zwei seitlichen Curven <m>s</m>, <m>s'</m> von endlicher Länge, von denen beide oder eine oder auch keine die Benennung <m>s</m> (die anderen <m>s'</m>) tragen.
+        </p>
+        <p>
+            Achten wir zuerst auf denjenigen Theil des Integrals <m>\delta_1</m>, der sich auf das unendlich kleine Curvenstück <m>\sigma</m> bezieht!
+        </p>
+        <p>
+            Hier ist nach <xref ref="ritter-1895-s6" text="custom">§ 6</xref>
+            <md>
+                <mrow>\frac{\partial G}{\partial n_\xi} \lt \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} g_1, \quad \frac{\partial G'}{\partial n_\xi} \lt \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g_1',</mrow>
+                <mrow>\Gamma^{\zeta\zeta_0}_{\xi\eta} \lt g_2</mrow>
+            </md>
+            und also, da
+            <md>
+                <mrow>\sigma \lt \varepsilon g_3</mrow>
+            </md>
+            ist,
+            <!-- The subscripts of λ in these small exponents are at the limit of the scan; read as λ₁, λ₂ as in the bounds they come from. -->
+            <md>
+                <mrow>\left|\frac{1}{2\pi} \int \frac{\partial G}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, d\sigma_\xi\right| \lt \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} \cdot \frac{g_1 g_2 g_3}{2\pi},</mrow>
+                <mrow>\left|\frac{1}{2\pi} \int \frac{\partial G'}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, d\sigma_\xi\right| \lt \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} \cdot \frac{g_1' g_2 g_3}{2\pi}.</mrow>
+            </md>
+            Längs der Curven <m>s</m>, falls solche von der Ecke überhaupt auslaufen, ist, unter <m>\varrho</m> die Entfernung von der Ecke <m>\alpha_1</m> des Bereichs <m>S</m>, unter <m>\varrho'</m> die Entfernung von der Ecke <m>\alpha_1'</m> des Bereichs <m>S'</m> verstanden:
+            <md>
+                <mrow>|G(\xi') - G(\xi)| \lt \varepsilon \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g_1, \quad \left|\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g_1'.</mrow>
+                <mrow>\left|\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\right| \lt \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g_2, \qquad \left|\Gamma^{\zeta\zeta_0}_{\xi\eta}\right| \lt g_2',</mrow>
+            </md>
+            folglich
+            <md>
+                <mrow>\left|\frac{1}{2\pi} \int \bigl(G(\xi') - G(\xi)\bigr) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi\right| \lt \frac{g_1 g_2}{2\pi} \cdot \varepsilon \int \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot ds,</mrow>
+                <mrow>\left|\frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta}\, ds_\xi\right| \lt \frac{g_1' g_2'}{2\pi} \cdot \varepsilon \int \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot ds.</mrow>
+            </md>
+            Wir müssen nun behufs Abschätzung dieser Integrale <m>\varrho</m>, <m>\varrho'</m>, <m>ds</m> in Beziehung zu einander setzen.
+        </p>
+        <p>
+            Die Curven <m>s</m> sind noch in hohem Grade willkürlich, da wir sie innerhalb weiter Grenzen beliebig verzerren dürfen, wenn wir nur
+            <!-- page 223 (PDF 227) -->
+            auch die Curven <m>s'</m> in entsprechender Weise verzerren. Wir können z. B. unbeschadet der Allgemeinheit voraussetzen, dass die Curven <m>s</m> innerhalb der ganzen für <m>\delta_1</m> in Betracht kommenden Umgebung der Ecken <m>\alpha_1</m>, <m>\alpha_1'</m> geradlinig genau auf den Punkt <m>\alpha_1'</m> zustreben, so dass man geradezu
+            <md>
+                <mrow>\varrho' = s</mrow>
+            </md>
+            setzen kann.
+        </p>
+        <p>
+            Es sei nun <m>\varepsilon\varrho_0</m> die Entfernung der Punkte <m>\alpha_1</m> und <m>\alpha_1'</m>, welche ja mit <m>\varepsilon</m> mindestens in der ersten Ordnung verschwindet.
+        </p>
+        <p>
+            Man kann dann die Abstutzungscurve <m>\sigma</m> unbeschadet der Forderung, dass sie mit <m>\varepsilon</m> in der ersten Ordnung verschwinde, jedenfalls so weit wählen, dass sie sich der Ecke <m>\alpha_1'</m> des Bereichs <m>S'</m> höchstens bis auf die Entfernung <m>2 \cdot \varepsilon\varrho_0</m> nähert, so dass also
+            <md>
+                <mrow>s = \varrho' \geqq 2\varepsilon\varrho_0</mrow>
+            </md>
+            bleibt. Dann ist auch längs des ganzen Integrationsweges:
+            <md>
+                <mrow>\frac{1}{2} s \leqq \varrho' - \varepsilon\varrho_0 \leqq \varrho \leqq \varrho' + \varepsilon\varrho_0 \leqq \frac{3}{2} s.</mrow>
+            </md>
+        </p>
+        <p>
+            In unsere Integrale werden wir also jetzt unbeschadet der Richtigkeit der angegebenen Ungleichungen statt <m>\varrho'</m> den Buchstaben <m>s</m> und statt <m>\varrho</m> entweder <m>\frac{1}{2} s</m> oder <m>\frac{3}{2} s</m> einführen können, je nachdem der Exponent von <m>\varrho</m> in dem betreffenden Integral negativ oder positiv ist. Ausserdem kann ich die Integration, auch wenn der kleinste Werth von <m>s</m> grösser als <m>2\varepsilon\varrho_0</m> sein sollte, doch von <m>2\varepsilon\varrho_0</m> an erstrecken, da hierdurch nur positive Elemente zu den Integralen hinzukommen, welche die Ungleichungen nicht stören. Ist <m>s_1</m> der grösste Werth von <m>s</m>, eine jedenfalls angebbare endliche Grösse, so gehen mithin die rechten Seiten unserer Ungleichungen in jedem Fall in Ausdrücke folgender Art über:
+            <md>
+                <mrow>g \cdot \varepsilon \int_{\varepsilon \cdot 2\varrho_0}^{s_1} s^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 2}\, ds,</mrow>
+                <mrow>g' \cdot \varepsilon \int_{\varepsilon \cdot 2\varrho_0}^{s_1} s^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2}\, ds.</mrow>
+            </md>
+        </p>
+        <p>
+            Für die Ausführung der Integration sind drei Fälle zu unterscheiden:
+            <!-- As printed: the numerator of the third fraction in case 1) is λ₁ without a prime (λ₁' in cases 2) and 3)); read at 600 dpi.  The relation sign in case 1) is ≷ (> over <). -->
+            <md>
+                <mrow>\text{1)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \gtrless 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1}{\lambda_1'^2 + \lambda_2'^2} \gtrless 1,</mrow>
+                <mrow>\text{2)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} = 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} \gt 1,</mrow>
+                <mrow>\text{3)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \lt 1, \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} = 1,</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 224 (PDF 228) -->
+            Im Falle 1) erhält man Ausdrücke der Gestalt:
+            <md>
+                <mrow>g_1 \varepsilon + g_2 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}},</mrow>
+                <mrow>g_1' \varepsilon + g_2' \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}},</mrow>
+            </md>
+            im Falle 2):
+            <md>
+                <mrow>g_1 \varepsilon + g_2 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}},</mrow>
+                <mrow>g_1' \varepsilon + g_2' \varepsilon \log\frac{1}{\varepsilon},</mrow>
+            </md>
+            im Falle 3):
+            <md>
+                <mrow>g_1 \varepsilon + g_2 \varepsilon \log\frac{1}{\varepsilon},</mrow>
+                <mrow>g_1' \varepsilon + g_2' \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die beiden Ausdrücke hat man jedesmal zu addiren und noch die von dem Curvenstück <m>\sigma</m> herrührenden Ausdrücke:
+            <md>
+                <mrow>g_3 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}}, \quad g_3' \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}}</mrow>
+            </md>
+            hinzuzufügen. Man findet so Summen folgender Art:
+            <md>
+                <mrow>\text{1)} \quad g_1 \varepsilon + g_2 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} + g_3 \cdot \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} + g_4 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}},</mrow>
+                <mrow>\text{2)} \quad g_1 \varepsilon + g_2 \cdot \varepsilon \log\frac{1}{\varepsilon} + g_3 \cdot \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} + g_4 \cdot \varepsilon^{1 + \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}},</mrow>
+                <mrow>\text{3)} \quad g_1 \varepsilon + g_2 \cdot \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} + g_3 \cdot \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} + g_4 \cdot \varepsilon \log\frac{1}{\varepsilon}.</mrow>
+            </md>
+        </p>
+        <p>
+            Man sieht, dass in jedem der drei Fälle <m>\delta_1</m> mit <m>\varepsilon</m> stetig verschwindet, da ja der Fall eines hyperbolischen Zipfels, in dem allein <m>\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}</m> verschwinden könnte, ausgeschlossen wird.
+        </p>
+        <p>
+            Die Ordnung des Verschwindens von <m>\delta_1</m> wird durch den kleinsten der Exponenten von <m>\varepsilon</m> in obigen Ausdrücken gegeben, wobei die Ordnung von <m>\varepsilon \log\frac{1}{\varepsilon}</m> immer niedriger als 1, aber höher als jeder echte Bruch zu zählen ist. Berücksichtigt man, dass <m>\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}</m> und <m>\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}</m> nur beliebig wenig von einander verschieden sind, so ergeben sich folgende drei Fälle als möglich:
+            <md>
+                <mrow>\text{a)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \gt 1\colon \amp \quad |\delta_1| \lt \varepsilon g;</mrow>
+                <mrow>\text{b)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} = 1\colon \amp \quad |\delta_1| \lt \varepsilon \log\frac{1}{\varepsilon} \cdot g \quad \text{oder} \quad \lt \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} \cdot g,</mrow>
+                <mrow>\amp \quad \text{je nachdem } \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} \geqq 1 \quad \text{oder} \lt 1 \text{ ist:}</mrow>
+                <!-- page 225 (PDF 229) -->
+                <mrow>\text{c)} \quad \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \lt 1\colon \amp \quad |\delta_1| \lt \varepsilon^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2}} \cdot g \quad \text{oder} \quad \lt \varepsilon^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2}} \cdot g,</mrow>
+                <mrow>\amp \quad \text{je nachdem } \frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} \geqq \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \quad \text{oder} \quad \lt \frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} \quad \text{ist.}</mrow>
+            </md>
+        </p>
+        <p>
+            Auf diese Weise kann man zu jedem der Bestandtheile <m>\delta_0, \delta_1, \delta_2, \ldots \delta_m</m> von <m>\delta</m> die Ordnung des Verschwindens mit <m>\varepsilon</m> und eine obere Grenze für den absoluten Werth des Coefficienten des Verschwindens angeben. Die niedrigste Ordnung, die dabei herauskommt, ist die Ordnung von <m>\delta</m> selbst.
+        </p>
+        <p>
+            Das Schlussresultat dieser ganzen Betrachtung ist daher folgendes:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s8-schlussresultat">
+            <statement>
+                <p>
+                    <!-- As printed: "e^μ" with an italic Latin e (the ε of "ε log 1/ε" in the same line is the Greek letter); read at 600 dpi. -->
+                    Wird ein Fundamentalbereich <m>S</m> um unendlich kleine Grössen von der Ordnung <m>\varepsilon</m> abgeändert, so ändert sich ein Elementarpotential <m>G_\xi^\zeta</m>, dessen Unstetigkeitsstelle <m>\xi</m> im Innern des Bereichs in angebbarer Entfernung vom Rande liegt und bei der Abänderung sammt der Art des Unendlichwerdens festgehalten wird, in jedem im Innern des Bereichs in angebbarer Entfernung vom Rande gelegenen Punkte <m>\zeta</m> um weniger als eine kleine Grösse <m>e^\mu \cdot g \bigl(\text{ev. } \varepsilon \log\frac{1}{\varepsilon} \cdot g\bigr)</m>, worin <m>\mu</m> und <m>g</m> durch eine endliche Anzahl von Schritten abschätzbare den Ungleichungen
+                    <md>
+                        <mrow>0 \lt \mu \leqq 1, \qquad 0 \lt g \lt +\infty</mrow>
+                    </md>
+                    genügende Zahlen sind.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 9. -->
+    <section xml:id="ritter-1895-s9">
+        <title>Stetigkeit der automorphen Functionen</title>
+        <p>
+            Von hier aus ist es nun ein Leichtes, die stetige Aenderung auch der automorphen Functionen bei Aenderung des Fundamentalbereichs zu beweisen.
+        </p>
+        <p>
+            Zuerst kann man sofort die über die Lage der Punkte <m>\xi</m>, <m>\zeta</m> gemachten Einschränkungen, dass beide im Innern von <m>S</m> in angebbarer Entfernung vom Rande liegen sollten, als unwesentlich beseitigen.
+        </p>
+        <p>
+            Liege nämlich <m>\zeta</m> oder <m>\xi</m> auf dem Rande von <m>S</m>, aber nicht in unmittelbarer Nähe einer Ecke, so bedenke man, dass ja der Rand des Fundamentalbereichs noch sehr willkürlich ist, indem man jede Randcurve innerhalb weiter Grenzen verzerren kann, wenn man nur mit der zugeordneten Randcurve die entsprechende Verzerrung vornimmt. Durch solche <q>erlaubte Abänderung</q> des Bereichs kann man immer bewirken, dass sowohl <m>\zeta</m> wie <m>\xi</m> im Innern des Bereichs in angebbarer Entfernung vom Rande liegt.
+        </p>
+        <p>
+            Liegt ferner <m>\zeta</m> in unmittelbarer Nähe einer singulären Ecke des Bereichs <m>S</m>, so führt das im 1. Theil S. 535<!-- XREF: Theil I (Math. Ann. Bd. 45), page 535, not in this book --> angegebene Verfahren ebenfalls zum Beweise der Stetigkeit von <m>G_\xi^\zeta</m> in einem solchen Punkte <m>\zeta</m>.
+            <!-- page 226 (PDF 230) -->
+            Nur der Unstetigkeitsstelle <m>\xi</m> muss man im Allgemeinen die Beschränkung auferlegen, in endlicher angebbarer Entfernung von jeder Ecke zu bleiben, da man sonst die Definition von <m>G_\xi^\zeta</m> noch etwas modificiren müsste. Für meine Zwecke ist dies aber nicht nöthig, da ich <m>\xi</m> nicht in eine solche Ecke rücken zu lassen brauche.
+        </p>
+        <p>
+            Ferner beweist man leicht aus dem automorphen Verhalten von <m>G_\xi^\zeta</m>, wie im 1. Theil § 19<!-- XREF: Theil I (Math. Ann. Bd. 45), § 19, not in this book -->, dass <m>G_\xi^\zeta</m> auch in jedem Punkte <m>\zeta</m> eines solchen Bereiches im Netz, den man von dem Ausgangsbereiche <m>S</m> aus mit Durchsetzung einer endlichen Anzahl von Bereichen erreicht, sich stetig ändert; nur mit Ausnahme der mit <m>\xi</m> congruenten Unstetigkeitspunkte von <m>G_\xi^\zeta</m>, in denen die Stetigkeit der Abänderung ungleichmässig wird.
+        </p>
+        <p>
+            Ferner zeigt man, dass das zu <m>G_\xi^\zeta</m> conjugirte Potential <m>H_\xi^\zeta</m>, welches aus <m>G</m> durch eine Quadratur herzustellen ist, sich in jedem Punkte, der nicht mit <m>\xi</m> congruent ist, stetig ändert, dass also auch das normirte Integral zweiter Gattung
+            <md>
+                <mrow>Y_\xi^\zeta = G_\xi^\zeta + i H^{\xi\zeta},</mrow>
+            </md>
+            sowie die Perioden desselben sich stetig ändern.
+        </p>
+        <p>
+            Hieraus folgt wieder, dass die durch Integration aus <m>Y_\xi^\zeta</m> herzustellenden normirten Integrale erster und dritter Gattung, sowie deren Perioden sich stetig ändern.
+        </p>
+        <p>
+            Endlich kann man beliebig viele automorphe Functionen, sei es aus Integralen <m>Y_\xi^\zeta</m> allein, sei es aus diesen und aus Integralen erster Gattung, linear zusammensetzen, indem man nur die Zusammensetzungscoefficienten bestimmten mit den Perioden gebildeten linearen Gleichungen unterwirft; da die Coefficienten dieser linearen Gleichungen nach dem Bisherigen sich stetig ändern, so kann man die ihnen zu unterwerfenden Zusammensetzungscoefficienten der automorphen Functionen, und also auch die automorphen Functionen selbst so einrichten, dass sie sich bei stetiger Abänderung des Bereichs stetig abändern.
+        </p>
+        <p>
+            Hat man dies erst für irgend zwei automorphe Functionen <m>x</m>, <m>y</m> nachgewiesen, durch welche sich alle übrigen rational ausdrücken, so ist dasselbe damit für das ganze System automorpher Functionen nachgewiesen.
+        </p>
+        <p>
+            Auf die Beweise dieser Sätze brauche ich hier nicht nochmals einzugehen, da die Betrachtungen des 1. Theils § 19 ff.<!-- XREF: Theil I (Math. Ann. Bd. 45), § 19 ff., not in this book --> sich fast ungeändert auf den vorliegenden allgemeinen Fall übertragen. Ich will nur das Resultat noch einmal kurz zusammenstellen:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s9-satz">
+            <statement>
+                <p>
+                    Man kann die willkürlichen Constanten in allen automorphen Functionen und Integralen eines Fundamentalbereichs <m>S</m> so einrichten, dass sich die Functionen und Integrale bei stetiger Abänderung des
+                    <!-- page 227 (PDF 231) -->
+                    Bereichs in jedem Punkte <m>\zeta</m>, der in angebbarer Entfernung von jedem Unstetigkeitspunkt der betreffenden Functionen liegt, stetig ändern.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Damit habe ich das Ziel erreicht, welches ich mir in dieser Arbeit gesteckt hatte. In den nächsten Paragraphen will ich nur noch anhangsweise einerseits auf den wichtigsten Specialfall, den der gewöhnlichen Riemann'schen Fläche, besonders eingehen, andererseits untersuchen, was für Verhältnisse sich bei gewissen besonders häufig vorkommenden Ausartungen eines Fundamentalbereichs einstellen, ob bei einer solchen Ausartung des Bereichs das Functionensystem sich noch stetig ändert oder nicht.
+        </p>
+    </section>
+
+    <!-- Original: § 10. -->
+    <section xml:id="ritter-1895-s10">
+        <title>Specialfall der geschlossenen Riemann'schen Fläche</title>
+        <p>
+            Die vorstehenden Betrachtungen finden wohl ihre wichtigste Anwendung auf die geschlossenen Riemann'schen Flächen mit endlicher Zahl von Blättern und von Verzweigungspunkten. Hier heisst der Satz:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s10-satz">
+            <statement>
+                <p>
+                    Wenn man die Verzweigungspunkte einer Riemann'schen Fläche mit endlicher Zahl von Blättern und von Verzweigungspunkten continuirlich wandern lässt, so ändern sich die zugehörigen algebraischen Functionen und Abel'schen Integrale jedenfalls so lange stetig, als nicht mehrere Verzweigungspunkte zusammenrücken.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Beweis dieses Satzes ist zwar in dem Beweis des allgemeinen Satzes bereits enthalten; doch ist es der Mühe werth, zu sehen, wie sich hier die allgemeinen Methoden vereinfachen; auch kann man in Folge dieser Vereinfachungen weiter durchdringen, insbesondere kann man die Ordnung der Aenderung mit der Aenderung der Verzweigungspunkte schärfer bestimmen, als es mir im allgemeinen Fall bisher möglich gewesen ist.
+        </p>
+        <p>
+            <m>S</m> möge die ursprüngliche, <m>S'</m> die abgeänderte Fläche sein. Irgend ein Verzweigungspunkt <m>\alpha</m> sei von dem entsprechenden Verzweigungspunkt <m>\alpha'</m> der Fläche <m>S'</m> um nicht mehr als <m>\varepsilon</m>, bestimmter gesagt, um <m>2\vartheta\varepsilon</m> <m>\left(0 \leqq \vartheta \leqq \frac{1}{2}\right)</m> entfernt.
+        </p>
+        <p>
+            Den Vergleichsbereich <m>\Sigma</m> construire ich, indem ich immer um den Mittelpunkt der zwei Punkte <m>\alpha</m>, <m>\alpha'</m> verbindenden Strecke <m>2\vartheta\varepsilon</m> als Centrum eine Kreislinie <m>\sigma</m> vom Radius <m>\varepsilon</m> construire, welche sich sowohl auf <m>S</m>, wie auf <m>S'</m> nach <m>\lambda</m>-maliger Umlaufung schliesst, unter <m>\lambda</m> die Zahl der in <m>\alpha</m> bezw. <m>\alpha'</m> zusammenhängenden Blätter verstanden. Das Innere dieser Kreislinie denke ich mir von <m>S</m> oder <m>S'</m> ausgeschnitten, und der übrig bleibende Bereich ist dann <m>\Sigma</m>.
+        </p>
+        <p>
+            Das Integral von <xref ref="ritter-1895-eq-integral-s207" text="custom">S. 207</xref> reducirt sich jetzt auf
+            <md>
+                <mrow>G^\zeta_{\zeta_0} - G'^\zeta_{\zeta_0} = \sum \frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n_\xi} - \frac{\partial G'}{\partial n_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta} \cdot d\sigma_\xi.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 228 (PDF 232) -->
+            Da die Minimalentfernung <m>(1 - \vartheta)\varepsilon</m> der Kreislinie <m>\sigma</m> von <m>\alpha</m> sowohl wie von <m>\alpha'</m> mit <m>\varepsilon</m> in angebbarer Weise in der ersten Ordnung verschwindet, so lässt sich eine endliche Zahl <m>g</m> bezw. <m>g'</m> angeben derart, dass längs der ganzen einzelnen Kreislinie
+            <md>
+                <mrow>\left|\frac{\partial G}{\partial n}\right| \lt g \cdot \varepsilon^{\frac{1}{\lambda} - 1}, \qquad \left|\frac{\partial G'}{\partial n}\right| \lt g' \cdot \varepsilon^{\frac{1}{\lambda} - 1}</mrow>
+            </md>
+            ist; ferner lässt sich eine Grösse <m>g''</m> angeben, so dass <m>\Gamma \lt g''</m> ist. Es ist dann das von der einzelnen Kreislinie herrührende Integral dem absoluten Werthe nach
+            <md>
+                <mrow>\lt g'' (g + g') \cdot \lambda \cdot \varepsilon^{\frac{1}{\lambda}}.</mrow>
+            </md>
+            In gleicher Weise findet man für jedes der auf die einzelnen Kreislinien <m>\sigma</m> bezüglichen Integrale eine obere Grenze des absoluten Werthes, und wenn man alle zusammenfasst, erhält man den Satz:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s10-satz-2">
+            <statement>
+                <p>
+                    Wenn <m>\lambda</m> die grösste Zahl von Blättern ist, die in einem variablen Verzweigungspunkt zusammenhängen, so lässt sich stets eine endliche Grösse <m>g</m> angeben, von der Art, dass für jede beliebige Lage des Punktes <m>\zeta</m> in der Fläche
+                    <md>
+                        <mrow>|G - G'| \lt g \cdot \varepsilon^{\frac{1}{\lambda}}</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Der Satz gilt für jede beliebige Lage des Punktes <m>\zeta</m>, auch wenn man <m>\zeta</m> in einen Verzweigungspunkt der Fläche <m>S</m> oder <m>S'</m> wandern lässt. Bezüglich <m>\xi</m> dagegen mag, um Complicationen zu vermeiden, an der Beschränkung festgehalten werden, dass es in angebbarer Entfernung vom nächsten Verzweigungspunkt liege.
+        </p>
+        <p>
+            Wenn wir hier als obere Grenze für <m>|G - G'|</m> eine Grösse finden, welche mit <m>\varepsilon</m> in der Ordnung <m>\frac{1}{\lambda}</m> verschwindet, so ist damit natürlich nur eine untere Grenze für die Ordnung des Verschwindens von <m>G - G'</m> gegeben. In der That ist zu vermuthen, dass <m>G - G'</m> in solchen Punkten <m>\zeta</m>, die in angebbarer Entfernung vom nächsten Verzweigungspunkt liegen, mit <m>\varepsilon</m> in der ersten Ordnung verschwindet. Nur die grosse Umständlichkeit der Betrachtung hat mich im allgemeinen Fall verhindert, diese Frage nach der genauen Ordnungsbestimmung von <m>G - G'</m> weiter zu verfolgen. Um so wesentlicher ist es, wenigstens in dem vorliegenden einfacheren Fall die Frage nach der Ordnung von <m>G - G'</m> vollständig beantworten zu können.
+        </p>
+        <p>
+            Wenn <m>\alpha</m> bezw. <m>\alpha'</m> eine Ecke mit der höchsten Zahl <m>\lambda</m> daselbst zusammenhängender Blätter ist, so wird die Ordnung von <m>G - G'</m> gewiss nicht niedriger sein, als die desjenigen Integrals
+            <md>
+                <mrow>\frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n} - \frac{\partial G'}{\partial n}\right) \Gamma \cdot d\sigma,</mrow>
+            </md>
+            <!-- page 229 (PDF 233) -->
+            welches sich nur auf die Kreislinie <m>\sigma</m> um <m>\alpha</m>, <m>\alpha'</m> bezieht. Dieses Integral ist also näher zu untersuchen.
+        </p>
+        <p>
+            Es sei <m>\alpha</m> der Mittelpunkt eines Polarcoordinatensystems <m>r</m>, <m>\varphi</m> <m>\alpha'</m> derjenige eines Systems <m>r'</m>, <m>\varphi'</m>, und zwar so, dass die Axe <m>\varphi = 0</m> bezw. <m>\varphi' = 0</m> die Richtung der Strecke von <m>\alpha'</m> nach <m>\alpha</m> hat. Dann gelten Entwicklungen folgender Art:
+            <md>
+                <mrow>G = \amp a_0 + a_1 r^{\frac{1}{\lambda}} \cos\frac{\varphi}{\lambda} + a_2 r^{\frac{2}{\lambda}} \cos\frac{2\varphi}{\lambda} + a_3 r^{\frac{3}{\lambda}} \cos\frac{3\varphi}{\lambda} + \cdots</mrow>
+                <mrow>\amp + b_1 r^{\frac{1}{\lambda}} \sin\frac{\varphi}{\lambda} + b_2 r^{\frac{2}{\lambda}} \sin\frac{2\varphi}{\lambda} + b_3 r^{\frac{3}{\lambda}} \sin\frac{3\varphi}{\lambda} + \cdots,</mrow>
+                <mrow>G' = \amp a_0' + a_1' r'^{\frac{1}{\lambda}} \cos\frac{\varphi'}{\lambda} + a_2' r'^{\frac{2}{\lambda}} \cos\frac{2\varphi'}{\lambda} + a_3' r'^{\frac{3}{\lambda}} \cos\frac{3\varphi'}{\lambda} + \cdots</mrow>
+                <mrow>\amp + b_1' r'^{\frac{1}{\lambda}} \sin\frac{\varphi'}{\lambda} + b_2' r'^{\frac{2}{\lambda}} \sin\frac{2\varphi'}{\lambda} + b_3' r'^{\frac{3}{\lambda}} \sin\frac{3\varphi'}{\lambda} + \cdots.</mrow>
+            </md>
+        </p>
+        <p>
+            Bedeutet ferner <m>\varrho</m>, <m>\psi</m> ein Polarcoordinatensystem mit dem Mittelpunkt der Strecke <m>\alpha'\alpha</m> als Centrum, und mit der Richtung <m>\alpha'\alpha</m> als Richtung <m>\psi = 0</m>, so besitzt <m>\Gamma</m> längs <m>\sigma</m>, d. h. auf der Kreislinie <m>\varrho = \varepsilon</m> eine Entwicklung:
+            <md>
+                <mrow>\Gamma = \amp \alpha_0 + \alpha_1 \varepsilon^{\frac{1}{\lambda}} \cos\frac{\psi}{\lambda} + \alpha_2 \varepsilon^{\frac{2}{\lambda}} \cos\frac{2\psi}{\lambda} + \cdots</mrow>
+                <mrow>\amp + \beta_1 \varepsilon^{\frac{1}{\lambda}} \sin\frac{\psi}{\lambda} + \beta_2 \varepsilon^{\frac{2}{\lambda}} \sin\frac{2\psi}{\lambda} + \cdots,</mrow>
+            </md>
+            worin die <m>\alpha_\nu</m>, <m>\beta_\nu</m> Functionen von <m>\zeta</m>, <m>\zeta_0</m> sind, welche endliche obere Grenzen haben, so lange <m>\zeta</m>, <m>\zeta_0</m> in endlicher Entfernung von den Verzweigungspunkten bleiben.
+        </p>
+        <p>
+            Bildet man aus diesen Reihen die Ausdrücke:
+            <md>
+                <mrow>\frac{1}{2\pi} \int \frac{\partial G}{\partial n} \cdot \Gamma \cdot d\sigma, \quad \frac{1}{2\pi} \int \frac{\partial G'}{\partial n} \cdot \Gamma \cdot d\sigma,</mrow>
+            </md>
+            so erhält man mit Benutzung der auf der Kreislinie <m>\sigma</m> vom Radius <m>\varepsilon</m> geltenden Beziehungen:
+            <md>
+                <mrow>r \amp = \varepsilon \sqrt{1 - 2\vartheta \cos\psi + \vartheta^2},</mrow>
+                <mrow>r' \amp = \varepsilon \sqrt{1 + 2\vartheta \cos\psi + \vartheta^2},</mrow>
+                <mrow>e^{i\varphi} \amp = \frac{e^{i\psi} - \vartheta}{\sqrt{1 - 2\vartheta \cos\psi + \vartheta^2}},</mrow>
+                <mrow>e^{i\varphi'} \amp = \frac{e^{i\psi} + \vartheta}{\sqrt{1 + 2\vartheta \cos\psi + \vartheta^2}}</mrow>
+            </md>
+            <!-- page 230 (PDF 234) -->
+            für das erste Integral den Ausdruck:
+            <md>
+                <mrow>-\frac{1}{2\pi} \int^{2\pi\lambda} \amp \sum_{\mu = 1}^{\mu = \infty} \frac{\mu}{\lambda} \varepsilon^{\frac{\mu}{\lambda} - 1} \cdot \left(\sqrt{1 - 2\vartheta \cos\psi + \vartheta^2}\right)^{\frac{\mu}{\lambda} - 2} \left\{\begin{matrix} a_\mu \left(\cos\frac{\mu}{\lambda} \varphi - \vartheta \cos\left(\frac{\mu}{\lambda} \varphi + \psi\right)\right) \\ + b_\mu \left(\sin\frac{\mu}{\lambda} \varphi - \vartheta \sin\left(\frac{\mu}{\lambda} \varphi + \psi\right)\right) \end{matrix}\right\}</mrow>
+                <mrow>\amp \cdot \sum_{\nu = 0}^{\nu = \infty} \varepsilon^{\frac{\nu}{\lambda}} \left\{\begin{matrix} \alpha_\nu \cos\frac{\nu}{\lambda} \psi \\ + \beta_\nu \sin\frac{\nu}{\lambda} \psi \end{matrix}\right\} \cdot \varepsilon\, d\psi,</mrow>
+            </md>
+            und das zweite Integral erhält man hieraus, indem man <m>\vartheta</m> durch <m>-\vartheta</m> und <m>a_\mu</m>, <m>b_\mu</m> durch <m>a_\mu'</m>, <m>b_\mu'</m> ersetzt.
+        </p>
+        <p>
+            Ich forme das Integral noch in der Weise um, dass ich statt der trigonometrischen Functionen Exponentialfunctionen einführe und dann für <m>e^{i\varphi}</m> den Ausdruck durch <m>\psi</m> einsetze; zur Abkürzung werde noch gesetzt:
+            <md>
+                <mrow>\frac{1}{2}(a_\mu - i b_\mu) = c_\mu, \quad \frac{1}{2}(\alpha_\nu - i\beta_\nu) = \gamma_\nu,</mrow>
+                <mrow>\frac{1}{2}(a_\mu + i b_\mu) = \bar{c}_\mu, \quad \frac{1}{2}(\alpha_\nu + i\beta_\nu) = \bar{\gamma}_\nu.</mrow>
+            </md>
+            Dann geht das Integral in folgendes über:
+            <!-- In the second row the page shows a stray vertical stroke after the λ of the exponent μ/λ; not part of the formula. -->
+            <md>
+                <mrow>-\frac{1}{2\pi} \int_0^{2\pi\lambda} d\psi \sum_{\mu = 1}^{\mu = \infty} \sum_{\nu = 0}^{\nu = \infty} \varepsilon^{\frac{\mu + \nu}{\lambda}} \cdot \frac{\mu}{\lambda} \left\{\begin{matrix} c_\mu \gamma_\nu (1 - \vartheta e^{-i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{+i \frac{\mu + \nu}{\lambda} \psi} \\ + c_\mu \bar{\gamma}_\nu (1 - \vartheta e^{-i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{+i \frac{\mu - \nu}{\lambda} \psi} \\ + \bar{c}_\mu \gamma_\nu (1 - \vartheta e^{+i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{-i \frac{\mu - \nu}{\lambda} \psi} \\ + \bar{c}_\mu \bar{\gamma}_\nu (1 - \vartheta e^{+i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{-i \frac{\mu + \nu}{\lambda} \psi} \end{matrix}\right\}.</mrow>
+            </md>
+            Durch Umkehrung der Reihenfolge von Summation und Integration ergiebt sich so eine Reihe
+            <md>
+                <mrow>\frac{1}{2\pi} \int \frac{\partial G}{\partial n} \Gamma\, d\sigma = A_1 \cdot \varepsilon^{\frac{1}{\lambda}} + A_2 \varepsilon^{\frac{2}{\lambda}} + A_3 \varepsilon^{\frac{3}{\lambda}} + \cdots,</mrow>
+            </md>
+            worin <m>A_n</m> eine lineare Combination der Integrale ist:
+            <md>
+                <mrow>\frac{1}{2\pi} \int_0^{2\pi\lambda} (1 - \vartheta e^{\mp i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{\pm i \frac{\mu + \nu}{\lambda}} \cdot d\psi, \quad \frac{1}{2\pi} \int_0^{2\pi\lambda} (1 - \vartheta e^{\mp i\psi})^{\frac{\mu}{\lambda} - 1} \cdot e^{\pm i \frac{\mu - \nu}{\lambda}} \cdot d\psi</mrow>
+                <mrow>\left(\begin{matrix} \mu + \nu = n, \\ 1 \leqq \mu \leqq n, \quad 0 \leqq \nu \leqq n - 1 \end{matrix}\right).</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 231 (PDF 235) -->
+            Man sieht leicht, dass diese Integrale identisch verschwinden, wenn nicht <m>\frac{\mu + \nu}{\lambda}</m> bezw. <m>\frac{\mu - \nu}{\lambda}</m> eine ganze Zahl ist.
+        </p>
+        <p>
+            Sei zuerst <m>1 \leqq \mu + \nu \leqq \lambda - 1</m>, also <m>\frac{\mu + \nu}{\lambda} = \frac{n}{\lambda}</m> ein echter Bruch. Dann kann nur <m>\frac{\mu - \nu}{\lambda}</m> eine ganze Zahl sein, und zwar nur so, dass <m>\mu = \nu = \frac{n}{2}</m> wird. Dies ist nur für geradzahlige <m>n = 2\mu</m> möglich, so dass man also den Satz hat:
+        </p>
+        <!-- Original: set upright, unheaded, after "den Satz hat:"; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s10-satz-3">
+            <statement>
+                <p>
+                    Die Coefficienten <m>A_1, A_3, \ldots</m> mit ungeradem Index bis zu <m>A_\lambda</m> ausschliesslich verschwinden identisch.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sei nun <m>n = 2\mu \lt \lambda</m>. Dann reducirt sich das Integral auf
+            <md>
+                <mrow>A_{2\mu} \amp = -\frac{1}{2\pi} \int_0^{2\pi} \frac{\mu}{\lambda} \left\{\begin{matrix} c_\mu \bar{\gamma}_\mu (1 - \vartheta e^{-i\psi})^{\frac{\mu}{\lambda} - 1} \\ + \bar{c}_\mu \gamma_\mu (1 - \vartheta e^{+i\psi})^{\frac{\mu}{\lambda} - 1} \end{matrix}\right\} d\psi = -\mu (c_\mu \bar{\gamma}_\mu + \bar{c}_\mu \gamma_\mu)</mrow>
+                <mrow>\amp = -\frac{\mu}{2} (a_\mu \alpha_\mu + b_\mu \beta_\mu).</mrow>
+            </md>
+            Dagegen der Coefficient <m>A_\lambda</m> von <m>\varepsilon</m> wird:
+            <!-- As printed: "(α_μ α_ν − b_μ β_ν)" with a Greek α in the first line, "(a_μ α_ν − b_μ β_ν)" with a Latin a in the second; read at 600 dpi. -->
+            <md>
+                <mrow>A_\lambda \amp = -\frac{\lambda}{4} \bigl(a_{\frac{\lambda}{2}} \alpha_{\frac{\lambda}{2}} + b_{\frac{\lambda}{2}} \beta_{\frac{\lambda}{2}}\bigr) - \vartheta \cdot \sum_{\substack{\mu = 1 \\ \nu = \lambda - 1}}^{\substack{\nu = 0 \\ \mu = \lambda}} \frac{\mu \cdot \nu}{2\lambda} (\alpha_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 0 \pmod{2},</mrow>
+                <mrow>A_\lambda \amp = \phantom{-\frac{\lambda}{4} \bigl(a_{\frac{\lambda}{2}} \alpha_{\frac{\lambda}{2}} + b_{\frac{\lambda}{2}} \beta_{\frac{\lambda}{2}}\bigr)} - \vartheta \sum_{\substack{\mu = 1 \\ \nu = \lambda - 1}}^{\substack{\nu = 0 \\ \mu = \lambda}} \frac{\mu\nu}{2\lambda} (a_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 1 \pmod{2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Wollen wir die entsprechenden Coefficienten der Reihe
+            <md>
+                <mrow>\frac{1}{2\pi} \int \frac{\partial G'}{\partial n} \Gamma \cdot d\sigma = A_1' \cdot \varepsilon^{\frac{1}{\lambda}} + A_2' \cdot \varepsilon^{\frac{2}{\lambda}} + A_3' \cdot \varepsilon^{\frac{3}{\lambda}} + \cdots</mrow>
+            </md>
+            bilden, so zeigt sich, dass hier ebenfalls <m>A_1', A_3', \ldots</m> bis <m>A_\lambda'</m> excl. verschwinden, und <m>A_2', A_4', \ldots A_\lambda'</m> erhält man aus <m>A_2, A_4, \ldots A_\lambda</m>, indem man die <m>a_\mu</m>, <m>b_\mu</m> durch <m>a_\mu'</m>, <m>b_\mu'</m> und <m>\vartheta</m> durch <m>-\vartheta</m> ersetzt.
+        </p>
+        <p>
+            In der Reihe
+            <md>
+                <mrow>\frac{1}{2\pi} \int \left(\frac{\partial G}{\partial n} - \frac{\partial G'}{\partial n}\right) \Gamma\, d\sigma = \amp (A_2 - A_2') \varepsilon^{\frac{2}{\lambda}} + (A_4 - A_4') \varepsilon^{\frac{4}{\lambda}} + \cdots</mrow>
+                <mrow>\amp \cdots + (A_\lambda - A_\lambda') \varepsilon + \cdots</mrow>
+            </md>
+            sind in Folge dessen die Coefficienten <m>(A_2 - A_2')</m>, <m>(A_4 - A_4')</m>, <m>\ldots</m> bis <m>(A_\lambda - A_\lambda')</m> exclusive homogene lineare Functionen der Differenzen
+        </p>
+        <p>
+            <!-- page 232 (PDF 236) -->
+            <m>(a_1 - a_1')</m>, <m>(b_1 - b_1')</m>; <m>(a_2 - a_2')</m>, <m>(b_2 - b_2')</m>; u. s. w. Erst <m>A_\lambda - A_\lambda'</m> enthält ausser Differenzen auch die Summen
+            <md>
+                <mrow>(a_\mu + a_\mu'), \ (b_\mu + b_\mu') \quad (\mu = 1, 2, .\,., \lambda - 1).</mrow>
+            </md>
+        </p>
+        <p>
+            Nun zeigt schon eine oberflächliche Betrachtung vorstehender Reihe, dass <m>G - G'</m> in jedem Punkte <m>\zeta</m> der Riemann'schen Fläche mit <m>\varepsilon</m> mindestens in der Ordnung <m>\frac{2}{\lambda}</m> verschwindet. Daraus lässt sich aber mit Hülfe der bestimmten Integralausdrücke für die <m>a_\mu</m>, <m>b_\mu</m> leicht beweisen, dass auch die <m>a_\mu - a_\mu'</m>, <m>b_\mu - b_\mu'</m> mit <m>\varepsilon</m> mindestens in der Ordnung <m>\frac{2}{\lambda}</m> verschwinden. Dann verschwindet aber auch <m>A_2 - A_2'</m> (wenn <m>\lambda \gt 2</m> ist) mindestens in der Ordnung <m>\frac{2}{\lambda}</m>, <m>G - G'</m> also mindestens in der Ordnung <m>\frac{4}{\lambda}</m> (wenn <m>\lambda \geqq 4</m> ist), folglich auch <m>a_\mu - a_\mu'</m>, <m>b_\mu - b_\mu'</m>, und also auch <m>A_2 - A_2'</m>, <m>A_4 - A_4'</m> mindestens in der Ordnung <m>\frac{4}{\lambda}</m>, also wieder <m>G - G'</m> in der Ordnung <m>\frac{6}{\lambda}</m> u. s. w.
+        </p>
+        <p>
+            Man findet so, dass sich die Ordnung des Verschwindens von <m>G - G'</m>, je weiter man in der Untersuchung geht, immer mehr erhöht, doch nur bis zur ersten Ordnung.
+        </p>
+        <p>
+            Dass die Ordnung des Verschwindens von <m>G - G'</m> sich nicht über die erste hinaus erhöht, liegt daran, dass <m>A_\lambda - A_\lambda'</m> nicht unendlich klein mit <m>\varepsilon</m> wird, weil es nicht nur die Differenzen <m>a_\mu - a_\mu'</m>, <m>b_\mu - b_\mu'</m>, sondern auch die Summen <m>a_\mu + a_\mu'</m>, <m>b_\mu + b_\mu'</m> enthält.
+        </p>
+        <p>
+            Wir haben mithin den Satz bewiesen:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s10-satz-4">
+            <statement>
+                <p>
+                    Die Differenz <m>G - G'</m> verschwindet mit der Verschiebung <m>\varepsilon</m> der Verzweigungspunkte der Fläche in jedem Punkte <m>\zeta</m>, der eine angebbare Entfernung von den Verzweigungspunkten besitzt, in der ersten Ordnung.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz bleibt nicht, wie der frühere, erhalten, wenn man <m>\zeta</m> in einen der variablen Verzweigungspunkte selbst rücken lässt; vielmehr:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s10-satz-5">
+            <statement>
+                <p>
+                    In der unmittelbaren Nähe eines variablen Verzweigungspunktes der Fläche erniedrigt sich die Ordnung des Verschwindens von <m>G - G'</m> bis <m>\frac{1}{\lambda}</m>, unter <m>\lambda</m> die Zahl der in dem Verzweigungspunkt zusammenhängenden Blätter verstanden.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 11. -->
+    <section xml:id="ritter-1895-s11">
+        <title>Ausartung symmetrischer Fundamentalbereiche</title>
+        <p>
+            Als erstes Beispiel für die Ausartung von Fundamentalbereichen will ich in diesem Paragraphen einige Ausartungen symmetrischer Fundamentalbereiche ins Auge fassen, nämlich solcher Bereiche, die man in zwei Kreisbogenpolygone zerlegen kann, wie sie im ersten Theil der vorliegenden Arbeit besonders betrachtet worden sind.
+        </p>
+        <p>
+            <!-- page 233 (PDF 237) -->
+            Von den Ausartungen eines Fundamentalpolygons sollen folgende beiden Arten besprochen werden:
+        </p>
+        <p xml:id="ritter-1895-s11-art-1">
+            1) Erstens können zwei oder mehrere Ecken des Fundamentalpolygons zu einer einzigen Ecke zusammenrücken, indem die zwischen ihnen liegenden Seiten unendlich klein werden; oder auch umgekehrt, es kann sich eine Ecke in mehrere neue Ecken spalten, indem sich zwischen die ursprünglichen Polygonseiten neue Seiten von anfangs unendlich kleiner Grösse einlagern. Hierher gehört es z. B., wenn man, wie es Herr Klein in seiner Vorlesung über lineare Differentialgleichungen vom W. S. 90/91 (Autographie S. 132) vorgeschlagen hat, ein Kreisbogendreieck mit beliebigen Winkeln als Grenzfall eines Kreisbogensechsecks mit lauter rechten Winkeln ansieht, bei welchem immer je zwei benachbarte Ecken zusammenrücken, wenn man also die hypergeometrische Function als Ausartung einer allgemeinen Lamé'schen Function mit 6 Verzweigungspunkten ansieht.
+        </p>
+        <p xml:id="ritter-1895-s11-art-2">
+            2) Zweitens können zwei verschiedene Begrenzungsstücke des Polygons sich einander vom Innern des Polygones her bis zur Berührung nähern, so dass die Zusammenhangszahl des Polygons um 1 vermindert wird oder auch das Polygon in mehrere getrennte Stücke zerfällt. Umgekehrt können sich zwei Begrenzungstheile ein und desselben oder verschiedener Polygone von Aussen bis zur Berührung nähern und dann so mit einander verschmelzen, dass an der betreffenden Stelle ein neuer Zusammenhang zwischen den vorher getrennten Theilen des Polygons entsteht. Ich will diese letzten beiden Processe als <q>Abschnürung</q> und <q>Verschmelzung</q> benennen.
+        </p>
+        <p>
+            Was zunächst die unter <xref ref="ritter-1895-s11-art-1" text="custom">1)</xref> genannten Ausartungen betrifft, so sind dieselben von der im ersten Theil meiner Arbeit benutzten Beweismethode schon mit umfasst. Die Functionen ändern sich <mdash/> wenigstens im Innern des Polygons <mdash/> auch dann noch stetig, wenn die Begrenzung aufhört aus Kreisbogen von endlicher Länge und Krümmung zu bestehen. Die einzige Bedingung für die stetige Aenderung ist die, dass die Maximalentfernung der Begrenzung des nahezu ausgearteten Polygons von der des vollständig ausgearteten Polygons in stetiger Weise kleiner als eine beliebig klein zu gebende Strecke <m>\varepsilon</m> gemacht werden kann.
+        </p>
+        <p>
+            Dabei ändern sich auch von den analytischen Fortsetzungen der Functionen diejenigen noch stetig, welche man durch Ueberschreitung nicht ausartender Polygonseiten erhält. Nur die analytischen Fortsetzungen über die ausartenden Seiten hinaus arten selbst aus, und man kann bei ihnen nicht mehr von stetiger Aenderung reden.
+        </p>
+        <p>
+            Umständlicher ist die Betrachtung der Ausartungen unter <xref ref="ritter-1895-s11-art-2" text="custom">2)</xref>.
+        </p>
+        <p>
+            Es sei <m>S</m> der Bereich im Augenblick seiner Ausartung, mag er dabei aus einem zusammenhängenden oder aus mehreren getrennten
+            <!-- page 234 (PDF 238) -->
+            Stücken bestehen. <m>S'</m> sei der Bereich kurz vor der Ausartung, wenn die in <m>S</m> zur Berührung kommenden Begrenzungsstücke noch eine Entfernung <m>\sigma \leqq \varepsilon</m> von einander besitzen. <m>s</m> möge die Begrenzung von <m>S</m>, <m>s'</m> die von <m>S'</m> sein.
+        </p>
+        <!-- Original: an unnumbered, uncaptioned figure set into the text at the left of the paragraphs on page 234. -->
+        <figure xml:id="ritter-1895-fig-1">
+            <caption/>
+            <image source="ritter-1895-figure-1" width="40%">
+                <description><p>Two hatched regions side by side. On the left, the region S, bounded by curves labelled s, is pinched together at a single point where its two boundary curves touch. On the right, the region S', bounded by curves labelled s', almost touches at the same place, and a short cut labelled sigma joins the two nearly touching boundary curves.</p></description>
+            </image>
+        </figure>
+        <p>
+            Als Vergleichsbereich <m>\Sigma</m> dient mir das aus ein oder mehreren Stücken bestehende Polygon, welches ich aus <m>S'</m> erhalte, wenn ich die unendlich nahe rückenden Begrenzungsstücke <m>s'</m> durch einen Schnitt <m>\sigma</m> von unendlich kleiner Länge verbinde und die Ufer dieses Schnittes mit zur Begrenzung rechne.
+        </p>
+        <p>
+            Da das Polygon <m>\Sigma</m> dieselben Zusammenhangsverhältnisse wie <m>S</m> besitzt, bezw. aus ebensoviel Stücken besteht, und da die Begrenzung von der Begrenzung des Polygons <m>S</m> nur unendlich wenig entfernt ist, so kann man das Schlussverfahren des ersten Theils unmittelbar anwenden, und findet also, dass die Functionen des Polygons <m>S</m> und des Polygons <m>\Sigma</m> resp. die der einzelnen Theile von <m>S</m> und der einzelnen Theile von <m>\Sigma</m> nur um verschwindende Grössen voneinander verschieden sind.
+        </p>
+        <p>
+            Es sind daher nur noch die Functionen der Bereiche <m>S'</m> und <m>\Sigma</m> mit einander zu vergleichen.
+        </p>
+        <p>
+            Es seien <m>F</m> und <m>\Phi</m> irgend zwei symmetrische automorphe Potentiale, das eine des Polygons <m>S'</m>, das andere des Polygons <m>\Sigma</m>, und zwar so, dass beide an denselben im Innern der Bereiche gelegenen Stellen in genau derselben Weise unstetig werden; es mögen z. B. <m>F</m> und <m>\Phi</m> als diejenigen automorphen Potentiale definirt sein, welche an der vorgegebenen Stelle <m>\zeta_0</m> im Innern unstetig werden, wie <m>\frac{\cos\varphi}{r}</m> oder wie <m>\frac{\sin\varphi}{r}</m>, und welche längs des Randes <m>s'</m> von <m>S'</m> bezw. längs des Randes <m>s' + \sigma</m> von <m>\Sigma</m> verschwinden. Wenn <m>\Sigma</m> aus mehreren Stücken besteht, ist <m>\Phi</m> natürlich nur in dem Stück von 0 verschieden, welches die Stelle <m>\zeta_0</m> enthält.
+        </p>
+        <p>
+            Für die absoluten Werthe der Function <m>F</m> längs irgend einer in angebbarer Entfernung von der Unstetigkeitsstelle bleibenden Curve in <m>S'</m>, also auch längs der Strecke <m>\sigma</m>, kann man eine endliche obere Grenze <m>M</m> angeben.
+        </p>
+        <p>
+            <m>\delta = F - \Phi</m> ist dann eine Potentialfunction, welche in jedem der Theile, aus welchen <m>\Sigma</m> besteht, holomorph ist, welche längs der Begrenzungsstücke <m>s'</m> von <m>\Sigma</m> verschwindet und welche längs der durch die Ufer von <m>\sigma</m> gebildeten verschwindend kleinen Begrenzungsstücke von <m>\Sigma</m> dem absoluten Werthe nach unter der angebbaren endlichen Grösse <m>M</m> bleibt. Sie ist daher ihrem absoluten Werthe nach kleiner,
+            <!-- page 235 (PDF 239) -->
+            als diejenige in <m>\Sigma</m> holomorphe Potentialfunction, welche längs <m>s'</m> verschwindet, längs <m>\sigma</m> gleich <m>M</m> ist.
+        </p>
+        <p>
+            Die letztere drückt sich aber durch ein Integral aus, gebildet mit der Green'schen Function <m>\Gamma</m> des Bereichs <m>\Sigma</m>, so dass also
+            <!-- The argument of δ looks like ξ at 600 dpi (the text otherwise evaluates at ζ); read as printed. -->
+            <md>
+                <mrow>|\delta(\xi)| \lt \frac{M}{2\pi} \int \frac{\partial\Gamma_\zeta^\xi}{\partial n_\xi}\, d\sigma_\xi \quad (\partial n \text{ nach Innen gerechnet})</mrow>
+            </md>
+            ist, das Integral erstreckt über die an der Begrenzung des betreffenden Theilbereichs theilnehmenden Ufer des Schnittes <m>\sigma</m>.
+        </p>
+        <p>
+            Schnürt sich das Polygon an mehreren Stellen zugleich ein, so sind statt eines Schnittes mehrere Schnitte <m>\sigma</m> zu legen und statt eines oder zweier Integrale hat man eine grössere Anzahl solcher zu addiren, soviel, wie Ufer <m>\sigma</m> an der Begrenzung des einzelnen Theilbereichs <m>\Sigma</m> theilnehmen.
+        </p>
+        <p>
+            Ich discutire ein einzelnes dieser Integrale. Es kommt darauf an, den Werth der Ableitung von <m>\Gamma_\zeta^\xi</m> nach der Normale längs des Curvenstückchens <m>\sigma</m> abzuschätzen.
+        </p>
+        <p>
+            Wenn <m>\sigma</m> an seinen beiden Enden keine Ecken des Polygons <m>\Sigma</m> trägt, sondern auf einem einheitlichen Randkreise in angebbarer Entfernung von dessen Ecken liegt, so kann man für <m>\frac{\partial\Gamma}{\partial n}</m> längs <m>\sigma</m> eine endliche obere Grenze <m>g</m> angeben, <mdash/> vorausgesetzt, dass <m>\zeta</m> in angebbarer Entfernung von der Einschnürungsstelle liegt <mdash/>. Dann ist aber, da die Länge des Curvenstücks <m>\sigma \leqq \varepsilon</m> ist,
+            <md>
+                <mrow>|\delta| \lt \frac{M \cdot g}{2\pi} \cdot \varepsilon,</mrow>
+            </md>
+            also eine mit <m>\varepsilon</m> stetig verschwindende Grösse.
+        </p>
+        <p>
+            Im Allgemeinen jedoch wird die Randstrecke <m>\sigma</m> an ihren Enden Winkel des Polygons <m>\Sigma</m> tragen, wodurch die Abschätzung erschwert wird.
+        </p>
+        <!-- Original: an unnumbered, uncaptioned figure set into the text at the right of the next paragraphs on page 235. -->
+        <figure xml:id="ritter-1895-fig-2">
+            <caption/>
+            <image source="ritter-1895-figure-2" width="50%">
+                <description><p>A straight base line carries the short segment sigma, flanked on the base line by the pieces s2'' on the left and s1'' on the right. Over sigma stands a small semicircle sigma', inside a larger semicircle and a still larger arc labelled r0, all centred on the base line. From the left end of sigma a curve s2' rises to the left and from its right end a curve s1' rises to the right, making the angles labelled lambda2 and lambda1 with sigma; the region above sigma between these curves is hatched.</p></description>
+            </image>
+        </figure>
+        <p>
+            Ich finde aber auch dann noch eine brauchbare obere Grenze für <m>\delta</m>, wenn auch nicht die niedrigste angebbare, durch folgendes Verfahren:
+        </p>
+        <p>
+            Ich nehme zuerst mit dem Bereich <m>\Sigma</m> eine solche Modification vor, durch welche die zugehörige Function im Innern des Bereichs nur vergrössert wird: Es bilde die Randstrecke <m>\sigma</m>, welche wir als geradlinig voraussetzen können, rechts einen Winkel <m>\lambda_1 \pi</m> mit der voraufgehenden Curve <m>s_1'</m>, links einen Winkel <m>\lambda_2 \pi</m> mit der nachfolgenden
+            <!-- page 236 (PDF 240) -->
+            Curve <m>s_2'</m>. Dann setze ich rechts an <m>s_1'</m>, links an <m>s_2'</m> je ein solches Kreisbogendreieck an <m>\Sigma</m> an, dass die Winkel <m>\lambda_1 \pi</m> und <m>\lambda_2 \pi</m> sich jeder in das nächstgrössere Multiplum eines gestreckten Winkels, und zwar mit geradliniger Begrenzung verwandeln; die neuen Winkel mögen <m>\lambda_1' \pi</m>, <m>\lambda_2' \pi</m> sein, wo also <m>\lambda_1'</m>, <m>\lambda_2'</m> im Allgemeinen die kleinsten ganzen Zahlen sind, die den Ungleichungen genügen:
+            <md>
+                <mrow>\lambda_1' \gt \lambda_1, \quad \lambda_2' \gt \lambda_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Eine Function, welche längs <m>\sigma</m> den Werth <m>M</m> annimmt, längs der übrigen Begrenzung <m>s''</m> des erweiterten Polygons <m>\Sigma</m> aber verschwindet, ist nun innerhalb des ursprünglichen Polygons <m>\Sigma</m> jedenfalls grösser als die vorher betrachtete Function, die längs <m>\sigma</m> gleich <m>M</m> und längs der Begrenzung <m>s'</m> des nichterweiterten Polygons <m>\Sigma</m> gleich 0 ist.
+        </p>
+        <p>
+            Jetzt ersetze ich noch das Randstückchen <m>\sigma</m> durch eine um den Mittelpunkt von <m>\sigma</m> als Centrum beschriebene Kreislinie <m>\sigma'</m> vom Radius <m>\sigma</m>, welche sich von der Randlinie <m>s_1''</m> aus beginnend <m>\frac{1}{2}(\lambda_1' + \lambda_2' - 1)</m> mal herumwindet und auf der Randcurve <m>s_2''</m> endet. Die Zahl <m>\lambda_1' + \lambda_2' - 1</m> will ich zur Abkürzung mit <m>\lambda</m> bezeichnen. Der so abermals modificirte Bereich <m>\Sigma</m> heisse <m>\Sigma'</m>. Schreibe ich für den Bereich <m>\Sigma'</m> längs der Kreislinie <m>\sigma'</m> den Werth <m>M</m> vor, längs der übrigen Begrenzungsstücke den Werth 0, so ist die hierdurch definirte Function gewiss im Innern von <m>\Sigma'</m> grösser als <m>|\delta(\zeta)|</m>; denn auch bei der letzten Abänderung ist dieselbe grösser geworden.
+        </p>
+        <p>
+            Wir haben also jetzt:
+            <md>
+                <mrow>|\delta(\zeta)| \lt \frac{M}{2\pi} \int_0^{\lambda\pi} \left(\frac{\partial\Gamma_\zeta^\xi}{\partial r}\right)_{r = \sigma} \cdot \sigma\, d\varphi,</mrow>
+            </md>
+            unter <m>r</m>, <m>\varphi</m> Polarcoordinaten mit dem Mittelpunkt der Kreislinie <m>\sigma'</m> als Centrum und der Richtung <m>s_1''</m> als 0-Richtung verstanden.
+        </p>
+        <p>
+            Nun hat aber <m>\Gamma_\zeta^\xi</m> als Function von <m>\xi</m>, da es längs <m>s_1''</m>, <m>s_2''</m> und längs <m>\sigma'</m> verschwinden soll, eine Entwicklung folgender Gestalt:
+            <!-- The coefficient of the second line looks like α₃ (the text names a₁, a₂, a₃); the glyph does not settle it, read as a₃. -->
+            <md>
+                <mrow>\Gamma_\zeta^\xi = \amp a_1 \left(r^{\frac{1}{\lambda}} - \left(\frac{\sigma^2}{r}\right)^{\frac{1}{\lambda}}\right) \sin\frac{\varphi}{\lambda} + a_2 \left(r^{\frac{2}{\lambda}} - \left(\frac{\sigma^2}{r}\right)^{\frac{2}{\lambda}}\right) \sin\frac{2\varphi}{\lambda}</mrow>
+                <mrow>\amp + a_3 \left(r^{\frac{3}{\lambda}} - \left(\frac{\sigma^2}{r}\right)^{\frac{3}{\lambda}}\right) \sin\frac{3\varphi}{\lambda} + \cdots.</mrow>
+            </md>
+        </p>
+        <p>
+            Hierin sind <m>a_1, a_2, a_3, \ldots</m> Functionen von <m>\zeta</m>, welche, wenn <m>\zeta</m> in angebbarer Entfernung von der fraglichen Stelle liegt, eine angebbare
+            <!-- page 237 (PDF 241) -->
+            obere Grenze besitzen, nämlich: Es sei <m>r_0</m> der Radius einer möglichst grossen von <m>s_1''</m> bis <m>s_2''</m> den Bereich <m>\Sigma'</m> durchziehenden Kreislinie, welche weder andere Begrenzungsstücke von <m>\Sigma'</m> einschliesst, als <m>\sigma'</m> und <m>s_1''</m>, <m>s_2''</m>, noch den Punkt <m>\zeta</m> einschliesst oder trifft, sondern in angebbarer Entfernung von demselben bleibt. Man kann dann längs der Kreislinie <m>r_0</m> eine endliche obere Grenze <m>\mathsf{M}</m> für den Werth von <m>\Gamma_\zeta^\xi</m> als Function von <m>\xi</m> in der früher geschilderten Weise abschätzen. Dann genügen die Coefficienten der Reihenentwicklung den Ungleichungen:
+            <md>
+                <mrow>|a_\nu| \lt \frac{2\mathsf{M}}{r_0^{\frac{\nu}{\lambda}} \left(1 - \left(\frac{\sigma}{r_0}\right)^{\frac{2\nu}{\lambda}}\right)},</mrow>
+            </md>
+            oder auch, da <m>\frac{\sigma}{r_0} \lt 1</m> und <m>\nu \geqq 1</m> ist, den Ungleichungen:
+            <md>
+                <mrow>|a_\nu| \lt \frac{2\mathsf{M}}{r_0^{\frac{\nu}{\lambda}} \left(1 - \left(\frac{\sigma}{r_0}\right)^{\frac{2}{\lambda}}\right)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der Reihenentwicklung und den angegebenen Ungleichungen folgt nun
+            <!-- The denominator of the first sine's argument is broken in the print; read as λ, as in the other terms. -->
+            <md>
+                <mrow>\left(\frac{\partial\Gamma}{\partial r}\right)_{r = \sigma} \amp = \frac{2a_1}{\lambda} \sigma^{\frac{1}{\lambda} - 1} \cdot \sin\frac{\varphi}{\lambda} + \frac{4a_2}{\lambda} \cdot \sigma^{\frac{2}{\lambda} - 1} \cdot \sin\frac{2\varphi}{\lambda} + \frac{6a_3}{\lambda} \cdot \sigma^{\frac{3}{\lambda} - 1} \cdot \sin\frac{3\varphi}{\lambda} + \cdots</mrow>
+                <mrow>\int_0^{\lambda\pi} \left(\frac{\partial\Gamma}{\partial r}\right)_{r = \sigma} \cdot \sigma \cdot d\varphi \amp = 4a_1 \cdot \sigma^{\frac{1}{\lambda}} + 4a_3 \cdot \sigma^{\frac{3}{\lambda}} + 4a_5 \cdot \sigma^{\frac{5}{\lambda}} + \cdots</mrow>
+                <mrow>\amp \lt 8\mathsf{M} \frac{\left(\frac{\sigma}{r_0}\right)^{\frac{1}{\lambda}} + \left(\frac{\sigma}{r_0}\right)^{\frac{3}{\lambda}} + \left(\frac{\sigma}{r_0}\right)^{\frac{5}{\lambda}} + \cdots}{1 - \left(\frac{\sigma}{r_0}\right)^{\frac{2}{\lambda}}}</mrow>
+                <mrow>\amp = 8\mathsf{M} \frac{\left(\frac{\sigma}{r_0}\right)^{\frac{1}{\lambda}}}{\left(1 - \left(\frac{\sigma}{r_0}\right)^{\frac{2}{\lambda}}\right)^2},</mrow>
+            </md>
+            und also
+            <md>
+                <mrow xml:id="ritter-1895-eq-delta-s237">|\delta(\zeta)| \lt \frac{4}{\pi} M\mathsf{M} \frac{\left(\frac{\sigma}{r_0}\right)^{\frac{1}{\lambda}}}{\left(1 - \left(\frac{\sigma}{r_0}\right)^{\frac{2}{\lambda}}\right)^2} \lt g \cdot \varepsilon^{\frac{1}{\lambda}}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 238 (PDF 242) -->
+            Es ist hiermit thatsächlich bewiesen, was wir beweisen wollten, dass der Unterschied <m>F - \Phi</m> in jedem Punkte des Polygons, der in angebbarer Entfernung von der Einschnürungsstelle liegt, mit <m>\varepsilon</m> stetig verschwindet.
+        </p>
+        <p>
+            Wenn die Abschnürung nicht, wie bisher angenommen, an einer bestimmten Stelle eintritt, indem sich zwei Begrenzungsstücke <m>s'</m> nicht nur in einem Punkte, sondern längs einer endlichen Erstreckung berühren, so gelten fast genau dieselben Ueberlegungen, wie im Falle der punktförmigen Abschnürung. Man hat nur statt des einen Schnittes <m>\sigma</m> an jedem Ende des unendlich schmal werdenden Bandes einen Schnitt zu legen und als Bereich <m>\Sigma</m> das anzusehen, was übrig bleibt, wenn man das zwischen den Schnitten liegende Band weglässt.
+        </p>
+        <!-- Original: an unnumbered, uncaptioned figure set into the text at the left of the paragraphs on page 238. -->
+        <figure xml:id="ritter-1895-fig-3">
+            <caption/>
+            <image source="ritter-1895-figure-3" width="30%">
+                <description><p>Two hatched regions, one at the upper left and one at the lower right, joined by a long narrow band drawn as a double line. Where the band meets each region, a short cut labelled sigma closes it off.</p></description>
+            </image>
+        </figure>
+        <p>
+            Natürlich ist die gefundene obere Grenze für <m>\delta(\zeta)</m> keineswegs die genaueste findbare, schon deswegen, weil ich die Winkel <m>\lambda_1</m>, <m>\lambda_2</m> der Bequemlichkeit halber erst zu Vielfachen von <m>\pi</m> ergänzt habe.
+        </p>
+        <p>
+            <!-- As printed: "eine mit σ stetig verschwindende Grösse" (σ, not ε). -->
+            Aber noch aus einem andern Grunde ist <m>\frac{1}{\lambda}</m> nicht die wirkliche Ordnung der Kleinheit von <m>\delta</m>: Nämlich die obere Grenze <m>M</m> des Werthes von <m>F</m> längs des Curvenstückchens <m>\sigma</m> ist selbst eine mit <m>\sigma</m> stetig verschwindende Grösse. Ich will die genauere Abschätzung von <m>M</m> hier ihrer Umständlichkeit wegen nicht wiedergeben, da ich doch nicht alle hierhergehörigen Fragen in einem Paragraphen behandeln könnte, sondern ich will nur folgendes noch der Verschärfung fähige Resultat mittheilen:
+        </p>
+        <!-- Original: set upright, unheaded, after "Resultat mittheilen:"; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s11-satz-1">
+            <statement>
+                <p>
+                    Ist <m>\lambda_1 \pi</m> das kleinste Multiplum eines gestreckten Winkels, welches grösser als jeder der beiden Winkel ist, welche <m>\sigma</m> an seinem einen Endpunkte mit der Begrenzung <m>s'</m> des Polygons <m>S'</m> bildet, <m>\lambda_2 \pi</m> das kleinste Multiplum von <m>\pi</m>, welches grösser als jeder der beiden Winkel am andern Endpunkt von <m>\sigma</m> ist, und bezeichne ich die Zahl <m>\lambda_1 + \lambda_2 - 1</m> mit <m>\lambda</m>, so lässt sich eine endliche Grösse <m>g</m> angeben, so dass
+                    <md>
+                        <mrow>M \lt g \cdot \varepsilon^{\frac{1}{\lambda}}</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Zahl <m>\lambda</m>, welche in der oberen Grenze von <m>\delta(\zeta)</m> auf <xref ref="ritter-1895-eq-delta-s237" text="custom">der vorigen Seite</xref> auftritt, ist jedenfalls nicht grösser, als die jetzt eben definirte Zahl <m>\lambda</m>. Ich kann daher in der Ungleichung für <m>\delta(\zeta)</m> unbeschadet der Richtigkeit der Ungleichung <m>\lambda</m> mit der Zahl <m>\lambda</m> des letzten Satzes identificiren, und bekomme so das Resultat:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s11-satz-2">
+            <statement>
+                <p>
+                    <!-- page 239 (PDF 243) -->
+                    Für jeden in endlicher Entfernung von der Abschnürungsstelle gelegenen Punkt <m>\zeta</m> lässt sich eine endliche Grösse <m>g_1</m> angeben, so dass
+                    <md>
+                        <mrow>|\delta(\zeta)| \lt g_1 \cdot \varepsilon^{\frac{2}{\lambda}}</mrow>
+                    </md>
+                    ist, in unmittelbarer Nähe der Abschnürungsstelle eine Grösse <m>g_2</m> von der Art, dass
+                    <md>
+                        <mrow>|\delta(\zeta)| \lt g_2 \cdot \varepsilon^{\frac{1}{\lambda}}</mrow>
+                    </md>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Jedenfalls können wir aus allem bisher Gesagten, wenn wir nun vom Vergleichsbereich <m>\Sigma</m> wieder zum Bereich <m>S</m> zurückgehen und diesen direct mit <m>S'</m> in Beziehung setzen, den Schluss ziehen:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s11-satz-3">
+            <statement>
+                <p>
+                    Sämmtliche symmetrischen automorphen Potentiale ändern sich, wenn man ihre im Polygon gelegenen Unstetigkeitsstellen und die Art des Unendlichwerdens in denselben festhält, auch bei Abschnürung oder Verschmelzung des Fundamentalpolygons im Innern und auf dem Rande des Fundamentalpolygons einschliesslich der Abschnürungsstelle stetig.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz wird die Grundlage für die Untersuchung der Stetigkeit der aus den symmetrischen Potentialen abzuleitenden symmetrischen und unsymmetrischen automorphen Integrale und Functionen sein müssen. Ich gehe aber auf diese ausserordentlich interessanten Fragestellungen hier nur mit folgenden wenigen Andeutungen ein:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s11-satz-4">
+            <statement>
+                <p>
+                    Die symmetrischen wie unsymmetrischen automorphen Integrale kann man so einrichten, dass sie sich im ganzen Innern und auf dem Rande des Polygons mit Ausschluss der Umgebung der Abschnürungsstelle stetig ändern.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- Original: the first clause, up to "gleichmässig stetig", is set in italic, the rest of the paragraph upright. -->
+            <em>In der Umgebung der Abschnürungsstelle jedoch ist die Aenderung der Functionen im allgemeinen nicht mehr gleichmässig stetig</em>, da die Grenzwerthe der Functionen auf der einen und auf der andern Seite der Abschnürungsstelle sowie in der Abschnürungsstelle selbst von einander verschieden sein können. Auch können Functionen bei der Abschnürung in der Abschnürungsstelle Unendlichkeitsstellen erhalten.
+        </p>
+        <p>
+            Die Perioden der Integrale können sich dadurch unstetig ändern, dass diejenigen, deren Weg durch die Abschnürungsstelle hindurchgeht, unendlich gross werden.
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s11-satz-5">
+            <statement>
+                <p>
+                    Nichtsdestoweniger aber kann man die automorphen Functionen des Bereichs sämmtlich gleichzeitig so einrichten, dass sie sich überall mit Ausnahme der Umgebung der Abschnürungsstellen und der Umgebung ihrer Unendlichkeitsstellen stetig ändern.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ich könnte nach den besprochenen zwei Arten von Ausartungen symmetrischer Fundamentalbereiche noch auf eine dritte Gattung von Ausartungen eingehen, nämlich auf den Fall, dass ein oder mehrere der geschlossenen Curvenzüge, die das Polygon begrenzen, sich auf Punkte zusammenziehen. Einfache Beispiele zeigen, dass bei solchen
+            <!-- page 240 (PDF 244) -->
+            Ausartungen des Polygons die zugehörigen Functionen sich im Allgemeinen unstetig ändern, indem sie vollständig ausarten, z. B. überall mit Ausnahme einzelner Punkte oder Linien unendlich gross oder unendlich klein, oder ganz unbestimmt werden.
+        </p>
+    </section>
+
+    <!-- Original: § 12. -->
+    <section xml:id="ritter-1895-s12">
+        <title>Ausartung Riemann'scher Flächen</title>
+        <p>
+            Eine geschlossene über der <m>\zeta</m>-Ebene ausgebreitete Riemann'sche Fläche von endlicher Zahl der Blätter und der Verzweigungspunkte möge dadurch ausarten, dass zwei oder mehr ihrer Verzweigungspunkte zusammenrücken, wobei sie sich theilweise gegenseitig zerstören, theilweise auch zu Verzweigungspunkten höherer Ordnung zusammentreten können.
+        </p>
+        <p>
+            Es möge irgend eine endliche Anzahl von Verzweigungspunkten so weit zusammengerückt sein, dass sie sich sämmtlich innerhalb eines Kreises von dem beliebig klein zu machenden Radius <m>\varepsilon</m> befinden. Die in dieser Weise nahezu ausgeartete Riemann'sche Fläche heisse <m>S'</m>. Rücken alle Verzweigungspunkte in den Mittelpunkt des kleinen Kreises vom Radius <m>\varepsilon</m> zusammen, so ist die Ausartung der Fläche vollendet, und die Fläche heisse <m>S</m>.
+        </p>
+        <p>
+            Es ist zu zeigen, dass die Functionen der Fläche <m>S'</m> von den entsprechenden der Fläche <m>S</m> sich nur um mit <m>\varepsilon</m> stetig verschwindende Grössen unterscheiden. Z. B. wollen wir dies für die Green'sche Function <m>G_{\zeta_0}^\xi</m> mit einer algebraischen Unstetigkeitsstelle 1. Ordnung in <m>\zeta_0</m> nachweisen, wobei die additive Constante wie früher bestimmt werden möge, nämlich so, dass das constante Glied in der Reihenentwicklung an der Stelle <m>\zeta_0</m> verschwindet. <m>G'</m> sei die zu <m>S'</m> gehörige Function, <m>G</m> die zu <m>S</m> gehörige. Letztere hat natürlich, falls die Fläche <m>S</m> aus mehreren getrennten Stücken besteht, in denjenigen Stücken, welche <m>\zeta_0</m> nicht enthalten, je einen unbestimmten constanten Werth.
+        </p>
+        <p>
+            Ich studire jetzt die Differenz <m>G' - G</m> in einem Vergleichsbereich <m>\Sigma</m>, den ich folgendermassen erhalte: Ich construire um die Ausartungsstelle als Centrum einen Kreis von möglichst grossem endlichem Radius <m>r_0</m>, welcher in keinem der an der Ausartung theilnehmenden Blätter einen andern als die an der Ausartung theilnehmenden Verzweigungspunkte umschliesst oder trifft. Ich denke mir nun einen Kreis vom Radius <m>\sigma = \sqrt{\varepsilon r_0}</m> construirt, mit der Ausartungsstelle als Centrum, und das Innere dieses Kreises in allen denjenigen Blättern, die in den zusammenrückenden Verzweigungspunkten zusammenhängen, ausgeschnitten.
+        </p>
+        <p>
+            <!-- page 241 (PDF 245) -->
+            Ich erhalte so eine Fläche von denselben Zusammenhangsverhältnissen, wie die ausgeartete Fläche <m>S</m>, insbesondere in derselben Weise, wie diese, in getrennte Stücke zerfallend, welche sich aber von <m>S</m> dadurch unterscheidet, dass sie an der Ausartungsstelle eine oder mehrere genau übereinanderliegende kreisförmige Oeffnungen besitzt, jede dieser Oeffnungen von einer ein- oder mehrfach umlaufenden Kreislinie vom Radius <m>\sigma</m> begrenzt.
+        </p>
+        <p>
+            Wenn gleichzeitig noch an andern Stellen der <m>\zeta</m>-Ebene Ausartungen stattfinden, so hat man daselbst in derselben Weise Oeffnungen von einem entsprechenden unendlich kleinen Radius <m>\sigma</m> anzubringen.
+        </p>
+        <p>
+            Nun sei ein Potential <m>\Gamma_{\zeta\zeta_0}^{\xi\eta}</m> mit der laufenden Variablen <m>\xi</m> dadurch definirt, dass es in der Fläche <m>\Sigma</m> eindeutig ist, längs der Begrenzungslinien <m>\sigma</m> der Bedingung <m>\frac{\partial\Gamma}{\partial n} = 0</m> genügt, an der Stelle <m>\zeta</m> positiv, an der Stelle <m>\zeta_0</m> negativ logarithmisch unendlich wird und an der Stelle <m>\eta</m> verschwindet. Die so definirte Function hat, wenn <m>\Sigma</m> aus mehreren getrennten Stücken besteht, nur dann einen Sinn, wenn <m>\zeta</m> und <m>\zeta_0</m> in demselben Stück von <m>\Sigma</m> liegen.
+        </p>
+        <p>
+            Dann lässt sich die Differenz <m>\delta(\zeta) = G_{\zeta_0}^\zeta - G_{\zeta_0}'^\zeta</m> in demjenigen Stück der Fläche <m>\Sigma</m>, welches den Punkt <m>\zeta_0</m> enthält, durch folgendes über alle Begrenzungskreise <m>\sigma</m> zu erstreckende Integral ausdrücken:
+            <!-- As printed: the denominator is "∂n_ζ" and the Green's function is written Γ with ξη above and ζξ₀ below (ξ₀ for ζ₀); read at 600 dpi. -->
+            <md>
+                <mrow>\delta(\zeta) = \frac{1}{2\pi} \int \frac{\partial\delta(\xi)}{\partial n_\zeta} \cdot \Gamma_{\zeta\xi_0}^{\xi\eta}\, d\sigma_\xi,</mrow>
+            </md>
+            die Normale <m>n_\xi</m> nach dem Innern der Kreise <m>\sigma</m> gerichtet gedacht.
+        </p>
+        <p>
+            <m>\delta(\zeta)</m> ist in der ganzen Fläche <m>\Sigma</m> holomorph; sie ist aber auch noch holomorph in einer Fläche, die man erhält, wenn man die zusammenrückenden Verzweigungspunkte statt durch Kreise vom Radius <m>\sigma = \sqrt{\varepsilon r_0}</m> durch solche vom Radius <m>\varepsilon</m> ausschneidet. Man kann sowohl für <m>G</m>, als für <m>G'</m> längs jeder den Punkt <m>\zeta_0</m> vermeidenden Curve, also auch insbesondere längs der Kreise <m>\varepsilon</m> eine endliche obere Grenze des absoluten Werthes, etwa <m>M</m>, angeben. Dann ist <m>\delta(\zeta)</m> längs dieser Kreise <m>\varepsilon</m> dem absoluten Werthe nach jedenfalls kleiner als <m>2M</m>, und da <m>\delta(\zeta)</m> in der ganzen durch die Kreise <m>\varepsilon</m> begrenzten Fläche holomorph ist, so ist es auch in dieser Fläche durchweg dem absoluten Werthe nach kleiner als <m>2M</m>.
+        </p>
+        <p>
+            Ich discutire jetzt insbesondere denjenigen Theil des obigen Integrals, der sich auf eine einzelne etwa <m>\lambda</m>-mal umlaufende Kreislinie <m>\sigma = \sqrt{\varepsilon r_0}</m> bezieht.
+        </p>
+        <p>
+            <m>\delta(\zeta)</m> ist sowohl ausserhalb dieser Kreislinie, nämlich bis zu der concentrischen eben so oft umlaufenden Kreislinie vom Radius <m>r_0</m>, als auch innerhalb derselben bis zu der <m>\lambda</m>-mal umlaufenden Kreislinie vom Radius <m>\varepsilon</m> holomorph und eindeutig. Es besitzt daher in diesem Ringgebiet eine Entwicklung folgender Art:
+            <!-- page 242 (PDF 246) -->
+            <md>
+                <mrow>\delta = \amp a \log r + a_0 + \left(a_1 \left(\frac{r}{r_0}\right)^{\frac{1}{\lambda}} + a_{-1} \left(\frac{\varepsilon}{r}\right)^{\frac{1}{\lambda}}\right) \cos\frac{\varphi}{\lambda} + \left(a_2 \left(\frac{r}{r_0}\right)^{\frac{2}{\lambda}} + a_{-2} \left(\frac{\varepsilon}{r}\right)^{\frac{2}{\lambda}}\right) \cos\frac{2\varphi}{\lambda} + \cdots</mrow>
+                <mrow>\amp + \left(b_1 \left(\frac{r}{r_0}\right)^{\frac{1}{\lambda}} + b_{-1} \left(\frac{\varepsilon}{r}\right)^{\frac{1}{\lambda}}\right) \sin\frac{\varphi}{\lambda} + \left(b_2 \left(\frac{r}{r_0}\right)^{\frac{2}{\lambda}} + b_{-2} \left(\frac{\varepsilon}{r}\right)^{\frac{2}{\lambda}}\right) \sin\frac{2\varphi}{\lambda} + \cdots.</mrow>
+            </md>
+            Zur Berechnung der Coefficienten in dieser Entwicklung dienen folgende Formeln: Es mögen die Integrale
+            <md>
+                <mrow>\frac{1}{2\pi\lambda} \int_0^{2\pi\lambda} \delta \cdot \cos\frac{\nu\varphi}{\lambda}\, d\varphi,</mrow>
+                <mrow>\frac{1}{2\pi\lambda} \int_0^{2\pi\lambda} \delta \cdot \sin\frac{\nu\varphi}{\lambda}\, d\varphi</mrow>
+            </md>
+            längs der Kreislinie <m>r_0</m> erstreckt, mit <m>c_\nu^+</m>, <m>s_\nu^+</m>, längs der Kreislinie <m>\varepsilon</m> erstreckt, mit <m>c_\nu^-</m>, <m>s_\nu^-</m> bezeichnet werden. Dann ist
+            <!-- As printed: the first numerator of a_ν reads "2c₁⁺" (subscript 1 for ν), and the first term of the numerator of a_{−ν} carries a stray mark after c_ν⁻; read at 600 dpi. -->
+            <md>
+                <mrow>a \amp = \frac{c_0^+ - c_0^-}{\log\frac{r_0}{\varepsilon}}, \amp a_0 \amp = \frac{c_0^- \log r_0 - c_0^+ \log\varepsilon}{\log\frac{r_0}{\varepsilon}},</mrow>
+                <mrow>a_\nu \amp = \frac{2c_1^+ - 2c_\nu^- \left(\frac{\varepsilon}{r_0}\right)^{\frac{\nu}{\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2\nu}{\lambda}}}, \amp a_{-\nu} \amp = \frac{2c_\nu^- - 2c_\nu^+ \left(\frac{\varepsilon}{r_0}\right)^{\frac{\nu}{\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2\nu}{\lambda}}},</mrow>
+                <mrow>b_\nu \amp = \frac{2s_\nu^+ - 2s_\nu^- \left(\frac{\varepsilon}{r_0}\right)^{\frac{\nu}{\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2\nu}{\lambda}}}, \amp b_{-\nu} \amp = \frac{2s_\nu^- - 2s_\nu^+ \left(\frac{\varepsilon}{r_0}\right)^{\frac{\nu}{\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2\nu}{\lambda}}}.</mrow>
+            </md>
+            Da nun <m>\delta</m> sowohl längs <m>\varepsilon</m>, wie längs <m>r_0</m> dem absoluten Werthe nach kleiner als <m>2M</m> ist, so ist auch
+            <md>
+                <mrow>|c_\nu^+|, \ |c_\nu^-|, \ |s_\nu^+|, \ |s_\nu^-| \lt 2M.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der angegebenen Entwicklung von <m>\delta</m> folgt, dass längs der Kreislinie vom Radius <m>\sigma = \sqrt{\varepsilon r_0}</m>
+            <!-- page 243 (PDF 247) -->
+            <!-- As printed: the second coefficient in the second bracket is 4/λ in the cos 2φ/λ and sin 2φ/λ rows, 2/λ in the first bracket; the exponents of ε/r₀ there are 1/(2λ), 2/(2λ). -->
+            <md>
+                <mrow>\frac{\partial\delta}{\partial n}\, d\sigma = -\left(\frac{\partial\delta}{\partial r}\right)_{r = \sigma} \cdot \sigma\, d\varphi = d\varphi \left(\begin{aligned} \amp -a + \frac{1}{\lambda}(-a_1 + a_{-1}) \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}} \cos\frac{\varphi}{\lambda} \\ \amp \quad + \frac{2}{\lambda}(-a_2 + a_{-2}) \left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{2\lambda}} \cos\frac{2\varphi}{\lambda} + \cdots \\ \amp \quad + \frac{1}{\lambda}(-b_1 + b_{-1}) \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}} \sin\frac{\varphi}{\lambda} \\ \amp \quad + \frac{2}{\lambda}(-b_2 + b_{-2}) \left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{2\lambda}} \sin\frac{2\varphi}{\lambda} + \cdots \end{aligned}\right)</mrow>
+                <mrow>= d\varphi \left(\begin{aligned} \amp \frac{c_0^- - c_0^+}{\log\frac{r_0}{\varepsilon}} + \frac{2}{\lambda}(c_1^- - c_1^+) \cdot \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{\lambda}}} \cdot \cos\frac{\varphi}{\lambda} \\ \amp \quad + \frac{4}{\lambda}(c_2^- - c_2^+) \cdot \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{\lambda}}} \cos\frac{2\varphi}{\lambda} + \cdots \\ \amp \quad + \frac{2}{\lambda}(s_1^- - s_1^+) \cdot \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{\lambda}}} \sin\frac{\varphi}{\lambda} \\ \amp \quad + \frac{4}{\lambda}(s_2^- - s_2^+) \cdot \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{\lambda}}} \sin\frac{2\varphi}{\lambda} + \cdots \end{aligned}\right)</mrow>
+            </md>
+            ist. Hieraus ergiebt sich vermittelst der für die <m>c</m> und <m>s</m> angegebenen Ungleichungen:
+            <md>
+                <mrow>\left|\frac{\partial\delta}{\partial n}\, d\sigma\right| \amp \lt d\varphi \left(\frac{4M}{\log\frac{r_0}{\varepsilon}} + \frac{8M\sqrt{2}}{\lambda} \left(\frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{\lambda}}} + 2 \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{2}{\lambda}}} + 3 \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{3}{2\lambda}}}{1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{3}{\lambda}}} + \cdots\right)\right)</mrow>
+                <mrow>\amp \lt d\varphi \cdot \frac{4M}{\log\frac{r_0}{\varepsilon}} \left(1 + \frac{2\sqrt{2}}{\lambda} \cdot \frac{\left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}} \log\frac{r_0}{\varepsilon}}{\left(1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{\lambda}}\right) \left(1 - \left(\frac{\varepsilon}{r_0}\right)^{\frac{1}{2\lambda}}\right)^2}\right) \lt \frac{g_1}{\log\frac{r_0}{\varepsilon}} \cdot d\varphi.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 244 (PDF 248) -->
+            Ferner lässt sich, wenn <m>\zeta</m> und <m>\zeta_0</m> in angebbarer Entfernung von der Curve <m>\sigma</m> liegen, eine obere Grenze <m>\mathsf{M}</m> für den absoluten Werth von <m>\Gamma_{\zeta\zeta_0}^{\xi\eta}</m> als Function von <m>\xi</m> längs <m>\sigma</m> angeben. Dann ist aber der absolute Werth des auf die Kreislinie <m>\sigma</m> bezogenen Integrals kleiner als
+            <md>
+                <mrow>\frac{\lambda \cdot g_1 \cdot \mathsf{M}}{\log\frac{r_0}{\varepsilon}},</mrow>
+            </md>
+            wird also mit verschwindendem <m>\varepsilon</m>, d. h. wenn die Verzweigungspunkte mehr und mehr zusammenrücken, in stetiger Weise unendlich klein.
+        </p>
+        <p>
+            Damit ist die Stetigkeit der Aenderung von <m>G_{\zeta_0}^\xi</m> in allen denjenigen Punkten bewiesen, welche auch bei der Ausartung mit dem Punkte <m>\zeta_0</m> zusammenhängend bleiben und in angebbarer Entfernung von der Ausartungsstelle liegen.
+        </p>
+        <p>
+            Ich kann aber auch noch zeigen, dass in unendlich kleiner Entfernung von der Ausartungsstelle, nämlich längs einer unendlich engen Kreislinie vom Radius <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m> der Uebergang von <m>G'</m> in <m>G</m> ein stetiger ist.
+        </p>
+        <p>
+            Längs dieser Kreislinie ist nämlich
+            <md>
+                <mrow>\frac{r}{r_0} = \frac{1}{\log\frac{r_0}{\varepsilon}}, \qquad \frac{\varepsilon}{r} = \frac{\varepsilon}{r_0} \log\frac{r_0}{\varepsilon},</mrow>
+            </md>
+            so dass also sowohl <m>\frac{r}{r_0}</m> wie <m>\frac{\varepsilon}{r}</m> mit <m>\varepsilon</m> stetig verschwinden.
+        </p>
+        <p>
+            Es ist also längs des Kreises mit dem Radius <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m>
+            <!-- As printed: "(c₀⁻ + c₀⁺)" with a plus sign in the second line, though the first line has c₀⁺ − c₀⁻; read at 600 dpi. -->
+            <md>
+                <mrow>\delta \amp = (c_0^+ - c_0^-) \cdot \frac{\log r_0 - \log\log\frac{r_0}{\varepsilon}}{\log r_0 - \log\varepsilon} + \frac{c_0^- \log r_0 - c_0^+ \log\varepsilon}{\log r_0 - \log\varepsilon} + (\varepsilon)</mrow>
+                <mrow>\amp = c_0^+ + (c_0^- + c_0^+) \frac{\log\log\frac{r_0}{\varepsilon}}{\log\frac{r_0}{\varepsilon}} + (\varepsilon),</mrow>
+            </md>
+            wobei <m>(\varepsilon)</m> eine mit <m>\varepsilon</m> in angebbarer Weise (wie eine Wurzel aus dem reciproken Werthe des Logarithmus) stetig verschwindende Grösse ist.
+        </p>
+        <p>
+            Der hingeschriebene Ausdruck ist also
+            <md>
+                <mrow>= c_0^+ + (\varepsilon)</mrow>
+            </md>
+            worin <m>(\varepsilon)</m> mit <m>\varepsilon</m> stetig verschwindet wie <m>\frac{\log\log\frac{r_0}{\varepsilon}}{\log\frac{r_0}{\varepsilon}}</m>.
+        </p>
+        <p>
+            Nun ist <m>c_0^+</m> das über den Kreis <m>r = r_0</m> erstreckte Integral:
+            <md>
+                <mrow>c_0^+ = \frac{1}{2\pi\lambda} \int_0^{2\pi\lambda} \delta \cdot d\varphi.</mrow>
+            </md>
+            <!-- page 245 (PDF 249) -->
+            Längs des Kreises <m>r_0</m> ist nun aber bereits bewiesen, dass <m>\delta</m> mit <m>\varepsilon</m> stetig verschwindet. Folglich verschwindet auch <m>c_0^+</m> mit <m>\varepsilon</m> stetig, und wir haben also den Satz:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s12-satz-1">
+            <statement>
+                <p>
+                    <m>\delta(\zeta)</m> verschwindet nicht nur in endlicher Entfernung von der Ausartungsstelle, sondern auch in der unendlich kleinen Entfernung <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m> mit <m>\varepsilon</m> in angebbarer Weise stetig.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hieraus lässt sich sofort folgender weitere Schluss ziehen:
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s12-satz-2">
+            <statement>
+                <p>
+                    <!-- As printed: "den Punkt ξ" twice (not ζ₀); read at 600 dpi. -->
+                    Wenn die <m>\lambda</m>-mal umlaufende Kreislinie <m>\sigma</m> für sich allein die Fläche <m>S'</m> in einen den Punkt <m>\xi</m> enthaltenden Theil und einen den Punkt <m>\xi</m> nicht enthaltenden Theil zerschneidet, so nähert sich <m>G'</m> auch in der Ausartungsstelle selbst, sowie in dem ganzen bei der Ausartung eventuell sich abschnürenden Theil der Fläche stetig gegen den Werth von <m>G</m> in der Ausartungsstelle.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Denn <m>G'</m> unterscheidet sich längs einer die Ausartungsstelle beliebig eng umgebenden Kreislinie, <mdash/> nämlich vom Radius <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m>, <mdash/> um beliebig wenig von den Werthen der Function <m>G</m> längs dieser Linie. Die Werthe der Function <m>G</m> längs dieser Kreislinie unterscheiden sich aber wegen der Stetigkeit von <m>G</m> in der Umgebung der Ausartungsstelle nur beliebig wenig von dem Werthe von <m>G</m> in der Ausartungsstelle selbst. Folglich unterscheiden sich auch die Werthe von <m>G'</m> längs der Kreislinie <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m> beliebig wenig von dem Werthe von <m>G</m> in der Ausartungsstelle. Da nun aber <m>G'</m> in demjenigen Theil der Fläche <m>S'</m>, welcher von dem Innern der Kreislinie und den daran hängenden Blättern gebildet wird, holomorph ist, so muss es auch in diesem ganzen Theil der Fläche bei hinreichend kleinem <m>\varepsilon</m> sich beliebig wenig von dem Werthe der Function <m>G</m> in der Ausartungsstelle unterscheiden, w. z. b. w.
+        </p>
+        <p>
+            <!-- A small raised mark after "zusammenrücken" is a speck, not a sign. -->
+            Der eben besprochene Fall liegt z. B. immer vor, wenn mehrere Verzweigungspunkte einfach zu einem einzigen Verzweigungspunkte höherer Ordnung zusammenrücken, wenn also keine Zusammenhangsänderung der Fläche <mdash/> Abschnürung <mdash/> eintritt. Dann ist also der Uebergang von <m>G'</m> in <m>G</m> in der ganzen Fläche einschliesslich der Ausartungsstelle gleichmässig stetig.
+        </p>
+        <p>
+            Anders ist es dagegen, wenn die Fläche <m>S'</m> durch die eine Kreislinie <m>\sigma</m> allein noch nicht in zwei getrennte Stücke zerfällt. Zur vollständigen Trennung der Ausartungsstelle von dem Punkte <m>\zeta_0</m> sind dann mehrere Kreislinien <m>\sigma</m> nöthig, mögen dieselben übereinander oder an verschiedenen Stellen liegen. Es liegt dann, wie einfache Beispiele
+            <!-- page 246 (PDF 250) -->
+            zeigen, gar kein Grund vor, dass längs der verschiedenen Kreislinien <m>G'</m> sich derselben Grenze nähere, dass also in dem durch sie abgeschnittenen Stück ein bestimmter Werth als Grenze von <m>G'</m> sich einstelle.
+        </p>
+        <p>
+            Wenn z. B. bei einer <em>zweiblättrigen Fläche mit 4 Verzweigungspunkten</em> zwei Verzweigungspunkte zusammenrücken, so hat man um die beiden zusammenrückenden Verzweigungspunkte, um sie von der Stelle <m>\zeta_0</m> zu trennen, zwei übereinanderliegende je einfach umlaufende kleine Kreislinien zu ziehen, eine im obern, eine im untern Blatt. Die vollständig ausgeartete Fläche <m>S</m> hat nur zwei Verzweigungspunkte und an der Ausartungsstelle laufen ihre beiden Blätter schlicht und vollständig getrennt übereinander hin. Die Function <m>G</m> der Fläche <m>S</m> wird an der Ausartungsstelle, die ja für <m>S</m> eine ganz beliebige Stelle ist, im oberen und im untern Blatt im Allgemeinen ganz verschiedene Werthe haben. Die Function <m>G'</m> wird sich nun längs der im obern Blatte liegenden kleinen Kreislinie stetig dem Werthe von <m>G</m> im oberen Blatte an der Ausartungsstelle, längs der im untern Blatte liegenden Kreislinie dem Werthe von <m>G</m> im untern Blatte nähern. Dann muss aber, wenn diese Werthe verschieden sind, zwischen den beiden Kreislinien in der Fläche <m>S'</m>, also in der unmittelbaren unendlich kleinen Umgebung der Ausartungstelle ein unendlich starkes Gefälle herrschen, und der Grenzwerth von <m>G'</m> in der Ausartungsstelle selbst ist daher ganz unbestimmt, nämlich irgend ein Mittelwerth aus den beiden Werthen von <m>G</m> im obern und im unteren Blatt, welcher davon abhängt, mit welchen Geschwindigkeiten und Richtungen die beiden Verzweigungspunkte sich der Ausartungsstelle nähern.
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s12-satz-3">
+            <statement>
+                <p>
+                    <m>\lim G'</m> unterscheidet sich daher in unserem Falle von <m>G</m> dadurch, dass es in der Fläche <m>S</m> an der Ausartungsstelle im obern und im untern Blatte je eine hebbare Unstetigkeit besitzt.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Artet die zweiblättrige Fläche mit vier Verzweigungspunkten so aus, dass gleichzeitig ein Paar und das andere Paar von Verzweigungspunkten an verschiedenen Stellen zusammenrücken, und liegt der Punkt <m>\zeta_0</m> etwa im oberen Blatt, so hat man, um den Punkt <m>\zeta_0</m> von den Ausartungsstellen zu trennen, um jede Ausartungsstelle nur eine im oberen Blatt liegende kleine einmal umlaufende Kreislinie zu legen. Längs der einen Kreislinie wird sich <m>G'</m> dem Werthe von <m>G</m> an der einen, längs der andern Kreislinie dem Werthe von <m>G</m> an der andern Ausartungsstelle stetig nähern.
+        </p>
+        <p>
+            <!-- As printed: "ausden" (no space) and "beid n" (a letter missing) in this paragraph; the missing letter is supplied as "beiden", the joined words are separated. -->
+            In dem ganzen durch die beiden Kreislinien abgeschnittenen Theil der Fläche ist <m>G'</m> holomorph, und besitzt Mittelwerthe aus den Werthen von <m>G</m> an den beiden Ausartungsstellen, und die Vertheilung dieser Mittelwerthe wird im untern Blatt beim Zusammenrücken der Verzweigungspunkte mehr und mehr constant, doch so, dass sie in der Umgebung der Verzweigungspunkte mit unendlich starkem Gefälle
+            <!-- page 247 (PDF 251) -->
+            in die Werthe längs der beiden Kreislinien, also in die Werthe von <m>G</m> übergeht.
+        </p>
+        <!-- Original: italic, unheaded; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s12-satz-4">
+            <statement>
+                <p>
+                    In unserm zweiten Beispiele unterscheidet sich daher <m>\lim G'</m> von <m>G</m> selbst im oberen Blatte durch zwei an den beiden Ausartungsstellen gelegene hebbare Unstetigkeiten, im unteren Blatte ist <m>\lim G'</m> ein constanter Mittelwerth aus den beiden Werthen von <m>G</m> an den Ausartungsstellen, aber an den Ausartungsstellen mit je einer hebbaren Unstetigkeit behaftet.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Mit diesen Beispielen schliesse ich ab, was ich über Ausartungen von Fundamentalbereichen sagen wollte. Es ist dieses Thema natürlich noch lange nicht erschöpft, und man wird darüber noch eine reiche Fülle der merkwürdigsten Sätze finden können, besonders, wenn man nicht nur das Verhalten der einfachsten Potentiale, sondern auch der aus ihnen abgeleiteten Functionen genauer untersucht.
+        </p>
+        <p>
+            Was insbesondere die <em>algebraischen Functionen</em> der Fläche betrifft, so wird man leicht finden, dass sie sämmtlich so eingerichtet werden können, <em>dass sie überall in endlicher Entfernung von den Ausartungsstellen stetig in die Functionen der ausgearteten Fläche übergehen</em> <mdash/> abgesehen natürlich von den Unendlichkeitsstellen der Functionen selbst <mdash/>, <em>dass aber in den Abschnürungsstellen im Allgemeinen sich hebbare Unstetigkeiten einstellen</em>, wie bei der Green'schen Function. So, wenn man die <em>allgemeinste</em> algebraische Function der ausgearteten Fläche erzielen will. Aber mehr: will man nicht die allgemeinste algebraische Function der ausgearteten Fläche, sondern nur eine solche als Grenze haben, welche an einer Abschnürungsstelle immer in jedem der auseinandergeschnürten Blätter denselben Werth hat, <mdash/> und solche Functionen der ausgearteten Fläche giebt es gewiss unendlich viele <mdash/>, so lässt sich zeigen, <em>dass eine solche besondere algebraische Function der ausgearteten Fläche aus einer algebraischen Function der noch nicht ausgearteten Fläche auch an den Abschnürungsstellen stetig hervorgeht.</em>
+        </p>
+        <p>
+            Damit ist dann auch die Berechtigung eines von Herrn Castelnuovo in der Theorie der Punktgruppen auf einer algebraischen Curve angewandten Beweisverfahrens streng nachgewiesen; denn Herr Klein hat dasselbe in seiner Vorlesung über Riemann'sche Flächen vom S. S. 92<!-- Original: footnote *) on page 247 --><fn xml:id="ritter-1895-fn-5">cf. das Selbstreferat in <pubtitle>Math. Ann.</pubtitle> Bd. 45, S. 144.</fn> auf folgenden Satz zurückgeführt:
+        </p>
+        <!-- Original: italic, unheaded, after "auf folgenden Satz zurückgeführt:"; marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="ritter-1895-s12-satz-klein">
+            <statement>
+                <p>
+                    Man kann eine Riemann'sche Fläche so einer Curve in einem Raum von beliebig vielen Dimensionen ein-eindeutig entsprechen lassen, dass einer gewissen Abschnürung von einzelnen Blättern der Riemann'schen Fläche in stetiger Weise ein Zerfallen der Curve in eine Curve von einer um 1 niedrigeren Ordnung und in eine Secante entspricht.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 248 (PDF 252) -->
+            Und dies ist offenbar nur ein Specialfall unseres zweiten über die algebraischen Functionen ausgesprochenen Satzes.
+        </p>
+        <p>
+            Näher auf alle diese Betrachtungen einzugehen, würde mich hier zu weit über den beabsichtigten Umfang meiner Arbeit hinausführen: ich wollte für eine solche genauere Untersuchung der Ausartungen in den letzten zwei Paragraphen, einem blossen Anhang zu meiner allgemeinen Untersuchung, nur die nothwendigsten Grundlagen geben.
+        </p>
+        <!-- Original: date line, indented, with the place name spaced out (written plain, as spaced personal names are in this entry). -->
+        <p>
+            Göttingen, im Oktober 1894.
+        </p>
+
+        <!-- Original: the article's own table of contents, centred heading "Inhaltsverzeichniss.", printed after the date line on page 248; the page numbers are the printed ones and link to the sections. -->
+        <paragraphs xml:id="ritter-1895-inhalt">
+            <title>Inhaltsverzeichniss</title>
+            <tabular halign="left">
+                <col halign="left"/>
+                <col halign="left"/>
+                <col halign="right"/>
+                <row>
+                    <cell/>
+                    <cell/>
+                    <cell>Seite</cell>
+                </row>
+                <row>
+                    <cell>§ 1.</cell>
+                    <cell>Der Fundamentalbereich und seine Abänderung</cell>
+                    <cell><xref ref="ritter-1895-s1" text="custom">200</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 2.</cell>
+                    <cell>Construction des Vergleichsbereichs</cell>
+                    <cell><xref ref="ritter-1895-s2" text="custom">203</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 3.</cell>
+                    <cell>Formulirung der Aufgabe</cell>
+                    <cell><xref ref="ritter-1895-s3" text="custom">205</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 4.</cell>
+                    <cell>Abschätzung von <m>G</m>, <m>G'</m>, <m>\Gamma</m> im Innern ihrer Bereiche</cell>
+                    <cell><xref ref="ritter-1895-s4" text="custom">208</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 5.</cell>
+                    <cell>Abschätzung von <m>G(\xi') - G(\xi)</m></cell>
+                    <cell><xref ref="ritter-1895-s5" text="custom">210</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 6.</cell>
+                    <cell>Abschätzung von <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \cdot \frac{ds_\xi'}{ds_\xi}</m></cell>
+                    <cell><xref ref="ritter-1895-s6" text="custom">213</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 7.</cell>
+                    <cell>Abschätzung von <m>\Gamma</m> und <m>\frac{\partial\Gamma}{\partial n}</m></cell>
+                    <cell><xref ref="ritter-1895-s7" text="custom">218</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 8.</cell>
+                    <cell>Abschätzung des Integrals</cell>
+                    <cell><xref ref="ritter-1895-s8" text="custom">221</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 9.</cell>
+                    <cell>Stetigkeit der automorphen Functionen</cell>
+                    <cell><xref ref="ritter-1895-s9" text="custom">225</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 10.</cell>
+                    <cell>Specialfall der geschlossenen Riemann'schen Fläche</cell>
+                    <cell><xref ref="ritter-1895-s10" text="custom">227</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 11.</cell>
+                    <cell>Ausartung symmetrischer Fundamentalbereiche</cell>
+                    <cell><xref ref="ritter-1895-s11" text="custom">232</xref></cell>
+                </row>
+                <row>
+                    <cell>§ 12.</cell>
+                    <cell>Ausartung Riemann'scher Flächen</cell>
+                    <cell><xref ref="ritter-1895-s12" text="custom">240</xref></cell>
+                </row>
+            </tabular>
+        </paragraphs>
+
+        <!-- Original: after a rule, the centred spaced heading "Berichtigung zum Theil I." and one paragraph in small type, then a short rule; the end of the article. -->
+        <paragraphs xml:id="ritter-1895-berichtigung">
+            <title>Berichtigung zum Theil I</title>
+            <p>
+                Im ersten Theil ist mir im Satz 6) auf S. 476/77<!-- XREF: Theil I (Math. Ann. Bd. 45), Satz 6), pages 476-477, not in this book --> insofern ein allerdings unwesentliches Versehen untergelaufen, als in diesem Satz unter symmetrischen Functionen solche verstanden sind, die längs der Symmetrielinien reell sind, während es mir sonst in der Arbeit bequem gewesen ist, diejenigen Functionen symmetrisch zu nennen, welche längs der Symmetrielinien rein imaginär sind, welche also aus ersteren durch Multiplication mit <m>i</m> entstehen. Es ist leicht zu sehen, wie hiernach der Satz zu modificiren ist.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
