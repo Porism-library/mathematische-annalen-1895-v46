@@ -1,8 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schilling-1895-2" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten (Zweite Abhandlung)</title>
+    <!-- The page prints the "s" of "s-Function" in italic; plain here, since a title with m needs a shorttitle. -->
+    <title>Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten. (Zweite Abhandlung)</title>
+    <!-- Byline as printed: "Von Fritz Schilling in Aachen." -->
     <author>Fritz Schilling</author>
-    <p>
-        Not yet transcribed (printed pages 529-538).
-    </p>
+
+    <!-- page 529 (PDF 533) -->
+    <introduction>
+        <p>
+            Die folgenden Betrachtungen bilden die Fortsetzung des in diesen <pubtitle>Annalen</pubtitle> Bd. 46, <xref ref="schilling-1895" text="custom">pag. 62ff.</xref> veröffentlichten ersten Theiles. Bereits am Schlusse des § 4<!-- XREF: schilling-1895, § 4 --> daselbst sind die Punkte kurz genannt worden, die noch zu besprechen wünschenswerth sind. Dieselben betreffen die Ausdehnung der allgemeinen Construction der Fundamentalbereiche auf den Fall, dass einer oder zwei der Exponenten rein imaginär sind, sowie die Aufstellung der allgemeinen Criterien, wie sie die geometrische Theorie für das Auftreten parabolischer Ecken sowie für die functionentheoretische Verwandtschaft der Fundamentalbereiche ergiebt.
+        </p>
+    </introduction>
+
+    <!-- Original: § 5. -->
+    <section xml:id="schilling-1895-2-art-5">
+        <title>Construction der allgemeinen Fundamentalbereiche für einen oder zwei rein imaginäre Exponenten</title>
+        <p>
+            Im Anfange des § 2<!-- XREF: schilling-1895, § 2 --> des ersten Theiles war der Fall von der weiteren Betrachtung ausgeschlossen worden, dass einer oder zwei der Exponenten <m>\lambda, \mu, \nu</m> rein imaginär sind. Wir wollen jetzt zeigen, wie auch für solche Werthe der Fundamentalbereich der zugehörigen <m>s</m>-Function sich geometrisch am einfachsten construiren lässt. Unsere Methode wird zunächst in genau derselben Weise vorgehen, wie für den allgemeinen Fall dreier complexer Exponenten im ersten Theile ausgeführt ist. An der Gestalt der sich in solcher Weise geometrisch ergebenden Vierecke wird jedoch dann noch eine Abänderung vorzunehmen sein, um sie zu functionentheoretisch brauchbaren Fundamentalbereichen zu erheben. Eine besondere Betrachtung widmen wir hierbei wieder dem Ausnahmefall, in dem die Bedingung
+            <md>
+                \pm \lambda \pm \mu \pm \nu = 2n + 1
+            </md>
+            erfüllt ist.
+        </p>
+        <!-- page 530 (PDF 534) -->
+        <p>
+            Nehmen wir jetzt zunächst an, <em>dass nur ein Exponent, etwa <m>\lambda</m>, rein imaginär ist</em>, die übrigen, <m>\mu</m> und <m>\nu</m>, beliebig complex sind. Der bestimmteren Ausdrucksweise wegen sei ferner <m>\nu' \geqq \mu'</m> vorausgesetzt. Wir bestimmen vorerst die Lage der 4 Eckpunkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> unseres Bereiches in der <m>s</m>-Ebene vermöge der Gleichung
+            <md>
+                D V (a_1 b_1 c_1 c_2') = e^{i \pi (\nu - \mu - \lambda + 1)}.
+            </md>
+            Dann lassen wir an Stelle der gegebenen Exponenten <m>\lambda = i \lambda''</m>, <m>\mu</m>, <m>\nu</m> für einen Augenblick das neue Tripel <m>\lambda_1 = 0</m>, <m>\mu_1 = \mu</m>, <m>\nu_1 = \nu - i \lambda''</m> treten, welches das Doppelverhältniss der 4 Eckpunkte <m>a_1</m>, <m>b_1</m>, <m>c_1</m>, <m>c_2'</m> unverändert lässt, und construiren das diesen Exponenten zugehörige Kreisbogenviereck, was keine Schwierigkeit bietet. In diesem Kreisbogenviereck wird nothwendig die Ecke <m>a_1</m> von zwei sich berührenden Kreisbogen mit verschwindendem Winkel gebildet werden. Nun wissen wir nach unserem Hülfssatze in § 1<!-- XREF: schilling-1895, § 1 -->, dass wir durch entsprechende Zuordnung der Seitenpaare <m>a_1 c_1</m>, <m>a_1 c_2'</m> und <m>b_1 c_1</m>, <m>b_1 c_2'</m> unser Viereck zum Fundamentalbereich eines jeden Exponententripels erheben können, welcher in den reellen Theilen mit dem ursprünglichen übereinstimmt, dessen imaginäre Theile aber ganz beliebig gewählt sein können, insofern nur der Ausdruck <m>e^{-\pi (\nu'' - \mu'' - \lambda'')}</m> unverändert bleibt. Wir können daher die Zuordnung der Seiten jedenfalls auch so festsetzen, dass sie den gegebenen Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> entsprechend ist. Doch dann tritt im Gegensatz zu dem allgemeinen Falle hier die neue Thatsache hervor, dass die Ecke <m>a_1</m> einen <em>hyperbolischen Zipfel</em> darstellt, unser Kreisbogenviereck daher in solcher Form als Fundamentalbereich für die gegebenen Exponenten bekanntlich nicht brauchbar ist. <em>Wie werden wir nun unser Viereck abändern können, um einen brauchbaren Fundamentalbereich aus ihm zu bekommen?</em>
+        </p>
+        <!-- Original: Fig. 1. -->
+        <figure xml:id="schilling-1895-2-fig-1">
+            <caption/>
+            <image source="schilling-1895-2-figure-1" width="35%">
+                <description><p>Ein Kreisbogenviereck mit den Ecken a1 (links unten), c1 (unten in der Mitte), b1 (rechts unten) und c2' (rechts oben); sein Inneres ist schraffiert. Die Seiten a1c1 und a1c2' berühren sich in a1. Ein punktierter Hülfskreis geht durch a1, c1 und c2'; auf ihm liegt links der Punkt a2. Zwei gestrichelte Kreisbögen gehen von c1 und von c2' aus und laufen, ohne sich zu schneiden, mit Pfeilen nach links unten.</p></description>
+            </image>
+        </figure>
+        <p>
+            Wir haben bereits früher gelernt, dass an Stelle des hyperbolischen Zipfels ein unendliches Kreisband treten muss<fn xml:id="schilling-1895-2-fn-1">Vgl. <pubtitle>Annalen</pubtitle> Bd. 44, pag. 176 ff.<!-- XREF: Math. Ann. Bd. 44, not in this book --></fn>. Um unsere Vorstellung zu fixiren, knüpfen wir unsere Betrachtung an das Viereck der <xref ref="schilling-1895-2-fig-1" text="custom">Fig. 1</xref> an; doch wolle man bemerken, dass der einfache geometrische Process, den wir ausführen werden, sich als allgemein anwendbar erweist. Wir erkennen zunächst, dass der zweite Fixpunkt <m>a_2</m> der
+            <!-- page 531 (PDF 535) -->
+            hyperbolischen Substitution <m>\mathsf{A}</m>, wie auch die Zuordnung des Seitenpaares <m>a_1 c_1</m> und <m>a_1 c_2'</m> getroffen sein mag, gewiss auf dem Hülfskreise gelegen ist, den wir durch die Punkte <m>a_1</m>, <m>c_1</m>, <m>c_2'</m> construirt denken können. Jedoch kann andererseits <m>a_2</m> nicht gerade auf dem Bogenstücke <m>c_1 c_2'</m> dieses Hülfskreises liegen, welches sich in dem sichelförmigen Theile zwischen den Kreisen der Seiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> befindet. Wir wollen demgemäss eine beliebige Lage des Punktes <m>a_2</m> in der <xref ref="schilling-1895-2-fig-1" text="custom">Figur 1</xref> auswählen. (Fällt <m>a_2</m> in <m>a_1</m> hinein, so ist die Substitution, welche die Zuordnung der Seiten <m>a_1 c_1</m> und <m>a_1 c_2'</m> leistet, eben die parabolische geworden, von der wir oben ausgingen).
+        </p>
+        <p>
+            Der für die in Aussicht genommene Abänderung des Bereiches wesentliche Gedanke ist jetzt folgender: Wir denken den Kreis der Seite <m>a_1 c_1</m> durch einen von ihm in seiner Lage beliebig wenig abweichenden Kreis ersetzt, der auch von dem Punkte <m>c_1</m> ausgeht, die Fixpunkte <m>a_1</m> und <m>a_2</m> jedoch von einander trennt. (Derselbe mag überdies, um ihn ein ev. störendes zweites Schneiden der Seite <m>c_1 b_1</m> vermeiden zu lassen, den ursprünglichen Kreisbogen <m>a_1 c_1</m> im Punkte <m>c_1</m> berühren<fn xml:id="schilling-1895-2-fn-2">Ein Durchschneiden der Seite <m>b_1 c_2'</m> kann auch in jedem Falle leicht vermieden werden, wie wir nicht weiter ausführen wollen.</fn>). Zu dem neuen Kreis suchen wir jetzt den vermöge der Substitution <m>\mathsf{A}</m> zugeordneten Kreis, der von der Ecke <m>c_2'</m><!-- The c is crossed by a line of Fig. 2 on the page (PDF 535); read as c_2' at 600 dpi. --> ausgeht. Beide Kreise sind in der <xref ref="schilling-1895-2-fig-1" text="custom">Figur 1</xref> gestrichelt eingezeichnet. Man erkennt jetzt, dass diese neuen Kreise sich niemals schneiden werden. Wir werden daher die geschlossene Ecke <m>a_1</m> des hyperbolischen Zipfels durch das unendliche Kreisband ersetzen, welches sich zwischen diesen Kreisen wiederholt um die <m>s</m>-Kugel windet. Hiermit ist die beabsichtigte Umwandlung durchgeführt. <em>Das neue Kreisbogenviereck, welches<!-- The page prints "welchcs" (PDF 535): an e without its bar. --> in <xref ref="schilling-1895-2-fig-2" text="custom">Fig. 2</xref> nochmals für sich gezeichnet ist, stellt mit der entsprechenden Zuordnung der Seitenpaare in durchaus brauchbarer Gestalt den gesuchten Fundamentalbereich für das gegebene Exponententripel <m>\lambda = i \lambda'', \mu, \nu</m> dar.</em>
+        </p>
+        <!-- Original: Fig. 2. -->
+        <figure xml:id="schilling-1895-2-fig-2">
+            <caption/>
+            <image source="schilling-1895-2-figure-2" width="30%">
+                <description><p>Das abgeänderte Kreisbogenviereck mit den Ecken c1, b1 und c2'; sein Inneres ist schraffiert. An die Stelle der Ecke a1 ist ein Kreisband getreten: zwei sich nicht schneidende Kreisbögen, von c1 und von c2' ausgehend, laufen nach links unten weiter und tragen Pfeile.</p></description>
+            </image>
+        </figure>
+        <p>
+            Sind nun weiter <em>zwei Exponenten, etwa <m>\lambda</m> und <m>\mu</m>, rein imaginär</em>, der dritte <m>\nu</m> dagegen beliebig complex, so ergiebt sich jetzt ganz von selbst, wie auch für sie der Fundamentalbereich zu construiren ist. Man wird ganz analog vorgehen wie soeben und sich zunächst das Kreisbogenviereck <m>a_1 b_1 c_1 c_2'</m> für die Exponenten <m>\lambda_1 = 0</m>, <m>\mu_1 = 0</m>, <m>\nu_1 = \nu - i \lambda'' - i \mu''</m> construiren, in dem die nicht verdoppelten Ecken
+            <!-- page 532 (PDF 536) -->
+            <m>a_1</m> und <m>b_1</m> je von zwei sich berührenden Kreisbogen gebildet werden, indem ihre Winkel gleich 0 sind. In diesem Viereck können wir wieder die Seitenpaare <m>a_1 c_1</m>, <m>a_1 c_2'</m> und <m>b_1 c_1</m>, <m>b_1 c_2'</m> durch die hyperbolischen Substitutionen <m>\mathsf{A}</m> und <m>\mathsf{B}</m> einander zuordnen, welche den gegebenen Exponenten <m>i \lambda''</m> und <m>i \mu''</m> entsprechen. Hierdurch werden die Ecken <m>a_1</m> und <m>b_1</m> zu hyperbolischen Zipfeln; diese sind aber wieder leicht durch je ein unendliches Kreisband zu ersetzen durch genau denselben geometrischen Process wie vorhin. <em>Das resultirende Kreisbogenviereck wird dann wieder in durchaus brauchbarer Gestalt den Fundamentalbereich für die Exponenten <m>\lambda = i \lambda''</m>, <m>\mu = i \mu''</m>, <m>\nu</m> darstellen.</em>
+        </p>
+        <p>
+            Es bleibt noch ein Wort den bisher ausgeschlossenen Fundamentalbereichen zu widmen, <em>für welche bei Stattfinden der Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> ein oder zwei der Exponenten rein imaginär sind, sowie der Gesammtheit aller mit einem jeden derselben arithmetisch verwandten Bereiche</em><fn xml:id="schilling-1895-2-fn-3">Wir wollen zwei Bereiche dann <q>arithmetisch mit einander verwandt</q> nennen, wenn ihre Exponenten sich um ganze Zahlen unterscheiden, deren Summe gerade ist. Wir kommen im <xref ref="schilling-1895-2-art-7" text="custom">§ 7</xref> hierauf noch genauer zu sprechen.</fn>.
+        </p>
+        <p>
+            Ist nur ein Exponent rein imaginär und sind die beiden anderen beliebig complex (ohne ganzzahlig zu sein), so ist leicht zu übersehen, dass der Construction des zugehörigen Fundamentalbereiches sowie aller mit ihm arithmetisch verwandten Bereiche eine neue Schwierigkeit nicht im Wege steht. Das Gleiche ist der Fall, wenn etwa zwei Exponenten rein imaginär, der dritte complex (mit ungradzahligem reellen Theile) ist. Auf diese Fälle wollen wir nicht erst näher eingehen. Nur solche Fundamentalbereiche, für welche <em>zwei der Exponenten, etwa <m>\mu</m> und <m>\nu</m>, rein imaginär sind, während der dritte <m>\lambda</m>, gleich 1 ist, sowie alle mit denselben arithmetisch verwandten Bereiche</em> (für die also stets der Exponent <m>\lambda</m> eine ganze Zahl ist) erfordern noch eine besondere Beachtung, zumal wir sogleich in den folgenden Paragraphen auf sie zurückkommen werden. Die zum Vergleich heranzuziehenden Figuren des § 26 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 26, not in this book --> werden eben für diesen Ausnahmefall zu unbrauchbaren Bereichen ausarten.
+        </p>
+        <p>
+            Um auch für diesen speciellen Fall die Construction der Fundamentalbereiche vollständig zu erledigen, wird man zweckmässig vorerst eine Tabelle aller mit dem Exponententripel <m>\lambda_0 = 1</m>, <m>\mu_0 = i \mu''</m>, <m>\nu_0 = i \nu''</m> arithmetisch verwandten reducirten Tripel aufstellen. Man findet, dass es deren insgesammt 25 giebt<fn xml:id="schilling-1895-2-fn-4">Diese Anzahl ergiebt sich deswegen grösser als im Falle dreier beliebiger Exponenten, weil man in der Tabelle der Beiträge § 16<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 16, not in this book --> für die Exponenten <m>i \mu''</m> und <m>i \nu''</m> beide Vorzeichen zu berücksichtigen hat, also z. B. neben dem Tripel <m>\lambda = 1</m>, <m>\mu = 1 + i \mu''</m>, <m>\nu = 1 + i \nu''</m> auch <m>\lambda = 1</m>, <m>\mu = 1 - i \mu''</m>, <m>\nu = 1 - i \nu''</m> vorkommt.</fn>. Die ihnen entsprechenden
+            <!-- page 533 (PDF 537) -->
+            Fundamentalbereiche lassen sich dann leicht zeichnen; ich will mich darauf beschränken, die 5 charakteristischen Gestalten, welche hier vorkommen, in folgenden <xref ref="schilling-1895-2-fig-3" text="custom">Figuren 3, a<ndash/>e</xref> zusammenzustellen<fn xml:id="schilling-1895-2-fn-5">In den Figuren 3a und 3c sind natürlich die hyperbolischen Zipfel in bekannter Weise umgewandelt zu denken. Doch sind die Figuren in dieser Form in Rücksicht auf die sich aufbauenden verwandten Bereiche gezeichnet worden.</fn>. Von diesen reducirten Bereichen zu der Gesammtheit aller erweiterten Bereiche
+        </p>
+        <!-- Original: Fig. 3, a)—e). Five panels, each with its exponents printed below it. -->
+        <figure xml:id="schilling-1895-2-fig-3">
+            <caption/>
+            <sbsgroup>
+                <sidebyside widths="45% 45%">
+                    <figure xml:id="schilling-1895-2-fig-3a">
+                        <caption><m>\lambda = 1</m>, <m>\mu = i \mu_0''</m>, <m>\nu = i \nu_0''</m>.</caption>
+                        <image source="schilling-1895-2-figure-3a">
+                            <description><p>Ein schraffierter Parallelstreifen zwischen zwei waagerechten Geraden mit Pfeilen. Auf der oberen Geraden liegt a2', auf der unteren a1, je mit einem kleinen Halbkreis; links ist der Streifen bei b1, rechts bei c1 durch eingebuchtete Bögen begrenzt. Zwei schräge Strecken mit Pfeilen verbinden die beiden Geraden.</p></description>
+                        </image>
+                    </figure>
+                    <figure xml:id="schilling-1895-2-fig-3b">
+                        <caption><m>\lambda = 1</m>, <m>\mu = 1 - i \mu_0''</m>, <m>\nu = 1 - i \nu_0''</m>.</caption>
+                        <image source="schilling-1895-2-figure-3b">
+                            <description><p>Eine schraffierte, unregelmässig umrandete Fläche, durch die ein schmaler Schlitz von b1 nach c1 läuft; an ihm liegen oben a1 und unten a2', je in einem kleinen Kreis, ebenso b1 und c1.</p></description>
+                        </image>
+                    </figure>
+                </sidebyside>
+                <!-- The page sets c) alone in the middle row and d), e) below it; PreTeXt allows no one-panel row, so c), d), e) share the second row here. -->
+                <sidebyside widths="32% 32% 32%">
+                    <figure xml:id="schilling-1895-2-fig-3c">
+                        <caption><m>\lambda = 0</m>, <m>\mu = 1 - i \mu_0''</m>, <m>\nu = i \nu_0''</m>.</caption>
+                        <image source="schilling-1895-2-figure-3c">
+                            <description><p>Ein schraffierter Parallelstreifen zwischen zwei waagerechten Geraden mit Pfeilen. Auf der oberen Geraden liegt b1, auf der unteren b2', je mit einem kleinen Halbkreis; links ist der Streifen bei a1, rechts bei c1 durch eingebuchtete Bögen begrenzt. Eine senkrechte und eine schräge Strecke mit Pfeilen verbinden die beiden Geraden.</p></description>
+                        </image>
+                    </figure>
+                    <figure xml:id="schilling-1895-2-fig-3d">
+                        <caption><m>\lambda = 0</m>, <m>\mu = 1 - i \mu_0''</m>, <m>\nu = 2 + i \nu_0''</m>.</caption>
+                        <image source="schilling-1895-2-figure-3d">
+                            <description><p>Eine schraffierte, unregelmässig umrandete Fläche mit einem ausgesparten Teil links unten. Von b1 (in einem kleinen Kreis, links) führt eine waagerechte Strecke nach c2', von dort eine punktierte nach c1. Von c2' und c1 gehen zwei senkrechte Geraden mit Pfeilen nach unten, zwischen denen unten a1 liegt; ein waagerechter Pfeil führt zwischen ihnen von rechts nach links.</p></description>
+                        </image>
+                    </figure>
+                    <figure xml:id="schilling-1895-2-fig-3e">
+                        <caption><m>\lambda = 0</m>, <m>\mu = 1 - i \mu_0''</m>, <m>\nu = 1 + i \nu_0''</m>.</caption>
+                        <image source="schilling-1895-2-figure-3e">
+                            <description><p>Eine schraffierte, unregelmässig umrandete Fläche. Von b1 (in einem kleinen Kreis, links) führt eine waagerechte Strecke über c2' nach c1. Von c2' und von c1 steigen senkrechte Geraden nach oben, jede bis zu einem Punkt a1; der Bereich zwischen ihnen oberhalb der Strecke ist ausgespart.</p></description>
+                        </image>
+                    </figure>
+                </sidebyside>
+            </sbsgroup>
+        </figure>
+        <p>
+            aufzusteigen, bietet keine Schwierigkeit. Man bemerkt, dass wieder die Gesammtheit aller Bereiche sich in 2 Gruppen sondert, denen entweder der Kern <m>c, 1</m> (<xref ref="schilling-1895-2-fig-3a" text="custom">Fig. 3a</xref>, <xref ref="schilling-1895-2-fig-3b" text="custom">b</xref>) oder der Kern <m>c, 2</m> (<xref ref="schilling-1895-2-fig-3c" text="custom">Fig. 3c</xref>, <xref ref="schilling-1895-2-fig-3d" text="custom">d</xref>, <xref ref="schilling-1895-2-fig-3e" text="custom">e</xref>) des § 12 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 12, not in this book --> zu Grunde liegt. Es zeigt sich zugleich, wie man unmittelbar aus den Figuren ablesen kann, dass der Kern <m>c, 1</m> dem Fundamentalbereich zugehört, d. h. <em>dass der ganzzahlige Exponent <m>\lambda</m> eine identische Substitution darstellt, wenn <m>\lambda - \mu \pm \nu = 2n + 1</m> (für <m>\mu' > \nu'</m>) ist. Ist aber diese Bedingung nicht erfüllt, so kommt
+            <!-- page 534 (PDF 538) -->
+            der Kern <m>c, 2</m> zur Anwendung, d. h. die Substitution <m>\mathsf{A}</m> hat parabolischen Charakter.</em>
+        </p>
+        <p>
+            Hiermit sind die Betrachtungen, welche sich auf die Construction der Fundamentalbereiche beziehen, zum definitiven, befriedigenden Abschluss geführt. Das allgemein erreichte Resultat fassen wir nochmals in dem Satze zusammen:
+        </p>
+        <!-- Original: unheaded italic statement ("in dem Satze zusammen"). -->
+        <theorem xml:id="schilling-1895-2-satz-1">
+            <statement>
+                <p>
+                    Für jede beliebige Auswahl der Exponenten <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, mag der einzelne Exponent ganzzahlig, rein imaginär, reell oder complex sein, und mag im besonderen die Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> erfüllt sein oder nicht, stets lässt sich der Fundamentalbereich der zugehörigen Schwarz'schen <m>s</m>-Function in der Gestalt eines Kreisbogenvierecks wirklich geometrisch construiren.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="schilling-1895-2-art-6">
+        <title>Allgemeines Criterium für das Auftreten parabolischer oder identischer Ecken</title>
+        <p>
+            Wir wollen jetzt noch dem Falle, dass einer oder mehrere Exponenten ganzzahlig sind, eine zusammenfassende Betrachtung widmen. Die Construction der bezüglichen Fundamentalbereiche ist ja freilich völlig erledigt; doch interessirt es, von vorneherein allgemein angeben zu können, <em>ob der einem ganzzahligen Exponenten entsprechenden Ecke des Bereiches eine identische oder eine parabolische Substitution angehört.</em>
+        </p>
+        <p>
+            Wir hatten bereits wiederholt bei speciellen Bereichen Gelegenheit, uns diese Frage vorzulegen und fanden stets das folgende Criterium bestätigt:
+        </p>
+        <p xml:id="schilling-1895-2-criterium">
+            <em>Ist <m>\lambda - \mu \pm \nu = 2n + 1</m>, für <m>\mu' \geqq \nu'</m>, so besitzt die dem Exponenten <m>\lambda</m> zugehörige Substitution nothwendig identischen Charakter</em>, d. h. die entsprechende Ecke des Fundamentalbereiches wird von zwei Bogenstücken desselben Kreises gebildet. Hierbei ist natürlich nothwendig, wenn diese Ecke verdoppelt auftreten sollte, ihre beiden Theile durch einfache erlaubte Abänderung des Bereiches vereinigt zu denken.
+        </p>
+        <p>
+            <em>Ist dagegen diese Bedingung nicht erfüllt, so besitzt die betreffende Substitution nothwendig parabolischen Charakter</em>, d. h. die entsprechende einfache Ecke wird von zwei sich berührenden Kreisbogen gebildet.
+        </p>
+        <p>
+            Wir wollen jetzt nachweisen, dass dieses Criterium völlig allgemeine Gültigkeit besitzt.
+        </p>
+        <p>
+            Der Fall, dass <em>alle drei Exponenten ganzzahlig</em> sind, ist in diesem Sinne bereits im § 17 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 17, not in this book --> erledigt worden.
+        </p>
+        <p>
+            Sind ferner <em>nur zwei Exponenten, etwa <m>\lambda</m> und <m>\mu</m>, ganzzahlig</em>, der dritte <m>\nu</m> beliebig complex, so zeigt die Betrachtung des Kernes der drei Geraden <m>\mathbf{I}, \mathbf{II}, \mathbf{III}</m>, dass den Exponenten <m>\lambda</m> und <m>\mu</m> zwei identische
+            <!-- page 535 (PDF 539) -->
+            Substitutionen ebensowenig entsprechen können wie je eine identische und eine parabolische Substitution. Denn gemäss der Gleichung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> müsste die dritte Substitution im ersteren Falle auch die Identität darstellen, im letzteren dagegen der parabolischen Substitution invers sein, d. h. der ihr entsprechende Exponent <m>\nu</m> müsste ebenfalls ganzzahlig sein, was ausgeschlossen ist. <em>Sind daher nur 2 Exponenten ganzzahlig, so besitzen die ihnen zugehörigen Substitutionen stets parabolischen Charakter.</em> Man erkennt aus diesem Satze unmittelbar, dass also auch hier das obige Criterium erfüllt ist.
+        </p>
+        <p>
+            Kaum umständlicher zu betrachten ist jetzt der Fall, dass <em>nur ein Exponent, etwa <m>\lambda</m>, ganzzahlig ist</em>, wenn wir beachten, dass gerade diejenigen Werthetripel, die eine besondere Untersuchung erfordern würden, bereits vorweg erledigt sind. Mit letzteren gemeint sind eben alle Exponententripel, welche der Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> genügen. Es zeigte sich für sie stets das oben aufgestellte Criterium bestätigt, mögen die nicht ganzzahligen Exponenten <m>\mu</m> und <m>\nu</m> ihrerseits reell, rein imaginär oder beliebig complex sein. Nun können wir leicht für allgemeine Exponententripel folgendermassen schliessen: Gehört etwa der ganzzahlige Exponent <m>\lambda</m> zu einer Identität, so müssen die beiden anderen Substitutionen (bis auf volle Umdrehungen) nothwendig zu einander invers sein, d. h. ihre Axen müssen zusammenfallen. Dann aber gilt <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> und der Exponent <m>\lambda</m> muss auch der Bedingung <m>\lambda - \mu \pm \nu = 2n + 1</m> (für (<m>\mu' > \nu'</m>)<!-- The doubled opening parenthesis is printed (PDF 539). --> genügen. Entspricht aber andererseits dem ganzzahligen Exponenten <m>\lambda</m> eine parabolische Substitution, so kann die Bedingung <m>\lambda - \mu \pm \nu = 2n + 1</m> (für <m>\mu' > \nu'</m>) gewiss nicht gelten. Denn sonst würde ja gerade wieder der charakteristische Ausnahmefall <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> vorliegen, für welchen das Nichtbestehen der genannten Bedingung erwiesen ist, was einen Widerspruch involvirt. Unser Schlussergebniss ist daher, dass in der That das eben aufgestellte Criterium für beliebige Exponententripel ausnahmslose Gültigkeit besitzt.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="schilling-1895-2-art-7">
+        <title>Allgemeines Criterium für die Verwandtschaft der Fundamentalbereiche</title>
+        <p>
+            Bei der Construction der Fundamentalbereiche haben wir insbesondere stets auch auf die Verwandtschaft derselben Rücksicht genommen. Es zeigt sich wünschenswerth, nochmals im Zusammenhange diese Verhältnisse zu beleuchten, zumal beim Bestehen der Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m>, wie Herr Klein in seiner Vorlesung über die hypergeometrische Function<fn xml:id="schilling-1895-2-fn-6">Wintersemester 1893/94. Vgl. das Selbstreferat <pubtitle>Ann.</pubtitle> Bd. 45, pag. 151.<!-- XREF: Math. Ann. Bd. 45, not in this book --></fn> bemerkt, die von Riemann gegebene analytische Definition der Verwandtschaft nicht ausreicht.
+        </p>
+        <!-- page 536 (PDF 540) -->
+        <p>
+            Als allgemeine Bedingung für die Verwandtschaft zweier Fundamentalbereiche gilt, <em>dass die zugehörigen Functionen in zweckmässig ausgewählten Zweigen dieselbe Gruppe von Substitutionen erleiden, wenn die unabhängige Variable <m>z</m> beliebige Umläufe um die singulären Punkte ihrer Ebene macht.</em> Bei der geometrischen Uebertragung dieser Forderung auf unsere Fundamentalbereiche ergiebt sich zunächst als nothwendig, dass diese demselben Kern angehören, und demnach die Exponenten sich um ganze Zahlen von gerader Summe unterscheiden müssen. Doch ist, wie wir jetzt zeigen wollen, dieses Criterium eben nur in dem Falle zugleich auch hinreichend, wenn die Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> nicht erfüllt ist.
+        </p>
+        <p>
+            Der bequemeren Ausdrucksweise wegen wollen wir alle Bereiche, deren Exponenten sich um ganze Zahlen von gerader Summe unterscheiden, als <q><em>arithmetisch mit einander verwandt</em></q> bezeichnen, solche, welche zugleich dieselbe Monodromiegruppe besitzen, dagegen als <q><em>functionentheoretisch verwandt</em></q>.
+        </p>
+        <p>
+            Wir denken die singulären Punkte <m>a</m>, <m>b</m>, <m>c</m> in der Reihenfolge, wie es die <xref ref="schilling-1895-2-fig-4" text="custom">Figur 4</xref> zeigt, auf der Axe der reellen Zahlen in der <m>z</m>-Ebene
+        </p>
+        <!-- Original: Fig. 4. -->
+        <figure xml:id="schilling-1895-2-fig-4">
+            <caption/>
+            <image source="schilling-1895-2-figure-4" width="40%">
+                <description><p>Eine waagerechte Gerade mit drei Teilstrichen, unter denen von links nach rechts a, b und c steht; b liegt näher bei a als bei c.</p></description>
+            </image>
+        </figure>
+        <p>
+            gelegen. Wie leicht zu übersehen ist, verlangt dann die charakteristische Bedingung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> folgendes: Wenn wir unsere Fundamentalvierecke umlaufen denken, indem wir die Fläche linker Hand lassen, so müssen die Ecken in der cyklischen Reihenfolge <m>a_1 c_1 b_1 c_2'</m> (bezw. bei Verdoppelung einer anderen Ecke <m>c_1 b_1 a_1 b_2'</m> oder <m>b_1 a_1 c_1 a_2'</m>) auf einander folgen, woselbst <m>a_1 b_1 c_1</m> als Fixpunkte der Substitutionen <m>\mathsf{A}</m>, <m>\mathsf{B}</m>, <m>\Gamma</m> anzusehen sind.
+        </p>
+        <p>
+            Für ein allgemeines Werthetripel <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> nun, welches der Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> nicht genügt, haben gewiss die drei Geraden des Kernes unter sich keinen Fixpunkt gemein. Als unmittelbare Folge ergiebt sich hieraus, dass jedem Fundamentalbereich eines solchen Kernes ein zweiter entspricht, welcher die complementäre Auswahl der drei Fixpunkte als Ecken besitzt. Beide aber sind durch eine geeignete Substitution, nämlich eine Umklappung um eine der Geraden <m>\mathbf{1}, \mathbf{2}, \mathbf{3}</m>, in einander überzuführen. Dies aber besagt, dass wir der soeben gefundenen Aufeinanderfolge der Eckpunkte des Bereiches stets gerecht werden können, dass also mit anderen Worten alle mit einem Fundamentalbereiche eines solchen Kernes arithmetisch verwandten Bereiche zugleich auch functionentheoretisch verwandt sind.
+        </p>
+        <p>
+            Anders aber ist es, falls die Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> erfüllt ist. Indem jetzt die drei Geraden des Kernes einen Fixpunkt
+            <!-- page 537 (PDF 541) -->
+            gemeinsam haben, wissen wir, dass dann jeder beliebig gegebene Bereich eines solchen Kernes ausartet und unbrauchbar wird, falls wir verlangen, dass an Stelle der drei ihm als Ecken angehörenden Fixpunkte die complementären Fixpunkte des Kernes als Ecken auftreten sollen. Die Fundamentalbereiche desselben Kernes werden sich daher auf zwei verschiedene functionentheoretische Verwandtschaften vertheilen. Indem wir auf diesen Ausnahmefall jetzt näher eingehen, seien ganzzahlige Exponenten zunächst ausgeschlossen. Um dann das analytische Criterium für die functionentheoretische Verwandtschaft der Bereiche abzuleiten, brauchen wir nur die uns gezeichnet vorliegenden Bereiche nochmals zu überblicken. Wir wollen im einzelnen dies nicht näher ausführen; wir werden finden, dass die Gesammtheit der arithmetisch mit einander verwandten Bereiche sich auf zwei verschiedene Gruppen functionentheoretischer Verwandtschaften vertheilt, die sich folgendermassen am einfachsten umgränzen lassen: Wir bezeichnen mit <m>\lambda_0</m>, <m>\mu_0</m>, <m>\nu_0</m> dasjenige Exponententripel der arithmetischen Verwandtschaft, für welches <m>\lambda_0 + \mu_0 + \nu_0 = 1</m> gilt und jeder Exponent in seinem positiv zu wählenden reellen Theile kleiner als 1 ist, und denken die arithmetisch verwandten Exponententripel stets in der Form <m>\lambda = \lambda_0 \pm p</m>, <m>\mu = \mu_0 \pm q</m>, <m>\nu = \nu_0 \pm r</m> geschrieben, wo <m>p</m>, <m>q</m>, <m>r</m> beliebige positive ganze Zahlen sind. <em>Für die Exponententripel der ersten Gruppe aller mit einander functionentheoretisch verwandten Bereiche wird dann <m>(\lambda_0 \pm p) + (\mu_0 \pm q) + (\nu_0 \pm r)</m> gleich einer ungeraden</em> <em>positiven</em><!-- "positiven" letterspaced within the italic (PDF 541) --> <em>Zahl, für die Exponententripel der zweiten Gruppe dagegen gleich einer ungeraden</em> <em>negativen</em><!-- "negativen" letterspaced within the italic (PDF 541) --> <em>Zahl sein</em><fn xml:id="schilling-1895-2-fn-7">Man vergleiche die Bemerkung von Frl. Winston in diesen <pubtitle>Annalen</pubtitle> <xref ref="winston-1895" text="custom">Bd. 46, pag. 159<ndash/>160</xref>. Das dort gegebene Criterium ist leicht mit dem unsrigen in Uebereinstimmung zu bringen, wenn man bedenkt, dass <m>\alpha_0' + \beta_0' + \gamma_0' = 1</m> und <m>\alpha_0'' + \beta_0'' + \gamma_0'' = 0</m> zu setzen ist und die Beziehungen gelten <m>(\alpha' + \beta' + \gamma') + (\alpha'' + \beta'' + \gamma'') = 1</m> und <m>(\alpha' + \beta' + \gamma') - (\alpha'' + \beta'' + \gamma'') = (\lambda_0 \pm p) + (\mu_0 \pm q) + (\nu_0 \pm r)</m>.<!-- The page sets these two formulas as displays, each on its own line, with "und" between them (PDF 541). PreTeXt's schema allows no md inside fn, so they are inline here. --></fn>. (Für den symmetrischen Fall der geradlinigen Dreiecke besagt dieses Resultat, dass die zu zwei Dreiecken desselben Kernes gehörenden Bereiche dann functionentheoretisch verwandt sein werden, wenn die den singulären Punkten <m>a</m>, <m>b</m>, <m>c</m> entsprechenden Ecken der Dreiecke bei gleicher Umlaufung in demselben Sinne auf einander folgen. Die eine Gruppe der Dreiecke wird natürlich stets die positive, die andere die negative Halbebene des Argumentes abbilden).
+        </p>
+        <p>
+            Nun wollen wir noch ein Wort hinzufügen, falls neben der Bedingung <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m> alle drei Exponenten oder einer derselben einen ganzzahligen Werth besitzt.
+        </p>
+        <p>
+            <em>Sind alle drei Exponenten ganzzahlig</em> (von ungerader Summe), so
+            <!-- page 538 (PDF 542) -->
+            vertheilen sich alle diese mit einander arithmetisch verwandten Bereiche auf 4 Gruppen functionentheoretischer Verwandtschaften, je nachdem alle drei Exponenten oder nur je einer derselben zu einer identischen Substitution gehört. Des Näheren sehe man, was bereits im § 17 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 17, not in this book --> unter <m>a, 2</m> gesagt ist.
+        </p>
+        <p>
+            <em>Ist endlich nur ein Exponent, etwa <m>\lambda</m>, ganzzahlig</em>, so haben wir die Figuren des allgemeinen Falles § 26 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 26, not in this book -->, sowie des am Schlusse des <xref ref="schilling-1895-2-art-5" text="custom">§ 5</xref> dieser Arbeit behandelten Specialfalles in Rücksicht zu ziehen. Ich will mich wieder darauf beschränken, das für beide gleichmässig gültige Resultat auszuführen:
+        </p>
+        <!-- Original: unheaded italic statement ("das ... gültige Resultat"). -->
+        <theorem xml:id="schilling-1895-2-satz-2">
+            <statement>
+                <p>
+                    Die Gesammtheit aller mit einander arithmetisch verwandten Bereiche vertheilt sich stets auf drei Gruppen functionentheoretischer Verwandtschaften. Von diesen ist die eine dadurch charakterisirt, dass die dem Exponenten <m>\lambda</m> zugehörige Ecke einer identischen Substitution zugehört; als Bedingung hierfür gilt nach <xref ref="schilling-1895-2-art-6" text="custom">§ 6</xref> <m>\lambda - \mu \pm \nu = 2n + 1</m> (für <m>\mu' > \nu'</m>); für die beiden anderen Gruppen dagegen, für welche die Substitution <m>\mathsf{A}</m> parabolischen Charakter besitzt, gilt in unveränderter Form das obige allgemeine Criterium der Bereiche <m>\pm \lambda \pm \mu \pm \nu = 2n + 1</m>, indem wir als bevorzugtes Exponententripel im allgemeinen Falle des § 26 der Beiträge<!-- XREF: Schilling, Beiträge (Math. Ann. Bd. 44, probably), § 26, not in this book --> <m>\lambda_0 = 0</m>, <m>\mu_0</m>, <m>\nu_0</m> mit der Bedingung <m>\mu_0' \lt 1</m>, <m>\nu_0' \lt 1</m> und <m>\mu_0 + \nu_0 = 1</m>, im Specialfall des <xref ref="schilling-1895-2-art-5" text="custom">§ 5</xref> <m>\lambda_0 = 0</m>, <m>\mu_0 = 1 - i \mu''</m>, <m>\nu_0 = i \nu''</m> mit der Bedingung <m>\mu'' = \nu''</m> wählen.
+                </p>
+            </statement>
+        </theorem>
+
+    <!-- The unnumbered closing heading "Schlussbemerkung." is centred on the page like a §-heading (PDF 542). A chapter's conclusion takes no title, so it is a titled paragraphs closing § 7. -->
+    <paragraphs xml:id="schilling-1895-2-schluss">
+        <title>Schlussbemerkung</title>
+        <p>
+            Hiermit hat die geometrische Theorie der Schwarz'schen <m>s</m>-Function ihren Abschluss gefunden und kann nun ihrerseits als Grundlage für den independenten Aufbau der ganzen Theorie dieser Functionsclasse dienen. <mdash/> Wir verlangen nach dem Programm Riemann's Functionen zu studiren, die in der Ebene des Argumentes drei singuläre Punkte besitzen, bei deren Umlaufung jene lineare Substitutionen <m>\mathsf{A}</m>, <m>\mathsf{B}</m>, <m>\Gamma</m> mit der Bedingung <m>\mathsf{A}\mathsf{B}\Gamma = 1</m> erleiden. Die Existenz dieser Functionen wird durch unsere Fundamentalbereiche nachgewiesen; insbesondere ist im Falle eines ganzzahligen Exponenten zugleich ausgesprochen, ob demselben eine identische oder eine parabolische Substitution zuzuordnen ist. <mdash/>
+        </p>
+        <p>
+            Dass jetzt, wo die Betrachtungen bis zu Ende durchgeführt sind, diese oder jene Anordnung im Rahmen des Ganzen vielleicht übersichtlicher durchführbar sein mag, liegt auf der Hand, und man wolle etwaige Mängel in dieser Hinsicht, die eine erneute Darstellung der Theorie vermeiden würde, mit Nachsicht hinnehmen.
+        </p>
+        <!-- "Göttingen" letterspaced on the page. -->
+        <p>
+            Göttingen, Anfang Januar 1895.
+        </p>
+    </paragraphs>
+    </section>
 </chapter>
