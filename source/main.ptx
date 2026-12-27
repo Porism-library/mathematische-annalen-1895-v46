@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Leipzig, B. G. Teubner, 1895. -->
+<!-- Catalog record: books/mathematische-annalen-1895-v46.yml.  Scan: internet-archive sim_mathematische-annalen_1895_46. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1895-v46">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Inhalt des sechsundvierzigsten Bandes, printed pages III-IV -->
+            <xi:include href="entries/contents.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Die singulären Lösungen der partiellen Differentialgleichungen mit 3 Variabeln, printed pages 1-30 -->
+        <xi:include href="entries/weber-1895.ptx"/>
+        <!-- Original: Aufstellung eines vollständigen Systems von Differentialen erster Gattung in einem cubischen Functionenkörper, printed pages 31-61 -->
+        <xi:include href="entries/baur-1895.ptx"/>
+        <!-- Original: Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten (Erste Abhandlung), printed pages 62-76 -->
+        <xi:include href="entries/schilling-1895.ptx"/>
+        <!-- Original: Autographirte Vorlesungshefte, II, printed pages 77-90 -->
+        <xi:include href="entries/klein-1895.ptx"/>
+        <!-- Original: Ueber die gerade Linie als kürzeste Verbindung zweier Punkte, printed pages 91-96 -->
+        <xi:include href="entries/hilbert-1895.ptx"/>
+        <!-- Original: Ueber isometrische Flächen, printed pages 97-132 -->
+        <xi:include href="entries/voss-1895.ptx"/>
+        <!-- Original: Ueber conforme Abbildung, printed pages 133-143 -->
+        <xi:include href="entries/voss-1895-2.ptx"/>
+        <!-- Original: Note über die Algebra der binären Relative, printed pages 144-158 -->
+        <xi:include href="entries/schroder-1895.ptx"/>
+        <!-- Original: Eine Bemerkung zur Theorie der hypergeometrischen Function, printed pages 159-160 -->
+        <xi:include href="entries/winston-1895.ptx"/>
+        <!-- Original: Sur les groupes de transformations des équations différentielles linéaires, printed pages 161-166 -->
+        <xi:include href="entries/picard-1895.ptx"/>
+        <!-- Original: Ueber die numerische Auflösung von Differentialgleichungen, printed pages 167-178 -->
+        <xi:include href="entries/runge-1895.ptx"/>
+        <!-- Original: Sui sistemi lineari di superficie algebriche ad intersezioni variabili iperellittiche, printed pages 179-199 -->
+        <xi:include href="entries/enriques-1895.ptx"/>
+        <!-- Original: Die Stetigkeit der automorphen Functionen bei stetiger Abänderung des Fundamentalbereichs. Theil II, printed pages 200-248 -->
+        <xi:include href="entries/ritter-1895.ptx"/>
+        <!-- Original: Strahlformen incompressibler reibungsloser Flüssigkeiten, printed pages 249-272 -->
+        <xi:include href="entries/rethy-1895.ptx"/>
+        <!-- Original: Ueber die Bedingungen, unter welchen eine Gleichung nur Wurzeln mit negativen reellen Theilen besitzt, printed pages 273-284 -->
+        <xi:include href="entries/hurwitz-1895.ptx"/>
+        <!-- Original: Ueber die Erweiterung eines Grundbegriffs der Geometrie der Lage, printed pages 285-309 -->
+        <xi:include href="entries/kohn-1895.ptx"/>
+        <!-- Original: Ueber einen Lüroth-Gordan'schen Satz, printed pages 310-318 -->
+        <xi:include href="entries/netto-1895.ptx"/>
+        <!-- Original: Preisaufgabe der Fürstlich Jablonowski'schen Gesellschaft, printed pages 319-320 -->
+        <xi:include href="entries/jablonowski-1895.ptx"/>
+        <!-- Original: Bildung zusammengesetzter Gruppen, printed pages 321-422 -->
+        <xi:include href="entries/holder-1895.ptx"/>
+        <!-- Original: Ueber die focalen Eigenschaften collinearer Gebilde, printed pages 423-441 -->
+        <xi:include href="entries/reye-1895.ptx"/>
+        <!-- Original: Die quadratische Transformation der Thetafunctionen, printed pages 442-461 -->
+        <xi:include href="entries/krazer-1895.ptx"/>
+        <!-- Original: Arthur Cayley, printed pages 462-480 -->
+        <xi:include href="entries/noether-1895.ptx"/>
+        <!-- Original: Beiträge zur Begründung der transfiniten Mengenlehre (Erster Artikel), printed pages 481-512 -->
+        <xi:include href="entries/cantor-1895.ptx"/>
+        <!-- Original: Ueber arithmetische Eigenschaften analytischer Functionen, printed pages 513-520 -->
+        <xi:include href="entries/stackel-1895.ptx"/>
+        <!-- Original: Sur les points singuliers des équations différentielles du premier ordre, printed pages 521-528 -->
+        <xi:include href="entries/picard-1895-2.ptx"/>
+        <!-- Original: Die geometrische Theorie der Schwarz'schen s-Function für complexe Exponenten (Zweite Abhandlung), printed pages 529-538 -->
+        <xi:include href="entries/schilling-1895-2.ptx"/>
+        <!-- Original: Verallgemeinerung zweier Sätze aus der Theorie der Substitutionengruppen, printed pages 539-544 -->
+        <xi:include href="entries/hoyer-1895.ptx"/>
+        <!-- Original: Note über die Siebensysteme von Kegelschnitten, welche durch die Berührungspunkte der Doppeltangenten einer ebenen Curve vierter Ordnung gehen, printed pages 545-556 -->
+        <xi:include href="entries/noether-1895-2.ptx"/>
+        <!-- Original: Ueber die allgemeinste Differentialresolvente der homogenen linearen Differentialgleichungen, printed pages 557-560 -->
+        <xi:include href="entries/beke-1895.ptx"/>
+        <!-- Original: On the Automorphic Linear Transformation of an Alternate Bilinear Form, printed pages 561-583 -->
+        <xi:include href="entries/taber-1895.ptx"/>
+        <!-- Original: Ueber die Differentialgleichungen der F-Reihen dritter Ordnung, printed pages 584-605 -->
+        <xi:include href="entries/pochhammer-1895.ptx"/>
+        <!-- Original: Ueber unverzweigte lineare Differentialgleichungen der zweiten Ordnung auf ebenen Curven vierten Grades, printed pages 606-608 -->
+        <xi:include href="entries/gordan-1895.ptx"/>
+
+    </book>
+</pretext>
