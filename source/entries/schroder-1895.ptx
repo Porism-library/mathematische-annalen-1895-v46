@@ -1,8 +1,476 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schroder-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 144 (PDF 148) -->
     <title>Note über die Algebra der binären Relative</title>
+    <!-- Byline as printed: "Von Ernst Schröder in Karlsruhe." -->
     <author>Ernst Schröder</author>
+
+    <!-- The article has no divisions.  Spaced-out (gesperrt) names are written as em, as in the other entries of the book.
+         Notation: \subsumed is Schröder's subsumption sign (book convention); \relsum is his sign of relative addition
+         (a dotless j with a cross-stroke, read "piu"); \breve is conversion, \bar negation; 1', 0' the relative moduls. -->
     <p>
-        Not yet transcribed (printed pages 144-158).
+        Über obige Disziplin wird demnächst, nahe gleichzeitig mit dem letzten Teil des zweiten Bandes von des Verfassers <q><pubtitle>Vorlesungen über die Algebra der Logik</pubtitle></q> ein Buch als dritter Band genannten Werks erscheinen <mdash/> zuvörderst mit der ersten von seinen zwei Abteilungen <mdash/> welches diese Disziplin im Anschluss an Ch. S. <em>Peirce</em> auch unabhängig von Bd. 1 und 2 begründet. Über die Gründe, welche Ausschaltung der einschlägigen ursprünglich für Bd. 2 bestimmt gewesnen Vorlesungen aus diesem, und ihre Ausgestaltung zu einem eignen Bande nötig machten, darf ich wol auf die Mitteilungen der Teubner'schen Verlagsbuchhandlung verweisen, und sei es gestattet, über das Wesen dieses in Deutschland wol noch gänzlich unbekannten Zweiges der algebraischen Logik behufs dessen Einführung in der mathematischen Welt hier einige Mitteilungen zu machen.
+    </p>
+    <p>
+        Die Disziplin geht aus von der Betrachtung eines Denkbereiches <m>1^1</m> bestehend aus <q><em>Elementen</em></q> <m>A, B, C, \ldots</m> die als einander gegenseitig ausschliessend und von dem Nichts (0) verschieden vorausgesetzt werden. Als Inbegriff dieser Elemente wird der Bereich mittelst
+        <md>
+            1^1 = A + B + C + \cdots = \Sigma_i i
+        </md>
+        in Gestalt von deren <q>identischer Summe</q> (logical aggregate) dargestellt. Doch ist sogleich zu betonen, dass diese Elemente <mdash/> wie die (reellen) Zahlen, oder die Punkte einer Geraden (ev. Strecke) <mdash/> auch ein Kontinuum bilden dürfen.
+    </p>
+    <p>
+        Irgend zwei Elemente <m>i</m> und <m>j</m> lassen sich <mdash/> etwa unter dem Gesichtspunkt einer gewissen von <m>i</m> zu <m>j</m> bestehenden <q><em>Beziehung</em></q> <mdash/> in bestimmter Folge zu einem <em>Elementepaar</em> (oder individuellen binären Relative) <m>i:j</m> zusammenstellen, und bildet die Gesamtheit aller erdenklichen Elementepaare:
+        <md>
+            1^2 = \Sigma_{ij}\, i:j
+        </md>
+        <!-- page 145 (PDF 149) -->
+        einen zweiten aus dem ursprünglichen abgeleiteten Denkbereich, der aus den Variationen mit Wiederholungen zur zweiten Klasse von des letztern Elementen besteht.
+    </p>
+    <p>
+        In diesem zweiten Denkbereiche bewegt sich unsre ganze Disziplin, und es wird unter einem <em>binären Relative</em> (<m>a</m> oder <m>b, c, \ldots</m>) nichts andres zu verstehen sein, als ein Inbegriff (identische Summe) von Elementenpaaren (keinen, einigen oder allen), irgendwie hervorgehoben aus genanntem Bereiche.
+    </p>
+    <p>
+        Die fundamentalen Festsetzungen aus denen alle Sätze unserer Disziplin (nach den Prinzipien der allgemeinen Logik, dem dictum de omni, Satz des Widerspruchs, etc.) denknotwendig folgen, lassen sich <mdash/> als etwa 31 an Zahl <mdash/> bequem auf einer halben Seite zusammenstellen und lauten im (nachher etwas zu erläuternden) Überblicke wie folgt:
+        <!-- Original: (1) to (15), labels at the left margin.  The thin vertical rule between two columns is written \vert or the column rule of an array. -->
+        <md xml:id="schroder-1895-eq-1" number="yes">
+            (a = b) = (a \subsumed b)\,(b \subsumed a),
+        </md>
+        <md xml:id="schroder-1895-eq-2" number="yes">
+            \left\{\begin{gathered} 0 \subsumed 0,\quad 0 \subsumed 1,\quad 1 \subsumed 1\\ 1 \not\subsumed 0, \end{gathered}\right.
+        </md>
+        <md xml:id="schroder-1895-eq-3" number="yes">
+            \left\{\begin{array}{c|c} 0\cdot 0 = 0\cdot 1 = 1\cdot 0 = 0 \quad &amp; \quad 1 + 1 = 1 + 0 = 0 + 1 = 1\\ 1\cdot 1 = 1 \quad &amp; \quad 0 + 0 = 0, \end{array}\right.
+        </md>
+        <md xml:id="schroder-1895-eq-4" number="yes">
+            \bar{1} = 0 \qquad\vert\qquad \bar{0} = 1,
+        </md>
+        <md xml:id="schroder-1895-eq-5" number="yes">
+            a = \Sigma_{ij}\, a_{ij}\,(i:j)
+        </md>
+        <md xml:id="schroder-1895-eq-6" number="yes">
+            1_{ij} = 1 \qquad\vert\qquad 0_{ij} = 0
+        </md>
+        <!-- (7): the sign of (i ≠ j) is printed as = with a vertical stroke, written \neq. -->
+        <md xml:id="schroder-1895-eq-7" number="yes">
+            1'_{ij} = (i = j) \qquad\vert\qquad 0'_{ij} = (i \neq j)
+        </md>
+        <md xml:id="schroder-1895-eq-8" number="yes">
+            i_{hk} = 1'_{ih}
+        </md>
+        <md xml:id="schroder-1895-eq-9" number="yes">
+            (i:j)_{hk} = 1'_{ih}\, 1'_{kj}
+        </md>
+        <md xml:id="schroder-1895-eq-10" number="yes">
+            (ab)_{ij} = a_{ij} b_{ij} \qquad\vert\qquad (a + b)_{ij} = a_{ij} + b_{ij}
+        </md>
+        <md xml:id="schroder-1895-eq-11" number="yes">
+            \bar{a}_{ij} = \overline{(a_{ij})}
+        </md>
+        <md xml:id="schroder-1895-eq-12" number="yes">
+            (a;b)_{ij} = \Sigma_h a_{ih} b_{hj} \qquad\vert\qquad (a \relsum b)_{ij} = \Pi_h (a_{ih} + b_{hj})
+        </md>
+        <md xml:id="schroder-1895-eq-13" number="yes">
+            \breve{a}_{ij} = a_{ji}
+        </md>
+        <md xml:id="schroder-1895-eq-14" number="yes">
+            (a \subsumed b) = \Pi_{ij} (a_{ij} \subsumed b_{ij})
+        </md>
+        <md xml:id="schroder-1895-eq-15" number="yes">
+            (\Pi a)_{ij} = \Pi a_{ij} \qquad\vert\qquad (\Sigma a)_{ij} = \Sigma a_{ij}.
+        </md>
+    </p>
+    <p>
+        Die Aussagenäquivalenz <xref ref="schroder-1895-eq-1" text="custom">(1)</xref> führt für alle in unserer Disziplin vorkommenden Symbole den Begriff der Gleichheit, Gleichung auf den der Einordnung, Subsumtion zurück: für gleich soll nur gelten, was gegenseitig in einander enthalten <mdash/> mithin einerlei, identisch ist.
+    </p>
+    <p>
+        Durch die Festsetzungen <xref ref="schroder-1895-eq-2" text="custom">(2)</xref> werden hierauf die Einordnungsverhältnisse geregelt zunächst für einen Wertbereich, der nur die
+        <!-- page 146 (PDF 150) -->
+        zwei Werte 0 und 1 umfasst. Von den vier zwischen diesen Werten denkbaren Einordnungen soll nur diese eine <m>1 \subsumed 0</m> <em>nicht</em> gelten.
+    </p>
+    <p>
+        <xref ref="schroder-1895-eq-3" text="custom">(3)</xref> bildet den Abacus, das Einmaleins etc. für diesen Wertbereich. Die einzige Abweichung von dem numerischen, speciell dem dyadischen Einspluseinse, welche darin zu erblicken ist, dass in unsrer Disziplin die Anerkennung der Gleichung <m>1 + 1 = 1</m> gefordert wird, motivirt sich eben daraus, dass, weil in ihr für <q>gleich</q> nur gelten soll, was einerlei ist, auch ein wiederholtes Setzen von Gleichem nicht anders denkbar sein wird denn in Form einer tautologischen und darum belanglosen Wiederholung.
+    </p>
+    <p>
+        Während für unsern Wertbereich <m>0, 1</m> durch die Festsetzungen <xref ref="schroder-1895-eq-3" text="custom">(3)</xref> vollständig erklärt erscheinen: die Operationen der <q><em>identischen</em></q> <em>Multiplikation</em> und <em>Addition</em>, gibt <xref ref="schroder-1895-eq-4" text="custom">(4)</xref> die Definition der (durch übergesetzten Strich anzudeutenden) <em>Negation</em>, indem sie 1 und 0 als Negate von einander hinstellt.
+    </p>
+    <p>
+        Die bisher besprochnen Festsetzungen gelten auch im identischen und damit zugleich im Aussagen-Kalkul; sie bilden obendrein die gesamte formale Grundlage des letztern.
+    </p>
+    <p>
+        Aufgrund der Deutung einer <em>Aussagen</em>subsumtion <m>\alpha \subsumed \beta</m> als die Aussage: <q>wann <m>\alpha</m> gilt, gilt <m>\beta</m></q>, erklärt der Aussagenkalkul bekanntlich <mdash/> gemäss <xref ref="schroder-1895-eq-1" text="custom">(1)</xref> <mdash/> alle wahren Aussagen für einander äquivalent (<q>gleich</q>), und ebenso alle falschen. Die wahre Aussage wird mit 1, die falsche mit 0 bezeichnet. Und weil eine Aussage hinstellen, ihre Wahrheit behaupten heisst, muss eine Aussage <m>\alpha</m> äquivalent sein mit der Behauptung: <m>\alpha = 1</m>.
+    </p>
+    <p>
+        Dass ein Aussagenprodukt <m>\alpha\beta</m> die simultane Geltung der beiden Faktor-aussagen fordert, die Aussagensumme <m>\alpha + \beta</m> deren alternative Geltung (als entweder die eine, oder die andre, oder auch beide zugleich), ist hienach mit <xref ref="schroder-1895-eq-3" text="custom">(3)</xref> leicht in Einklang zu bringen. Ebenso: dass das Aussagennegat <m>\bar{\alpha}</m> die Aussage <m>\alpha</m> leugnet, sie als nicht-gültig hinstellt, mit <xref ref="schroder-1895-eq-4" text="custom">(4)</xref>.
+    </p>
+    <p>
+        Zur Erläuterung der Aussagen-<m>\Pi</m> und <m>\Sigma</m> ist dann blos noch hinzuzufügen, dass: ein <m>\Pi_i \alpha_i</m> bedeuten solle, dass die Aussage <m>\alpha_i</m> <em>für jedes</em> (Element) <m>i</m> gilt, ein <m>\Sigma_i \alpha_i</m> bedeutet, dass <m>\alpha_i</m> <em>für gewisse</em> <m>i</m> gilt, m. a. W. dass es (mindestens ein) <m>i</m> <em>gibt</em>, für welche(s) sie zutrifft. Nach dem Abacus muss in der That das <m>\Pi</m> verschwinden, sobald auch nur ein Factor 0 ist, die Summe gleich 1 sein, wenn das auch nur bei einem Gliede zutrifft.
+    </p>
+    <p>
+        Sollte indess unser Denkbereich <m>1^1</m> ein Kontinuum sein, z. B. <m>i</m> den allgemeinen Punkt einer Geraden vorstellen, so würden sich ohne Wortbehelf die obigen Aussagen nicht mehr explicite hinschreiben in Formeln oder in der Zeichensprache also, die <m>\Pi</m> und <m>\Sigma</m> sich nicht entbehren lassen.
+    </p>
+    <!-- page 147 (PDF 151) -->
+    <p>
+        Beim Operiren mit den Aussagen-<m>\Pi</m> und <m>\Sigma</m> kann man sich jederzeit stützen auf das logische <q>Prinzip</q> welches bekannt ist unter dem Namen des <q>dictum de omni et de nullo</q> (et <mdash/> de aliquo oder ullo sollte man noch hinzufügen). Dergleichen Prinzipien sind keine Axiome, sondern blos Stellvertreter von, Surrogate für <em>Definitionen</em>, die als solche, regelrecht, nicht gegeben zu werden vermögen. Bekanntlich lässt sich nicht alles definiren <mdash/> so auch wol nicht die Worte <q>jedes</q> oder <q>alle</q> und <q>keine</q> sowie <q>einige</q> oder <q>gewisse</q>, das Wörtchen <q>nicht</q>. Für deren vakant<!-- A speck over the n of "vakant" on the page. --> bleibende Definition treten eben die logischen <q>Prinzipien</q> ein (<em>Peirce</em>). <mdash/>
+    </p>
+    <p>
+        Wenn es nun mit Vorbemerktem zulässig erschien, in <xref ref="schroder-1895-eq-1" text="custom">(1)</xref> bis <xref ref="schroder-1895-eq-4" text="custom">(4)</xref> die 0 und 1 aufzufassen als die beiden Wahrheitswerte der Aussagen (0 wäre eigentlich der Unwahrheitswert zu nennen) und wenn uns solche Deutung in der That jederzeit freistehen wird, so präkludirt das keineswegs die Verwendung ebendieser Symbole 0 und 1 auch zur Darstellung gewisser speziellen binären Relative <mdash/> aus dem Grunde, weil die beiden Denkbereiche, nämlich derjenige der Aussagen und der Denkbereich der binären Relative, völlig auseinander liegen.
+    </p>
+    <p>
+        Mit der Festsetzung <xref ref="schroder-1895-eq-5" text="custom">(5)</xref> treten wir erst aus dem elementaren Teil der algebraischen Logik heraus und in die Theorie der Relative selbst ein. Diese <xref ref="schroder-1895-eq-5" text="custom">(5)</xref> ist für jedes binäre Relativ <m>a</m> getroffen zu denken mit dem Beifügen: dass dessen Relativ<em>koeffizienten</em> <m>a_{ij}</m> samt und sonders <em>auf den Bereich der beiden Werte</em> 0 <em>und</em> 1 <em>angewiesen</em> sein sollen, und dass der Nullwert eines Koeffizienten <em>den Ausfall</em>, dessen Wert 1 aber <em>das Vorhandensein</em> des zugehörigen <q><em>Konstituenten</em></q> <m>i:j</m> als eines Glieds der Summe bewirken solle.
+    </p>
+    <p>
+        Das allgemeine binäre Relativ ist darnach eine Summe von Elementepaaren. Es ist völlig bestimmt durch die Angabe ob <m>{}= 0</m> oder <m>{}= 1</m>, für einen jeden von seinen Koeffizienten, womöglich durch generelle Charakterisirung seines <q><em>allgemeinen</em> Koeffizienten</q> (zum beliebigen Suffixe <m>ij</m>) <m>a_{ij}</m>.
+    </p>
+    <p>
+        Darum beziehen sich auch alle folgenden Festsetzungen blos noch auf solche Relativkoeffizienten.
+    </p>
+    <p>
+        Die in Reihen (Zeilen und Kolonnen) geordnete Zusammenstellung der Koeffizienten<em>werte</em> <m>a_{ij}</m> heisst die <em>Matrix</em> des Relativs <m>a</m> und sieht aus wie eine (ev. unendliche) Determinante, deren <q>Elemente</q> nur Nullen oder Einser wären. Da das Wort <q>Element</q> schon anderweitig beschlagnahmt worden, so dürfen wir hier nur von <q>Stellen</q> der Matrix reden. Die mit 1 besetzten Stellen können auch als <q><em>Augen</em></q> an die Gitterpunkte karrirten Papieres gesetzt, oder als <em>Punkte</em> eingetragen, die mit Nullen besetzt zu denkenden dann einfach
+        <!-- page 148 (PDF 152) -->
+        unbesetzt, <em>leer</em> gelassen werden, woraus erhellt, dass bei kontinuirlichem (linearen) Denkbereiche <m>1^1</m> sich jede <em>Figur</em> in der Ebene auffassen lässt als die Matrix eines durch sie bestimmten binären Relatives, und dass die Theorie der Relative durchaus einer geometrischen Deutung fähig.
+    </p>
+    <p>
+        Die Relativkoeffizienten <m>a_{ij}</m> lassen nun aber auch eine Deutung als wirkliche Aussagen zu, und zwar ist <m>a_{ij}</m> äquivalent mit:
+        <md>
+            (a_{ij} = 1),\ = (i \text{ ist ein } a\ \textit{von}\ j).
+        </md>
+        Und praktisch wird der Leser am schnellsten sich einen richtigen Begriff von einem binären Relativ verschaffen, wenn er sich nun ein wenig in den Anblick der folgenden <xref ref="schroder-1895-fig-1" text="custom">Figur</xref> vertieft, durch welche ich für den Denkbereich der natürlichen Zahlen die Matrix des Relativs <q>Teiler von -</q> dargestellt<!-- The page prints "dargestel t", the second l broken off. --> habe.
+    </p>
+    <p>
+        Behufs Konstruktion dieser Matrix hat man sich an jedem Gitterpunkte die Frage vorzulegen: ist die Zahl <m>i</m>, welche die Zeile markirt, Teiler von der Zahl <m>j</m>, welche die Kolonne markirt? <mdash/> um im Bejahungsfalle ein Auge einzutragen. Umgekehrt gibt das konstruirte (oder spezifizirte) Relativ die Antwort auf die Doppelfrage: Wer ist Teiler von wem?? und veranschaulicht den Umfang des (relativen) Begriffes <q>Teiler von -</q> im Gebiet der natürlichen Zahlen. Mein Buch bringt auch die Matrix des Relativs <q>relativ prim zu -</q>.
+    </p>
+    <p>
+        Die Festsetzungen <xref ref="schroder-1895-eq-6" text="custom">(6)</xref> bis <xref ref="schroder-1895-eq-9" text="custom">(9)</xref> erklären nun die sechs Symbole <m>1, 0, 1', 0', i</m> und <m>i:j</m> als binäre Relative mittelst Angabe ihrer allgemeinen Koeffizienten.
+    </p>
+    <p>
+        Die Matrix von 1 (<m>{}= 1^2</m>) trägt an jeder Stelle ein Auge, die von 0 an keiner. 1 und 0 heissen die absoluten Moduln, und sind cum grano salis als <q>etwas</q> (eine Kategorie, worunter <em>alles</em> fällt) und <q>nichts</q> zu deuten. Von den relativen Moduln <m>1'</m> und <m>0'</m> hat erstrer nur die Hauptdiagonale, letztrer alles ausser dieser mit Augen besetzt und ist jener als <q>einerlei mit -</q> (oder <q>selbst</q>) dieser als <q>verschieden von -</q> (other than) deutbar.
+    </p>
+    <p>
+        Das Element <m>i</m> des ersten Denkbereiches als binäres Relativ im zweiten <m>1^2</m> dargestellt hat in der mit <m>i</m> markirten Zeile alle Gitterpunkte mit Augen vollbesetzt, sonst aber lauter Leerstellen; es ist ein <em>Einzeiler</em> (<m>{}=</m> sonst leerer Einvollzeiler) oder die <q><em>konstante</em> Funktion</q>, präsentirt sich bei kontinuirlichem Denkbereiche geometrisch (siehe oben) als eine zur <m>x</m> Axe parallele Gerade.
+    </p>
+    <p>
+        Das <q>individuelle</q> binäre Relativ <m>i:j</m> ist ein <em>Punkt</em> (<m>x = j</m>, <m>y = i</m>), seine Matrix das <em>Einauge</em>.
+    </p>
+    <p>
+        <ellipsis/> Für den Denkbereich <m>1^1</m> der [reellen] Zahlen [z. B.] deckt sich der Begriff der mathematischen <em>Funktion</em> von (<em>einem</em> Argumente <mdash/> in seiner strengsten Fassung: als einer durchaus eindeutigen) mit demjenigen
+        <!-- page 150 (PDF 154).  The figure fills page 149 (PDF 153), which stands between "mit demjenigen" and "eines binären Relativs"; it is placed after this paragraph. -->
+        eines binären Relativs, welches in jeder Kolonne ein und nur ein Auge trägt.
+    </p>
+    <!-- page 149 (PDF 153) -->
+    <!-- Original: the figure fills the page and is set sideways, with no caption; the crop keeps the printed orientation. -->
+    <figure xml:id="schroder-1895-fig-1">
+        <caption/>
+        <image source="schroder-1895-figure-1" width="70%">
+            <description><p>Die Matrix des Relativs <q>Teiler von -</q> für die natürlichen Zahlen, quer auf der Seite gedruckt: ein Gitter, dessen eine Seite mit den Zahlen 0 bis 33, die andere mit den Zahlen 0 bis 60 beziffert ist. An jedem Gitterpunkt, an dem die Zahl der ersten Reihe ein Teiler der Zahl der zweiten ist, steht ein Punkt (ein Auge): die Zeile der 1 ist voll besetzt, die der 2 an jeder zweiten Stelle, und so fort, und die Punkte, an denen beide Zahlen gleich sind, bilden eine schräge Gerade.</p></description>
+        </image>
+    </figure>
+    <p>
+        Und die (eventuell auch <q>unbegrenzte</q>) mathematische <em>Substitution</em> fällt begrifflich zusammen mit der auch umkehrbar eindeutigen Funktion (<em>eines</em> Argumentes), ist ein binäres Relativ, das in jeder Kolonne sowol als in jeder Zeile nur je ein Auge trägt; sie ist <q>Funktion</q> und <q>Argument</q> zugleich.
+    </p>
+    <p>
+        Die Substitutionen gleichwie die Funktionen also fallen unter den allgemeineren Begriff der Relative und werden in deren Theorie einer gemeinsamen Behandlung zugänglich.
+    </p>
+    <p>
+        Für einen aus den Personen der menschlichen Gesellschaft bestehenden Denkbereich <m>1^1</m> wird das binäre Relativ <m>c =</m> <q>Kind von -</q> (child of -) in jeder Zeile zwei Augen aufweisen. Etc. <ellipsis/>
+    </p>
+    <!-- Original: a blank line follows here. -->
+    <p>
+        Die Formeln <xref ref="schroder-1895-eq-10" text="custom">(10)</xref> bis <xref ref="schroder-1895-eq-12" text="custom">(12)</xref> definiren im Hinblick auf das zu <xref ref="schroder-1895-eq-5" text="custom">(5)</xref> gesagte die <em>sechs</em> (vollkommen eindeutigen) Grundrechnungsarten oder <em>Spezies</em> unsrer Disziplin. Diese zerfallen in zwei Hauptstufen; die erste durch <xref ref="schroder-1895-eq-10" text="custom">(10)</xref>, <xref ref="schroder-1895-eq-11" text="custom">(11)</xref> hier eingeführt, umfasst die aus dem identischen Kalkul wohlbekannten 3 Spezies der (<em>identischen</em>) <em>Multiplikation</em>, <em>Addition</em> und der <em>Negation:</em> <m>ab</m> enthält ausschliesslich die den Relativen <m>a</m> und <m>b</m> gemeinsamen Augen, das identische Produkt (<em>Dedekind</em>'s <q>Gemeinheit</q>) ist der <em>Schnitt</em> der Figuren von <m>a</m> und <m>b</m>, wogegen <m>a + b</m> alle Augen enthält, die dem <m>a</m> oder auch dem <m>b</m> angehören; das Negat <m>\bar{a}</m> ist die Aussenfigur von <m>a</m>, und wenn <m>a =</m> amans <m>=</m> Liebender von - bedeutet, als <q>Nichtliebender von -</q> zu interpretiren.
+    </p>
+    <p>
+        Die Gesetze dieser Operationen sind bekannt.
+    </p>
+    <p>
+        <xref ref="schroder-1895-eq-12" text="custom">(12)</xref> und <xref ref="schroder-1895-eq-13" text="custom">(13)</xref> definiren, als die der zweiten Hauptstufe, die 3 relativen Spezies, als da sind: die <em>relative Multiplikation</em> oder Komposition, die <em>relative Addition</em> und die <em>Konversion</em>.
+    </p>
+    <p>
+        Bedeutet <m>a =</m> Liebender von -, <m>b =</m> benefactor <m>=</m> Wohlthäter von -, so stellt das relative Produkt <q><m>a;b</m></q> den Begriff nach seinem Umfange dar: Liebender <em>von</em> einem Wohlthäter von -, und wird darum als <q><m>a</m> von <m>b</m></q> gelesen.
+    </p>
+    <p>
+        Sind ferner die Relative <m>a = f</m> (von einem <m>x</m>) und <m>b = \varphi(x)</m> <q>Funktionen</q>, so ist <m>a;b = f\{\varphi(x)\}</m> die aus beiden <q>zusammengesetzte</q> Funktion.
+    </p>
+    <p>
+        Die relative Summe <m>a \relsum b</m> (ich lese: <m>a</m> piu <m>b</m>) ist für das erste Paradigma zu deuten als: Liebender <em>von</em> jedenfalls <em>allen ausser</em> Wohlthätern von -.
+    </p>
+    <p>
+        Die Matrix des Relativs <m>a;b</m> resp. <m>a \relsum b</m> wird aus den Matrizes von <m>a</m> und <m>b</m> gemäss den Schemata <xref ref="schroder-1895-eq-12" text="custom">(12)</xref> durch Prozesse erhalten,
+        <!-- page 151 (PDF 155) -->
+        die an die zeilen-kolonnen-weise Multiplikation der Determinanten erinnern.
+    </p>
+    <p>
+        Das Konverse von <m>a</m> (<m>\breve{a} = a</m>-konvers) stellt, für <m>a =</m> Liebender von -, den Begriff vor: Geliebter von -. Die Konversion verwandelt <m>c =</m> Kind von - in <m>\breve{c} =</m> Elter von -, verwandelt Ursache in Wirkung etc. Die Matrix von <m>\breve{a}</m> wird aus der von <m>a</m> einfach durch Umklappen um die Hauptdiagonale erhalten.
+    </p>
+    <p>
+        Wie man sieht, sind viere von den 6 Spezies knüpfende Operationen, die beiden Negation und Konversion aber als nicht-knüpfende bereits an <em>einem</em> Argument vollziehbar.
+    </p>
+    <p>
+        Die knüpfenden vier Spezies sind <em>assoziative</em>, jedoch die beiden relativen nicht kommutative Operationen.
+    </p>
+    <p>
+        Unsre Disziplin hat auch mit (natürlichen) <em>Potenzen</em> zu thun. Da der Tautologiegesetze <m>aa = a</m> (und <m>a + a = a</m>) halber ein identisches Produkt aus gleichen Faktoren nicht vorkommen kann, so haben wir unter einer Potenz hier immer ein relatives Produkt aus gleichen Faktoren zu verstehen, z. B. <m>a^3 = (a;)^3 = a;a;a</m>. <mdash/>
+    </p>
+    <p>
+        Die Festsetzung <xref ref="schroder-1895-eq-14" text="custom">(14)</xref> führt den Begriff der Einordnung (Subsumtion) zwischen Relativen zurück auf den durch <xref ref="schroder-1895-eq-2" text="custom">(2)</xref> festgelegten zwischen ihren gleichstelligen Koeffizienten.
+    </p>
+    <p>
+        Die <xref ref="schroder-1895-eq-15" text="custom">(15)</xref> endlich definirt <mdash/> in Erweiterung von <xref ref="schroder-1895-eq-10" text="custom">(10)</xref> <mdash/> das <m>\Pi</m> und die <m>\Sigma</m> von Relativen.
+    </p>
+    <p>
+        Soviel über die Grundlagen unsrer Disziplin. Inbezug auf deren bemerkenswerteste Eigentümlichkeiten legt mir der Charakter dieser Mitteilung als einer Note natürlich grosse Beschränkung auf: ich muss mich hier begnügen ohne Begründung nur wenige Angaben zu machen.
+    </p>
+    <p>
+        Nach Sätzen, wie <m>\overline{a;b} = \bar{a} \relsum \bar{b}</m>, <m>\overset{\smile}{a;b} = \breve{b};\breve{a}</m>, lassen die Operationen der Negation und Konversion sich an jedem zusammengesetzten Ausdruck, <q>ausführen</q>, und wie doppeltes Negiren, so hebt auch doppeltes Konvertiren sich auf, die Reihenfolge aber von Negation und Konversion ist gleichgültig.
+    </p>
+    <p>
+        Die Disziplin gebietet über zwei Prinzipien zur Vervielfältigung (Verdoppelung) ihrer Formeln und Sätze: <em>Dualismus</em> und <em>Konjugation</em>, jener auf beiderseitigem Negiren (Kontraposition), diese auf beiderseitigem Konvertiren wesentlich beruhend. Die Formeln treten deshalb zumeist in <q>Gespannen</q> von je vieren auf. Als Beispiel seien die angeführt, welche für die relativen Knüpfungen den Sätzen <m>(a - b) + b = a</m>, <m>\frac{a}{b}\, b = a</m> der Arithmetik am nächsten entsprechen:
+        <!-- Original: 1).  From here the displays are labelled 1) to 26), a second run printed without an opening parenthesis; they are labelled by hand. -->
+        <md xml:id="schroder-1895-eq-ii-1">
+            \left\{\begin{array}{r|r} (a;b \relsum \breve{\bar{b}});b = a;b \quad &amp; \quad (a \relsum b);\breve{\bar{b}} \relsum b = a \relsum b\\ a;(\breve{\bar{a}} \relsum a;b) = a;b \quad &amp; \quad a \relsum \breve{\bar{a}};(a \relsum b) = a \relsum b. \end{array}\right. \tag*{1)}
+        </md>
+    </p>
+    <!-- page 152 (PDF 156) -->
+    <p>
+        Nicht nur geht daraus eine wunderbare Symmetrie der Disziplin hervor, sondern es reduzirt sich auch die Beweisarbeit für alle Formeln auf nahe ihren vierten Teil. <mdash/>
+    </p>
+    <p>
+        Der Doppelpunkt, mit welchem zuerst die Elementepaare <m>i:j</m> dargestellt worden, wird durch die 6 Spezies entbehrlich, indem:
+        <!-- 2): a small mark like an apostrophe stands above the second = sign; read as a stray mark. -->
+        <md xml:id="schroder-1895-eq-ii-2">
+            i:j = i\breve{\jmath} = i;\breve{\jmath}. \tag*{2)}
+        </md>
+        Ferner gilt die Aussagenäquivalenz:
+        <md xml:id="schroder-1895-eq-ii-3">
+            (a_{ij} = 1) = (i \subsumed a;j) = (j \subsumed \breve{a};i) = (i:j \subsumed a), \tag*{3)}
+        </md>
+        ja es lässt sich der allgemeine Relativkoeffizient selbst als ein binäres Relativ darstellen in der Gestalt:
+        <md xml:id="schroder-1895-eq-ii-4">
+            a_{ij} = \breve{\imath};a;j, \tag*{4)}
+        </md>
+        sodass die Theorie der binären Relative sich <em>rein</em> als eine solche darstellen lässt, welche nur mit diesen und den 6 Spezies operirt.
+    </p>
+    <p>
+        Als <q>Element</q> <m>i</m> des ersten Denkbereichs kann ein binäres Relativ <m>x</m> charakterisirt werden durch eine jede der drei äquivalenten Forderungen:
+        <md xml:id="schroder-1895-eq-ii-5">
+            (1' \relsum \bar{x};1 = x) = (1' \relsum \bar{x} \relsum 0 = x) = \{(1' \relsum \bar{x});1 = x\} \tag*{5)}
+        </md>
+        und als Elementepaar oder Punkt <m>i:j</m> durch diese:
+        <md xml:id="schroder-1895-eq-ii-6">
+            1' \relsum \bar{x} \relsum 1' = x;1 + 1;x \tag*{6)}
+        </md>
+        was beides sich mit meiner Individuumsdefinition (Bd. 2, S. 325)<!-- XREF: Schröder, Vorlesungen über die Algebra der Logik, Bd. 2, S. 325; not in this book --> in Zusammenhang bringen lässt.
+    </p>
+    <p>
+        Eine Gleichung:
+        <md xml:id="schroder-1895-eq-ii-7">
+            (x;1 = x),\ = (x \relsum 0 = x) \tag*{7)}
+        </md>
+        charakterisirt das Relativ <m>x</m> als ein <q><em>System</em></q> (Gebiet, Klasse) im <em>Dedekind</em>'schen Sinne, dazu
+        <md xml:id="schroder-1895-eq-ii-8">
+            x;1;x = x \qquad\vert\qquad x \relsum 0 \relsum x = x \tag*{8)}
+        </md>
+        charakterisirt <m>x</m> als eines der wichtigen <q><em>Quader</em>relative</q>, deren Augen resp. Lücken (d. i. Leerstellen) immer nur in Quadern stehen.
+    </p>
+    <p>
+        Als <q><em>Bild</em> von -</q>, oder <em>Funktion</em> wird <m>x</m> charakterisirt durch die Doppelsubsumtion:
+        <md xml:id="schroder-1895-eq-ii-9">
+            x;\breve{x} \subsumed 1' \subsumed \breve{x};x \tag*{9)}
+        </md>
+        und als <em>Substitution</em> durch die Doppelgleichung:
+        <md xml:id="schroder-1895-eq-ii-10">
+            x;\breve{x} = 1' = \breve{x};x. \tag*{10)}
+        </md>
+    </p>
+    <p>
+        Es gilt der bemerkenswerte Satz, dass jede Substitution <em>zugleich</em> die <em>identische Summe</em> ist ihrer Cyklen und das <em>relative Produkt</em> der
+        <!-- page 153 (PDF 157) -->
+        zugehörigen Zirkular<em>substitutionen</em> <mdash/> unter einem <q>Cyklus</q> der dritten Ordnung (z. B.) ein Relativ der Form <m>A:B + B:C + C:A</m> verstanden, und ein jedes von der Substitution nicht versetzte Element als <q>Cyklus erster Ordnung</q> der Form <m>D:D</m> miteingerechnet. Die Cyklen aus denen eine Substitution <q>besteht</q> sind bekanntlich <q>elementefremde</q>, d. h. solche die kein kombinatorisches Element gemein haben. Der relative Modul <m>1'</m> ist die <q>identische Substitution</q> und muss die eigentliche Multiplikation der Substitutionen als eine relative, d. i. als deren Komposition aufgefasst werden.
+    </p>
+    <p>
+        Durch die Forderung <m>x;x \subsumed x</m> würde <m>x</m> als ein <em>transitives</em> Relativ charakterisirt, wie es beispielsweise das durch unsre <xref ref="schroder-1895-fig-1" text="custom">Figur</xref> veranschaulichte <m>x =</m> <q>Teiler von -</q> ist, für das sogar <m>x;x = x</m> sein muss. U. a. m.
+    </p>
+    <p>
+        Die Theorie gibt auch die besten Anhaltspunkte für eine rationelle <em>Klassifikation der Relative</em>, wie sie neuerdings die italienischen Mathematiker <em>De Amicis</em> und <em>Vailati</em> beschäftigt. (<pubtitle>Rivista di Mat.</pubtitle> 1).<!-- XREF: Rivista di Matematica, vol. 1; not in this book -->
+    </p>
+    <p>
+        Ein Relativ, welches, wie <xref ref="schroder-1895-eq-ii-4" text="custom">4)</xref>, nur der beiden Werte 0 und 1 fähig ist, nenne ich ein <em>ausgezeichnetes</em> Relativ. Ein solches ist z. B. <m>1;a;1</m>, indem:
+        <!-- 11): the sign of (a ≠ 0) is printed as = with a vertical stroke, written \neq. -->
+        <md xml:id="schroder-1895-eq-ii-11">
+            (a = 0) = (1;a;1 = 0), \quad (a \neq 0) = (1;a;1 = 1). \tag*{11)}
+        </md>
+        <em>Peirce</em> hat deren sechse aufgestellt, und mit Hülfe dieser lässt nicht nur jede Ungleichung sich in eine Gleichung umwandeln, sondern überhaupt jeder Komplex von Daten sich <em>in eine einzige Gleichung</em> äquivalent zusammenziehen <mdash/> auch dann, wenn in ihm Alternativen (Summen) von Gleichungen, sowie Systeme (Produkte) von Ungleichungen vorkommen, wo solches im identischen Kalkul nicht mehr möglich war.
+    </p>
+    <p>
+        Stellt <m>x</m> irgend eines von den unbestimmten Relativen vor, deren ein Komplex von Data Erwähnung thut, so ist demnach die allgemeinste Aufgabe in unserer Theorie diese: einer Forderung
+        <md xml:id="schroder-1895-eq-ii-12">
+            F(x) = 0 \tag*{12)}
+        </md>
+        zu genügen, worin <m>F</m> eine gegebne Relativfunktion, d. i. einen Ausdruck vorstellt, der aus <m>x</m> und andern Relativen lediglich vermittelst der sechs Spezies aufgebaut erscheint.
+    </p>
+    <p>
+        Bevor zur Auflösung, nach <m>x</m>, der Gleichung geschritten werden kann, muss erst der <em>Resultante der Elimination</em> von <m>x</m> aus ihr, durch die übrigen vorkommenden Buchstabenrelative oder <q>Unbekannten</q> genügt werden, und so ist jedes Auflösungsproblem der Theorie mit einem Eliminationsproblem verquickt; beide Probleme aber stellen sich als unabhängig von der Anzahl der zu erfüllenden Forderungen oder Data dar. Ein andrer Gegensatz zur arithmetischen Analysis zeigt
+        <!-- page 154 (PDF 158) -->
+        sich darin: Kommt <m>x</m> immer nur in der Verbindung <m>\varphi(x)</m> in unsrer Gleichung vor, so liefert doch die Elimination von <m>x</m> eine andre, nämlich eine viel weitergehende (mehr verlangende) Resultante, als wie die Elimination von <m>\varphi(x)</m> <mdash/> das <m>y</m> genannt werden konnte!
+    </p>
+    <p>
+        Die <em>allgemeine Wurzel</em> unsrer Gleichung <xref ref="schroder-1895-eq-ii-12" text="custom">12)</xref> kann <mdash/> sofern die Resultante erfüllt ist <mdash/> immer in der Gestalt
+        <md xml:id="schroder-1895-eq-ii-13">
+            x = f(u) \tag*{13)}
+        </md>
+        angegeben werden, worin der <q>unabhängige Parameter</q> <m>u</m> ein unbestimmtes oder arbiträres Relativ vorstellt. Die Lösung lässt sich überdies so einrichten, dass sie jede gewünschte Wurzel <m>x</m> bei der Annahme <m>u = x</m> wiedergibt.
+    </p>
+    <p>
+        Beispielsweise geben die (beiden ersten Inversions-)Theoreme:
+        <md xml:id="schroder-1895-eq-ii-14">
+            (x;b \subsumed a) = (x \subsumed a \relsum \breve{\bar{b}}) = \mathop{\Sigma}\limits_u \{x = u(a \relsum \breve{\bar{b}})\}, \tag*{14)}
+        </md>
+        <md xml:id="schroder-1895-eq-ii-15">
+            (a \subsumed x;b) = (a \subsumed 1;b) \mathop{\Sigma}\limits_u [x = u + a(\bar{u} \relsum \bar{b});\breve{b}] \tag*{15)}
+        </md>
+        die allgemeine Lösung der linksseitigen Subsumtion, nebst deren Resultante an, die im ersten Falle auf <m>0 = 0</m> hinausläuft, d. h. gar nicht vorhanden ist.
+    </p>
+    <p>
+        Die verschiedenen Lösungen <m>x</m> von <xref ref="schroder-1895-eq-ii-15" text="custom">15)</xref> haben alle das Relativ <m>a;(\breve{\bar{b}} \relsum 1')\breve{b}</m> miteinander gemein, welches jedoch selber im allgemeinen keine Lösung ist.
+    </p>
+    <p>
+        Soll die Gleichung <m>x;b = a</m> erfüllt werden, so muss erstens als Resultante die Relation <m>a = (a \relsum \breve{\bar{b}});b</m> bestehen, d. h. <m>a</m> von der Form <m>c;b</m> sein und zweitens ist darnach die allgemeine Wurzel dieses <q>dritten Inversionsproblems</q>:
+        <md xml:id="schroder-1895-eq-ii-16">
+            x = c\,[u + a\{(\bar{u} + \bar{c}) \relsum \bar{b}\};\breve{b}]. \tag*{16)}
+        </md>
+    </p>
+    <p>
+        Erstaunlich ist, <em>wie</em> schwierige Probleme bereits in drei Buchstaben in unsrer Theorie gestellt werden können. Zu den schwersten unter den einfachsten gehören die beiden Aufgaben: aus der Subsumtion <m>a \subsumed x;\bar{x}</m>, resp. aus der Gleichung <m>x;x = a</m>, das <m>x</m> zu eliminiren, hernach zu berechnen. <mdash/>
+    </p>
+    <p>
+        In Analogie zu den <q>integrirenden</q> gibt es in unsrer Theorie <q><em>solvirende</em></q> <em>Faktoren</em> So z. B. wird die Gleichung:
+        <md xml:id="schroder-1895-eq-ii-17">
+            a x \breve{x} + b x \breve{\bar{x}} + c \bar{x} \breve{x} + d \bar{x} \breve{\bar{x}} = 0 \tag*{17)}
+        </md>
+        (erst) durch Multiplikation mit
+        <md xml:id="schroder-1895-eq-ii-18">
+            \mu = \bar{a} \breve{\bar{a}} + 0'(\bar{b} \breve{\bar{c}} + \breve{\bar{b}} \bar{c}) + \bar{d} \breve{\bar{d}} \tag*{18)}
+        </md>
+        <!-- page 155 (PDF 159) -->
+        zu einer nach <m>x</m> auflösbaren, und sie war es von vornherein nur dann, wenn diese Multiplikation nichts ändert, d. h. wenn zwischen den Polynomkoeffizienten die Relation besteht:
+        <md>
+            a + b + c + d \subsumed \mu
+        </md>
+        <mdash/> welcher Resultante man auch die handlichere Form geben kann:
+        <md xml:id="schroder-1895-eq-ii-19">
+            [\bar{\mu} =]\, (a + \breve{a}) \{1' + (b + \breve{c})(\breve{b} + c)\} (d + \breve{d}) = 0. \quad\text{—} \tag*{19)}
+        </md>
+    </p>
+    <p>
+        Für eine grosse Klasse von Auflösungsproblemen lässt sich die allgemeine Wurzel ermitteln in Gestalt der <em>unbegrenzt iterirten</em> Funktion <m>f^\infty(u)</m> eines <m>f(u)</m>, wobei in etwa der Hälfte der einfachsten Fälle jene mit dieser selbst zusammenfällt, somit die Lösung in geschlossener Form auftritt.
+    </p>
+    <p>
+        Es sind z. B. alle transitiven Relative <m>x</m> in Gestalt von
+        <md xml:id="schroder-1895-eq-ii-20">
+            x = (u \relsum \breve{\bar{u}})\, u\, (\breve{\bar{u}} \relsum u) \tag*{20)}
+        </md>
+        mit einem Schlage und in geschlossener Form angebbar, wobei noch von den drei Faktoren rechts der erste oder letzte unterdrückbar wäre <mdash/> wenngleich nicht ohne Änderung des Wertes, der aber immer ein transitives Relativ bleibt. Ein gleiches ist jedoch auch in Gestalt einer unbegrenzten Entwickelung möglich:
+        <md xml:id="schroder-1895-eq-ii-21">
+            x = u_{00},\ = u + u^2 + u^3 + u^4 + \cdots = (1' + u)^\infty;u. \quad\text{—} \tag*{21)}
+        </md>
+    </p>
+    <p>
+        Es ist ferner <m>x</m> oder
+        <md xml:id="schroder-1895-eq-ii-22">
+            f = u(1' \relsum \bar{u}) + \{0 \relsum (\bar{u} + 0';u)\}1' \tag*{22)}
+        </md>
+        die allgemeine Lösung von <xref ref="schroder-1895-eq-ii-9" text="custom">9)</xref> und somit der pasigraphische Name für <q>Funktion von -</q> (scilicet: <em>einem</em> Argumente) <mdash/> in welchem sich jeder Satz, der von <em>allen</em> Funktionen (<em>eines</em> Argumentes) gilt, als eine blosse Identität in der Algebra der binären Relative nachrechnen liesse (Es kommen in ihm nicht mehr Relativsymbole als im Worte Buchstaben vor). <mdash/>
+    </p>
+    <p>
+        Von grossem Belang für unsre Disziplin ist die Frage der Konvergenz unendlicher Entwickelungen in ihr. Sie weist auch konvergente Reihen mit divergentem allgemeinem Gliede auf; doch findet Divergenz immer nur oszillatorisch statt. <mdash/>
+    </p>
+    <p>
+        Ein schwieriges (Summations-) Problem konnte nur dadurch zur Lösung gebracht werden, dass Verf. mit <q>unendlich vielfachen</q> Produkten operirte, deren <m>\Pi</m>-Zeichen eventuell sogar ein Kontinuum bilden <mdash/> sodass etwa jedem Punkte einer Geraden ein <m>\Pi</m> mit einem eigens benannten laufenden Zeiger entspricht. <ellipsis/>
+    </p>
+    <p>
+        Ich gestatte mir, meine Mitteilung mit einigen Angaben über Herrn <em>Dedekind</em>'s <em>Theorie der Ketten</em> zu beschliessen, bezüglich deren
+        <!-- page 156 (PDF 160) -->
+        ich bei der Beachtung, welche dessen Schrift <q><pubtitle>Was sind und was sollen die Zahlen</pubtitle></q> (2. Aufl., Braunschweig 1893) gebührendermassen in weitesten Kreisen gefunden hat, des Interesses der Mathematiker sicher zu sein glaube. Ich citire dessen Sätze mit D und ihrer Chiffre.
+    </p>
+    <p>
+        Vorweg muss auf eine kleine Abweichung in der Terminologie aufmerksam gemacht werden. <em>Dedekind</em>'s Ausdruck <q>Kette von <m>b</m> (inbezug auf <m>a</m>)</q>, worin <m>b</m> ein System und <m>a</m> das Prinzip einer eindeutigen Abbildung vorstellt, wird hier durch <m>a_0;b</m> dargestellt und die <m>a</m>-Kette von <m>b</m> genannt. Unter der <q>Kette von <m>a</m></q> oder <m>a</m>-Kette <m>a_0</m> verstehe ich demnach etwas anderes als Herr <em>Dedekind</em>. Analog heisst dessen Kettenbild oder Bildkette von <m>b</m> (inbezug auf <m>a</m>) hier <m>a_{00};b</m>, auch sage ich für <q>Bild von <m>b</m> (inbezug auf <m>a</m>)</q>, d. i. <em>Dedekind</em>'s <m>b'</m>, hier: das <m>a</m>-Bild von <m>b</m>, oder <m>a;b</m>.
+    </p>
+    <p>
+        Dies vorausgesetzt lässt sich z. B. die Gruppe derjenigen Sätze <em>Dedekind</em>'s, welche auf die Begründung des Satzes D 59 der vollständigen Induktion abzielen, im Überblick wie folgt darstellen:
+        <!-- Original: one line of the page per row; the labels D 22 ... D 62 (Dedekind's numbers) stand at the left margin, a second label inside the row.  ‖ is printed between two theorems Schröder pairs. -->
+        <md>
+            <mrow>\text{D 22.} &amp;\quad (b \subsumed c) \subsumed (a;b \subsumed a;c),</mrow>
+            <mrow>\text{D 23.} &amp;\quad a;(b + c + \cdots) = a;b + a;c + \cdots \ \Vert\quad \text{D 24.}\ a;bc\cdots \subsumed a;b\cdot a;c\cdots,</mrow>
+            <mrow>\text{D 37.} &amp;\quad \text{Def.}\ (a;b \subsumed b) = (b \text{ ist } \textit{Kette} \text{ inbezug auf } a),\quad \text{D 38.}\ a;1 \subsumed 1,</mrow>
+            <mrow>\text{D 39.} &amp;\quad (a;b \subsumed b) \subsumed (a;a;b \subsumed a;b),\quad \text{D 40.}\ (a;c + b \subsumed c) \subsumed (a;b \subsumed c),</mrow>
+            <mrow>\text{D 41.} &amp;\quad \{a;(b + c) \subsumed c\} \subsumed \mathop{\Sigma}\limits_u (a;u + b \subsumed u)\,(a;u \subsumed c),</mrow>
+            <mrow>\text{D 42.} &amp;\quad \left\{\begin{array}{c} (a;b \subsumed b)\,(a;c \subsumed c)\cdots \subsumed\\ \subsumed \{a;(b + c + \cdots) \subsumed b + c + \cdots\} \ \Vert\ \subsumed (a;bc\cdots \subsumed bc\cdots) \end{array}\right\}\ \text{D 43.}</mrow>
+            <mrow>\text{D 44.} &amp;\quad \text{Def.}\ a_0;b = \mathop{\Pi}\limits_u (u + \overline{a;u + b \subsumed u}),</mrow>
+            <mrow>\text{D 45.} &amp;\quad b \subsumed a_0;b,\qquad \text{D 46.}\ a;a_0;b \subsumed a_0;b,</mrow>
+            <mrow>\text{D 47.} &amp;\quad (a;c + b \subsumed c) \subsumed (a_0;b \subsumed c),</mrow>
+            <mrow>\text{D 48.} &amp;\quad (a;x + b \subsumed x) \mathop{\Pi}\limits_u \{(a;u + b \subsumed u) \subsumed (x \subsumed u)\} = (x = a_0;b),</mrow>
+            <mrow>\text{D 49.} &amp;\quad a;b \subsumed a;a_0;b,\quad \text{D 50.}\ a;b \subsumed a_0;b,\quad \text{D 51.}\ (a;b \subsumed b) = (a_0;b = b),</mrow>
+            <mrow>\text{D 52.} &amp;\quad (b \subsumed c) \subsumed (b \subsumed a_0;c),\quad \text{D 53.}\ (b \subsumed a_0;c) \subsumed (a_0;b \subsumed a_0;c),</mrow>
+            <mrow>\text{D 54.} &amp;\quad (b \subsumed c) \subsumed (a_0;b \subsumed a_0;c),\quad \text{D 55.}\ (b \subsumed a_0;c) \subsumed (a;b \subsumed a_0;c),</mrow>
+            <mrow>\text{D 56.} &amp;\quad (b \subsumed a_0;c) \subsumed (a;a_0;b \subsumed a;a_0;c),</mrow>
+            <mrow>\text{D 57.} &amp;\quad \text{Satz und Def.}\ a;a_0;b = a_0;a;b,\ = a_{00};b,\quad \text{D 58.}\ a_0;b = b + a_{00};b,</mrow>
+            <mrow>\text{D 59 (u. 60).} &amp;\quad \{a;(a_0;b)c + b \subsumed c\} \subsumed (a_0;b \subsumed c)</mrow>
+            <mrow>\text{D 61.} &amp;\quad a_0;(b + c + \cdots) = a_0;b + a_0;c + \cdots \ \Vert\ \text{D 62.}\ a_0;bc\cdots \subsumed a_0;b\cdot a_0;c\cdots</mrow>
+        </md>
+        Den Satz D 51 gibt <em>Dedekind</em> nur als vorwärtige Aussagensubsumtion.
+    </p>
+    <!-- page 157 (PDF 161) -->
+    <p>
+        Ich will hier nicht darauf pochen, dass es unsrer Disziplin gelingt, die Sätze eines solchen Meisters knappster Darstellung dergestalt noch weiter zu komprimiren <mdash/> obwohl sie dabei ausdrucksvoller werden, nämlich das Abbildungsprinzip <m>a</m> durchweg mit Anführung findet.
+    </p>
+    <p>
+        Zufolge letztern Umstands wird auch der (Pseudo-) Dualismus vermieden resp. aufgehellt, der bei den durch doppelten Mittelstrich hier getrennten Sätzen bei <em>Dedekind</em> obzuwalten scheint, wo z. B. die D 23, 24 lauten:
+        <md>
+            (b + c + \cdots)' = b' + c' + \cdots \qquad\Vert\qquad (bc\cdots)' \subsumed b'c'\cdots
+        </md>
+        und es befremdlich bleibt dass links Gleichheit, rechts nur Einordnung besteht (die erst bei gegenseitig eindeutiger Zuordnung <m>a</m> in Gleichheit überginge).
+    </p>
+    <p>
+        Von der Vervielfältigung der Sätze <mdash/> zu denen wir sogleich auch über die (legitim) dualen, sowie die konjugirten und die konjugirtdualen verfügen <mdash/> will ich ebenfalls kein Aufhebens machen. Das aber dürfte als ein Gewinn erscheinen: dass die Sätze durch unsre Disziplin eine sehr viel <em>weitere</em> Geltung erlangen, indem sie sich nicht nur für eindeutige Abbildungen (<q>Funktionen</q>) <m>a</m> und <q>Systeme</q> <m>b, c</m>, sondern <em>für ganz beliebige binäre Relative</em> <m>a, b, c</m> gültig erweisen.
+    </p>
+    <p>
+        Die <m>\Sigma</m> und <m>\Pi</m> sind vorstehend auch über <em>alle</em> binären Relative <m>u</m> erstreckt zu denken. Bei der Definition D 44 der <m>a</m>-Kette von <m>b</m> gibt die als Summand unter dem Negationsstrich beigesetzte Formel blos die Erstreckungsbedingung an für den allgemeinen Faktor <m>u</m> des <m>\Pi u</m>, indem sie jedes Relativ <m>u</m>, das die Bedingung nicht erfüllt, mit dem Summanden 1 verknüpft und dadurch zu einem belanglosen Faktor stempelt (Solche Erstreckungsbedingung pflegt gemeinhin <mdash/> ohne Negationsstrich <mdash/> <em>unter</em> das <m>\Pi</m>zeichen geschrieben zu werden).
+    </p>
+    <p>
+        Insbesondere ist nun auch der Satz D 59, der die <em>logische Grundlage des Schlusses der vollständigen Induktion</em> bildet <mdash/> und sich wie man sieht mit Aufwand von nur neun Relativsymbolen schreiben lässt <mdash/> schon als allgemeine Formel für binäre Relative gültig.
+    </p>
+    <p>
+        Um den Satz ohne Zirkel (d. i. unter Vermeidung jeglichen Schlusses von <m>n</m> auf <m>n + 1</m>) ganz im <em>Dedekind</em>'schen Sinne zu beweisen, vermag endlich unsre Algebra die ganze Kettentheorie auch wesentlich zu vereinfachen. Dies wird erreicht, indem man erstlich anstatt <m>a_0;b</m> vielmehr (durch die für <m>b = 1'</m> in Anspruch zu nehmende D 44) blos <m>a_0</m> selbst (als ein <m>\Pi u</m>) definirt, sodann einen von mir aufgestellten Hülfssatz benutzt, welcher lautet:
+        <!-- page 158 (PDF 162) -->
+        <md xml:id="schroder-1895-eq-ii-23">
+            (a;b \subsumed b) = \{a;(b \relsum \breve{\bar{b}}) \subsumed b \relsum \breve{\bar{b}}\}, \tag*{23)}
+        </md>
+        d. h.: wenn <m>b</m> Kette ist inbezug auf <m>a</m>, so ist auch <m>b \relsum \breve{\bar{b}}</m> Kette inbezug auf <m>a</m>, und umgekehrt.
+    </p>
+    <p>
+        Nachträglich wird dann für <m>a_0</m> (<m>{}= 1' + a_{00}</m>) die Darstellung:
+        <md xml:id="schroder-1895-eq-ii-24">
+            a_0 = (1' + a)^\infty \tag*{24)}
+        </md>
+        gerechtfertigt und verfügbar.
+    </p>
+    <p>
+        Handelt es sich nun etwa darum, aus den binären Relativen alle diejenigen hervorzuheben, welche (wie <m>a_0</m>) <q>Ketten</q> sind, so würden sich dieselben gemäss der Darstellung
+        <md xml:id="schroder-1895-eq-ii-25">
+            u_0 = 1' + u_{00}, \quad \text{wo} \quad u_{00} = u + u^2 + u^3 + u^4 + \cdots \tag*{25)}
+        </md>
+        nur äusserst mühsam für andre und andre <m>u</m> berechnen, herstellen lassen. Ein Leichtes wird dies aber, wenn man für <m>u_{00}</m> den nach dem Schema der rechten Seite von <xref ref="schroder-1895-eq-ii-20" text="custom">20)</xref> gebildeten Ausdruck <m>v(\breve{\bar{v}} \relsum v)</m> nimmt und diesen, der ja geschlossene Form hat, für andre und andre <m>v</m> evaluirt. <mdash/>
+    </p>
+    <p>
+        Schon im Vorstehenden erscheint es wol von Interesse, sei es die <m>\Sigma</m> nach <m>u</m>, sei es den Schnitt, die Gemeinheit <m>\Pi</m> nach <m>u</m> aller Relative <m>u</m> ermitteln zu können die einer gegebenen Klasse angehören, aller derer z. B., die einem bestimmten Komplex von Bedingungen Genüge leisten. Solche Aufgabe lässt sich theoretisch wie praktisch stets leicht zurückführen auf das Problem der Ermittelung einer <m>\mathop{\Sigma}\limits_u</m>, resp. des <m>\mathop{\Pi}\limits_u</m> eines <m>f(u)</m>, denen die <q>absolute Erstreckung</q>, nämlich über <em>alle</em> Relative <m>u</m> des Denkbereiches <m>1^2</m>, zukommt. Diese Aufgabe aber wird vollends zu einer fundamentalen im Hinblick darauf, dass auf sie das Eliminationsproblem allgemein zurückführbar ist, indem der Ansatz
+        <md xml:id="schroder-1895-eq-ii-26">
+            \mathop{\Pi}\limits_u 1;F(u);1 = 0 \tag*{26)}
+        </md>
+        die volle Resultante der Elimination von <m>x</m> aus der Gleichung <xref ref="schroder-1895-eq-ii-12" text="custom">12)</xref> <m>F(x) = 0</m> vorstellen muss.
+    </p>
+    <p>
+        Auch zur Evaluation eines solchen <m>\mathop{\Pi}\limits_u f(u)</m> gibt es in unsrer Disziplin Methoden die von allgemeiner Anwendbarkeit sind, wenngleich ihre (auf Grenzwertbestimmung, eine Art von Exhaustionsverfahren hinauslaufende) Anwendung grossen technischen Schwierigkeiten begegnen mag. <mdash/>
+    </p>
+    <!-- Original: place and date, indented, at the end of the article. -->
+    <p>
+        Karlsruhe in Baden, September 1894.
     </p>
 </chapter>
