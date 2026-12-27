@@ -1,8 +1,214 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gordan-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 606 (PDF 610) -->
     <title>Ueber unverzweigte lineare Differentialgleichungen der zweiten Ordnung auf ebenen Curven vierten Grades</title>
+    <!-- Byline as printed: "Von Paul Gordan in Erlangen." (name in small capitals) -->
     <author>Paul Gordan</author>
-    <p>
-        Not yet transcribed (printed pages 606-608).
+
+    <!-- Original: a subtitle line in small type between the title and the byline; a chapter has no subtitle element, so it is the first paragraph. -->
+    <p xml:id="gordan-1895-subtitle">
+        (Auszug aus einem an F. Klein gerichteten Briefe.)
     </p>
+
+    <!-- A short rule is printed below the byline. -->
+    <!-- Original: unlabelled statement, cited on page 607 (PDF 611) as "Satz I" -->
+    <theorem xml:id="gordan-1895-satz-1">
+        <statement>
+            <p>
+                Sind <m>z_1 z_2 z_3</m> durch die Gleichung verbunden
+                <md>
+                    f_1 z_1 + f_2 z_2 + f_3 z_3 = 0
+                </md>
+                so lässt sich die ternäre Form
+                <md>
+                    r = r_z^2 = (r_1 z_1 + r_2 z_2 + r_3 z_3)^2
+                </md>
+                in eine Form in <m>z_1</m>, <m>z_2</m> transformiren <m>R = (R_1 z_1 + R_2 z_2)^2</m>. Die Invariante <m>(RR)^2</m> dieser binären Form hat dann den Werth:
+                <md>
+                    \frac{1}{f_3^2} (r r_1 f)^2.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- A short rule is printed here, between the statement and the rest of the letter. -->
+    <p>
+        Zwischen den Covarianten einer ternären Form
+        <md>
+            f = a_x^4 = 0
+        </md>
+        besteht u. A. die Relation:
+        <md>
+            a_x a_3 (afu)^2 = \frac{1}{3} u_x u_3 \Delta - \frac{1}{2} f_3 a_x^2 b_x^2 (abu)^2 - \frac{1}{2} u_x^2 \Delta_3
+        </md>
+        in welcher:
+        <md>
+            f_k = a_x^3 a_k; \quad \Delta = \Delta_x^6 = (abc)^2 a_x^2 b_x^2 c_x^2; \quad \Delta_3 = \Delta_x^5 \Delta_3
+        </md>
+        <!-- The subscript k of a_k carries a stray mark in the print (PDF 610). -->
+        bedeutet. Aus ihr ergeben sich die Formeln:
+        <!-- page 607 (PDF 611) -->
+        <md>
+            a_x^2 (afu)^2 = -\frac{1}{6} u_x^2 \Delta; \quad (abf)^2 a_x b_x a_3 b_3 = \frac{1}{3} \Delta f_{33} - \Delta_3 f_3
+        </md>
+        und da:
+        <md>
+            (f_3^2)_{y^2} = f_3 \cdot a_x a_3 a_y^2 - \frac{3}{10} a_x b_x a_3 b_3 (a_y b_x - b_y a_x)^2
+        </md>
+        ist, auch:
+        <md>
+            (f_3^2 f u)^2 = f_3 \Bigl(\frac{1}{3} u_x u_3 \Delta - \frac{1}{2} f_3 a_x^2 b_x^2 (abu)^2 - \frac{1}{5} u_x^2 \Delta_3\Bigr) - \frac{1}{10} u_x^2 \Delta f_{33}.
+        </md>
+    </p>
+
+    <p>
+        Bezeichnet man die Differentiale der Variabeln <m>x_i</m> durch
+        <md>
+            dx_i = z_i
+        </md>
+        und ist <m>x_3</m> durch die Gleichung <m>f = 0</m> als implicite Function der unabhängigen Variabeln <m>x_1 x_2</m> gegeben, so ist <m>d_2 x_1 = d_2 x_2 = 0</m> und <m>z_3</m> und <m>d_2 x_3</m> sind als Functionen von <m>z_1</m> und <m>z_2</m>, <m>x</m> durch die Gleichungen bestimmt:
+        <md>
+            <mrow xml:id="gordan-1895-eq-1" number="yes">a_x^3 a_z = f_1 z_1 + f_2 z_2 + f_3 z_3 = 0,</mrow>
+            <mrow xml:id="gordan-1895-eq-2" number="yes">3 a_x^2 a_z^2 + f_3 d_2 x_3 = 0.</mrow>
+        </md>
+    </p>
+
+    <p>
+        <!-- "2ten" is printed with "ten" superscript (twice here, once on PDF 612); PreTeXt has no superscript in text. -->
+        Man kann dieselben dazu benutzen, um die 2ten Differentiale von Functionen von <m>x</m> durch quadratische Functionen von <m>z_1 z_2</m> auszudrücken. Die 2ten Differentiale der Formen:
+        <md>
+            \Pi = p_x^{-\frac{1}{2}}
+        </md>
+        und
+        <md>
+            g = f_3^2 = g_x^6
+        </md>
+        werden nach <m>F</m><xref ref="gordan-1895-eq-2" text="custom">(2)</xref> die quadratischen Formen in <m>z_1 z_2 z_3</m>
+        <!-- In d_2 Pi, the subscript of p before p_3 is printed as a glyph like r (PDF 611); read as x, which the computation forces (it is the derivative of p_x to the power -1/2) and which the same factor has everywhere else.  A broken x is the likely cause. -->
+        <md>
+            <mrow>d_2 \Pi = \frac{3}{4} p_x^{-\frac{5}{2}} p_z^2 + \frac{3}{2} a_x^2 a_z^2 \cdot \frac{1}{f_3} p_x^{-\frac{3}{2}} p_3,</mrow>
+            <mrow>d_2 g = 30 g_x^4 g_z^2 - 18 g_x^5 g_3 \cdot \frac{1}{f_3} a_x^2 a_z^2.</mrow>
+        </md>
+    </p>
+
+    <p>
+        Trägt man hier für <m>z_3</m> seinen Werth aus F. <xref ref="gordan-1895-eq-1" text="custom">(1)</xref> ein, so erhält man 2 binäre quadratische Formen <m>\Pi</m>, <m>f_3^2</m> in <m>z_1</m>, <m>z_2</m>; schiebt man sie 2 Mal binär übereinander, so erhält man die Ueberschiebung <m>(\Pi, f_3^2)^2</m>, welche sich nach <xref ref="gordan-1895-satz-1" text="custom">Satz I</xref> durch ternäre symbolische Producte so ausdrücken lässt:
+        <!-- The superscript 3 of the denominator f_3^3 in the first line is faint in the print. The last factor (abf) of the second line has no exponent in the print. -->
+        <md>
+            <mrow>\frac{9}{2} (\Pi f_3^2)^2 = \left\{ \begin{array}{l} \frac{5}{f_3^2} p_x^{-\frac{5}{2}} g_x^4 (pgf)^2 - \frac{3}{f_3^3} g_x^5 g_3 a_x^2 (apf)^2 p_x^{-\frac{3}{2}} \\ + \frac{10}{f_3^3} p_x^{-\frac{3}{2}} p_3 g_x^4 a_x^2 (agf)^2 + \frac{6}{f_3^4} p_x^{-\frac{3}{2}} p_3 g_x^5 g_3 a_x^2 b_x^2 (abf) \end{array} \right.</mrow>
+            <mrow>= -\frac{5}{2} p_x^{-\frac{5}{2}} a_x^2 b_x^2 (abp)^2 - \frac{\Delta_3}{f_3} \Pi.</mrow>
+        </md>
+    </p>
+
+    <!-- page 608 (PDF 612) -->
+    <p>
+        Aus dieser Rechnung folgt, dass die von Ihnen im 46ten Band der Annalen pag. 80<!-- XREF: klein-1895, page 80 (PDF 84), the differential equation for the plane quartic at the foot of the page, probably (4) --> gegebene Formel
+        <md>
+            (\Pi, f_3^2)^2 + \Bigl(\frac{-H_3}{f_3} + \Omega\Bigr) \Pi = 0
+        </md>
+        in diese übergeht
+        <md>
+            a_x^2 b_x^2 (ab\Pi)^2 + \Omega \Pi = 0.
+        </md>
+    </p>
+
+    <!-- Closing line, indented, with "München" letter-spaced. -->
+    <p>
+        München, im April 1895.
+    </p>
+
+    <!-- An ornamental rule ends the letter.  Below it the volume's errata (not part of the letter; kept in this entry as the survey decided). -->
+    <paragraphs xml:id="gordan-1895-errata-45">
+        <title>Berichtigungen zum 45. Bande</title>
+        <!-- References to volume 45 of the Annalen: XREF: Mathematische Annalen Bd. 45, not in this book -->
+        <tabular halign="left">
+            <row>
+                <cell>S.</cell>
+                <cell halign="right">598</cell>
+                <cell>Z. 11 v. u.</cell>
+                <cell>statt <m>\left(P : \frac{\frac{\partial \Delta}{\partial a_{i\varkappa}}}{\Delta}\right)</m> lies <m>\left(P \cdot \frac{\frac{\partial \Delta}{\partial a_{i\varkappa}}}{\Delta}\right)</m></cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">599</cell>
+                <cell>„ 3 v. o.</cell>
+                <cell>statt <m>p_1(r)</m> und <m>p_2(r)</m> lies <m>p_1(z)</m> und <m>p_2(z)</m></cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">„</cell>
+                <cell>„ 4 v. o.</cell>
+                <cell>statt <m>r</m> lies <m>z</m>.</cell>
+            </row>
+        </tabular>
+    </paragraphs>
+
+    <paragraphs xml:id="gordan-1895-errata-46">
+        <title>Berichtigungen zum 46. Bande</title>
+        <!-- S. 9 and 15: footnotes of weber-1895; S. 23 and 24: weber-1895 (pages 1-30); S. 47, 49, 55: baur-1895 (pages 31-61). -->
+        <tabular halign="left">
+            <row>
+                <cell>S.</cell>
+                <cell halign="right"><xref ref="weber-1895-fn-gl6" text="custom">9</xref></cell>
+                <cell>Anm.</cell>
+                <cell>lies: § 3 statt § 6.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right"><xref ref="weber-1895-fn-daselbst" text="custom">15</xref></cell>
+                <cell>Anm.</cell>
+                <cell>lies: 12 u. 13 statt 27 u. 28.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">23<!-- XREF: weber-1895, page 23 (PDF 27), line 12 from the top --></cell>
+                <cell>Zeile 12 v. o.</cell>
+                <cell>lies: <m>a_4(x+1)^3 + a_5(y+1)^3</m>.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">24<!-- XREF: weber-1895, page 24 (PDF 28), line 3 from the foot --></cell>
+                <cell>„ 3 v. u.</cell>
+                <!-- The sign is printed as a dash of the length of the minus signs in the formulas. -->
+                <cell>ist das Zeichen <m>-</m> zu streichen.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">47<!-- XREF: baur-1895, page 47 (PDF 51), lines 9-11 from the top --></cell>
+                <cell>„ 9 v. o.</cell>
+                <cell>lies 37 statt 7.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">„</cell>
+                <cell>„ 10 „ „</cell>
+                <cell><line>„ <m>-\frac{A_2^3 B}{27} (2 A_2 B^2 h_2^3 + 27 A_1 h_4^2)</m> statt</line><line><m>+ 2 A_2 B^2 h_2^3 + 27 A_1 h_4^2</m>.</line></cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">„</cell>
+                <cell>„ 11 „ „</cell>
+                <cell>„ 37 statt 7.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">49</cell>
+                <cell>Gleichung (36)<!-- XREF: baur-1895, page 49 (PDF 53), (36) --></cell>
+                <!-- The y of the second formula is printed in a slightly different, unbarred form. -->
+                <cell>lies <m>\bar{F}(\bar{y}, \bar{x})</m> statt <m>\bar{F}(y, \bar{x})</m>.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">55<!-- XREF: baur-1895, page 55 (PDF 59), lines 8 and 13 from the foot --></cell>
+                <cell>Zeile 8 v. u.</cell>
+                <cell>lies 47 statt 17.</cell>
+            </row>
+            <row>
+                <cell>„</cell>
+                <cell halign="right">„</cell>
+                <cell>„ 13 „ „</cell>
+                <cell>„ 46 „ 16.</cell>
+            </row>
+        </tabular>
+    </paragraphs>
 </chapter>
