@@ -1,8 +1,439 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hurwitz-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 273 (PDF 277) -->
     <title>Ueber die Bedingungen, unter welchen eine Gleichung nur Wurzeln mit negativen reellen Theilen besitzt</title>
+    <!-- Byline as printed: "Von A. Hurwitz in Zürich." -->
     <author>A. Hurwitz</author>
-    <p>
-        Not yet transcribed (printed pages 273-284).
-    </p>
+
+    <!-- The article is divided into eight numbered parts with centred headings "1." to "8." and no titles; they are sections with empty titles, cited in the text as "Nr. 1" and so on.  Spaced-out (gesperrt) names are written as em.  The multiplication point printed on the baseline ("R(z) . Θ(z)") is kept as a period. -->
+
+    <!-- Original: 1. -->
+    <section xml:id="hurwitz-1895-s1">
+        <title/>
+        <p>
+            Auf Veranlassung meines verehrten Collegen, Herrn A. <em>Stodola</em>, beschäftigte ich mich vor einiger Zeit mit der Frage, wann eine Gleichung <m>n^{\text{ten}}</m> Grades mit reellen Coefficienten
+            <md>
+                <mrow>a_0 x^n + a_1 x^{n-1} + \cdots + a_n = 0</mrow>
+            </md>
+            nur solche Wurzeln besitzt, deren reelle Bestandtheile negativ sind. Wenn auch die Erledigung dieser Frage nach den Methoden von <em>Sturm</em>, <em>Liouville</em>, <em>Cauchy</em> und <em>Hermite</em> keine principielle Schwierigkeit bietet, so erlaube ich mir doch das Resultat, zu welchem ich gelangt bin, hier mitzutheilen, weil dasselbe wegen seiner einfachen, für die Anwendungen brauchbaren Gestalt vielleicht einiges Interesse verdient<!-- Original: footnote *) on page 273 --><fn xml:id="hurwitz-1895-fn-1">Herr <em>Stodola</em> benutzt mein Resultat in seiner Abhandlung über <q>die Regulirung von Turbinen</q> (<pubtitle>Schweiz. Bauzeitung</pubtitle>, Bd. 23, Nr. 17, 18), deren Ergebnisse bei der Turbinenanlage des Badeortes Davos mit glänzendem Erfolge Anwendung gefunden haben. <mdash/> Die obige Frage wird auch, worauf mich Herr <em>Stodola</em> aufmerksam machte, in <em>Thomson</em> und <em>Tait</em>'s <pubtitle>Natural Philosophy</pubtitle> (1886. Theil I, pag. 390) aufgeworfen und ihre Erledigung als wünschenswerth bezeichnet.</fn>.
+        </p>
+        <p>
+            Die Herleitung des Resultates giebt mir zugleich Gelegenheit, die Methode von <em>Hermite-Jacobi</em> in einer Form darzustellen, in welcher sie eine Verallgemeinerung nach verschiedenen Richtungen zulässt.
+        </p>
+        <p>
+            Man darf sich, was hier geschehen soll, offenbar auf den Fall beschränken, wo der Coefficient <m>a_0</m> positiv ist. Denn andernfalls kann man die linke Seite der Gleichung mit dem Factor <m>-1</m> multipliciren. Man bilde nun die Determinante
+            <!-- page 274 (PDF 278) -->
+            <!-- The page prints a speck after a_{2λ-3} in the third row; not a sign.  The last two rows are rows of dots, the last ending in a_λ. -->
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-1" number="yes">\Delta_\lambda = \begin{vmatrix} a_1, \amp a_3, \amp a_5, \amp \ldots \amp a_{2\lambda-1} \\ a_0, \amp a_2, \amp a_4, \amp \ldots \amp a_{2\lambda-2} \\ 0, \amp a_1, \amp a_3, \amp \ldots \amp a_{2\lambda-3} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \amp a_\lambda \end{vmatrix}</mrow>
+            </md>
+            nach der Maassgabe, dass die Indices in der ersten Horizontalreihe immer um zwei Einheiten wachsen, in jeder Verticalreihe immer um eine Einheit abnehmen. Dabei ist allgemein <m>a_\varkappa = 0</m> zu setzen, wenn der Index <m>\varkappa</m> negativ oder grösser als <m>n</m> ist.
+        </p>
+        <p>
+            Dies vorausgeschickt, gilt der Satz:
+        </p>
+        <!-- Original: unheaded statement, set in italic after "gilt der Satz:".  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="hurwitz-1895-satz-1">
+            <statement>
+                <p>
+                    Die nothwendige und hinreichende Bedingung dafür, dass die Gleichung
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-2" number="yes">a_0 x^n + a_1 x^{n-1} + \cdots + a_n = 0,</mrow>
+                    </md>
+                    in welcher der Coefficient <m>a_0</m> positiv vorausgesetzt wird, nur Wurzeln mit negativen reellen Bestandtheilen besitzt, ist die, dass die Werthe der Determinanten
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-3" number="yes">\Delta_1 = a_1,\ \Delta_2,\ \Delta_3, \ldots \Delta_n</mrow>
+                    </md>
+                    sämmtlich positiv sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Zu diesem Satze ist noch folgendes zu bemerken. Die Determinante <m>\Delta_n</m> ist, wie man leicht erkennt, indem man sie nach den Elementen der letzten Verticalreihe entwickelt, gleich <m>a_n \cdot \Delta_{n-1}</m>.
+        </p>
+        <p>
+            Daher ist die Forderung, dass <m>\Delta_{n-1}</m> und <m>\Delta_n</m> positiv sein sollen, gleichbedeutend mit der anderen, dass <m>\Delta_{n-1}</m> und <m>a_n</m> positiv sein sollen. Der obige Satz bleibt also richtig, wenn <m>a_n</m> an Stelle von <m>\Delta_n</m> gesetzt wird. Eine andere Bemerkung ist diese:
+        </p>
+        <p>
+            Betrachtet man die Reihe der Determinanten
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-4" number="yes">\Delta_1,\ \Delta_2,\ \Delta_3,\ \Delta_4, \ldots,</mrow>
+            </md>
+            so verschwinden die Glieder dieser Reihe vom <m>(n+1)^{\text{sten}}</m> ab identisch, d. h. für unbestimmt gedachte Werthe von <m>a_0, a_1, \ldots a_n</m>. Denn die Elemente der letzten Verticalreihe von <m>\Delta_\lambda</m> sind für <m>\lambda \gt n</m> sämmtlich Null. Die Bedingung des Satzes kann also auch dahin ausgesprochen werden, dass die nicht identisch verschwindenden Glieder der Reihe <xref ref="hurwitz-1895-eq-4" text="custom">(4)</xref> sämmtlich positiv sein müssen. Die Glieder dieser Reihe sind ausführlich geschrieben diese:
+            <md>
+                <mrow>a_1, \quad \begin{vmatrix} a_1, \amp a_3 \\ a_0, \amp a_2 \end{vmatrix}, \quad \begin{vmatrix} a_1, \amp a_3, \amp a_5 \\ a_0, \amp a_2, \amp a_4 \\ 0, \amp a_1, \amp a_3 \end{vmatrix}, \quad \begin{vmatrix} a_1, \amp a_3, \amp a_5, \amp a_7 \\ a_0, \amp a_2, \amp a_4, \amp a_6 \\ 0, \amp a_1, \amp a_3, \amp a_5 \\ 0, \amp a_0, \amp a_2, \amp a_4 \end{vmatrix}, \ldots,</mrow>
+            </md>
+            und man bildet hiernach ohne Weiteres die Bedingungen für jeden speciellen Werth von <m>n</m>.
+        </p>
+        <p>
+            <!-- page 275 (PDF 279) -->
+            Beispielsweise lauten die Bedingungen für die Gleichung <m>4^{\text{ten}}</m> Grades (<m>n = 4</m>):
+            <md>
+                <mrow>a_1 \gt 0, \quad \begin{vmatrix} a_1, \amp a_3 \\ a_0, \amp a_2 \end{vmatrix} \gt 0, \quad \begin{vmatrix} a_1, \amp a_3, \amp 0 \\ a_0, \amp a_2, \amp a_4 \\ 0, \amp a_1, \amp a_3 \end{vmatrix} \gt 0, \quad a_4 \gt 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Herr <em>Stodola</em> hat bemerkt, dass eine <em>nothwendige</em> Bedingung dafür, dass die Gleichung <xref ref="hurwitz-1895-eq-2" text="custom">(2)</xref> nur Wurzeln mit negativen reellen Bestandtheilen besitzt, die ist, dass sämmtliche Coefficienten <m>a_0, a_1, \ldots a_n</m> positiv sind. In der That: wenn die reellen Bestandtheile aller Wurzeln der Gleichung <xref ref="hurwitz-1895-eq-2" text="custom">(2)</xref> negativ sind, so hat jeder reelle Linearfactor der linken Seite der Gleichung die Form <m>x + p</m> und jeder reelle quadratische Factor die Form <m>(x + p_1)^2 + p_2^2 = x^2 + p'x + p''</m>, wo <m>p, p_1, p_2, p', p''</m> positive Grössen bezeichnen. Da aber das Product von ganzen Functionen mit positiven Coefficienten ebenfalls positive Coefficienten besitzt, so wird auch die linke Seite der Gleichung <xref ref="hurwitz-1895-eq-2" text="custom">(2)</xref> nur positive Coefficienten aufweisen.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="hurwitz-1895-s2">
+        <title/>
+        <p>
+            Die ganze rationale Function <m>f(x)</m>, deren Coefficienten zunächst auch complexe Werthe besitzen können, möge der einen Bedingung unterworfen sein, dass sie für keinen rein imaginären Werth von <m>x</m> verschwindet. Bezeichnen dann <m>N</m> bez. <m>P</m> die Anzahlen der Nullstellen von <m>f(x)</m>, die negativen bez. positiven reellen Theil besitzen, so ist
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-5" number="yes">N + P = n,</mrow>
+            </md>
+            unter <m>n</m> den Grad von <m>f(x)</m> verstanden. Es sei nun <m>c</m> eine beliebige (complexe) Constante und
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-6" number="yes">c f(x) = \varrho\,.\,e^{i\pi\varphi},</mrow>
+            </md>
+            so dass <m>\varrho</m> den absoluten Betrag und <m>\pi\varphi</m> das Argument von <m>cf(x)</m> bezeichnet. Der Winkel <m>\varphi</m> ändert sich stetig mit dem Werthe von <m>x</m> und nimmt insbesondere um
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-7" number="yes">N - P = \Delta</mrow>
+            </md>
+            Einheiten ab, wenn <m>x</m> die rein imaginären Zahlen von <m>+i\infty</m> bis <m>-i\infty</m> durchläuft. Man erkennt dies unmittelbar, wenn man, unter Benutzung der üblichen geometrischen Darstellung der complexen Zahlen, die Aenderung des Argumentes des einzelnen Linearfactors von <m>f(x)</m> verfolgt. Nach <xref ref="hurwitz-1895-eq-5" text="custom">(5)</xref> und <xref ref="hurwitz-1895-eq-7" text="custom">(7)</xref> ist nun
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-8" number="yes">N = \frac{n + \Delta}{2}, \quad P = \frac{n - \Delta}{2}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Bestimmung von <m>\Delta</m> wird jetzt in bekannter Weise auf die
+            <!-- page 276 (PDF 280) -->
+            eines <em>Cauchy</em>'chen Index<!-- Original: footnote *) on page 276 --><fn xml:id="hurwitz-1895-fn-2"><pubtitle>Journal de l'école polytechnique</pubtitle>, XV. (1837). Der Cauchy'sche Index ist als specieller Fall in dem von Kronecker eingeführten Begriff der Charakteristik von Functionensystemen (<pubtitle>Monatsberichte der kgl. preussischen Akademie der Wissenschaften</pubtitle> 1869) enthalten.</fn> zurückgeführt. Allgemein hat man unter dem Index einer Grösse <m>R</m>, die in jedem Punkte einer in bestimmtem Sinne zu durchlaufenden Linie <m>L</m> einen bestimmten reellen Werth besitzt, die folgendermassen zu bildende Zahl zu verstehen. Man ordne jedem Punkte von <m>L</m>, in welchem <m>R</m> unendlich wird, die Zahl <m>0</m>, oder <m>+1</m> oder <m>-1</m> zu, je nachdem <m>R</m> beim Ueberschreiten des Punktes das Zeichen nicht wechselt oder von negativen zu positiven oder von positiven zu negativen Werthen übergeht. Der Index von <m>R</m> bezüglich der Linie <m>L</m> ist dann die Summe aller den Unendlichkeitspunkten von <m>R</m> zugeordneten Zahlen. Man setzt hierbei stillschweigend voraus, dass <m>R</m> nur in einer endlichen Zahl von Punkten unendlich werdend das Zeichen wechselt, und dass <m>\frac{1}{R}</m> in der Umgebung dieser Punkte stetig ist.
+        </p>
+        <p>
+            Dies in Erinnerung gebracht, sei <m>z</m> eine reelle Veränderliche und
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-9" number="yes">c f(-iz) = U + iV,</mrow>
+            </md>
+            wo <m>U</m> und <m>V</m> ganze Functionen von <m>z</m> mit reellen Coefficienten bezeichnen. Wird nun
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-10" number="yes">\frac{V}{U} = R(z)</mrow>
+            </md>
+            gesetzt, so hat man
+            <md>
+                <mrow>\varphi = \frac{1}{\pi} \operatorname{arctg} R(z),</mrow>
+            </md>
+            und aus dieser Gleichung folgt, dass <m>\Delta</m> übereinstimmt mit dem Index von <m>R(z)</m> bezüglich der im Sinne der wachsenden <m>z</m> zu durchlaufenden reellen <m>z</m>-Axe (die als eine im Unendlichen geschlossene Linie anzusehen ist). Im Folgenden nehme ich an, dass <m>R(z)</m> für <m>z = \infty</m> nicht unendlich wird, was offenbar gestattet ist, da man über die Constante <m>c</m> willkürlich verfügen kann.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="hurwitz-1895-s3">
+        <title/>
+        <p>
+            Es sei jetzt <m>R(z)</m> irgend eine rationale Function von <m>z</m> mit reellen Coefficienten, die für <m>z = \infty</m> endlich bleibt.
+        </p>
+        <p>
+            Der Index von <m>R(z)</m> (bezüglich der im Sinne der wachsenden <m>z</m> zu durchlaufenden Axe der reellen Zahlen) lässt sich bekanntlich durch das <em>Sturm</em>'sche Divisionsverfahren oder nach <em>Hermite</em> durch Aufstellung einer quadratischen Form bestimmen, deren Signatur mit dem gesuchten Index übereinstimmt. Unter <q>Signatur</q> einer quadratischen Form mit reellen Coefficienten verstehe ich dabei mit Hrn. <em>Frobenius</em><!-- Original: footnote **) on page 276 --><fn xml:id="hurwitz-1895-fn-3"><articletitle>Ueber das Trägheitsgesetz der quadratischen Formen</articletitle>. (<pubtitle>Sitzungsberichte der kgl. preussischen Akademie der Wissenschaften</pubtitle>. 1894).</fn>
+            <!-- page 277 (PDF 281) -->
+            die Differenz zwischen der Zahl der positiven und der negativen Quadrate, die bei der Darstellung der Form durch ein Aggregat von möglichst wenigen Quadraten reeller Linearfunctionen auftreten.
+        </p>
+        <p>
+            Man wird zu dieser Hermite'schen Bestimmungsweise des Index von <m>R(z)</m> auf folgendem Wege geführt. Bezeichnet
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-11" number="yes">\Theta(z) = y_0 + y_1 z + y_2 z^2 + \cdots + y_{m-1} z^{m-1}</mrow>
+            </md>
+            eine ganze rationale Function von <m>z</m>, deren Coefficienten als willkürliche Parameter angesehen werden, so stellt das Integral
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-12" number="yes">F_m = \frac{1}{2\pi i} \int R(z)\, [\Theta(z)]^2\, dz,</mrow>
+            </md>
+            erstreckt durch eine alle Pole von <m>R(z)</m> einschliessende Curve, eine quadratische Form der Parameter <m>y_0, y_1, \ldots y_{m-1}</m> dar, die als Coefficient von <m>\frac{1}{z}</m> in der Entwicklung von <m>R(z)[\Theta(z)]^2</m> nach aufsteigenden Potenzen von <m>\frac{1}{z}</m> leicht gebildet werden kann<!-- Original: footnote *) on page 277 --><fn xml:id="hurwitz-1895-fn-4">An Stelle des Integrales (2)<!-- As printed: "(2)"; the integral meant is (12), which the note names itself two lines below.  Left unlinked. --> kann man mit gleichem Erfolge auch das Integral <m>\frac{1}{2\pi i} \int R(z) \cdot \frac{[\Theta(z)]^2}{(z - \alpha)^{2m}}\, dz</m>, erstreckt um die Stelle <m>z = \alpha</m>, betrachten, unter <m>\alpha</m> einen reellen Werth verstanden, für welchen <m>R(z)</m> endlich bleibt. Für dieses Integral spielt <m>z = \alpha</m> dieselbe Rolle, wie <m>z = \infty</m> für das Integral <xref ref="hurwitz-1895-eq-12" text="custom">(12)</xref>. Im Zusammenhange hiermit steht die unmittelbar einleuchtende Thatsache, dass der Index von <m>R\left(\frac{az + b}{cz + d}\right)</m> gleich ist dem Index von <m>R(z)</m>, falls <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> reelle Constanten bedeuten, deren Determinante <m>ad - bc</m> positiv ist.</fn>. Andererseits ist das Integral gleich der Summe der Residuen von <m>R(z)[\Theta(z)]^2</m>, die den Polen von <m>R(z)</m> entsprechen. Es sei <m>z = a</m> ein einfacher Pol von <m>R(z)</m> und
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-13" number="yes">R(a + t) = \frac{c}{t} + c_1 + c_2 t + \cdots.</mrow>
+            </md>
+            dann ist das auf <m>z = a</m> bezügliche Residuum
+            <md>
+                <mrow>c \cdot [\Theta(a)]^2.</mrow>
+            </md>
+            Wenn <m>a</m> reell ist, so liefert der Pol <m>z = a</m> den Beitrag <m>+1</m> oder <m>-1</m> zu dem Index von <m>R(z)</m> je nachdem <m>c</m> positiv oder negativ ist. Wenn <m>a</m> imaginär ist und <m>\bar{a}</m> den zu <m>a</m> conjugirten Pol bezeichnet, so ist die Summe der auf <m>a</m> und <m>\bar{a}</m> bezüglichen Residuen
+            <md>
+                <mrow>c[\Theta(a)]^2 + \bar{c}[\Theta(\bar{a})]^2 = (P + iQ)^2 + (P - iQ)^2 = 2P^2 - 2Q^2,</mrow>
+            </md>
+            wo <m>P</m> und <m>Q</m> reelle Linearfunctionen sind. Hieraus folgt <mdash/> zunächst unter der Voraussetzung, dass <m>R(z)</m> nur einfache Pole besitzt <mdash/> der Satz:
+        </p>
+        <!-- Original: unheaded statement, set in italic after "der Satz:".  Marked up as a theorem by the book's standing rule. -->
+        <theorem xml:id="hurwitz-1895-satz-2">
+            <statement>
+                <p>
+                    Bezeichnet <m>n</m> die Zahl der Pole von <m>R(z)</m>, so lässt sich die quadratische Form <m>F_m</m> als ein Aggregat von <m>n</m> Quadraten darstellen, wobei
+                    <!-- page 278 (PDF 282) -->
+                    zugleich die Differenz zwischen der Zahl der positiven und der Zahl der negativen Quadrate gleich dem Index von <m>R(z)</m> ist.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dieser Satz gilt aber auch für den Fall, dass <m>R(z)</m> Pole von beliebiger Multiplicität besitzt, wo dann unter <m>n</m> die Zahl der Pole, jeder mit seiner Multiplicität gezählt, zu verstehen ist<!-- Original: footnote *) on page 278 --><fn xml:id="hurwitz-1895-fn-5">Dass die auf die Sturm'schen Reihen bezüglichen Deductionen mit den geeigneten Modificationen auch noch gültig bleiben, wenn die in Betracht kommenden ganzen Functionen mehrfache Linearfactoren besitzen, bemerkt <em>Kronecker</em> in seiner Abhandlung: <articletitle>Zur Theorie der Elimination einer Variabeln aus zwei algebraischen Gleichungen</articletitle> (<pubtitle>Monatsberichte der kgl. preussischen Akademie der Wissenschaften</pubtitle>, 1881).</fn>. Es sei, um dies zu beweisen, <m>z = a</m> ein <m>\lambda</m>-facher Pol von <m>R(z)</m> und
+            <md>
+                <mrow>R(a + t) = \frac{c}{t^\lambda} + \frac{c_1}{t^{\lambda-1}} + \cdots + \frac{c_{\lambda-1}}{t} + \cdots,</mrow>
+                <mrow>\Theta(a + t) = \Theta_0(a) + \Theta_1(a) t + \Theta_2(a) t^2 + \cdots,</mrow>
+            </md>
+            wo <m>\Theta_0(a), \Theta_1(a), \ldots</m> lineare Formen der Parameter <m>y_0, y_1, \ldots y_{m-1}</m> bezeichnen. Das <m>z = a</m> entsprechende Residuum lautet dann:
+            <md>
+                <mrow>c_{\lambda-1} \Theta_0^2 + 2 c_{\lambda-2} \Theta_0 \Theta_1 + \cdots + c(2 \Theta_0 \Theta_{\lambda-1} + 2 \Theta_1 \Theta_{\lambda-2} + \cdots).</mrow>
+            </md>
+            Je nachdem nun <m>\lambda</m> gerade oder ungerade ist, lässt sich dieses Residuum in die Gestalt
+            <md>
+                <mrow>\Theta_0 \psi_0 + \Theta_1 \psi_1 + \cdots + \Theta_{\mu-1} \psi_{\mu-1} \qquad (\lambda = 2\mu)</mrow>
+            </md>
+            oder
+            <!-- The subscript 1 of the second Θ is broken in the print; read as Θ_1. -->
+            <md>
+                <mrow>\Theta_0 \psi_0 + \Theta_1 \psi_1 + \cdots + \Theta_{\mu-1} \psi_{\mu-1} + c \Theta_\mu^2 \quad (\lambda = 2\mu + 1)</mrow>
+            </md>
+            setzen, wo <m>\psi_0, \psi_1, \ldots</m> lineare Functionen der Parameter bedeuten.
+        </p>
+        <p>
+            Ist <m>a</m> reell, so sind die Coefficienten von <m>\Theta_0, \Theta_1, \ldots \psi_0, \psi_1, \ldots</m> ebenfalls reell und das Residuum kann in die Form
+            <!-- As printed: the third bracket of each of the next two displays has no opening parenthesis ("[½ Θ_{μ-1} + ψ_{μ-1})]²"), checked at 600 dpi. -->
+            <md>
+                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
+                <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 \quad (\lambda = 2\mu)</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
+                <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 + c \Theta_\mu^2 \quad (\lambda = 2\mu + 1)</mrow>
+            </md>
+            gebracht werden, in welcher es als Aggregat von <m>\lambda</m> Quadraten reeller Linearformen erscheint.
+        </p>
+        <p>
+            Dabei treten, wenn <m>\lambda</m> gerade ist, genau so viele positive wie negative Quadrate auf; dagegen tritt, wenn <m>\lambda</m> ungerade ist, ein positives oder ein negatives Quadrat mehr auf, je nachdem <m>c</m> positiv oder
+            <!-- page 279 (PDF 283) -->
+            negativ ist. Die Discussion des Falles, wo <m>z = a</m> complex ist, ist in ähnlicher Weise zu erledigen, und man erkennt so die allgemeine Gültigkeit des <xref ref="hurwitz-1895-satz-2" text="custom">obigen Satzes</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="hurwitz-1895-s4">
+        <title/>
+        <p>
+            Ist <m>m \gt n</m>, so besitzt die quadratische Form <m>F_m</m> eine verschwindende Determinante, da sich die Form als Aggregat von <m>n</m> Quadraten, also als eine Form von weniger als <m>m</m> linearen Verbindungen der Parameter <m>y_0, y_1, \ldots y_{m-1}</m> darstellen lässt. Hingegen ist die Determinante der Form <m>F_n</m> von Null verschieden. Man kann dies entweder dadurch beweisen, dass man die Uebereinstimmung dieser Determinante mit der Resultante von Zähler und Nenner der in reducirter Form geschriebenen rationalen Function <m>R(z)</m> zeigt (vgl. unten <xref ref="hurwitz-1895-s6" text="custom">Nr. 6</xref>), oder auch auf folgendem Wege:
+        </p>
+        <p>
+            Würde die Determinante von <m>F_n</m> verschwinden, so könnte man solche nicht sämmtlich verschwindende Werthe von <m>y_0, y_1, \ldots y_{n-1}</m> finden, für welche <m>\frac{\partial F_n}{\partial y_0}, \frac{\partial F_n}{\partial y_1}, \ldots \frac{\partial F_n}{\partial y_{n-1}}</m>, d. h. also die Integrale
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-14" number="yes">\frac{1}{2\pi i} \int R(z)\,.\,\Theta(z)\,.\,z^\lambda\, dz \quad (\lambda = 0, 1, \ldots n - 1)</mrow>
+            </md>
+            sämmtlich Null sind. Wenn nun
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-15" number="yes">R(z)\,.\,\Theta(z) = G(z) + R_1(z)</mrow>
+            </md>
+            ist, wo <m>G(z)</m> eine ganze rationale Function von <m>z</m> und
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-16" number="yes">R_1(z) = R(z)\,.\,\Theta(z) - G(z) = \frac{k'}{z} + \frac{k''}{z^2} + \cdots</mrow>
+            </md>
+            eine für <m>z = \infty</m> verschwindende rationale Function bezeichnet, so ist für das Verschwinden jener Integrale erforderlich, dass
+            <md>
+                <mrow>k' = k'' = \cdots = k^{(n)} = 0</mrow>
+            </md>
+            ist, dass also <m>R_1(z)</m> mindestens von der <m>(n+1)^{\text{ten}}</m> Ordnung für <m>z = \infty</m> verschwindet. Da aber <m>R_1(z)</m> nur an den Polen von <m>R(z)</m>, also höchstens <m>n</m> Mal unendlich werden kann, so muss <m>R_1(z)</m> identisch verschwinden. Die hieraus folgende Gleichung <m>R(z)\,.\,\Theta(z) = G(z)</m> ist aber unmöglich, da <m>\Theta(z)</m> höchstens vom <m>(n-1)^{\text{ten}}</m> Grade ist und <m>R(z)</m> <m>n</m> Pole besitzt.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="hurwitz-1895-s5">
+        <title/>
+        <p>
+            <!-- As printed: "nuu" (a turned n), checked at 600 dpi. -->
+            Aus dem Vorhergehenden ergiebt sich nuu folgendes Verfahren zur Bestimmung des Index von <m>R(z)</m>:
+        </p>
+        <p>
+            Es sei
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-17" number="yes">R(z) = c + \frac{c_0}{z} + \frac{c_1}{z^2} + \frac{c_2}{z^3} + \cdots</mrow>
+            </md>
+            <!-- page 280 (PDF 284) -->
+            die Entwicklung von <m>R(z)</m> in der Umgebung von <m>z = \infty</m>. Der Factor von <m>\frac{1}{z}</m> in der Entwicklung des Productes aus <m>R(z)</m> und
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-18" number="yes">[\Theta(z)]^2 = \sum_{i,k} y_i y_k z^{i+k} \quad (i, k = 0, 1 \ldots m - 1)</mrow>
+            </md>
+            ist dann
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-19" number="yes">F_m = \sum_{i,k} c_{i+k} y_i y_k \quad (i, k = 0, 1, \ldots m - 1),</mrow>
+            </md>
+            und die Determinante der Form <m>F_m</m> stellt sich dar in der Gestalt:
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-20" number="yes">D_m = \begin{vmatrix} c_0, \amp c_1, \amp \ldots \amp c_{m-1} \\ c_1, \amp c_2, \amp \ldots \amp c_m \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ c_{m-1}, \amp c_m, \amp \ldots \amp c_{2m-2} \end{vmatrix}.</mrow>
+            </md>
+        </p>
+        <p>
+            In der Reihe der Determinanten
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-21" number="yes">D_1,\ D_2,\ D_3, \ldots</mrow>
+            </md>
+            sind nun alle Glieder von einem bestimmten, etwa <m>D_{n+1}</m>, ab gleich Null, während <m>D_n</m> von Null verschieden ist. Es giebt dann <m>n</m> die Zahl der Pole von <m>R(z)</m> an, und der Index von <m>R(z)</m> ist gleich der Signatur der Form <m>F_n</m>.
+        </p>
+        <p>
+            Die Signatur der Form <m>F_n</m> kann man in jedem Falle aus den Vorzeichen der nicht verschwindenden unter den Determinanten <m>D_1, D_2, \ldots D_{n-1}</m> ablesen.<!-- Original: footnote *) on page 280 --><fn xml:id="hurwitz-1895-fn-6"><em>Frobenius</em>. l. c. pag. 410.<!-- XREF: hurwitz-1895-fn-3, the Frobenius paper of the footnote on page 276 (PDF 280) --></fn> In dem Falle, wo keine dieser Determinanten verschwindet, lässt sich <m>F_n</m>, wie bekannt und übrigens leicht zu zeigen ist, in der Form
+            <md>
+                <mrow>F_n = D_1 u_0^2 + \frac{D_2}{D_1} u_1^2 + \cdots + \frac{D_n}{D_{n-1}} u_{n-1}^2</mrow>
+            </md>
+            darstellen, wo <m>u_i</m> eine reelle Linearform von <m>y_i, y_{i+1}, \ldots y_{n-1}</m> ist. Der Index von <m>R(z)</m> ist dann also gleich der Differenz zwischen der Zahl der positiven und der Zahl der negativen Glieder der Reihe
+            <md>
+                <mrow>D_1, \frac{D_2}{D_1}, \frac{D_3}{D_2}, \ldots \frac{D_n}{D_{n-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Dieser Fall tritt insbesondere ein, wenn der Index von <m>R(z)</m> seinen Maximalwerth <m>n</m> besitzt. Denn es ist dann <m>F_n</m> eine definite positive Form und ebenso <m>F_{n-1}, F_{n-2}, \ldots F_1</m>, da die letzteren Formen durch Nullsetzen einiger der Parameter <m>y_0, y_1, \ldots y_{n-1}</m> aus <m>F_n</m> entstehen. Die
+            <!-- page 281 (PDF 285) -->
+            Determinante einer definiten positiven Form ist aber stets positiv. Es gilt hiernach der Satz:
+        </p>
+        <!-- Original: unheaded statement, set as an upright paragraph after "Es gilt hiernach der Satz:".  Marked up as a theorem by the book's standing rule (PreTeXt sets it in italic). -->
+        <theorem xml:id="hurwitz-1895-satz-3">
+            <statement>
+                <p>
+                    Der Index von <m>R(z)</m> hat stets und nur dann seinen Maximalwerth <m>n</m>, wenn die Determinanten <m>D_1, D_2, \ldots D_n</m> positiv sind.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="hurwitz-1895-s6">
+        <title/>
+        <p>
+            Es sei jetzt <m>R(z)</m> in der Gestalt gegeben
+            <!-- The first "+" of the denominator is blotted in the print. -->
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-22" number="yes">R(z) = \frac{b_0 z^\nu + b_1 z^{\nu-1} + \cdots + b_\nu}{a_0 z^\nu + a_1 z^{\nu-1} + \cdots + a_\nu},</mrow>
+            </md>
+            wo der Coefficient <m>a_0</m> von Null verschieden vorausgesetzt wird. Der Grad <m>\nu</m> des Nenners von <m>R(z)</m> ist grösser oder gleich <m>n</m>, je nachdem Zähler und Nenner von <m>R(z)</m> einen gemeinsamen Theiler haben oder nicht. Man kann nun die Determinante <m>D_m</m> <xref ref="hurwitz-1895-eq-20" text="custom">(20)</xref> umformen in eine Determinante, in welcher die Coefficienten <m>a_0, \ldots a_\nu</m>, <m>b_0, \ldots b_\nu</m> die Elemente bilden. Diese Umformung lässt sich mit Hülfe des folgenden Satzes ausführen, den man leicht aus dem Multiplicationstheorem der Determinanten ableitet.
+        </p>
+        <!-- Original: unheaded statement in upright type, announced as "des folgenden Satzes" and running from "Es seien" to (26).  Marked up as a theorem by the book's standing rule (PreTeXt sets it in italic). -->
+        <theorem xml:id="hurwitz-1895-satz-4">
+            <statement>
+                <p>
+                    Es seien
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-23" number="yes">\mathfrak{P}_1, \mathfrak{P}_2, \ldots, \mathfrak{P}_m, \ldots</mrow>
+                    </md>
+                    gewöhnliche Potenzreihen von <m>z</m>, die durch Multiplication mit
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-24" number="yes">\mathfrak{P} = k + k_1 z + k_2 z^2 + \cdots</mrow>
+                    </md>
+                    in die neuen Potenzreihen
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-25" number="yes">\mathfrak{P}_1', \mathfrak{P}_2', \ldots, \mathfrak{P}_m', \ldots</mrow>
+                    </md>
+                    übergehen mögen, so dass also allgemein <m>\mathfrak{P}_m' = \mathfrak{P}\,.\,\mathfrak{P}_m</m> ist. Trennt man dann von jeder der Reihen <m>\mathfrak{P}_1, \mathfrak{P}_2, \ldots \mathfrak{P}_m</m> (bez. <m>\mathfrak{P}_1', \mathfrak{P}_2', \ldots \mathfrak{P}_m'</m>) die ersten <m>m</m> Glieder ab und bezeichnet mit <m>\Delta_m</m> (bez. <m>\Delta_m'</m>) die Determinante der so entstehenden <m>m</m> ganzen Functionen <m>(m-1)^{\text{ten}}</m> Grades von <m>z</m>, so ist
+                    <md>
+                        <mrow xml:id="hurwitz-1895-eq-26" number="yes">\Delta_m' = k^m\,.\,\Delta_m.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Diesen Satz wende ich nun auf folgenden Fall an. Es sei
+            <md>
+                <mrow>\frac{b_0 + b_1 z + b_2 z^2 + \cdots}{a_0 + a_1 z + a_2 z^2 + \cdots} = c + c_0 z + c_1 z^2 + \cdots,</mrow>
+            </md>
+            und die Reihen <xref ref="hurwitz-1895-eq-23" text="custom">(23)</xref> mögen, wie folgt, angenommen werden:
+            <md>
+                <mrow>\mathfrak{P}_1 = 1,\ \mathfrak{P}_2 = c + c_0 z + c_1 z^2 + \cdots, \quad \mathfrak{P}_{2\lambda+1} = z^\lambda \mathfrak{P}_1,\ \mathfrak{P}_{2\lambda+2} = z^\lambda \mathfrak{P}_2</mrow>
+                <mrow>(\lambda = 1, 2, \ldots),</mrow>
+            </md>
+            während die Reihe <xref ref="hurwitz-1895-eq-24" text="custom">(24)</xref> mit
+            <md>
+                <mrow>\mathfrak{P} = a_0 + a_1 z + a_2 z^2 + \cdots</mrow>
+            </md>
+            identificirt werden soll. Die Reihen <xref ref="hurwitz-1895-eq-25" text="custom">(25)</xref> lauten dann:
+            <!-- As printed: a full stop, not a comma, after the third equation ("z^λ 𝔓_1'."). -->
+            <md>
+                <mrow>\mathfrak{P}_1' = \mathfrak{P},\ \mathfrak{P}_2' = b_0 + b_1 z + b_2 z^2 + \cdots, \quad \mathfrak{P}_{2\lambda+1}' = z^\lambda \mathfrak{P}_1'.\ \mathfrak{P}_{2\lambda+2}' = z^\lambda \mathfrak{P}_2'</mrow>
+                <mrow>(\lambda = 1, 2, \ldots).</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 282 (PDF 286) -->
+            Ersetzt man noch in der Gleichung <xref ref="hurwitz-1895-eq-26" text="custom">(26)</xref> den Index <m>m</m> durch <m>2m</m>, so giebt nun diese Gleichung die gewünschte Umformung der Determinante <m>D_m</m>. Es kommt nämlich:
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-27" number="yes">a_0^{2m}\,.\,D_m = R_m,</mrow>
+            </md>
+            wo <m>R_m</m> die Determinante
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-28" number="yes">R_m = \begin{vmatrix} a_0, \amp a_1, \amp \ldots \amp a_{2m-1} \\ b_0, \amp b_1, \amp \ldots \amp b_{2m-1} \\ 0, \amp a_0, \amp \ldots \amp a_{2m-2} \\ 0, \amp b_0, \amp \ldots \amp b_{2m-2} \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ \cdot \amp \cdot \amp \cdot \amp \cdot \\ 0 \amp 0 \amp \ldots \amp a_m \\ 0 \amp 0 \amp \ldots \amp b_m \end{vmatrix}</mrow>
+            </md>
+            bedeutet. Diese verschwindet sicher, sobald <m>m \gt \nu</m> ist, da dann die Elemente der letzten Verticalreihe sämmtlich Null sind. Man hat hiernach zur Bestimmung des Index (und zugleich der Zahl <m>n</m> der Pole) der rationalen Function <xref ref="hurwitz-1895-eq-22" text="custom">(22)</xref> so zu verfahren: Man bildet die Reihe der Determinanten
+            <md>
+                <mrow>R_1, R_2, \ldots R_\nu.</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn <m>R_n</m> das letzte nicht verschwindende Glied dieser Reihe ist, so giebt <m>n</m> die Zahl der Pole, oder, was dasselbe ist, den Grad des Nenners von <m>R(z)</m> an, wenn <m>R(z)</m> in reducirter Gestalt geschrieben wird. Der Index von <m>R(z)</m> wird sodann aus den Vorzeichen der nicht verschwindenden Glieder der Reihe <m>R_1, R_2, \ldots R_n</m> abgeleitet.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="hurwitz-1895-s7">
+        <title/>
+        <p>
+            Insbesondere ergiebt sich jetzt leicht der unter <xref ref="hurwitz-1895-s1" text="custom">Nr. 1</xref> angegebene <xref ref="hurwitz-1895-satz-1" text="custom">Satz</xref>. Es sei
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-29" number="yes">f(x) \equiv a_0 x^n + a_1 x^{n-1} + \cdots + a_n = 0</mrow>
+            </md>
+            eine Gleichung mit reellen Coefficienten. Dann ist
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-30" number="yes">i^n f(-iz) = (a_0 z^n - a_2 z^{n-2} + \cdots) + i(a_1 z^{n-1} - a_3 z^{n-3} + \cdots)</mrow>
+            </md>
+            und die in <xref ref="hurwitz-1895-s2" text="custom">Nr. 2</xref> mit <m>\Delta</m> bezeichnete Zahl ist der Index von
+            <!-- As printed: the second term of the denominator is "a_2 z^{n-1}" (checked at 600 dpi); (30) has a_2 z^{n-2}. -->
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-31" number="yes">R(z) = \frac{a_1 z^{n-1} - a_3 z^{n-3} + \cdots}{a_0 z^n - a_2 z^{n-1} + \cdots}.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Gleichung <xref ref="hurwitz-1895-eq-29" text="custom">(29)</xref> hat nun, wie aus <xref ref="hurwitz-1895-eq-8" text="custom">(8)</xref> in <xref ref="hurwitz-1895-s2" text="custom">Nr. 2</xref> hervorgeht, stets und nur dann ausschliesslich Wurzeln mit negativen reellen Theilen, wenn <m>\Delta = n</m> ist. Hieraus folgt, dass Zähler und Nenner von <m>R(z)</m> theilerfremd sein müssen. Denn andernfalls würde <m>R(z)</m> dargestellt werden können als ein Quotient, dessen Nenner vom Grade <m>n' \lt n</m> ist und der Index von <m>R(z)</m> wäre höchstens gleich <m>n'</m>.
+        </p>
+        <p>
+            <!-- page 283 (PDF 287) -->
+            Die nothwendige und hinreichende Bedingung dafür, dass die Gleichung <xref ref="hurwitz-1895-eq-29" text="custom">(29)</xref> nur Wurzeln mit negativen reellen Theilen besitzt, ist also die, dass die Form
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-32" number="yes">F_n = \frac{1}{2\pi i} \int R(z)\, [\Theta(z)]^2\, dz</mrow>
+            </md>
+            eine definite positive Form von <m>y_0, y_1, \ldots y_{n-1}</m> ist. In Folge des Umstandes, dass <m>R(z)</m> eine ungerade Function von <m>z</m> ist, lässt sich <m>F_n</m> in zwei Formen zerlegen, von denen die eine nur die Parameter <m>y_0, y_2, y_4, \ldots</m>, die andere nur die Parameter <m>y_1, y_3, y_5, \ldots</m> enthält. In der That sei
+            <!-- The minus sign in the exponent of the denominator's second term is lost in the print ("z^{λ 1}"); read as λ-1. -->
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-33" number="yes">H(z) = \frac{a_1 z^{\lambda-1} - a_3 z^{\lambda-2} + \cdots}{a_0 z^\lambda - a_2 z^{\lambda-1} + \cdots} \quad \left(\lambda = \frac{n}{2} \text{ oder } \frac{n+1}{2}, \text{ je nachdem } n \text{ gerade oder ungerade ist}\right),</mrow>
+            </md>
+            so ist offenbar
+            <md>
+                <mrow>R(z) = z\,.\,H(z^2).</mrow>
+            </md>
+            Ferner fasse man in <m>\Theta(z)</m> die Glieder mit geraden und die mit ungeraden Potenzen von <m>z</m> zusammen, setze also
+            <md>
+                <mrow>\Theta(z) = \Theta_0(z^2) + z \Theta_1(z^2).</mrow>
+            </md>
+            Führt man nun in dem Integral <xref ref="hurwitz-1895-eq-32" text="custom">(32)</xref> <m>z^2 = \zeta</m> als neue Integrationsvariable ein und schreibt dann wieder <m>z</m> an Stelle von <m>\zeta</m>, so findet man die in Rede stehende Zerlegung
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-34" number="yes">F_n = \frac{1}{2\pi i} \int H(z)\, [\Theta_0(z)]^2\, dz + \frac{1}{2\pi i} \int z H(z)\, [\Theta_1(z)]^2\, dz.</mrow>
+            </md>
+        </p>
+        <p>
+            Die hierin enthaltene Thatsache, dass der Index von <m>R(z)</m> gleich der Summe der Indices von <m>H(z)</m> und <m>zH(z)</m> ist, lässt sich übrigens, beiläufig bemerkt, auch unmittelbar aus dem Begriff des Index ableiten. Stellt man jetzt nach <xref ref="hurwitz-1895-s5" text="custom">Nr. 5</xref> und <xref ref="hurwitz-1895-s6" text="custom">6</xref> die Bedingung auf, dass <m>F_n</m> oder was auf dasselbe hinauskommt, jedes der beiden Integrale <xref ref="hurwitz-1895-eq-34" text="custom">(34)</xref> eine positive definite Form darstellt, so wird man nach einer leichten Umformung der zu bildenden Determinanten auf den <xref ref="hurwitz-1895-satz-1" text="custom">Satz von Nr. 1</xref> geführt.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="hurwitz-1895-s8">
+        <title/>
+        <p>
+            Durch die Gleichung <xref ref="hurwitz-1895-eq-8" text="custom">(8)</xref> von <xref ref="hurwitz-1895-s2" text="custom">Nr. 2</xref> und die in <xref ref="hurwitz-1895-s6" text="custom">Nr. 6</xref> entwickelte Methode zur Bestimmung des Index einer rationalen Function ist allgemein die Aufgabe gelöst, die Anzahl derjenigen Wurzeln einer Gleichung <m>f(x) = 0</m> zu bestimmen, die einen negativen reellen Theil besitzen, unter der Voraussetzung, dass die Gleichung durch keinen rein imaginären Werth von <m>x</m> befriedigt wird. (Die letztere Beschränkung kann man übrigens fallen lassen, wenn man festsetzt, dass jede rein imaginäre Wurzel mit der Multiplicität <m>\frac{1}{2}</m> sowohl als
+            <!-- page 284 (PDF 288) -->
+            Wurzel mit negativem wie mit positivem Theil gezählt werden soll.) Diese Aufgabe ist, wie die Substitution von <m>-ix</m> an Stelle von <m>x</m> zeigt, nicht wesentlich verschieden von der anderen, die Zahl der Wurzeln einer Gleichung <m>n^{\text{ten}}</m> Grades
+            <md>
+                <mrow xml:id="hurwitz-1895-eq-35" number="yes">f_1(x) + i f_2(x) = 0,</mrow>
+            </md>
+            wo <m>f_1(x)</m> und <m>f_2(x)</m> ganze Functionen mit reellen Coefficienten bezeichnen, zu bestimmen, welche einen positiv-imaginären Bestandtheil besitzen. Diese Zahl wird ebenfalls durch die erste Formel <xref ref="hurwitz-1895-eq-8" text="custom">(8)</xref> also durch <m>\frac{n + \Delta}{2}</m> angegeben, unter <m>\Delta</m> den Index von <m>\frac{f_2(x)}{f_1(x)}</m> verstanden.
+        </p>
+        <p>
+            Mit der letzteren Aufgabe beschäftigt sich Herr <em>Hermite</em> in zwei Abhandlungen<!-- Original: footnote *) on page 284 --><fn xml:id="hurwitz-1895-fn-7"><pubtitle>Crelle's Journal</pubtitle> Bd. 52, pag. 39, <pubtitle>Bulletin de la société mathématique de France</pubtitle>, Bd. 7, pag. 128.</fn>, auf die ich hier verweise. Zum Schluss bemerke ich noch Folgendes: Aus dem Begriff des Index geht unmittelbar hervor, dass eine rationale Function <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann den Index <m>\pm n</m> besitzt, wenn der Nenner <m>f_1(x)</m> in <m>n</m> Punkten der reellen Axe verschwindet (wobei <m>x = \infty</m> als Nullstelle von <m>f(x)</m><!-- As printed: f(x), without a subscript. --> anzusehen ist, falls <m>f_1(x)</m> nur den <m>(n-1)^{\text{ten}}</m> Grad erreicht) und wenn zugleich <m>f_2(x)</m> in je zwei aufeinanderfolgenden dieser Punkte Werthe von entgegengesetztem Vorzeichen annimmt. Hieraus folgert man weiter, dass der Maximalwerth <m>\pm n</m> des Index von <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann eintritt, wenn jede der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> <m>n</m> reelle von einander verschiedene Wurzeln besitzt und zugleich die Wurzeln der einen Gleichung durch die der anderen getrennt werden. Insbesondere haben also die <m>n</m> Wurzeln der Gleichung <xref ref="hurwitz-1895-eq-35" text="custom">(35)</xref> stets und nur dann sämmtlich positiv-imaginären oder sämmtlich negativ-imaginären Bestandtheil, wenn die Wurzeln der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> die eben erwähnte Beschaffenheit besitzen<!-- Original: footnote **) on page 284 --><fn xml:id="hurwitz-1895-fn-8">Vgl. <em>Biehler</em>, <pubtitle>Crelle's Journal</pubtitle> Bd. 87, pag. 350, <em>Laguerre</em>, ib. Bd. 89, pag. 339.</fn>.
+        </p>
+        <!-- Original: date line, indented, with the place name spaced out. -->
+        <p>
+            <em>Zürich</em>, den 12. December 1894.
+        </p>
+    </section>
 </chapter>
