@@ -1,0 +1,10 @@
+entry: hurwitz-1895
+decisions:
+  - pdf_page: 277
+    where: "Nr. 1, third paragraph, \"mit dem Factor -1 multipliciren\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"multipliciren\" (the usual spelling of the period), which the transcription already has. The \"multiplieiren\" the check found elsewhere is more likely OCR damage (c read as e) than this word."
+summary: "The Claude reviewer found nothing to correct. The one worker check (\"multipliciren\" on PDF 277) is rejected because the page prints that word as transcribed. The entry file is unchanged."
