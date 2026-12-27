@@ -1,0 +1,59 @@
+entry: cantor-1895
+decisions:
+  - pdf_page: 486
+    where: "§ 1, the word \"Projection\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Projection\"; the OCR's \"Projeetion\" is its usual c/e confusion."
+  - pdf_page: 486
+    where: "every \\sim in the entry (equivalence of sets)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a plain tilde-shaped equivalence sign (OCR \"w\"/\"o\"), e.g. displays (4)–(8) on PDF 486 and the ∾-like signs on PDF 492; \\sim is the right reading."
+  - pdf_page: 492
+    where: "every \\geq and \\leq in the entry (§ 4, § 10, § 11)"
+    reviewers: [checks]
+    severity: minor
+    verdict: question
+    note: "The archive photograph of PDF 492 (zoom p492-geq-leq-photo2) settles what is printed: in \"die ≧ 0 und ≦ 1 sind\" each sign is an angle with two full horizontal bars under it, each bar as long and heavy as those of the = in display (11) (zoom p492-equals-photo). The plain < in \"x = (2ν+1)/2^μ < 1\" on the same page has no bar (zoom p492-less-photo4). So the glyph is ≧/≦, i.e. \\geqq/\\leqq, not the one-barred ≥/≤. The file writes \\geq, \\leq, with a comment saying the page prints the double-barred sign. The meaning is the same either way, so nothing about the mathematics decides this. The photograph does not settle the open point, which is a book-wide rule that conventions.md does not give: keep \\geq/\\leq with the comment, or write \\geqq/\\leqq to follow the glyph. (PDF 516, which has no photograph, prints ν ≧ ν₀ in a form that looks different and should be checked when the rule is set.) The entry is left unchanged."
+  - pdf_page: 493
+    where: "§ 5, display (6), right-hand side"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page shows only one bar over E_{ν-1} on the right, two over E_ν on the left. Display (4) just above has two bars. This is a misprint, now kept as printed (\\overline{E}_{\\nu-1}) with a comment."
+  - pdf_page: 499
+    where: "the word \"multiplicirt\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "\"multiplicirt\" is the printed word; the OCR's \"multiplieirt\" is c/e confusion."
+  - pdf_page: 500
+    where: "§ 7 onward: every \\prec / \\succ (Cantor's Rangordnung sign)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The reviewer found the curved, wide sign at every listed place, and the zoom of § 7 display (1) on PDF 500 confirms it. \\prec/\\succ follows the page. Whether conventions.md should mark the rule as settled is left to whoever keeps that file; nothing in this entry needs to change."
+  - pdf_page: 501
+    where: "every \\simeq in the entry (similarity of ordered sets)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Cantor's similarity sign is printed as a tilde over a bar, which is ≃ (already noted in a comment in the file at § 7 (3)); \\simeq is the right reading."
+  - pdf_page: 516
+    where: "§ 11, proof, \"Ist r < x_0, so giebt es eine steigende Fundamentalreihe\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["<", "\\prec"]
+    note: "Zoomed at the largest size, the sign in \"Ist r ≺ x₀\" has the narrow, curved form of the ≺ in \"s ≺ m₀\" two lines below. It is not the straight < of the display \"r < r_{κ_ν}\". It is now \\prec, as printed, with a comment. The meaning is the same either way."
+summary: "Two real findings fixed: a single bar over E_{ν-1} in § 5 (6), a misprint now kept as printed with a comment, and a curved ≺ in § 11 that had been set as <. The OCR-word and relation-sign checks were false alarms. The one open point is a book-wide rule for ≧/≦ (\\geq vs \\geqq)."
