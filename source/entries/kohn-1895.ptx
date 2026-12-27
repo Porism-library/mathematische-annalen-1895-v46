@@ -1,8 +1,1010 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="kohn-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 285 (PDF 289) -->
     <title>Ueber die Erweiterung eines Grundbegriffs der Geometrie der Lage</title>
+    <!-- Byline as printed: "Von Gustav Kohn in Wien." (the name in small capitals) -->
     <author>Gustav Kohn</author>
-    <p>
-        Not yet transcribed (printed pages 285-309).
-    </p>
+
+    <!-- Typography: italic words are em; the italic statements the article sets without a heading are theorem (or definition) blocks.  Personal names printed letter-spaced (Möbius, Staudt, Reye, Sturm, Clebsch, Gordan, Pasch, Veronese, Schur) are a typographic convention for names and are written plain.  The articles 1-32, numbered straight through the §§, are paragraphs titled with their number. -->
+    <introduction>
+        <p>
+            Der Gedanke, den Doppelverhältnissbegriff zu erweitern, ist nicht neu. Eine solche Erweiterung, welche sich freilich mehr nach der formalen Seite hin bewegt, liegt schon in den Möbius<rsq/>schen Vielecksschnittverhältnissen vor.
+        </p>
+        <p>
+            Erwägungen mannigfacher Art haben mich dazu geführt, die Staudt<rsq/>sche Modification des Doppelverhältnissbegriffs, seinen Wurfbegriff, einer Erweiterung zu Grunde zu legen. Ich schreibe nicht nur vier, sondern allgemein <m>n</m> Elementen eines einförmigen Trägers einen Wurf zu durch die Festsetzung, dass zwei Reihen von je <m>n</m> Elementen dann denselben Wurf bestimmen sollen, wenn sie sich durch eine projective Beziehung ihrer Träger in einander transformiren lassen; ich verstehe weiterhin unter dem Wurf von fünf Punkten der Ebene, ihren Wurf auf der durch sie hindurchgehenden Curve zweiter Ordnung, unter dem Wurf von sechs Punkten des Raumes ihren Wurf auf der hindurchgehenden Curve dritter Ordnung, unter dem Wurf von <m>n</m> Punkten der <m>R_{n-3}</m> ihren Wurf auf der hindurchgehenden Normcurve dieses Raumes.
+        </p>
+        <p>
+            In dem hier vorliegenden ersten Theil meiner Untersuchungen bin ich bestrebt, die Zweckmässigkeit dieser ungemein naheliegenden Begriffserweiterung darzuthun. Ich zeige, wie zu mehreren sehr bekannten Sätzen niedrigerer Gebiete stricte Analoga in höheren Gebieten existiren, wobei sich überall herausstellt, dass an die Stelle vierelementiger Würfe (Doppelverhältnisse) Würfe von mehr als vier Elementen treten. Dabei fällt, wie mir scheint, auf die Theorie der Collineationen ein neues Licht.
+        </p>
+        <p>
+            Sowohl über die Ergebnisse der vorliegenden Arbeit als auch über die Resultate meiner Untersuchungen über die von den <m>n</m>-elementigen Würfen gebildete Mannigfaltigkeit habe ich bereits in der Versammlung der deutschen Mathematikervereinigung in Wien 1894 berichtet.
+        </p>
+    </introduction>
+
+    <!-- page 286 (PDF 290) -->
+    <!-- Original: § 1. -->
+    <section xml:id="kohn-1895-s1">
+        <title>Definition des Wurfs von <m>n</m> Elementen eines einförmigen Trägers</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="kohn-1895-art-1">
+            <title>1</title>
+            <!-- Original: italic statement without a heading, run in after the article number. -->
+            <definition xml:id="kohn-1895-def-wurf">
+                <statement>
+                    <p>
+                        In Erweiterung der Staudt<rsq/>schen Begriffsbildung schreiben wir <m>n</m> in gewisser Reihenfolge genommenen Elementen eines einförmigen (d. i. einstufigen und rationalen) Trägers einen Wurf zu, und definiren diesen Wurf durch die Festsetzung, dass der Wurf von <m>n</m> Elementen <m>a_1 a_2 \ldots a_n</m> eines einförmigen Trägers <m>\alpha</m> gleich sein soll dem Wurf von <m>n</m> Elementen <m>a_1' a_2' \ldots a_n'</m> eines einförmigen Trägers <m>\alpha'</m>, wenn es eine projective Beziehung der<!-- A speck of ink lies over the e of "der". --> beiden Träger giebt, vermöge welcher den Elementen <m>a_1 a_2 \ldots a_n</m> der Reihe nach die Elemente <m>a_1' a_2' \ldots a_n'</m> entsprechen.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Durch die vorstehende Definition erscheint die Bedeutung, in welcher v. Staudt das Wort <q>Wurf</q> ursprünglich<!-- Original: footnote *) on page 286 --><fn xml:id="kohn-1895-fn-1">Im ersten Heft seiner <pubtitle>Beiträge zur Geometrie der Lage</pubtitle> (1856) definirt Staudt im Art. 24 einen Wurf mit den Worten: <q>Der Inbegriff von vier Elementen <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> eines und desselben Elementargebildes, mit Rücksicht auf die Ordnung, in der dieselben angeschrieben werden, und mit Rücksicht auf das Elementargebilde selbst, soll ein Wurf heissen.</q> Weiter wird dort festgesetzt: <q>Zwei Würfe <m>ABCD</m>, <m>A_1B_1C_1D_1</m>, nämlich der Wurf <m>ABCD</m> im Elementargebilde <m>G</m> und der Wurf <m>A_1B_1C_1D_1</m> im Elementargebilde <m>G_1</m> sollen zu einander projectivisch heissen, wenn die Gebilde <m>GG_1</m> projectivisch so auf einander bezogen werden können, dass den Elementen <m>ABCD</m> des einen die Elemente <m>A_1B_1C_1D_1</m> des andern entsprechen.</q><!-- The footnote is printed in three paragraphs (the two quotations each begin a new line); a footnote holds no paragraphs, so they are run together. --></fn> eingeführt hat und in welcher es seither von hervorragenden Geometern<!-- Original: footnote **) on page 286 --><fn xml:id="kohn-1895-fn-2">Vergl. Reye, <pubtitle>Geometrie der Lage</pubtitle>, Sturm, <pubtitle>Liniengeometrie</pubtitle>.</fn> gebraucht worden ist, nicht nur verallgemeinert, sondern auch modificirt.
+            </p>
+            <p>
+                Indessen hat sich Staudt selbst später<!-- Original: footnote ***) on page 286 --><fn xml:id="kohn-1895-fn-3">Im zweiten Heft der <pubtitle>Geometrie der Lage</pubtitle> (1857) beginnt der § 19 mit den Worten: <q>Von nun an werden Würfe, welche zu einander projectivisch sind, als gleich betrachtet, daher auch von einem Wurfe gesagt wird, dass er bestimmt sei, wenn irgend ein zu ihm projectivischer Wurf gegeben ist.</q></fn> des Ausdruckes <q>Wurf</q> wesentlich in dem Sinne bedient, in welchem der obigen Definition zufolge von einem Wurf <em>von vier Elementen</em> zu reden sein wird. Aus diesem Grunde habe ich es vorgezogen, statt für den allgemeinen Begriff einen neuen Namen einzuführen, das Staudt<rsq/>sche Wort zu adoptiren.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="kohn-1895-art-2">
+            <title>2</title>
+            <p>
+                Zur Bezeichnung des Wurfs der <m>n</m> Elemente <m>a_1 a_2 a_3 \ldots a_n</m> des einförmigen Trägers <m>\alpha</m> bedienen wir uns des Zeichens
+                <md>
+                    \alpha(a_1, a_2, a_3, \ldots a_n),
+                </md>
+                wobei wir, wo es der Deutlichkeit keinen Eintrag macht, die Beistriche zwischen der Bezeichnung der einzelnen Elemente weglassen. Wenn,
+                <!-- page 287 (PDF 291) -->
+                wie dies in der Regel der Fall ist, auch über den Träger kein Zweifel obwalten kann, so schreiben wir den Wurf kürzer
+                <md>
+                    (a_1 a_2 \ldots a_n).
+                </md>
+            </p>
+            <p>
+                Einen Wurf, welcher aus irgendwelchen <m>r</m> von den <m>n</m> Elementen des Wurfs <m>(a_1 a_2 \ldots a_n)</m> gebildet ist, bezeichnen wir als <m>r</m>-elementigen <em>Theilwurf</em> des Wurfs <m>(a_1 a_2 \ldots a_n)</m>.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="kohn-1895-s2">
+        <title>Der Wurf von fünf Punkten der Ebene</title>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="kohn-1895-art-3">
+            <title>3</title>
+            <p>
+                Fünf Punkte <m>ABCDE</m> der Ebene, von denen keine drei in derselben Geraden liegen, bestimmen einen Kegelschnitt <m>K</m> und definiren als Elemente dieses Kegelschnitts einen gewissen Wurf, den wir auch kurz als den <em>Wurf der fünf Punkte der Ebene</em> bezeichnen, ohne des Trägerkegelschnitts <m>K</m> ausdrücklich Erwähnung zu thun.
+            </p>
+            <p>
+                Von fünf Punkten der Ebene sagen wir dann und lediglich dann, ihr Wurf sei ein <em>eigentlicher</em><!-- Original: footnote *) on page 287 --><fn xml:id="kohn-1895-fn-4">Dasselbe Attribut ertheilt Standt<!-- As printed: "Standt" (read at 600 dpi). --> Würfen von vier durchaus verschiedenen Elementen eines einförmigen Trägers (<pubtitle>Beitr. z. Geom. d. Lage</pubtitle>, Art. 256).</fn>, wenn keine drei von ihnen in einer Geraden liegen.
+            </p>
+            <p>
+                Wir können jetzt den Satz aussprechen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-3">
+                <statement>
+                    <p>
+                        Die nothwendige und hinreichende Bedingung dafür, dass es eine collineare Beziehung der ebenen Felder <m>\eta</m> und <m>\eta_1</m> giebt, vermöge welcher den fünf Punkten <m>ABCDE</m> eigentlichen Wurfs von <m>\eta</m> der Reihe nach die fünf Punkte eigentlichen Wurfs <m>A_1B_1C_1D_1E_1</m> von <m>\eta_1</m> entsprechen, besteht in der Gleichheit der beiden fünfpunktigen Würfe.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die Gleichheit der Würfe besagt nämlich, dass der Kegelschnitt <m>K</m>, der die Punkte <m>ABCDE</m> enthält, auf den durch die Punkte <m>A_1B_1C_1D_1E_1</m> gehenden Kegelschnitt <m>K_1</m> sich projectiv so beziehen lässt, dass den ersten fünf Punkten die zweiten fünf Punkte der Reihe nach homolog sind. Es wird nun einerseits, wenn eine Collineation der Felder <m>\eta</m> und <m>\eta_1</m> existirt, vermöge welcher den Punkten <m>ABCDE</m> die Punkte <m>A_1B_1C_1D_1E_1</m> der Reihe nach homolog sind, durch diese Collineation eine projective Beziehung der Kegelschnitte <m>K</m> und <m>K_1</m> von der angegebenen Art vermittelt; andererseits giebt es unter Voraussetzung einer solchen Projectivität, wie bekannt,<!-- Original: footnote **) on page 287 --><fn xml:id="kohn-1895-fn-5">Siehe z. B. Reye, <pubtitle>Geom. d. Lage</pubtitle>, II. Bd., p. 10/11 der 3. Aufl.</fn> stets eine bestimmte Collineation der zwei Felder, welche sie hervorruft.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="kohn-1895-art-4">
+            <title>4</title>
+            <p>
+                Aus dem eben bewiesenen Satze folgt:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-4">
+                <statement>
+                    <p>
+                        Es giebt in der Ebene einen einzigen bestimmten Punkt, welcher vier in bestimmter Folge gegebene Punkte, von denen keine drei in derselben Geraden liegen, zu einem Quintupel von gegebenem, eigentlichem Wurf ergänzt.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 288 (PDF 292) -->
+            <p>
+                Der Punkt <m>E_1</m>, welcher die vier Punkte <m>A_1B_1C_1D_1</m> zu einem Quintupel ergänzt, dessen Wurf gleich dem der fünf Punkte <m>ABCDE</m> ist, wird nämlich in eindeutiger Weise erhalten, als der dem Punkte <m>E</m> in derjenigen Collineation homologe Punkt, welche durch die vier Paare von homologen Punkten <m>AA_1</m>, <m>BB_1</m>, <m>CC_1</m>, <m>DD_1</m> festgelegt ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="kohn-1895-art-5">
+            <title>5</title>
+            <p>
+                Für die Charakterisirung des Wurfs von fünf Punkten der Ebene ist der folgende Satz wesentlich:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-5a">
+                <statement>
+                    <p>
+                        Die fünf Punkte (zwei Ecken und drei Diagonalpunkte), welche auf jeder Seite eines ebenen vollständigen Fünfecks <m>ABCDE</m> als Durchschnittspunkte entstehen, wenn man dessen sämmtliche Seiten zieht<!-- The italic e of "zieht" is worn and looks like c. -->, bestimmen in gewisser Reihenfolge genommen auf jeder der zehn Seiten denselben Wurf und zwar den Wurf der fünf Ecken <m>ABCDE</m> des Fünfecks.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die fünf Punkte, welche man auf jeder Seite als Durchschnittspunkte mit den übrigen Seiten erhält, werden für zwei Seiten wie <m>BC</m> und <m>DE</m>, welche keinen Eckpunkt gemein haben, von dem fünften Eckpunkt <m>A</m> aus durch dieselben fünf Strahlen projicirt, nämlich durch die vier Strahlen nach den Eckpunkten <m>BCDE</m> und dem nach dem Schnittpunkt <m>A'</m> von <m>BC</m> und <m>DE</m> gehenden Strahl. Daraus folgt die Gleichheit der fünfpunktigen Würfe auf zwei Seiten ohne gemeinsamen Eckpunkt. Auf zwei Seiten wie <m>AB</m> und <m>BC</m>, welche in einem Eckpunkt zusammenstossen, folgt aber jetzt die Gleichheit der fünfpunktigen Würfe daraus, dass jeder von beiden dem fünfpunktigen Wurfe auf der Seite <m>DE</m> gleich ist, die weder mit <m>AB</m> noch mit <m>BC</m> einen Eckpunkt gemein hat.
+            </p>
+            <p>
+                Es ist jetzt gezeigt, wie in einem Lehrgang der Geometrie der Lage noch vor Einführung der Curven 2. O. constatirt werden könnte, dass durch fünf Punkte der Ebene ein gewisser fünfelementiger Wurf gegeben ist, von dem sich dann herausstellt, dass er für die Geometrie der Ebene in mancher Hinsicht eine ähnliche Bedeutung besitzt, wie das Doppelverhältniss für die Geometrie auf der Geraden.
+            </p>
+            <p>
+                Sehen wir von diesem methodischen Gesichtspunkt ab, so wird die eben angestellte Betrachtung durch den folgenden Nachweis dafür überflüssig, dass der Wurf der fünf Punkte, welche auf irgend einer Seite des vollständigen Fünfecks <m>ABCDE</m> als Durchschnittspunkte mit den übrigen Seiten entstehen, gleich ist dem Wurf der fünf Ecken des Fünfecks auf dem umschriebenen Kegelschnitt <m>K</m>.
+            </p>
+            <p>
+                Der Wurf der fünf Punkte <m>ABCDE</m> auf dem Kegelschnitt <m>K</m> ist gleich dem Wurf der fünf Punkte, die ihnen in der Involution entsprechen, welche auf <m>K</m> durch <m>BC</m> und <m>DE</m> als Paare bestimmt ist. Die Paare dieser Involution werden durch die Strahlen des Büschels ausgeschnitten, dessen Scheitel der Schnittpunkt <m>A'</m> der Geraden <m>BC</m> und <m>DE</m> ist. Die Strahlen, welche von <m>A</m> aus die fünf Punkte von <m>K</m>
+                <!-- page 289 (PDF 293) -->
+                projiciren, welche den Punkten <m>A, B, C, D, E</m> in der betrachteten Involution entsprechen, sind der Reihe nach: <m>AA'</m>, <m>AC</m>, <m>AB</m>, <m>AE</m>, <m>AD</m>. Der Wurf dieser fünf Strahlen des Büschels <m>A</m> ist daher gleich dem Wurf der fünf Punkte <m>ABCDE</m> und dasselbe gilt von dem Wurf der Schnittpunkte dieser fünf Strahlen mit der Geraden <m>DE</m>, worin der zu beweisende Satz liegt. Diese Schnittpunkte sind der Reihe nach <m>A'B'C'ED</m>, wenn mit <m>B'</m> und <m>C'</m> die Schnittpunkte der Strahlen <m>AC</m> und <m>AB</m> mit der Geraden <m>DE</m> bezeichnet werden und in dieser Reihenfolge bestimmen sie auf dieser Geraden denselben Wurf wie die fünf Punkte <m>ABCDE</m> auf dem Kegelschnitt <m>K</m>.
+            </p>
+            <p>
+                Um diese Reihenfolge festzulegen, sprechen wir unseren Satz nochmals und zwar in der folgenden Form aus:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-5b">
+                <statement>
+                    <p>
+                        Schneidet die Verbindungslinie <m>u</m> der beliebig in der Ebene eines Dreiecks <m>ABC</m> angenommenen Punkte <m>D</m> und <m>E</m> die Gegenseiten der drei Ecken <m>A</m>, <m>B</m>, <m>C</m> in den Punkten <m>A'</m>, <m>B'</m>, <m>C'</m>, so ist:
+                        <md>
+                            (ABCDE) = u(A'B'C'ED).
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="kohn-1895-art-6">
+            <title>6</title>
+            <p>
+                In der Figur eines vollständigen ebenen Fünfecks <m>ABCDE</m> treten fünf Elemente, welche den Wurf der fünf Ecken bestimmen, noch in mehrfacher Weise auf.
+            </p>
+            <p>
+                Versteht man unter dem Wurf von fünf Geraden der Ebene den Wurf, den sie als Elemente des von ihnen berührten Kegelschnitts bestimmen, so kann man einen hierher gehörigen Satz folgendermassen aussprechen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-6">
+                <statement>
+                    <p>
+                        In einem einfachen ebenen Fünfeck ist der Wurf der fünf Seiten gleich dem Wurf ihrer fünf Gegenecken.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Dieser Satz fliesst unmittelbar aus der Staudt<rsq/>schen Bemerkung<!-- Original: footnote *) on page 289 --><fn xml:id="kohn-1895-fn-6">Siehe: Staudt, <pubtitle>Geom. d. Lage</pubtitle>, Art. 238; Reye, <pubtitle>Geom. d. Lage</pubtitle>, 3. Aufl. II, S. 125.</fn>, dass durch ein ebenes Fünfeck ein Polarsystem bestimmt ist, in welchem jeder Seite deren Gegenecke als Pol zugehört.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="kohn-1895-art-7">
+            <title>7</title>
+            <p>
+                Es mag noch eine Bemerkung über die Theilwürfe des Wurfs <m>(ABCDE)</m> von fünf Punkten der Ebene hier ihren Platz finden.
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-7">
+                <statement>
+                    <p>
+                        Die Werthe der Theilwürfe des Wurfs von fünf Punkten der Ebene lassen sich in übersichtlicher Weise durch die Inhalte der von je drei unter den Punkten gebildeten Dreiecke ausdrücken.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Es ist z. B. der Werth des Theilwurfs <m>(BCDE)</m> d. h. das Doppelverhältniss der Punkte <m>BCDE</m> auf dem Kegelschnitt <m>K</m>, der ausser ihnen auch noch den Punkt <m>A</m> enthält,
+                <md>
+                    = \frac{ABD}{ACD} : \frac{ABE}{ACE}.
+                </md>
+                Dieser Werth ist nämlich gleich dem Doppelverhältniss
+                <md>
+                    \frac{\sin BAD}{\sin CAD} : \frac{\sin BAE}{\sin CAE}
+                </md>
+                <!-- page 290 (PDF 294) -->
+                der vier Strahlen, welche von <m>A</m> aus die vier Punkte <m>BCDE</m> projiciren, wie man sofort erkennt, wenn man jeden Dreiecksinhalt durch das halbe Product der in <m>A</m> zusammenstossenden Dreiecksseiten in den Sinus des eingeschlossenen Winkels ausdrückt.
+            </p>
+            <p>
+                Es ist übrigens zu bemerken, dass schon Möbius<!-- Original: footnote *) on page 290 --><fn xml:id="kohn-1895-fn-7"><pubtitle>Werke</pubtitle>, p. 462.</fn> auf die Unveränderlichkeit des Werthes von <m>\frac{ABD}{ACD} : \frac{ABE}{ACE}</m> bei collinearen Transformationen der Ebene aufmerksam gemacht hat.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="kohn-1895-art-8">
+            <title>8</title>
+            <p>
+                Bisher haben wir nur solchen fünf Punkten <m>ABCDE</m> der Ebene einen (eigentlichen) Wurf zugeschrieben, durch die eine eigentliche Curve 2. O. hindurchgeht. Jetzt wollen wir festsetzen, dass fünf Punkten <m>ABCDE</m>, durch die keine eigentliche Curve 2. O. hindurchgeht, als <em>uneigentlicher Wurf</em> der Wurf <m>(A'B'C'ED)</m> zugeschrieben werden soll, der auf der Verbindungslinie der beiden letzten von den Punkten <m>ABCDE</m> bestimmt wird von den Schnittpunkten <m>A'B'C'</m> der Seiten des von den drei ersten gebildeten Dreiecks im Verein mit dem letzten und vorletzten Punkte selbst. Wir können diesen uneigentlichen Wurf auch als Grenze von fünfpunktigen Würfen erhalten, indem wir die fünf Punkte uneigentlichen Wurfs <m>ABCDE</m> durch Grenzübergang aus fünf Punkten eigentlichen Wurfs entstehen lassen (<xref ref="kohn-1895-art-7" text="custom">Art. 7</xref>).
+            </p>
+            <p>
+                Dieser Festsetzung gemäss ist z. B. der uneigentliche Wurf der fünf Punkte <m>ABCDE</m>, wenn die Verbindungslinie <m>DE</m> durch den Punkt <m>C</m> hindurchgeht, gleich dem Wurf <m>(CCC'ED)</m> auf der Geraden <m>ED</m>, wobei <m>C'</m> ihren Schnittpunkt mit der Geraden <m>AB</m> bedeutet. Wenn aber die Gerade <m>DE</m> mit der Geraden <m>BC</m> zusammenfällt, so ist jener uneigentliche Wurf unbestimmt, aber nicht vollständig; der Theilwurf der vier letzten Elemente bleibt bestimmt.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="kohn-1895-s3">
+        <title>Der Wurf einer Collineation der Ebene</title>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="kohn-1895-art-9">
+            <title>9</title>
+            <p>
+                Für eine projective Beziehung zweier conjectiver einförmiger Grundgebilde ist ein vierelementiger Wurf charakteristisch, nämlich der constante Wurf, den die beiden Doppelelemente mit irgend zwei homologen Elementen bestimmen.
+            </p>
+            <p>
+                In ähnlicher Weise ist für die collineare Beziehung zweier conjectiver ebener Felder <m>\eta</m> und <m>\eta_1</m> ein fünfelementiger Wurf charakteristisch, von dem wir zeigen wollen, dass er in mehrfacher Gestalt auftritt. Zunächst führen wir ihn ein als den Wurf, welchen die drei Doppelpunkte <m>ABC</m> der Collineation mit einem willkürlich gewählten
+                <!-- page 291 (PDF 295) -->
+                Paar <m>PP_1</m> von homologen Punkten bestimmen, indem wir die Constanz dieses fünfelementigen Wurfs beweisen.
+            </p>
+            <p>
+                Entsprechen den Punkten <m>P</m> und <m>P'</m> des Feldes <m>\eta</m> die Punkte <m>P_1</m> und <m>P_1'</m> des Feldes <m>\eta_1</m>, so wird der Geraden <m>PP'</m> die Gerade <m>P_1P_1'</m> zugewiesen sein und der Schnittpunkt <m>S</m> dieser beiden Strahlen wird daher sowohl auf dem Kegelschnitt <m>K</m> liegen, den die vermöge der Collineation projectiv auf einander bezogenen Büschel <m>P</m> und <m>P_1</m> als auch auf dem Kegelschnitt <m>K'</m>, den die beiden vermöge der Collineation projectiv auf einander bezogenen Büschel <m>P'</m> und <m>P_1'</m> erzeugen. Da die drei übrigen Schnittpunkte der Kegelschnitte <m>K</m> und <m>K'</m> die Doppelpunkte <m>ABC</m> der Collineation sind, so werden die fünf Punkte <m>ABCPP_1</m> von <m>K</m> vom Punkte <m>S</m> aus durch dieselben fünf Strahlen projicirt wie die fünf Punkte <m>ABCP'P_1'</m> von <m>K'</m>, so dass
+                <md>
+                    (ABCPP_1) = (ABCP'P_1')
+                </md>
+                <!-- Original: the footnote mark *) is printed inside the display, after its closing bracket; a display holds no footnote, so the footnote is attached here, right after it. --><fn xml:id="kohn-1895-fn-8">Dass die Punkte <m>ABCPP_1</m> collinear verwandt sind den Punkten <m>ABCP'P_1'</m> hat schon Staudt bewiesen (<pubtitle>Beitr. z. Geom. d. Lage</pubtitle>, Art. 515).</fn> und wir sagen können:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-9">
+                <statement>
+                    <p>
+                        Der fünfelementige Wurf, den die drei Doppelpunkte einer Collineation der Ebene zusammen mit irgend einem Paar homologer Punkte bestimmen, ist constant, und soll als der Wurf der Collineation bezeichnet werden.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 10. -->
+        <paragraphs xml:id="kohn-1895-art-10">
+            <title>10</title>
+            <p>
+                Der in Rede stehende Wurf ist für eine Collineation charakteristisch, ihre projectiven Eigenschaften hängen nur von diesem Wurf ab, indem eine Collineation durch ihre drei in bestimmter Folge genommene Doppelpunkte und diesen Wurf vollständig bestimmt ist. Mit Rücksicht darauf, dass, wenn von fünf Punkten gegebenen Wurfs vier fest sind, auch der fünfte gegeben ist (<xref ref="kohn-1895-art-4" text="custom">Art. 4</xref>), können wir nämlich sagen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-10">
+                <statement>
+                    <p>
+                        Die Punktepaare, welche drei nicht in Gerader liegende Punkte <m>ABC</m> der Ebene zu einem Punktquintupel von gegebenem Wurf ergänzen, sind die Paare homologer Punkte einer Collineation, für welche <m>A</m>, <m>B</m>, <m>C</m> die Doppelpunkte darstellen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Es ist damit auch deutlich, dass von zwei Collineationen mit demselben Wurf die eine in die andere übergeführt wird durch jede collineare Beziehung, welche die drei Doppelpunkte der einen Collineation in die entsprechenden drei Doppelpunkte der anderen transformirt. Insbesondere wird also eine Collineation durch jede Collineation mit denselben Doppelpunkten in sich selbst übergeführt. (Vgl. Reye, <pubtitle>Geometrie der Lage</pubtitle>, 3. Aufl. II, S. 90).
+            </p>
+        </paragraphs>
+
+        <!-- Original: 11. -->
+        <paragraphs xml:id="kohn-1895-art-11">
+            <title>11</title>
+            <p>
+                Der Wurf einer Collineation der Ebene tritt auch in jedem Strahlenbüschel der Ebene auf. In jedem Strahlenbüschel giebt es nämlich zwei homologe Strahlen, die Verbindungsstrahlen des Scheitels
+                <!-- page 292 (PDF 296) -->
+                mit dem ihm im einen und anderen Sinn homologen Punkte, und es gilt der Satz:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-11">
+                <statement>
+                    <p>
+                        In jedem Strahlenbüschel bestimmen die Strahlen nach den drei Doppelpunkten in Verbindung mit den beiden homologen Strahlen des Büschels einen constanten fünfelementigen Wurf und zwar den Wurf der Collineation.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zum Zwecke des Beweises betrachten wir irgend zwei homologe Strahlen <m>u</m> und <m>u_1</m> mit dem Schnittpunkt <m>S</m> und wählen auf <m>u</m> den Punkt <m>P</m> beliebig, dessen homologer Punkt <m>P_1</m> dann auf <m>u_1</m> liegt. Der Kegelschnitt <m>K</m>, welchen die Schnittpunkte der homologen Strahlen der Büschel <m>P</m> und <m>P_1</m> erfüllen, wird jetzt durch den Punkt <m>S</m> hindurchgehen und ausserdem die Doppelpunkte der Collineation so wie die Punkte <m>P</m> und <m>P_1</m> enthalten. Da die fünf Punkte <m>ABCPP_1</m> auf <m>K</m> den Wurf der Collineation bestimmen, so gilt dasselbe auch für die fünf Strahlen, welche sie von <m>S</m> aus projiciren.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 12. -->
+        <paragraphs xml:id="kohn-1895-art-12">
+            <title>12</title>
+            <p>
+                Auch auf jeder Geraden der Ebene haben wir fünf Elemente, die den Wurf der Collineation bestimmen, indem der Satz besteht:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-12">
+                <statement>
+                    <p>
+                        Der fünfelementige Wurf, den auf einer beliebigen Geraden <m>g</m>, deren Schnittpunkte <m>A'B'C'</m> mit den drei Doppelgeraden der Collineation in Verbindung mit den beiden auf <m>g</m> vorhandenen homologen Punkten <m>P_1</m> und <m>P</m> bestimmen, ist constant und gleich dem Wurf der Collineation.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> wurde nämlich bewiesen, dass der Wurf von fünf Punkten <m>ABCPP_1</m> der Ebene gleich ist dem Wurf der fünf Punkte <m>A'B'C'P_1P</m> auf der Verbindungslinie von <m>P</m> und <m>P'</m><!-- As printed: P' (read at 300 dpi), where the argument has P_1. -->, wenn <m>A'B'C'</m> die Schnittpunkte der Seiten des Dreiecks <m>ABC</m> mit dieser Linie bedeuten.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 13. -->
+        <paragraphs xml:id="kohn-1895-art-13">
+            <title>13</title>
+            <p>
+                Wir haben endlich den Satz:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-13">
+                <statement>
+                    <p>
+                        Der fünfelementige Wurf, den die drei Doppelgeraden <m>a</m>, <m>b</m>, <m>c</m> der Collineation mit irgend zwei homologen Strahlen <m>u_1</m> und <m>u</m> zusammen bestimmen, ist constant und gleich dem Wurf der Collineation.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Der Kegelschnitt, welcher die drei Doppelgeraden <m>a</m>, <m>b</m>, <m>c</m> der Collineation und die Geraden <m>u_1</m> und <m>u</m> berührt, ist das Erzeugniss der projectiven Beziehung der Punktreihen <m>u</m> und <m>u_1</m>, welche durch die Collineation vermittelt wird. Die Verbindungslinie <m>g</m> eines beliebigen Punktes <m>P</m> von <m>u</m> mit dem ihm homologen <m>P_1</m> von <m>u_1</m> ist also eine Tangente dieses Kegelschnitts, der Wurf der fünf Tangenten <m>a, b, c, u_1, u</m> auf diesem Kegelschnitte ist gleich dem Wurf ihrer Schnittpunkte <m>A', B', C', P_1, P</m> mit der Geraden <m>g</m> und von diesem war gezeigt, dass er dem Wurf der Collineation gleich ist.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 14. -->
+        <paragraphs xml:id="kohn-1895-art-14">
+            <title>14</title>
+            <p>
+                Der Wurf der Collineation stellt sich dar als der Wurf <m>(ABCPP_1) = (abcu_1u)</m> von fünf Punkten oder fünf Geraden der Ebene. Wir können daher die Sätze der Art. <xref ref="kohn-1895-art-5" text="custom">5</xref> und <xref ref="kohn-1895-art-6" text="custom">6</xref> zur Verwendung bringen, welche aus fünf Punkten oder fünf Geraden der Ebene fünf
+                <!-- page 293 (PDF 297) -->
+                andere denselben Wurf bestimmende Elemente in einfacher Weise auf mehrere Arten abzuleiten lehren. Wir erhalten so neben den Sätzen der Art. <xref ref="kohn-1895-art-11" text="custom">11</xref> und <xref ref="kohn-1895-art-12" text="custom">12</xref> noch eine Reihe von weiteren über das Auftreten des Collineationswurfs. Von diesen Sätzen wollen wir hier nur einen besprechen.
+            </p>
+            <p>
+                Bezeichnet man durch <m>P'</m> und <m>P_1'</m> die Punkte, in denen die Doppelgerade <m>BC = a</m> von den Strahlen <m>AP</m> und <m>AP_1</m> getroffen wird und mit <m>\mathfrak{A}</m> ihren Schnittpunkt mit dem Strahl <m>PP_1</m>, so ist nach <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref>
+                <md>
+                    (ABCPP_1) = a(\mathfrak{A}CBP_1'P').
+                </md>
+                Da <m>AP</m> und <m>AP_1</m> homologe Strahlen, also ihre Schnittpunkte <m>P'P_1'</m> mit <m>a</m> homologe Punkte sind, so können wir unser Resultat folgendermassen in Worte fassen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-14">
+                <statement>
+                    <p>
+                        Auf jeder der drei Doppelgeraden <m>a</m>, <m>b</m>, <m>c</m> der Collineation wird durch dieselbe eine Projectivität inducirt, deren Wurf ein Theilwurf des Collineationswurfes <m>(ABCPP_1)</m> ist. Auf der Geraden <m>a = BC</m> z. B. ist, wenn <m>P'P_1'</m> homologe Punkte dieser Geraden bedeuten, dieser Wurf
+                        <md>
+                            (BCP'P_1') = (CBP_1'P')
+                        </md>
+                        dem Theilwurf <m>(BCPP_1)</m> gleich. Auf dieser Geraden giebt es deshalb einen ganz bestimmten Punkt <m>\mathfrak{A}</m>, der so beschaffen ist, dass <m>(\mathfrak{A}CBP_1'P')</m> gleich dem Collineationswurf wird, und die geometrische Bedeutung des Punktes <m>\mathfrak{A}</m> besteht darin, das er das Centrum für die perspective Beziehung ist, die vermöge der Collineation zwischen den Strahlen <m>AP'</m> und <m>AP_1'</m> herrscht.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Natürlich gilt auch ein diesem Satze dual entgegenstehender.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="kohn-1895-s4">
+        <title>Besondere Collineationen der Ebene und deren Würfe</title>
+
+        <!-- Original: 15. -->
+        <paragraphs xml:id="kohn-1895-art-15">
+            <title>15</title>
+            <p>
+                Schon in <xref ref="kohn-1895-art-10" text="custom">Art. 10</xref> war gezeigt, dass die projectiven Eigenschaften einer Collineation der Ebene nur von ihrem Wurf abhängen. Da in diesem Wurf <m>(ABCPP_1)</m> die drei ersten Elemente die simultan gegebenen Doppelpunkte der Collineation sind, so werden die absoluten Invarianten der Collineation übereinstimmen mit den absoluten Invarianten des simultanen Systems einer cubischen und zweier linearer Formen. Es haben in der That Clebsch und Gordan (<articletitle>Ueber biternäre Formen mit contragredienten Variabeln</articletitle>, <pubtitle>Math. Ann.</pubtitle> Bd. I) gezeigt, dass die Invarianten der Collineation sich als die ganzen Functionen der Coefficienten einer gewissen cubischen Form<!-- Original: footnote *) on page 293 --><fn xml:id="kohn-1895-fn-9">S. a. a. O. Seite 356, wo die Form mit <m>\Delta(l)</m> bezeichnet ist.</fn> ergeben; allein über die Bedeutung, welche den Wurzeln dieser Form in Verbindung mit dem Null- und Unendlichkeitspunkt der Parameterdarstellung zukommt, findet sich nichts in der genannten Abhandlung.
+            </p>
+            <!-- page 294 (PDF 298) -->
+            <p>
+                Aus dem Umstand, dass die Natur einer Collineation und die ihres Wurfs einander bedingen, erwächst die Aufgabe, für geometrisch ausgezeichnete Collineationen die besondere Natur ihres Wurfs zu bestimmen und die umgekehrte, bei vorgelegter besonderer Natur des Wurfs die geometrischen Eigenthümlichkeiten der Collineation zu finden. Wir wollen einige der einfachsten Aufgaben dieser Art behandeln.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 16. -->
+        <paragraphs xml:id="kohn-1895-art-16">
+            <title>16</title>
+            <p>
+                Wir fragen zunächst, wie der Wurf einer Collineation beschaffen sein muss, wenn sie einen Kegelschnitt <m>K</m> in sich transformiren soll.
+            </p>
+            <p>
+                Durch die Collineation wird auf dem Kegelschnitt <m>K</m> eine Projectivität inducirt. Deren Doppelpunkte <m>B</m> und <m>C</m> sind zwei Doppelpunkte der Collineation und ihre Verbindungslinie <m>a</m> bildet mit ihren Tangenten <m>c</m> und <m>b</m> zusammen das Hauptviereck der Collineation. Sind <m>PP_1</m> zwei homologe Punkte auf dem Kegelschnitt <m>K</m> und <m>A'B'C'</m> die Schnittpunkte ihrer Verbindungslinie mit den Geraden <m>abc</m>, so ist (<xref ref="kohn-1895-art-5" text="custom">Art. 5</xref>) <m>(A'B'C'P_1P)</m> gleich dem Wurf der Collineation. Die besondere Natur des Wurfs <m>(A'B'C'P_1P)</m> lässt der Satz von Desargues unmittelbar erkennen. Der Kegelschnitt <m>K</m> schneidet auf der Verbindungslinie von <m>P</m> und <m>P_1</m> diese beiden Punkte, der in die Geraden <m>b</m> und <m>c</m> zerfallende Kegelschnitt die Punkte <m>B'</m>, <m>C'</m> aus, während von der Geraden <m>a</m>, die doppelt gezählt einen Kegelschnitt des von den beiden ersten bestimmten Büschels darstellt, der Punkt <m>A'</m> ausgeschnitten wird. Wir finden (vergl. Sturm, <articletitle>Ueber Collineationen und Correlationen</articletitle> <ellipsis/> Art. 14, <pubtitle>Math. Ann.</pubtitle> Bd. 26):
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-16a">
+                <statement>
+                    <p>
+                        Der Wurf einer Collineation, die einen Kegelschnitt in sich transformirt, hat die Eigenthümlichkeit, dass die Involution, für welche die beiden letzten Elemente des Wurfs sowie gewisse zwei von den drei ersten je ein Paar bilden, im übrig bleibenden fünften Element ein Doppelelement besitzt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Dass umgekehrt jede Collineation mit derartigem Wurf einen Kegelschnitt (und dann auch schon ein ganzes Büschel) in sich transformirt, ist aus der Herleitung deutlich. Es mag nur erwähnt werden, dass die erkannte Eigenthümlichkeit des Wurfs mannigfach in geometrische Eigenschaften der Collineation umgesetzt werden kann. Denken wir uns z. B. den durch die Punkte <m>ABCPP_1</m> gehenden Kegelschnitt gelegt, so folgt, dass sich die Geraden <m>PP_1</m>, <m>BC</m> und die Kegelschnittstangente in <m>A</m> im selben Punkte schneiden. Liegt dieser Punkt unendlich fern, so wird das Fünfeck <m>P_1CABP</m> ein symmetrisches sein, da es durch Umlegung um die Polare des unendlich fernen Punktes in sich übergehen wird. Allgemein können wir also sagen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-16b">
+                <statement>
+                    <p>
+                        Damit die Collineation mit den Doppelpunkten <m>ABC</m>, für die <m>PP_1</m> ein Paar homologer Punkte ist, einen Kegelschnitt in sich transformirt,
+                        <!-- page 295 (PDF 299) -->
+                        ist nothwendig und hinreichend, dass das Fünfeck <m>ABCPP_1</m> symmetrisch oder in ein symmetrisches projicirbar ist, so zwar, dass einer der Punkte <m>ABC</m> als sein eigenes Symmetriebild auftritt.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 17. -->
+        <paragraphs xml:id="kohn-1895-art-17">
+            <title>17</title>
+            <p>
+                Wir fragen zweitens nach dem Wurf einer cyklischen Collineation mit <m>n</m>-elementigem Cyklus. Damit die Collineation durch <m>n</m>-malige Anwendung die Identität ergiebt, ist erforderlich und ausreichend, dass dies für die Projectivitäten, die sie auf den drei Doppelgeraden inducirt, gelte. Da die Würfe dieser Projectivitäten (<xref ref="kohn-1895-art-14" text="custom">Art. 14</xref>) Theilwürfe des Collineationswurfs sind, so folgt:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-17">
+                <statement>
+                    <p>
+                        Bei einer cyklischen Collineation mit <m>n</m>-elementigen Cyklen ist der Wurf <m>(ABCPP_1)</m> so beschaffen, dass in der cyklischen Projectivität mit <m>n</m>-elementigen Cyklen, welche durch <m>PP_1</m> als Doppelelemente bestimmt ist, <m>ABC</m> demselben Cyklus angehören.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Soll indessen ein Cyklus der Collineation <m>n</m> <em>verschiedene</em> Elemente aufweisen, so muss der Werth mindestens eines von den Theilwürfen, welche die Punkte <m>PP_1</m> als zwei und zwei von den Punkten <m>ABC</m> als die übrigen Elemente aufweisen, durch eine <em>primitive</em> <m>n^{\text{te}}</m> Einheitswurzel gegeben sein; es muss nämlich mindestens für eine der Doppelgeraden die inducirte Projectivität Cyklen von <m>n</m> <em>verschiedenen</em> Punkten aufweisen.
+            </p>
+            <p>
+                Bei dieser Gelegenheit bemerken wir, dass man alle Collineationen, deren Wurf einen Theilwurf von der angegebenen Art hat, passend als <m>\frac{1}{n}</m>-<em>perspectiv</em> bezeichnen könnte. Denn durch <m>n</m>-malige Anwendung einer solchen Collineation entsteht eine Perspectivität.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 18. -->
+        <paragraphs xml:id="kohn-1895-art-18">
+            <title>18</title>
+            <p>
+                Um auch ein Beispiel für den Schluss auf die geometrische Natur der Collineation aus der Beschaffenheit ihres Wurfs zu geben, machen wir für den Wurf <m>(ABCPP_1)</m> die einfache Annahme, dass der Punkt <m>P_1</m> die zweite Polargruppe des Pols <m>P</m> in Bezug auf das Tripel <m>ABC</m> darstellt.
+            </p>
+            <p>
+                Da nach <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> <m>(ABCPP_1) = (A'B'C'P_1P)</m>, wo <m>A'B'C'</m> die Schnittpunkte der Geraden <m>PP_1</m> mit den Seiten des Dreiecks <m>ABC</m> bedeuten, so liegt der Punkt <m>P</m> auf der Polargeraden des Pols <m>P_1</m> in Bezug auf das Dreieck. Weiter aber brauchen wir die geometrischen Eigenschaften nicht zu verfolgen, denn die Collineationen mit dieser Eigenschaft sind schon mehrfach von anderer Seite untersucht. Clebsch und Gordan zeigen (a. a. O. p. 392), dass, wenn man diese Collineation auf einen Punkt <m>0</m> wiederholt anwendet, wodurch die Punkte <m>1, 2, 3, \ldots</m> successive aus ihm hervorgehen, die Punkte <m>0, 1, 3</m> in einer Geraden liegen. Pasch sagt (<pubtitle>Math. Ann.</pubtitle> Bd. 23) von einer solchen Collineation, sie befinde sich in eingeschriebener Dreieckslage, weil, wie er zeigt, ein Dreieck (und damit schon <m>\infty^1</m><!-- UNREADABLE: PDF page 299, the exponent of the infinity sign is a small worn figure; at 1200 dpi it shows an upright stroke with a flag at the top, read as 1 (the OCR gives "?"; a 4 is not excluded). -->) existirt, welches dem zugeordneten umschrieben ist. Derselbe findet dann (<pubtitle>Math. Ann.</pubtitle> Bd. 26)
+                <!-- page 296 (PDF 300) -->
+                die geometrische Beziehung zwischen entsprechenden Vierecken und Vierseiten, welche diese Collineation charakterisirt. Unser Resultat lautet:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-18">
+                <statement>
+                    <p>
+                        Der Wurf <m>(ABCPP_1)</m> einer Collineation in eingeschriebener Dreieckslage ist so beschaffen, dass <m>P_1</m> die zweite Polargruppe des Pols <m>P</m> in Bezug auf das Tripel <m>ABC</m> darstellt.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 19. -->
+        <paragraphs xml:id="kohn-1895-art-19">
+            <title>19</title>
+            <p>
+                Da eine Collineation mit gegebenem Hauptdreieck <m>ABC</m> durch Annahme von zwei homologen Punkten <m>PP_1</m> bestimmt ist, so entsteht auch dann eine Collineation, wenn man <m>PP_1</m> in einer Geraden <m>u</m> mit dem Punkt <m>C</m> annimmt, ihr Wurf ist aber ein uneigentlicher. Dieser Wurf ist nach <xref ref="kohn-1895-art-8" text="custom">Art. 8</xref> gleich dem Wurf <m>(CCC'P_1P)</m> auf der Geraden <m>u</m>, und dieser Wurf oder, was dasselbe besagt, das Doppelverhältniss <m>(CC'PP_1)</m> bleibt ungeändert, wenn man <m>PP_1</m> durch ein anderes Paar homologer Punkte ersetzt. Man findet also zu einem Punkte <m>P</m> den entsprechenden, indem man ihn mit <m>C</m> verbindet, als Punkt <m>P_1</m>, der auf dieser Verbindungslinie mit <m>P</m>, <m>C</m> und dem Schnittpunkt <m>C'</m> der Geraden <m>c</m> zusammen ein constantes Doppelverhältniss bestimmt. Eine solche Collineation ist unter den Namen centrale Collineation, Perspectivität, Homologie wohl bekannt.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="kohn-1895-s5">
+        <title>Der Wurf von sechs Punkten des dreidimensionalen Raums und <m>n</m> Punkten des <m>R_{n-3}</m></title>
+
+        <!-- Original: 20. -->
+        <paragraphs xml:id="kohn-1895-art-20">
+            <title>20</title>
+            <p>
+                Wenn wir jetzt dazu übergehen, unsere bisherigen Betrachtungen in der Ebene auf den dreidimensionalen Raum und allgemein auf den Raum von <m>n</m> Dimensionen auszudehnen, werden wir uns vielfach kürzer fassen und Schlüsse, welche im allgemeinen Falle ganz mit denen des schon behandelten Specialfalls übereinstimmen, ab und zu auch ganz unterdrücken dürfen.
+            </p>
+            <p>
+                Vor allem definiren wir den Wurf von <m>n</m> Elementen eines <m>R_{n-3}</m> d. h. eines linearen Gebiets von <m>n - 3</m> Dimensionen.
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <definition xml:id="kohn-1895-def-wurf-r">
+                <statement>
+                    <p>
+                        Unter dem Wurf von <m>n</m> Elementen eines <m>R_{n-3}</m>, von denen keine <m>n - 2</m> demselben <m>R_{n-4}</m> angehören, verstehen wir den Wurf, den sie als Elemente der Normcurve des <m>R_{n-3}</m> bestimmen, welche diese <m>n</m> Elemente enthält.
+                    </p>
+                </statement>
+            </definition>
+            <p>
+                Wir reden hier absichtlich von Elementen und nicht von Punkten eines <m>R_{n-3}</m>, um besser hervortreten zu lassen, dass wir auch für diejenigen linearen Gebiete von <m>n - 3</m> Dimensionen, deren Elemente nicht Punkte sind, den Wurf von <m>n</m> Elementen definirt wissen wollen.
+            </p>
+            <p>
+                Unter einer Normcurve eines <m>R_{n-3}</m> versteht man bekanntlich eine eigentliche (nicht zerfallende) Curve <m>(n-3)^{\text{ter}}</m> Ordnung dieses Raums. Eine solche Curve ist rational und durch die Angabe von <m>n</m> Punkten, von denen keine <m>n - 2</m> demselben <m>R_{n-4}</m> angehören, durch die sie gehen soll, eindeutig bestimmt. Von <m>n</m> solchen Punkten, welche eine eigentliche Normcurve bestimmen, sagen wir, ihr Wurf sei ein <em>eigentlicher</em>.
+            </p>
+            <!-- page 297 (PDF 301) -->
+            <p>
+                Wir verstehen also z. B. unter sechs Punkten eigentlichen Wurfs im (dreidimensionalen) Raum, sechs Punkte, von denen keine vier derselben Ebene angehören, durch die dann eine eigentliche cubische Raumcurve hindurchgeht. Die Bedingung, dass es eine Collineation giebt, welche sechs Punkte eigentlichen Wurfs im Raume in sechs andere Punkte eigentlichen Wurfs überführt, ist äquivalent mit der Bedingung, dass beide Punktsextupel denselben Wurf bestimmen und <em>wenn wir allgemein zwei Systeme von je <m>n</m> Punkten eigentlichen Wurfs, jedes in einem <m>R_{n-3}</m> haben, so führt eine collineare Beziehung zwischen diesen beiden Räumen das eine System in das andere dann und nur dann über, wenn Wurfgleichheit vorhanden ist.</em> (Vgl. <xref ref="kohn-1895-art-3" text="custom">Art. 3</xref>).
+            </p>
+            <!-- The italic clause above is part of a sentence and is kept as em, not as a theorem. -->
+        </paragraphs>
+
+        <!-- Original: 21. -->
+        <paragraphs xml:id="kohn-1895-art-21">
+            <title>21</title>
+            <p>
+                Projicirt man die einzelnen Punkte einer Normcurve <m>C^{n-3}</m> des <m>R_{n-3}</m> aus einem in diesem Raum enthaltenen <m>R_k</m> <m>(k = 0, 1, 2, \ldots n-5)</m>, d. h. legt man durch jeden Punkt der Curve <m>C^{n-3}</m> den Raum <m>R_{k+1}</m>, der ihn mit dem gegebenen <m>R_k</m> verbindet, so erhält man einen <m>R_k</m>-Kegel von der Ordnung <m>n - 3 - s</m>, wenn <m>s</m> die Anzahl der Punkte der Curve <m>C^{n-3}</m> angiebt, durch die der gegebene <m>R_k</m> hindurchgeht, und die Elemente (Räume <m>R_{k+1}</m>) dieses <m>R_k</m>-Kegels erscheinen projectiv bezogen auf die in ihnen liegenden Punkte der Normcurve.
+            </p>
+            <p>
+                Es bilden nun die <m>R_{k+1}</m> des <m>R_{n-3}</m>, die durch einen in ihm gegebenen <m>R_k</m> hindurchgehen, ein lineares Gebiet von <m>(n-3) - (k+1) = n-k-4</m> Dimensionen und eine Normcurve in diesem Gebiet wird dargestellt durch einen <m>R_k</m>-Kegel von der Ordnung <m>(n-k-4)</m>, dessen Scheitelraum der gegebene <m>R_k</m> ist. In Folge dessen wird unter dem Wurf von <m>(n-k-1)</m> durch denselben <m>R_k</m> hindurchgehenden Räumen <m>R_{k+1}</m> im <m>R_{n-3}</m> der Wurf zu verstehen sein, den sie als Elemente des <m>R_k</m>-Kegels der Ordnung <m>(n-k-4)</m> bestimmen, dem sie angehören.
+            </p>
+            <p>
+                Aus diesen zwei Bemerkungen folgt:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-21">
+                <statement>
+                    <p>
+                        Wenn von <m>n</m> Elementen <m>A_1A_2 \ldots A_n</m> eigentlichen Wurfs im <m>R_{n-3}</m> irgend welche <m>(k+1)</m> z. B. <m>A_1A_2 \ldots A_{k+1}</m> herausgegriffen werden <m>(k = 1, 2, \ldots n-5)</m>, so bestimmen sie einen <m>R_k</m>. Projicirt man die übrigen <m>(n-k-1)</m> Punkte <m>A_{k+2}A_{k+3} \ldots A_n</m> aus diesem <m>R_k</m>, so ist der Wurf der projicirenden <m>(n-k-1)</m> Räume <m>R_{k+1}</m> gleich dem <m>(n-k-1)</m>-elementigen Theilwurf <m>(A_{k+2}A_{k+3} \ldots A_n)</m> des Wurfs <m>(A_1A_2 \ldots A_n)</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Sind also speciell <m>ABCDEF</m> sechs Punkte eigentlichen Wurfs im Raum, so erhält man den von fünf unter diesen Punkten bestimmten Theilwurf ihres Gesammtwurfs als Wurf der fünf Strahlen, welche sie aus dem sechsten projiciren, und den Theilwurf von vier unter ihnen als Wurf der vier Ebenen, welche sie aus der Verbindungslinie der beiden übrigen projiciren.
+            </p>
+            <p>
+                Die Werthe der vierelementigen Theilwürfe kann man hier in einfacher Weise durch Tetraederinhalte darstellen; es ist z. B. der Werth des Theilwurfs
+                <!-- page 298 (PDF 302) -->
+                <md>
+                    (CDEF) = \frac{ABCE}{ABCF} : \frac{ABDE}{ABDF}
+                </md>
+                (Vgl. <xref ref="kohn-1895-art-8" text="custom">Art. 8</xref>).
+            </p>
+        </paragraphs>
+
+        <!-- Original: 22. -->
+        <paragraphs xml:id="kohn-1895-art-22">
+            <title>22</title>
+            <p>
+                Die Verallgemeinerung des in <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> für die Ebene bewiesenen Satzes lautet für den (dreidimensionalen) Raum:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-22a">
+                <statement>
+                    <p>
+                        Die sechs Punkte, welche auf jeder Kante des räumlichen vollständigen Sechsecks <m>ABCDEF</m> entstehen, wenn man die Kante mit allen Seitenflächen des Sechsecks zum Durchschnitt bringt, bestimmen in gewisser Reihenfolge genommen auf jeder Kante denselben Wurf und zwar den Wurf der sechs Ecken. Es ist z. B.
+                        <md>
+                            (A'B'C'D'FE) = (ABCDEF),
+                        </md>
+                        wenn <m>A'B'C'D'</m> die Treffpunkte der Kante <m>EF</m> und der Ebenen des Tetraeders <m>ABCD</m> bedeuten.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Projicirt man zum Zwecke des Beweises aus dem Punkte <m>A</m> die Punkte <m>BCDEF</m>, so erhält man fünf Strahlen, deren Wurf gleich dem Theilwurf <m>(BCDEF)</m> ist (<xref ref="kohn-1895-art-21" text="custom">Art. 21</xref>). Für diese fünf Strahlen des Bündels <m>A</m>, als fünf Elemente eines linearen Gebiets zweiter Stufe, kann man den Satz des <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> zur Verwendung bringen, welcher hier sagt, dass der Wurf dieser fünf Strahlen gleich ist dem Wurf von gewissen fünf Strahlen des Büschels <m>A</m> in der Ebene <m>AEF</m>. Diese fünf Strahlen sind: die Durchschnittslinien der Ebenen des von den Kanten <m>AB</m>, <m>AC</m>, <m>AD</m> gebildeten Dreikants mit der Ebene <m>AEF</m> nebst den Strahlen <m>AF</m> und <m>AE</m> d. h. es sind die fünf Strahlen, welche von <m>A</m> aus die fünf Punkte <m>B'C'D'FE</m> projiciren. Es stimmt also der Wurf dieser fünf Strahlen mit dem Wurf dieser fünf Punkte überein und die Wurfgleichung
+                <md>
+                    (BCDEF) = (B'C'D'FE)
+                </md>
+                ist bewiesen. Da man dieser Gleichung auch alle jene an die Seite stellen kann, welche durch Vertauschung von <m>A</m> mit einem der Punkte <m>BCD</m> aus ihr hervorgehen, so ist damit der Nachweis für den oben ausgesprochenen Satz erbracht.
+            </p>
+            <p>
+                Allgemein kommt man zu dem folgenden Ergebniss:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-22b">
+                <statement>
+                    <p>
+                        Sind <m>A_1A_2 \ldots A_n</m> <m>n</m> Punkte des <m>R_{n-3}</m> und sind <m>A_1'A_2' \ldots A_{n-2}'</m> die Punkte, in denen die Verbindungslinie <m>A_{n-1}A_n</m> von den <m>(n-4)</m>-dimensionalen Ebenen des <m>(n-2)</m>-Ecks <m>A_1A_2 \ldots A_{n-2}</m> getroffen wird, so ist
+                        <md>
+                            (A_1'A_2' \ldots A_{n-2}'A_nA_{n-1}) = (A_1A_2 \ldots A_{n-1}A_n).
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Wir beweisen den Satz unter der Voraussetzung, dass er giltig ist, wenn man in ihm die Zahl <m>n - 1</m> an Stelle der Zahl <m>n</m> treten lässt.
+            </p>
+            <p>
+                Unter dieser Voraussetzung kann man ihn für die <m>n - 1</m> Strahlen des <m>(n-4)</m>-dimensionalen Bündels <m>A_1</m> zur Verwendung bringen, welche durch Projection der Punkte <m>A_2A_3 \ldots A_n</m> aus <m>A_1</m> entstehen. Der Satz ergiebt hier, dass der Wurf dieser <m>n - 1</m> Strahlen, gleich ist
+                <!-- page 299 (PDF 303) -->
+                dem Wurf der Strahlen, welche die Punkte <m>A_2'A_3' \ldots A_{n-2}'A_nA_{n-1}</m> der Geraden <m>A_{n-1}A_n</m> aus <m>A_1</m> projiciren, womit die Gleichung
+                <md>
+                    (A_2'A_3' \ldots A_{n-2}'A_nA_{n-1}) = (A_2A_3 \ldots A_{n-1}A_n)
+                </md>
+                bewiesen ist. Da man <m>A_1</m> mit jedem der Punkte <m>A_2A_3 \ldots A_{n-2}</m> vertauschen kann, so ist damit der beabsichtigte Nachweis erbracht.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 23. -->
+        <paragraphs xml:id="kohn-1895-art-23">
+            <title>23</title>
+            <p>
+                Die vollständige Figur eines räumlichen Sechsecks weist nicht nur auf jeder Kante, sondern, wie wir jetzt zeigen wollen, auch auf jeder Hauptdiagonale sechs Punkte auf, deren Wurf gleich dem Wurf der Ecken des Sechsecks ist.
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-23a">
+                <statement>
+                    <p>
+                        Schneiden sich die gegenüberliegenden Seitenflächen <m>ABC</m> und <m>DEF</m> des räumlichen Sechsecks <m>ABCDEF</m> in der Hauptdiagonale <m>h</m> und wird diese von den Seiten des Dreiecks <m>ABC</m> in den Punkten <m>(A)(B)(C)</m>, von den Seiten des Dreiecks <m>DEF</m><!-- The middle letter is damaged (its lower bar is broken), so that it looks like F; read as E. --> in den Punkten <m>(D)(E)(F)</m> getroffen, so ist
+                        <md>
+                            h\bigl((A)(B)(C)(D)(E)(F)\bigr) = (ABCDEF).
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Man kann nämlich leicht die Gleichheit von gewissen entsprechenden Theilwürfen der beiden Würfe einsehen.
+            </p>
+            <p>
+                Projicirt man von <m>A</m> aus die Punkte <m>BCDEF</m>, so erhält man fünf Strahlen, deren Wurf gleich dem Theilwurf <m>(BCDEF)</m> ist (<xref ref="kohn-1895-art-21" text="custom">Art. 21</xref>). Für diese fünf Strahlen des Bündels <m>A</m> als Elemente eines linearen Gebiets zweiter Stufe kann man den Satz des <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> zur Verwendung bringen, welcher hier sagt, dass der Wurf der fünf Strahlen gleich ist dem Wurf von gewissen fünf Strahlen des Büschels <m>A</m> in der Verbindungsebene der Strahlen <m>AE</m> und <m>AF</m>. Diese fünf Strahlen sind: die Durchschnittslinien der Ebenen des von den Strahlen <m>AB</m>, <m>AC</m>, <m>AD</m> gebildeten Dreikants mit der Ebene der beiden Strahlen <m>AF</m> und <m>AE</m> im Vereine mit diesen beiden Strahlen selbst. Es sind also die fünf Strahlen, welche von <m>A</m> aus die fünf Punkte <m>(B)(C)(D)EF</m> der Geraden <m>EF</m> projiciren, ihr Wurf ist daher gleich dem Wurf dieser fünf Punkte und damit ist die Gleichung
+                <md>
+                    (BCDEF) = \bigl((B)(C)(D)FE\bigr)
+                </md>
+                bewiesen. Da wir dieser Gleichung alle jene an die Seite stellen können, die durch Vertauschung von <m>A</m> mit einem der Punkte <m>BCD</m> aus ihr hervorgehen, so ist damit auch der Nachweis für den oben ausgesprochenen Satz erbracht.
+            </p>
+            <p>
+                Allgemein kommt man zu dem folgenden Ergebniss:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-23b">
+                <statement>
+                    <p>
+                        Theilt man die <m>n</m> Punkte <m>A_1A_2 \ldots A_n</m> der <m>R_{n-3}</m> in zwei Gruppen von <m>(k+1)</m> und <m>(n-k-1)</m> Punkten <m>A_1A_2 \ldots A_{k+1}</m> und <m>A_{k+2}A_{k+3} \ldots A_n</m> <m>(k = 2, 3, 4, \ldots n-3)</m>, so wird durch die ersteren ein Raum von <m>k</m> Dimensionen <m>R_k^{(1, 2, \ldots k+1)}</m>, durch die letzteren ein Raum von <m>(n-k-2)</m> Dimensionen <m>R_{n-k-2}^{(k+2, k+3, \ldots n)}</m> bestimmt und diese beiden Räume schneiden
+                        <!-- page 300 (PDF 304) -->
+                        sich in einer Hauptdiagonale <m>h</m> des <m>n</m>-Ecks <m>A_1A_2 \ldots A_n</m>. Bezeichnen wir mit <m>(A_1)(A_2) \ldots (A_{k+1})</m> die Punkte, in denen die Gerade <m>h</m> von den Seitenflächen der Fundamentalpyramide <m>A_1A_2 \ldots A_{k+1}</m> des <m>R_k^{(1, 2, \ldots k+1)}</m> getroffen wird und mit <m>(A_{k+2})(A_{k+3}) \ldots (A_n)</m> die Punkte, in denen sie von den Seitenflächen der Fundamentalpyramide <m>A_{k+2}A_{k+3} \ldots A_n</m> des <m>R_{n-k-2}^{(k+2, k+3, \ldots n)}</m> getroffen wird, so ist:
+                        <md>
+                            h\bigl((A_1)(A_2) \ldots (A_n)\bigr) = (A_1A_2 \ldots A_n).
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Genau so wie in dem behandelten Specialfall <m>n = 6</m> kann man auch hier die Gleichheit von gewissen entsprechenden Theilwürfen der Würfe <m>(A_1A_2 \ldots A_n)</m> und <m>h\bigl((A_1)(A_2) \ldots (A_n)\bigr)</m> einsehen. Der Theilwurf <m>(A_kA_{k+1} \ldots A_n)</m> z. B. ist zunächst nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> gleich dem Wurf der <m>(n-k+1)</m> Räume <m>R_{k-1}</m>, welche der Reihe nach die Punkte <m>A_kA_{k+1} \ldots A_n</m> aus dem von den Punkten <m>A_1A_2 \ldots A_{k-1}</m> bestimmten Raum <m>R_{k-2}^{(1, 2, \ldots k-1)}</m> projiciren. Für diese Räume <m>R_{k-1}</m> kann man nun, weil sie <m>(n-k+1)</m> Elemente eines linearen Gebiets <m>(n-k-2)^{\text{ter}}</m> Stufe darstellen, den Satz des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> zur Verwendung bringen. Die ersten zwei von diesen Räumen <m>R_{k-1}</m>, nämlich die beiden, welche die Punkte <m>A_k</m> und <m>A_{k+1}</m> projiciren, werden durch den Raum <m>R_k^{(1, 2, \ldots k+1)}</m> verbunden; man erhält daher in diesem Raum <m>(n-k+1)</m> <m>(k-1)</m>-dimensionale Ebenen durch <m>R_{k-2}^{(1, 2, \ldots k-1)}</m>, welche denselben Wurf bestimmen wie die <m>(n-k+1)</m> Räume <m>R_{k-1}</m>. Es sind dies die <m>(k-1)</m>-dimensionalen Ebenen, welche aus <m>R_{k-3}^{(1, 2, \ldots k-1)}</m><!-- As printed: subscript k-3 (read at 600 dpi), where the same space is R_{k-2} two lines above. --> der Reihe nach die Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> projiciren, deren Wurf mit dem Wurf der Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> übereinstimmt. Damit ist die Gleichung
+                <md>
+                    (A_kA_{k+1} \ldots A_n) = \bigl((A_k)(A_{k+1}) \ldots (A_n)\bigr)
+                </md>
+                begründet, und da auch alle analogen Geltung haben werden, so erscheint die Gleichung
+                <md>
+                    (A_1A_2 \ldots A_n) = \bigl((A_1)(A_2) \ldots (A_n)\bigr)
+                </md>
+                vollständig erwiesen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 24. -->
+        <paragraphs xml:id="kohn-1895-art-24">
+            <title>24</title>
+            <p>
+                Geht durch die <m>n</m> Punkte <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> keine eigentliche Curve <m>n^{\text{ter}}</m> Ordnung, so wollen wir ihnen als <em>uneigentlichen Wurf</em> den Wurf <m>(A_1'A_2' \ldots A_{n-2}'A_nA_{n-1})</m> zuschreiben, wobei <m>A_1'A_2' \ldots A_{n-2}</m><!-- As printed: no prime on the last point (read at 600 dpi). --> die Schnittpunkte der <m>(n-4)</m>-dimensionalen Ebenen der von den Punkten <m>A_1A_2 \ldots A_n</m> gebildeten Fundamentalpyramide mit der Geraden <m>A_{n-1}A_n</m> bedeuten.
+            </p>
+            <p>
+                Eine hieher gehörige Bemerkung lautet:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-24">
+                <statement>
+                    <p>
+                        Von den <m>n</m> Punkten <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> mögen die <m>n - k + 2</m> letzten in einem und demselben Raume <m>R_{n-k}</m> liegen, und dessen Schnittpunkt mit dem durch die <m>k - 2</m> übrigen bestimmten <m>R_{k-3}</m> möge <m>S</m> heissen.
+                        <!-- page 301 (PDF 305) -->
+                        Dann ist der Wurf der Punkte <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> ein uneigentlicher und geht aus dem Wurf <m>(SA_{k-1}A_k \ldots A_n)</m> im <m>R_{n-k}</m> hervor, wenn in demselben das erste Element <m>(k-2)</m>-mal gesetzt wird.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Zunächst ist, wenn <m>A</m> den Schnittpunkt des von den Punkten <m>A_{k-1}A_k \ldots A_{n-2}</m> bestimmten <m>R_{n-k-1}</m> mit der Geraden <m>A_{n-1}A_n</m> bedeutet, der Definition zufolge der uneigentliche Wurf der Punkte <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> durch den Wurf <m>(AA \ldots AA_{k-1}'A_k' \ldots A_{n-2}'A_nA_{n-1})</m> gegeben, die mit <m>k - 2</m> gleichen Elementen beginnt. Gemäss <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> gilt nun die unsere Behauptung bestätigende Gleichung
+                <md>
+                    (AA_{k-1}'A_k' \ldots A_{n-2}'A_nA_{n-1}) = (SA_{k-1}A_k \ldots A_n).
+                </md>
+                Die Punkte <m>AA_{k-1}'A_k' \ldots A_{n-2}'</m> werden nämlich auch durch Schnitte der Geraden <m>A_{n-1}A_n</m> mit den <m>(n-k-1)</m>-dimensionalen Ebenen der Fundamentalpyramide <m>SA_{k-1}A_k \ldots A_n</m> des <m>R_{n-k}</m> erhalten, da diese Ebenen des <m>R_{n-k}</m> die Durchschnitte dieses Raumes mit den <m>(n-4)</m>-dimensionalen Ebenen der Fundamentalpyramide <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> darstellen.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="kohn-1895-s6">
+        <title>Verallgemeinerung dreier Sätze von Staudt</title>
+
+        <!-- Original: 25. -->
+        <paragraphs xml:id="kohn-1895-art-25">
+            <title>25</title>
+            <p>
+                In <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> ist gezeigt, dass, wenn die vier Seitenflächen eines Tetraeders <m>ABCD</m> von der Verbindungslinie der Punkte <m>EF</m> in den Punkten <m>A'B'C'D'</m> getroffen werden,
+                <md>
+                    (ABCDEF) = (A'B'C'D'FE)
+                </md>
+                ist. Hierin liegt speciell auch die Gleichheit der Theilwürfe <m>(ABCD)</m> und <m>(A'B'C'D')</m>, von denen der erste nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> gleich ist dem Wurf der vier Ebenen, welche die Punkte <m>ABCD</m> aus der Geraden <m>EF</m> projiciren. Die Gleichheit dieser Theilwürfe liefert also einen Satz von Staudt, nach welchem die vier Schnittpunkte einer Geraden mit den Seitenflächen eines Tetraeders denselben Wurf bestimmen, wie die vier Ebenen, welche aus der Geraden die Ecken des Tetraeders projiciren.
+            </p>
+            <p>
+                Wir gelangen nun sofort zu einer Verallgemeinerung dieses Staudt<rsq/>schen Satzes für den <m>R_{n-3}</m>, wenn wir an Stelle der angezogenen Wurfgleichung des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref>, für den Raum <m>R_3</m>, die eben dort auch allgemein für den <m>R_{n-3}</m> bewiesene Wurfgleichung heranziehen.
+            </p>
+            <p>
+                Wir haben die Bezeichnungen des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> beibehaltend die Gleichung
+                <md>
+                    (A_1A_2 \ldots A_n) = (A_1'A_2' \ldots A_{n-2}'A_nA_{n-1})
+                </md>
+                und es ist daher der Theilwurf
+                <md>
+                    (A_1A_2 \ldots A_{n-2}) = (A_1'A_2' \ldots A_{n-2}').
+                </md>
+                Der Theilwurf <m>(A_1A_2 \ldots A_{n-2})</m> ist aber nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> gleich dem Wurf der zweidimensionalen Ebenen des <m>R_{n-3}</m>, welche die Punkte <m>A_1A_2 \ldots A_{n-2}</m> aus der Verbindungslinie der Punkte <m>A_{n-1}</m> und <m>A_n</m> projiciren, so
+                <!-- page 302 (PDF 306) -->
+                dass wir die folgende Verallgemeinerung des Staudt<rsq/>schen Satzes erlangen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-25a">
+                <statement>
+                    <p>
+                        Der Wurf der <m>(n-2)</m> Punkte, in denen eine Gerade des <m>R_{n-3}</m> die <m>(n-4)</m>-dimensionalen Seitenflächen einer Fundamentalpyramide des <m>R_{n-3}</m> trifft, ist gleich dem Wurf der <m>(n-2)</m> zweidimensionalen Ebenen, welche die Gerade mit den Ecken der Fundamentalpyramide verbinden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Da der Staudt<rsq/>sche Satz zu sich selbst dual ist, so kann mit demselben Rechte wie der eben ausgesprochene Satz auch der zu ihm duale als Verallgemeinerung des Staudt<rsq/>schen angesehen werden. Der duale Satz lautet:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-25b">
+                <statement>
+                    <p>
+                        Der Wurf der <m>(n-2)</m> <m>(n-4)</m>-dimensionalen Ebenen, welche einen <m>R_{n-5}</m> des <m>R_{n-3}</m> mit den Ecken einer Fundamentalpyramide in diesem Raum verbinden, ist gleich dem Wurf, den im <m>R_{n-5}</m> seine Schnittpunkte mit den <m>(n-2)</m> <m>(n-4)</m>-dimensionalen Seitenflächen der Fundamentalpyramide bestimmen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Eine von den beiden hier gegebenen verschiedene Verallgemeinerung des in Rede stehenden Staudt<rsq/>schen Satzes hat, wie wir hier anmerken wollen, Herr Veronese gegeben<!-- Original: footnote *) on page 302 --><fn xml:id="kohn-1895-fn-10"><articletitle>Behandlung der projectivischen Verhältnisse der Räume von verschiedenen Dimensionen durch das Princip des Projicirens und Schneidens</articletitle>. <pubtitle>Math. Ann.</pubtitle> Bd. XIX, Art. 18.</fn>. Seine Verallgemeinerung lautet:
+            </p>
+            <p>
+                <q>Jeder Raum <m>R_m</m> schneidet eine <m>(2m+2)</m>-eckige Pyramide im <m>R_{2m+1}</m> in einer Configuration, die reciprok der Configuration ist, welche durch Projection derselben Pyramide aus <m>R_m</m> entsteht.</q>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 26. -->
+        <paragraphs xml:id="kohn-1895-art-26">
+            <title>26</title>
+            <p>
+                Schon in der Wurfgleichung für die Ebene
+                <md>
+                    (ABCDE) = (A'B'C'ED),
+                </md>
+                in der <m>A'B'C'</m> die Schnittpunkte der Geraden <m>DE = d</m> mit den Seiten des Dreiecks <m>ABC</m><!-- A stray dot is printed between A and B. --> bedeuten, ist ein (zweiter) Staudt<rsq/>scher Satz enthalten, der im Wesen die Gleichheit der Theilwürfe <m>(ABCE)</m> und <m>(A'B'C'D)</m> aussagt. Der erste von diesen beiden Würfen ist nämlich gleich dem Wurf der vier Strahlen, welche aus dem Punkte <m>D</m> die vier Punkte <m>ABCE</m> projiciren (<xref ref="kohn-1895-art-21" text="custom">Art. 21</xref>) und deswegen setzt sich die Gleichheit der beiden Theilwürfe in den Staudt<rsq/>schen Satz<!-- Original: footnote **) on page 302 --><fn xml:id="kohn-1895-fn-11"><pubtitle>Beiträge z. Geom. d. Lage</pubtitle>, Art. 34.</fn> um, nach welchem, wenn in der Ebene eines Dreiecks <m>ABC</m> ein Punkt <m>D</m> und ein durch ihn hindurchgehender Strahl <m>d</m> gegeben ist, der Wurf, den die nach den Ecken <m>ABC</m> des Dreiecks gerichteten Strahlen des Büschels <m>D</m> zusammen mit dem Strahl <m>d</m> bestimmen, gleich ist dem Wurf, den die Schnittpunkte ihrer Gegenseiten zusammen mit dem Punkt <m>D</m> in der Punktreihe <m>d</m> definiren.
+            </p>
+            <!-- page 303 (PDF 307) -->
+            <p>
+                Im Raum lautet nun, wenn wir die Bezeichnungen des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> beibehalten, die entsprechende Wurfgleichung
+                <md>
+                    (ABCDEF) = (A'B'C'D'FE),
+                </md>
+                in welcher die Gleichheit der Theilwürfe <m>(ABCDF)</m> und <m>(A'B'C'D'E)</m> enthalten ist. Da der Theilwurf <m>(ABCDF)</m> gleich ist dem Wurf der fünf Strahlen, welche die Punkte <m>ABCDF</m> aus <m>E</m> projiciren, so stellt folgender Satz das räumliche Analogon des Staudt<rsq/>schen Satzes dar:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-26a">
+                <statement>
+                    <p>
+                        Ist im Raume ein Tetraeder <m>ABCD</m>, ein Punkt <m>E</m> und eine hindurchgehende Gerade <m>e</m> gegeben, so ist der Wurf, den die nach den Ecken <m>ABCD</m> des Tetraeders gerichteten Strahlen des Bündels <m>E</m> zusammen mit dem Strahl <m>e</m> bestimmen, gleich dem Wurf, den die Schnittpunkte der Geraden <m>e</m> mit den Seitenflächen des Tetraeders mit dem Punkt <m>E</m> zusammen bestimmen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Als Analogon des Staudt<rsq/>schen Satzes, der sich selbst dual gegenübersteht, ist auch das duale Gegenbild des eben ausgesprochenen anzusehen, welches lautet:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-26b">
+                <statement>
+                    <p>
+                        Sind im Raume ein Tetraeder <m>ABCD</m> und eine Gerade <m>e</m> nebst einer hindurchgehenden Ebene <m>\varepsilon</m> gegeben, so ist der fünfelementige Wurf, welchen in der Ebene <m>\varepsilon</m> deren Schnittlinien mit den vier Seitenflächen des Tetraeders zusammen mit der Geraden <m>e</m> bestimmen, gleich dem fünfelementigen Wurf, den die vier Ebenen, welche aus <m>e</m> die Ecken des Tetraeders projiciren, mit der Ebene <m>\varepsilon</m> zusammen bestimmen.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die jetzt schon für Ebene und Raum durchgeführte Schlussweise für den <m>R_n</m> nochmals zu wiederholen, dürfte überflüssig sein. Sie liefert den folgenden Satz:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-26c">
+                <statement>
+                    <p>
+                        Ist im <m>R_n</m> eine Fundamentalpyramide und ein Punkt nebst einer hindurchgehenden Geraden gegeben, so ist der Wurf, den im Strahlenbündel, dessen Scheitel der Punkt ist, die Gerade in Verbindung mit den nach den Ecken der Fundamentalpyramide zielenden Strahlen bestimmt, gleich dem Wurf, den auf der Geraden der Punkt in Verbindung mit ihren Schnittpunkten mit den Seitenflächen definirt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Den zu diesem Satze dualen auch noch auszusprechen, dürfte nicht nöthig sein.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 27. -->
+        <paragraphs xml:id="kohn-1895-art-27">
+            <title>27</title>
+            <p>
+                Schon in <xref ref="kohn-1895-art-6" text="custom">Art. 6</xref> haben wir die Staudt<rsq/>sche Bemerkung verwerthet, dass durch ein einfaches ebenes Fünfeck ein Polarsystem bestimmt ist, das jeder Ecke ihre Gegenseite als Polare zuweist. Diese Bemerkung ist in folgender Weise zu verallgemeinern:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-27a">
+                <statement>
+                    <p>
+                        Durch ein einfaches <m>n</m>-Eck im <m>R_{n-3}</m> ist ein Polarsystem in diesem Raume gegeben, welches jedem Eckpunkt des <m>n</m>-Ecks seine <m>(n-4)</m>-dimensionale Gegenebene als Polarebene zuweist.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Man kann nämlich für ein Polarsystem im <m>R_{n-3}</m> <m>\frac{n(n-3)}{2}</m> Paare von conjugirten Punkten beliebig wählen. Ebenso viel Paare liefert
+                <!-- page 304 (PDF 308) -->
+                aber die Bedingung, dass jeder Eckpunkt des einfachen <m>n</m>-Ecks mit Ausnahme seiner zwei Nachbarecken allen <m>(n-3)</m> übrigen Eckpunkten conjugirt sein soll, was zur Folge hat, dass ihm die <m>(n-4)</m>-dimensionale Ebene dieser <m>(n-3)</m> Eckpunkte, d. i. seine Gegenebene, als Polarebene zugewiesen ist.
+            </p>
+            <p>
+                Aus der eben bewiesenen Verallgemeinerung der Staudt<rsq/>schen Bemerkung folgt unmittelbar:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-27b">
+                <statement>
+                    <p>
+                        Der Wurf der <m>n</m> Eckpunkte eines einfachen <m>n</m>-Ecks im <m>R_{n-3}</m> ist gleich dem Wurf ihrer <m>(n-4)</m>-dimensionalen Gegenebenen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="kohn-1895-s7">
+        <title>Der Wurf einer Collineation des Raums <m>R_3</m> und des <m>R_n</m></title>
+
+        <!-- Original: 28. -->
+        <paragraphs xml:id="kohn-1895-art-28">
+            <title>28</title>
+            <p>
+                Eine Collineation des Raums hat i. A. vier Doppelpunkte <m>ABCD</m>. Die projectiven Eigenschaften der Collineation hängen von einem sechselementigen Wurf ab, nämlich dem Wurf, den die Doppelpunkte <m>ABCD</m> zusammen mit einem Paar homologer Punkte <m>PP_1</m> bestimmen. Dieser Wurf ändert sich nicht, wenn man das Paar homologer Punkte <m>PP_1</m> durch irgend ein anderes Paar <m>P'P_1'</m> ersetzt, wie man folgendermassen beweist:
+            </p>
+            <p>
+                Vermöge der Collineation sind die Bündel <m>P</m> und <m>P_1</m> collinear auf einander bezogen und erzeugen eine cubische Raumcurve <m>C^3</m>, welche die sechs Punkte <m>ABCDPP_1</m> enthält; ebenso erzeugen die collinearen Bündel <m>P'</m> und <m>P_1'</m> eine cubische Raumcurve <m>{C'}^3</m>, welche die Punkte <m>ABCDP'P_1'</m> enthält. Jeder durch die Gerade <m>PP'</m> hindurchgehenden Ebene entspricht eine Ebene durch die Gerade <m>P_1P_1'</m>, und zwei solche Ebenen sind sowohl in den Bündeln <m>P</m> und <m>P_1</m> als auch in den Bündeln <m>P'</m> und <m>P_1'</m> homolog. Ihre Schnittlinie ist also sowohl Sehne der Raumcurve <m>C^3</m> als auch der Raumcurve <m>{C'}^3</m>. Daher erzeugen die vermöge der Collineation projectiven Ebenenbüschel mit den Axen <m>PP'</m> und <m>P_1P_1'</m> die eine Regelschaar einer Fläche 2. O., welche aus Doppelsecanten der auf der Fläche gelegenen Curven <m>C^3</m> und <m>{C'}^3</m> besteht. Diese cubischen Raumcurven werden daher die Geraden der anderen Regelschaar der Fläche 2. O. zu einfachen Secanten haben und durch sie projectiv auf einander bezogen erscheinen. Da die Axen <m>PP'</m> und <m>P_1P_1'</m> der erzeugenden Büschel Strahlen dieser zweiten Regelschaar sind, so sind <m>PP'</m> und <m>P_1P_1'</m> Paare entsprechender Punkte der Curven <m>C^3</m> und <m>{C'}^3</m>, deren Schnittpunkte <m>ABCD</m> sich in der projectiven Beziehung selbst entsprechen, d. h. es besteht die Wurfgleichung
+                <md>
+                    (ABCDPP_1) = (ABCDP'P_1')
+                </md>
+                und wir können sagen:
+            </p>
+            <!-- page 305 (PDF 309) -->
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-28a">
+                <statement>
+                    <p>
+                        Der Wurf, den die vier Doppelpunkte einer Collineation des Raums mit irgend einem Paar homologer Punkte bestimmen, ist constant und soll als Wurf der Collineation bezeichnet werden.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Da die Geraden <m>PP'</m> und <m>P_1P_1'</m> zwei beliebige homologe Strahlen darstellen, so liegt in dieser Betrachtung auch der Satz:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-28b">
+                <statement>
+                    <p>
+                        Irgend zwei homologe Strahlen können mit den vier Doppelpunkten der Collineation durch eine Fläche 2. O. verbunden werden, und in der Regelschaar dieser Fläche, der sie angehören, bestimmen die Strahlen durch die vier Doppelpunkte zusammen mit diesen beiden homologen Strahlen den Wurf der Collineation.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                In jedem Strahlenbündel giebt es zwei homologe Strahlen, nämlich die beiden Strahlen, welche den Scheitel mit dem ihm im einen und andern Sinn homologen Punkt verbinden. Der letzte Satz besagt also speciell:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-28c">
+                <statement>
+                    <p>
+                        In jedem Strahlenbündel tritt der Collineationswurf auf als Wurf, den die nach den vier Doppelpunkten der Collineation gerichteten Strahlen in Verbindung mit den beiden homologen Strahlen des Bündels bestimmen.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 29. -->
+        <paragraphs xml:id="kohn-1895-art-29">
+            <title>29</title>
+            <p>
+                Es bestehen die zwei folgenden Sätze:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-29a">
+                <statement>
+                    <p>
+                        Auf der Verbindungslinie von irgend zwei homologen Punkten <m>PP_1</m> ist der Wurf <m>(A'B'C'D'P_1P)</m> gleich dem Wurf der Collineation wenn mit <m>A'B'C'D'</m> die Schnittpunkte mit den Seitenflächen des Haupttetraeders <m>ABCD</m> bezeichnet werden.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-29b">
+                <statement>
+                    <p>
+                        In dem durch irgend zwei homologe Ebenen <m>\pi</m> und <m>\pi_1</m> bestimmten Ebenenbüschel ist der Wurf <m>(\alpha'\beta'\gamma'\delta'\pi_1\pi)</m> gleich dem Wurf der Collineation, wenn <m>\alpha'\beta'\gamma'\delta'</m> die durch die Doppelpunkte <m>ABCD</m> der Collineation gelegten Ebenen bedeuten.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Von diesen beiden Sätzen sagt der erste die in <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> bewiesene Gleichung <m>(A'B'C'D'P_1P) = (ABCDPP_1)</m> aus; die Richtigkeit des zweiten sieht man folgendermassen:
+            </p>
+            <p>
+                Ist <m>P</m> ein beliebiger Punkt der Ebene <m>\pi</m>, <m>P_1</m> der homologe in <m>\pi_1</m>, so erzeugen die vermöge der Collineation collinearen Bündel <m>P</m> und <m>P_1</m> die cubische Raumcurve <m>C^3</m>, welche die Punkte <m>PP_1</m> mit den Doppelpunkten der Collineation <m>ABCD</m> verbindet und die Schnittlinie <m>u</m> der homologen Ebenen <m>\pi</m> und <m>\pi_1</m> ist eine Sehne dieser Curve. Hieraus folgt, dass die Ebenen, welche aus dieser Sehne die Punkte <m>ABCDPP_1</m> projiciren, denselben Wurf bestimmen, wie diese Punkte, und das ist der zweite Satz.
+            </p>
+            <p>
+                Die Constanz jedes der beiden Würfe <m>(A'B'C'D'P_1P)</m> und <m>(\alpha'\beta'\gamma'\delta'\pi\pi_1)</m> hat schon Herr Sturm<!-- Original: footnote *) on page 305 --><fn xml:id="kohn-1895-fn-12"><pubtitle>Liniengeometrie</pubtitle>, II.</fn> bewiesen, ihre Gleichheit ist ihm entgangen.
+            </p>
+            <p>
+                Der zu dem Satze, welcher die Gleichheit der Würfe <m>(A'B'C'D'P_1P)</m>
+                <!-- page 306 (PDF 310) -->
+                und <m>(ABCDPP_1)</m> aussagt, duale besagt die Gleichheit der Würfe <m>(\alpha'\beta'\gamma'\delta'\pi_1\pi)</m> und <m>(\alpha\beta\gamma\delta\pi\pi_1)</m>, wenn <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> die Doppelebenen der Collineation bedeuten, welche der Reihe nach den Doppelpunkten <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> gegenüberliegen. Es gilt also der Satz:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-29c">
+                <statement>
+                    <p>
+                        Die vier Doppelebenen <m>\alpha\beta\gamma\delta</m> der Collineation bestimmen zusammen mit irgend einer Ebene <m>\pi_1</m> des zweiten Systems und der homologen Ebene <m>\pi</m> des ersten den Wurf der Collineation.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 30. -->
+        <paragraphs xml:id="kohn-1895-art-30">
+            <title>30</title>
+            <p>
+                Wenn mit <m>(P)(P')</m><!-- As printed: (P') (read at 600 dpi); the rest of the article writes (P_1). --> die Projectionen der beiden homologen Punkte <m>P</m> und <m>P_1</m> vom Doppelpunkte <m>A</m> aus in die Ebene der drei übrigen Doppelpunkte <m>BCD</m> bezeichnet werden, wenn ferner <m>\mathfrak{A}</m> den Schnittpunkt der Verbindungslinie <m>PP_1</m> mit dieser Ebene bedeutet, so liegen die drei Punkte <m>(P)(P_1)\mathfrak{A}</m> in der Schnittlinie <m>h</m> der Ebenen <m>APP_1</m> und <m>BCD</m>. Trifft die Gerade <m>h</m> die Seiten des Dreiecks <m>BCD</m> in den Punkten <m>(B)(C)(D)</m>, so ist nach <xref ref="kohn-1895-art-23" text="custom">Art. 23</xref>:
+                <md>
+                    (ABCDPP_1) = h\bigl(\mathfrak{A}(B)(C)(D)(P_1)(P)\bigr)
+                </md>
+                und wir können deshalb mit Rücksicht darauf, dass <m>(P)(P_1)</m> homologe Punkte in der Ebene <m>BCD</m> sind, den folgenden Satz aussprechen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-30a">
+                <statement>
+                    <p>
+                        Die Würfe der Collineationen, welche von einer Collineation des Raums in ihren vier Doppelebenen inducirt werden, sind Theilwürfe des Wurfs der Raumcollineation. Der Wurf der in der Verbindungsebene der Doppelpunkte <m>BCD</m> inducirten Collineation z. B., der durch <m>\bigl((B)(C)(D)(P_1)(P)\bigr)</m> gegeben ist, wenn <m>(P)(P_1)</m> zwei homologe Punkte dieser Ebene und <m>(B)(C)(D)</m> die Schnittpunkte ihrer Verbindungslinie <m>h</m> mit den Seiten des Dreiecks <m>BCD</m> bedeuten, erweist sich als gleich dem Theilwurf <m>(BCDPP_1)</m> des Wurfs <m>(ABCDPP_1)</m> der Raumcollineation. Es giebt daher in dieser Verbindungslinie <m>h</m> einen ganz bestimmten Punkt <m>\mathfrak{A}</m>, so beschaffen, dass der Wurf <m>\bigl(\mathfrak{A}(B)(C)(D)(P_1)(P)\bigr)</m> gleich dem Wurfe der Raumcollineation wird. Die geometrische Bedeutung dieses Punktes <m>\mathfrak{A}</m> besteht darin, dass er das Centrum der perspectiven Beziehung ist, die zwischen den homologen Strahlen <m>A(P)</m> und <m>A(P_1)</m> herrscht.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Ein zweiter Lehrsatz von ähnlicher Natur liegt in der Gleichung
+                <md>
+                    (ABCDPP_1) = (B'A'DCP_1'P'),
+                </md>
+                welche nach <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> besteht, wenn mit <m>A'</m> und <m>B'</m> die Projectionen der Punkte <m>A</m> und <m>B</m> aus der Geraden <m>PP_1</m> auf die Verbindungslinie der beiden Doppelpunkte <m>B</m> und <m>C</m> und mit <m>P'</m> und <m>P_1'</m> die Projectionen der Punkte <m>P</m> und <m>P_1</m> aus der Doppellinie <m>AB</m> in die Doppellinie <m>CD</m> bezeichnet werden. Es folgt:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-30b">
+                <statement>
+                    <p>
+                        Die Würfe der Projectivitäten, welche von einer Collineation des Raums auf ihren sechs Doppelgeraden inducirt werden, sind Theilwürfe
+                        <!-- page 307 (PDF 311) -->
+                        des Collineationswurfes. Z. B. ist, wenn <m>P'P_1'</m> zwei homologe Punkte auf der Verbindungslinie der Doppelpunkte <m>C</m> und <m>D</m> bedeuten, der Wurf <m>(DCP_1'P') = (CDP'P_1')</m> gleich dem Theilwurf <m>(CDPP_1)</m>. Es giebt in Folge dessen auf der Geraden <m>CD</m> zwei bestimmte Punkte <m>A'B'</m> von der Eigenschaft, dass der Wurf <m>(B'A'DCP_1'P')</m> gleich dem Collineationswurf wird. Die geometrische Bedeutung der Punkte <m>A'</m> und <m>B'</m> besteht nun darin, dass sie bez. mit den Doppelpunkten <m>A</m> und <m>B</m> verbunden, die Axen des Strahlengebüsches (der linearen Congruenz) liefern, das von den Verbindungslinien homologer Punkte der beiden homologen Ebenen <m>ABP'</m> und <m>ABP_1'</m> gebildet wird.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 31. -->
+        <paragraphs xml:id="kohn-1895-art-31">
+            <title>31</title>
+            <p>
+                Es dürfte überflüssig sein, alle für Collineationen des <m>R_3</m> in diesem Paragraph gemachten Entwicklungen auf den <m>R_n</m> zu übertragen. Nur den Hauptsatz, der die Constanz des Wurfs <m>(A_1A_2 \ldots A_{n+1}PP_1)</m> aussagt, wo <m>A_1A_2 \ldots A_{n+1}</m> die Doppelpunkte, <m>PP_1</m> zwei homologe Punkte der Collineation des <m>R_n</m> bedeuten, beweisen wir unter der Voraussetzung, dass er für den <m>R_{n-1}</m> richtig sei. Wir haben damit die Richtigkeit des Satzes für die Collineation angenommen, welche im Strahlenbündel <m>A_1</m> inducirt wird. Nun ist aber nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> der Wurf der Strahlen, welche aus <m>A_1</m> die Punkte <m>A_2A_3 \ldots A_{n+1}PP_1</m> projiciren, gleich dem Theilwurf <m>(A_2A_3 \ldots A_{n+1}PP_1)</m> des Collineationswurfs <m>(A_1A_2 \ldots A_{n+1}PP_1)</m>; somit ist dieser Theilwurf und ebenso sind alle analogen constant und daher gilt ein Gleiches vom Collineationswurf.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 32. -->
+        <paragraphs xml:id="kohn-1895-art-32">
+            <title>32</title>
+            <p>
+                Von den Collineationen mit besonderen Würfen sollen nur die mit uneigentlichen Würfen mit einigen Worten berührt werden.
+            </p>
+            <p>
+                Sind die Eckpunkte <m>ABCD</m> eines Tetraeders als Doppelpunkte für eine Collineation des <m>R_3</m> vorgelegt, so ist die Collineation durch Annahme von zwei ganz beliebigen ausserhalb der Tetraederebenen gelegenen homologen Punkten <m>PP_1</m> in allen Fällen eindeutig gegeben. Der Wurf dieser Collineation ist, auch wenn er ein uneigentlicher sein sollte, durch <m>(A'B'C'D'P_1P)</m> dargestellt; wenn <m>A'B'C'D'</m> die Schnittpunkte der Geraden <m>PP_1</m> mit den Ebenen des Tetraeders <m>ABCD</m> bedeuten (<xref ref="kohn-1895-art-24" text="custom">Art. 24</xref>) und die Constanz dieses Wurfs steht dann auch ausser Frage. Denn, statt für eine Collineation die Constanz des Wurfs <m>(ABCDPP_1)</m> direct zu begründen und die Constanz des Wurfs <m>(A'B'C'D'P_1P)</m> aus ihr zu schliessen, hätten wir auch umgekehrt vorgehen können.
+            </p>
+            <p>
+                Der Collineationswurf ist ein uneigentlicher, wenn von den sechs Punkten <m>ABCDPP_1</m> vier in dieselbe Ebene fallen. Dies geschieht, da die Punkte <m>PP_1</m> ausserhalb der Ebenen des Tetraeders <m>ABCD</m> vorausgesetzt werden, nur, wenn die Verbindungslinie <m>PP_1</m> eine Kante des Tetraeders trifft. Wir nehmen an, die Kante <m>CD</m> und diese allein werde von den Geraden <m>PP_1</m> getroffen. Die Ebene
+                <!-- page 308 (PDF 312) -->
+                <m>CDPP_1</m> ist dann sich selbst homolog, also auch ihr Schnittpunkt <m>S</m> mit der Kante <m>AB</m>. Auf dieser Geraden haben wir in den Punkten <m>ABS</m> drei sich selbst homologe Punkte; es entspricht also jeder ihrer Punkte sich selbst. Eine solche Collineation hat Herr Schur als eine axiale bezeichnet<!-- Original: footnote *) on page 308 --><fn xml:id="kohn-1895-fn-13"><articletitle>Ueber besondere Lagen zweier Tetraeder</articletitle>, <pubtitle>Math. Ann.</pubtitle> Bd. 19.</fn>.
+            </p>
+            <p>
+                Der Satz des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> erlaubt uns das folgende Ergebniss auszusprechen:
+            </p>
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-32a">
+                <statement>
+                    <p>
+                        Eine axiale Collineation des Raums ist durch die Gerade <m>g</m>, welche sich punktweise selbst entspricht, die beiden ausserdem vorhandenen Doppelpunkte <m>C</m> und <m>D</m> und einen fünfelementigen Wurf bestimmt. Zwei homologe Punkte liegen immer mit den Doppelpunkten <m>C</m> und <m>D</m> in derselben Ebene und bestimmen in ihr mit dem Durchstosspunkte der Geraden <m>g</m> und den Punkten <m>CD</m> zusammen den constanten Wurf.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Diesem Satz lässt sich ein dualer gegenüberstellen.
+            </p>
+            <p>
+                Schneidet die Gerade <m>PP_1</m> neben der Kante <m>CD</m> auch noch ihre Gegenkante <m>AB</m>, so ist in dem Collineationswurf <m>(A'B'C'D'P_1P)</m> <m>A' = B'</m> und <m>C' = D'</m>. Es wird also die Verbindungslinie von je zwei homologen Punkten die Geraden <m>AB</m> und <m>CD</m> schneiden und die Schnittpunkte werden mit den homologen Punkten einen constanten Wurf bestimmen. Wir haben die <em>geschaarte Collineation</em> mit den Axen <m>AB</m> und <m>CD</m>.
+            </p>
+            <p>
+                Einen dritten Fall einer Collineation des <m>R_3</m> mit uneigentlichem Wurf liefert die noch übrig bleibende Annahme, dass die Gerade <m>PP_1</m> zwei anstossende Tetraederkanten trifft. Diese Gerade geht dann, weil sie in keine Tetraederebene fallen soll, durch eine Tetraederecke z. B. <m>D</m> und die Punkte <m>A'B'C'</m> werden mit dieser Ecke <m>D</m> identisch. Die Constanz des Wurfs <m>(A'B'C'D'P_1P)</m> besagt, dass die Verbindungslinie von irgend zwei homologen Punkten <m>PP_1</m> durch <m>D</m> geht und auf ihr der Wurf <m>(DD'PP_1)</m>, constant ist. Wir haben eine <em>Centralcollineation</em> mit <m>D</m> als Centrum und <m>ABC</m> als Ebene.
+            </p>
+            <p>
+                Nimmt man zur Bestimmung einer Collineation des <m>R_n</m> neben der Fundamentalpyramide der Doppelpunkte noch ein Paar homologer Punkte <m>PP_1</m> so an, dass deren Verbindungslinie einen Raum <m>R_{n-k}</m> der Fundamentalpyramide trifft, so erlaubt uns der Satz des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> über die entstehende Collineation des <m>R_n</m> mit uneigentlichem Wurf eine Aussage zu machen, die der hier über die axiale Collineation des <m>R_3</m> gemachten analog ist. Die Annahme, dass die Gerade <m>PP_1</m> zwei Gegenräume der Fundamentalpyramide trifft (d. h. zwei solche Räume, deren einer durch gewisse von den Ecken der Fundamentalpyramide, der andere durch die übrigen Ecken bestimmt ist) führt zu folgendem Satz:
+            </p>
+            <!-- page 309 (PDF 313) -->
+            <!-- Original: unheaded italic statement. -->
+            <theorem xml:id="kohn-1895-thm-32b">
+                <statement>
+                    <p>
+                        Ist im <m>R_n</m> ein Raum <m>R_k</m> und ein Raum <m>R_{n-k-1}</m> gegeben, so geht durch einen beliebigen Punkt <m>P</m> des <m>R_n</m> ein Strahl, der die beiden Räume <m>R_k</m> und <m>R_{n-k-1}</m> trifft. Weist man dem Punkt <m>P</m> auf diesem Strahl den Punkt <m>P_1</m> zu, der mit ihm und den beiden Treffpunkten einen gegebenen Wurf bestimmt, so hat man eine Collineation des <m>R_n</m> festgesetzt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die so bestimmte Collineation ist in dem Specialfall <m>k = 0</m> eine Centralcollineation.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
