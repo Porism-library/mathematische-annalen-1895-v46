@@ -1,8 +1,1439 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="voss-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 97 (PDF 101) -->
     <title>Ueber isometrische Flächen</title>
+    <!-- Byline as printed: "Von A. Voss in Würzburg." -->
     <author>A. Voss</author>
-    <p>
-        Not yet transcribed (printed pages 97-132).
-    </p>
+
+    <!-- Conventions of this entry: italic words are em; spaced-out (gesperrt) personal names are em too.
+         The equations restart their numbering in each §, so every printed label is written by hand (\tag). -->
+    <introduction>
+        <p>
+            Man pflegt zwei Flächen, welche in correspondirenden Punkten dasselbe Längenelement besitzen, auf einander abwickelbar zu nennen. Diese Bezeichnung scheint indessen die Voraussetzung einer continuirlichen Deformation durch Biegung einzuschliessen, durch welche die eine Fläche auf der anderen ausgebreitet wird. Es scheint mir daher, so lange man nicht speciell mit der Frage sich beschäftigt, wie die Abwickelung wirklich <em>realisirt</em> werden könne, zweckmässiger, zwei Flächen mit gleichem Längenelement als <em>isometrisch auf einander bezogen</em> oder kurz <em>isometrisch</em> zu nennen. Auf zwei solchen Flächen existirt nun <mdash/> von dem Falle der mit ihren Erzeugenden auf einander bezogenen Developpabelen abgesehen <mdash/> immer mindestens ein <em>reelles Coordinatensystem</em>, für welches nicht allein die Fundamentalgrössen erster Ordnung<!-- The r of "Ordnung" is damaged in the print. --> <m>e</m>, <m>f</m>, <m>g</m> einander gleich, sondern auch die der zweiten Ordnung <m>E</m>, <m>F</m>, <m>G</m> nur durch ihre Vorzeichen von einander abweichen. Ein solches Coordinatensystem bezeichne ich in <xref ref="voss-1895-section-2" text="custom">§ 2</xref> als ein <em>charakteristisches Coordinatensystem</em>. Die Aufsuchung aller charakteristischen Systeme auf einer gegebenen Fläche schliesst natürlich die der Fundamentalgrössen aller zu dieser isometrischen ein. Im <xref ref="voss-1895-section-3" text="custom">§ 3</xref> sind einige Flächengattungen besprochen, welche besonders einfache charakteristische Systeme besitzen; der letzte endlich erörtert den Zusammenhang dieser Systeme mit den kleinen Deformationen der Fläche.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="voss-1895-section-1">
+        <!-- The c-h of "gleicher" is damaged in the print. -->
+        <title>Curven gleicher Normalkrümmung auf zwei isometrischen Flächen</title>
+        <p>
+            Sind für zwei Flächen die Fundamentalgrössen erster Ordnung <m>e</m>, <m>f</m>, <m>g</m> dieselben; d. h. sind sie <em>isometrisch</em> auf einander bezogen, während die Fundamentalgrössen zweiter Ordnung durch <m>E</m>, <m>F</m>, <m>G</m> <m>E'</m>, <m>F'</m>, <m>G'</m><!-- No comma is printed between G and E'. --> bezeichnet werden, so bleiben bekanntlich die geodätischen
+            <!-- page 98 (PDF 102) -->
+            Krümmungen correspondirender Curven ungeändert. Versteht man unter <m>\frac{1}{\varrho}</m>, <m>\frac{1}{\varrho_1}</m> die Normalkrümmungen derselben, welche durch die Ausdrücke
+            <md>
+                <mrow>\frac{1}{\varrho} \amp = \frac{E\,du^2 + 2F\,du\,dv + G\,dv^2}{ds^2},</mrow>
+                <mrow>\frac{1}{\varrho_1} \amp = \frac{E'du^2 + 2F'du\,dv + G'dv^2}{ds^2}</mrow>
+            </md>
+            gegeben sind, so zeigt sich, dass durch jeden Punkt Richtungen gehen, für welche
+            <md>
+                <mrow>\frac{1}{\varrho^2} = \frac{1}{\varrho_1^2}</mrow>
+            </md>
+            wird, bestimmt durch die beiden Gleichungen:
+            <!-- Original: (1) -->
+            <md>
+                <mrow>\amp (E-E')\,du^2 + 2(F-F')\,du\,dv + (G-G')\,dv^2 = 0,</mrow>
+                <mrow xml:id="voss-1895-eq-s1-1">\amp (E+E')\,du^2 + 2(F+F')\,du\,dv + (G+G')\,dv^2 = 0 \tag{1}</mrow>
+            </md>
+            für welche also die Quadrate der Normalkrümmungen gleich sind. Da nun das Quadrat der totalen Krümmung einer Curve auf der Fläche gleich der Summe der Quadrate der normalen und der geodätischen Krümmung ist, so haben diese Richtungen die ausgezeichnete Eigenschaft, <em>dass alle correspondirenden Curven, welche sie berühren, die nämliche totale Krümmung</em> (<em>im absoluten Sinne</em>) <em>besitzen</em>.
+        </p>
+        <p>
+            Nach den Gleichungen <xref ref="voss-1895-eq-s1-1" text="custom">(1)</xref> gehen durch jeden Punkt im allgemeinen <em>vier</em> paarweise zusammengehörende Richtungen dieser Art<!-- Original: footnote *) on page 98 --><fn xml:id="voss-1895-fn-indicatricen">Ueber den Zusammenhang derselben mit den Indicatricen vergl. die <xref ref="voss-1895-p-schlussbemerkung" text="custom">Schlussbemerkung zu § 4</xref>.</fn>, falls nicht unendlich viele vorhanden sind. In Bezug auf die <em>Realität</em> derselben scheint mir das folgende Theorem von Interesse zu sein:
+        </p>
+        <!-- Original: unheaded theorem ("das folgende Theorem"), set in italic; the two clauses between dashes and the words "von solchen Punkten ... erfüllen," are upright in the original. -->
+        <theorem xml:id="voss-1895-theorem-realitaet">
+            <statement>
+                <p>
+                    Bei zwei isometrischen Flächen, welche nicht lediglich durch ihre Lage von einander verschieden sind, existiren <mdash/> von dem einzigen Falle abgesehen, wo beide developpabel und mit ihren Erzeugenden auf einander bezogen sind <mdash/> und ferner abgesehen von solchen Punkten, welche keinen zusammenhängenden Flächentheil erfüllen, immer (mindestens) zwei reelle und von einander verschiedene Richtungen, für welche die Quadrate der Normalkrümmungen einander gleich sind.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Dabei soll vorausgesetzt werden, dass die Flächen sich in der Nähe des zu betrachtenden Punktes <em>regulär</em> verhalten, also namentlich auch die Fundamentalgrössen sämmtlich endliche und bestimmte Werthe haben, ferner, <em>dass die Flächen nicht lediglich durch ihre Lage von einander verschieden sind</em>, also durch Bewegung oder Spiegelung aus einander abgeleitet worden sind, in welch' letzterem Falle offenbar je zwei correspondirende Richtungen die genannte Eigenschaft haben würden.
+        </p>
+        <!-- page 99 (PDF 103) -->
+        <p>
+            Bezeichnet man mit <m>\Delta_1</m>, <m>\Delta_2</m> die Discriminanten der beiden Gleichungen <xref ref="voss-1895-eq-s1-1" text="custom">(1)</xref> so ist
+            <!-- Original: (2) -->
+            <md>
+                <mrow>\Delta_1 \amp = \phantom{-}(E'G + EG' - 2FF') - 2K,</mrow>
+                <mrow xml:id="voss-1895-eq-s1-2">\Delta_2 \amp = -(E'G + EG' - 2FF') - 2K, \tag{2}</mrow>
+            </md>
+            wenn unter <m>K</m> der gemeinsame Zähler
+            <md>
+                <mrow>EG - F^2 = E'G' - F'^2</mrow>
+            </md>
+            des Krümmungsmasses verstanden wird. Es ist also auch
+            <md>
+                <mrow>\Delta_1 + \Delta_2 = -4K.</mrow>
+            </md>
+            Sind nun beide Flächen <em>negativ</em> gekrümmt, also <m>K</m> negativ, so ist sicher eine der Grössen <m>\Delta_1</m>, <m>\Delta_2</m> positiv, d. h. <em>es sind mindestens zwei reelle von einander verschiedene Richtungen jener Art vorhanden</em>. Denn selbst wenn <m>\Delta_1</m> gleich Null wäre, würde dann noch <m>\Delta_2</m> jedenfalls von Null verschieden und positiv sein.
+        </p>
+        <p>
+            Ist dagegen <m>K</m> <em>positiv</em>, so ist die Summe <m>\Delta_1 + \Delta_2</m> negativ. Aber man kann leicht zeigen, dass <em>eine</em> der Discriminanten <em>positiv</em> sein muss, während dann selbstverständlich die andere negativ ausfällt, so dass in diesem Falle <em>nur</em> zwei reelle Richtungen vorhanden sind. Denn die Gleichung
+            <!-- Original: (3) -->
+            <md xml:id="voss-1895-eq-s1-3">
+                \begin{vmatrix} E - \varrho E' \amp F - \varrho F' \\ F - \varrho F' \amp G - \varrho G' \end{vmatrix} = 0 \tag{3}
+            </md>
+            hat bei positivem <m>K</m> nur <em>reelle</em> Wurzeln.<!-- Original: footnote *) on page 99 --><fn xml:id="voss-1895-fn-tissot">Auf der Betrachtung einer ähnlichen quadratischen Gleichung beruht auch der Beweis des <em>Tissot</em>'schen Satzes über zwei auf einander bezogene Flächen. Von den reellen oder imaginären Wurzeln der Gleichung <xref ref="voss-1895-eq-s1-3" text="custom">(3)</xref> hängt übrigens auch ab, ob das gemeinsame conjugirte Coordinatensystem zweier solchen Flächen reell oder imaginär ist. <!-- A second paragraph in the original; a footnote holds one.  Its three displayed formulas are set inline, since a footnote holds no display. --> Sieht man von der Voraussetzung, dass die beiden Flächen isometrisch sind, ab, und bezeichnet die beiden Zähler ihrer Krümmungsmasse mit <m>K_1</m> und <m>K_2</m>, so treten, wenn man zur Abkürzung <m>EG' + GE' - 2FF' = S</m> setzt, an Stelle der beiden Gleichungen des Textes die folgenden <m>\Delta_1 + \Delta_2 = -2(K_1 + K_2)</m>, <m>-\Delta_1\Delta_2 = \Delta - (K_1 - K_2)^2</m>, <m>\Delta = S^2 - 4K_1K_2</m>, aus denen sich nur zum Theil einfache Schlüsse hinsichtlich der Realität ziehen lassen.</fn>
+        </p>
+        <p>
+            Es ist also auch ihre Discriminante
+            <md>
+                <mrow>\Delta = (E'G + G'E - 2FF')^2 - 4K^2 = -\Delta_1\Delta_2</mrow>
+            </md>
+            immer positiv. Mithin sind <m>\Delta_1</m> und <m>\Delta_2</m> von entgegengesetztem Zeichen, wie zu zeigen war.
+        </p>
+        <p>
+            Eine besondere Ueberlegung aber erfordert hier die Möglichkeit, dass auch <m>\Delta</m> gleich Null sein könnte, in welchem Falle nicht mehr
+            <!-- page 100 (PDF 104) -->
+            zwei von einander <em>verschiedene</em> Richtungen vorhanden wären. Wenn aber jene Richtungen für jede Stelle eines zweidimensionalen Gebietes coincidirten, so könnte man die aus ihnen gebildeten Curven zu Curven <m>v = \text{Const.}</m> wählen. Dann wäre jedenfalls <m>E = E'</m>, falls man die Richtung der Normale der zweiten Fläche in geeigneter Weise bestimmt, wie man aus dem Ausdrucke
+            <md>
+                <mrow>E = p\frac{\partial^2 x}{\partial u^2} + q\frac{\partial^2 y}{\partial u^2} + r\frac{\partial^2 z}{\partial u^2},</mrow>
+            </md>
+            in dem <m>p</m>, <m>q</m>, <m>r</m> die Richtungscosinus der Normale bedeuten, erkennt. Unter dieser Voraussetzung ist nun
+            <md>
+                <mrow>EG \amp = F^2 + K,</mrow>
+                <mrow>EG' \amp = F'^2 + K</mrow>
+            </md>
+            und zugleich wird nach <xref ref="voss-1895-eq-s1-2" text="custom">(2)</xref>
+            <md>
+                <mrow>\Delta_1 \amp = \phantom{-}(F-F')^2,</mrow>
+                <mrow>\Delta_2 \amp = -(F-F')^2 - 4K.</mrow>
+            </md>
+            Könnte aber <m>\Delta_1</m> verschwinden <mdash/> bei <m>\Delta_2</m> ist dies wegen des positiven <m>K</m> ohnehin ausgeschlossen <mdash/> so wäre <m>F = F'</m>, woraus dann auch <m>G = G'</m> folgen würde. Dann aber sind die beiden Flächen nach dem bekannten <em>Bonnet</em>'schen Fundamentalsatze der Flächentheorie<!-- Original: footnote *) on page 100 --><fn xml:id="voss-1895-fn-bonnet"><em>Bonnet</em>, Mémoire sur la théorie des surfaces applicables sur une surface donnée, Deuxième partie, <pubtitle>Journal de l'École polytechnique</pubtitle>, Tome XXV, Cah. 42, pag. 34 (1867).</fn> nur durch ihre Lage verschieden. Dieser Schluss würde nur dann nicht zutreffend sein, wenn <m>E</m> selbst Null sein könnte; dies ist bei einer positiv gekrümmten Fläche aber ebenfalls ausgeschlossen. Daher können Punkte, in denen eine der Discriminanten beständig Null ist, nur vereinzelt liegen oder auf einzelnen Curven angeordnet sein.
+        </p>
+        <p>
+            Wenn endlich beide Flächen die Krümmung <em>Null</em> haben, so würde ein Verschwinden der Discriminanten nur dann stattfinden können, wenn
+            <!-- Original: (4) -->
+            <md xml:id="voss-1895-eq-s1-4">
+                E'G + EG' - 2FF' = 0 \tag{4}
+            </md>
+            ist, während andernfalls eine derselben positiv sein muss. Hier kann man nun der Voraussetzung zufolge den Fall ausschliessen, dass <m>E</m>, <m>F</m>, <m>G</m> überhaupt Null sind. Denn die erstere Fläche ist dann nothwendig eine Ebene, auf welche die zweite mit ihren Erzeugenden abgebildet ist. Wäre dagegen <m>E</m> gleich Null, so ist zufolge der Gleichungen
+            <md>
+                <mrow>EG - F^2 = E'G' - F'^2 = 0</mrow>
+            </md>
+            auch <m>F</m> Null, mithin nach <xref ref="voss-1895-eq-s1-4" text="custom">(4)</xref> <m>E'G = 0</m>. Hieraus folgt dann, da <m>G</m> nicht Null sein kann, dass auch <m>E'</m> gleich Null sein muss, was wieder
+            <!-- page 101 (PDF 105) -->
+            <m>F' = 0</m> nach sich zieht. In diesem Falle sind also alle <em>vier</em> Richtungen reell, sie fallen aber in <em>eine einzige</em> zusammen, nämlich in die Richtung <m>dv = 0</m> der Erzeugenden.
+        </p>
+        <p>
+            Ist dagegen <m>E</m> nicht Null, so kann man jedenfalls in jedem Punkte solche Richtungen angeben, für welche entsprechende Fundamentalgrössen gleich werden. Setzt man dann diese Richtungen für die der Curven <m>v = \text{Const.}</m> voraus, so ist demnach <m>E = E'</m>, wo nun <m>E</m> nicht Null sein möge. Dann aber folgt aus <xref ref="voss-1895-eq-s1-4" text="custom">(4)</xref>
+            <md>
+                <mrow>E(G+G') - 2FF' = 0</mrow>
+            </md>
+            und zugleich ist
+            <md>
+                <mrow>EG = F^2, \quad EG' = F'^2,</mrow>
+            </md>
+            wodurch die erste Gleichung in
+            <md>
+                <mrow>(F - F')^2 = 0</mrow>
+            </md>
+            übergeht. Wiederum würden also die beiden Flächen nicht wesentlich von einander verschieden sein.
+        </p>
+        <p>
+            Die Gleichung <xref ref="voss-1895-eq-s1-3" text="custom">(3)</xref> entscheidet übrigens auch, wann im Falle eines <em>negativen <m>K</m> vier</em> reelle Richtungen vorhanden sind. Hat nämlich jene Gleichung zwei reelle Wurzeln, so haben die beiden Discriminanten <m>\Delta_1</m> und <m>\Delta_2</m> entgegengesetzte Zeichen. Fallen die beiden Wurzeln zusammen, so ist eine der Grössen <m>\Delta_1</m> und <m>\Delta_2</m> sicher positiv; sind endlich die Wurzeln imaginär, so sind <m>\Delta_1</m> und <m>\Delta_2</m> beide positiv, also alle Richtungen reell. <mdash/>
+        </p>
+        <p>
+            Wählt man nun jene Richtungen zu Tangenten eines Curvensystems auf der Fläche und bestimmt die Richtung der Normalen in geeigneter Weise, so ergiebt sich der folgende Satz:
+        </p>
+        <!-- Original: unheaded theorem ("der folgende Satz"), set in italic up to "stehen."; the clause between dashes is upright.  The sentences after "stehen." are upright and follow as a paragraph. -->
+        <theorem xml:id="voss-1895-theorem-reell-bezogen">
+            <statement>
+                <p>
+                    Zwei isometrische Flächen können <mdash/> abgesehen von dem Falle zweier durch ihre Erzeugenden auf einander bezogenen Developpabelen <mdash/> immer auch so reell auf einander bezogen werden, dass die Fundamentalgrössen zweiter Ordnung in der Beziehung<!-- The r of "der" is damaged in the print. -->
+                    <md>
+                        <mrow>E' = \phantom{-}E, \quad G' = \phantom{-}G, \quad F' = -F</mrow>
+                    </md>
+                    oder auch
+                    <md>
+                        <mrow>E' = -E, \quad G' = -G, \quad F' = \phantom{-}F</mrow>
+                    </md>
+                    stehen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Bei positiv gekrümmten Flächen kann diese Darstellung über gewisse Punkte, die entweder vereinzelt liegen oder ein eindimensionales Gebiet erfüllen, indess nicht reell fortgesetzt werden. Bei negativ gekrümmten Theilen ist zwar jene Darstellung immer reell möglich, indess kann es auch hier erforderlich sein, einen Wechsel in der analytischen Auffassung eintreten zu lassen.
+        </p>
+    </section>
+
+    <!-- page 102 (PDF 106) -->
+    <!-- Original: § 2. -->
+    <section xml:id="voss-1895-section-2">
+        <title>Das charakteristische Coordinatensystem auf zwei isometrischen Flächen</title>
+        <p>
+            Ich bezeichne nun ein Coordinatensystem auf einer Fläche, vermöge dessen sie auf eine zweite isometrische in der im vorigen Paragraphen besprochenen Weise bezogen ist, als ein <em>charakteristisches Coordinatensystem</em>.
+        </p>
+        <p>
+            Hiermit sei zunächst auf die nach bekannten Methoden zu behandelnde Aufgabe hingewiesen, auf zwei isometrischen Flächen diese Coordinatensysteme zu bestimmen. Hier kann auf dieselbe nicht eingegangen werden.
+        </p>
+        <p>
+            Von grösserem Interesse scheint es, die <em>allgemeinen Eigenschaften aufzusuchen, welche sämmtliche charakteristische Coordinatensysteme auf einer gegebenen Fläche besitzen</em>.
+        </p>
+        <p>
+            Bekanntlich befriedigen die Fundamentalgrössen zweiter Ordnung <m>E</m>, <m>F</m>, <m>G</m> ausser der Gleichung
+            <!-- Original: (1) -->
+            <md xml:id="voss-1895-eq-s2-1">
+                EG - F^2 = \Omega \tag{1}
+            </md>
+            in welcher <m>\Omega</m> durch die ersten und zweiten Differentialquotienten der Coefficienten <m>e</m>, <m>f</m>, <m>g</m> des Längenelementes ausgedrückt ist, noch die beiden Gleichungen
+            <!-- Original: (2) -->
+            <md>
+                <mrow>\amp B\,F + B_1G - C\,E - C_1F + \frac{\partial F}{\partial v} - \frac{\partial G}{\partial u} = 0,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-2">\amp B_1F + B\,E - A_1G - A\,F + \frac{\partial F}{\partial u} - \frac{\partial E}{\partial v} = 0. \tag{2}</mrow>
+            </md>
+            Dabei hängen die <m>A</m>, <m>A_1</m>, <m>B</m>, <m>B_1</m>, <m>C</m>, <m>C_1</m> in folgender Weise mit den <m>e</m>, <m>f</m>, <m>g</m> zusammen
+            <!-- Original: (3) -->
+            <md>
+                <mrow>\amp \frac{1}{2}\frac{\partial e}{\partial u} = Ae + A_1f, \qquad \frac{1}{2}\frac{\partial g}{\partial u} = Bf + B_1g,</mrow>
+                <mrow>\amp \frac{1}{2}\frac{\partial e}{\partial v} = Be + B_1f, \qquad \frac{1}{2}\frac{\partial g}{\partial v} = Cf + C_1g,</mrow>
+                <mrow>\amp \frac{\partial f}{\partial v} = Ce + (C_1 + B)f + B_1g,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-3">\amp \frac{\partial f}{\partial u} = A_1g + (A + B_1)f + Be, \tag{3}</mrow>
+            </md>
+            während die Coordinaten <m>x</m>, <m>y</m>, <m>z</m> den drei partiellen Differentialgleichungen
+            <!-- Original: (4) -->
+            <md>
+                <mrow>\frac{\partial^2}{\partial u^2} \amp = A\frac{\partial}{\partial u} + A_1\frac{\partial}{\partial v} + pE,</mrow>
+                <mrow>\frac{\partial^2}{\partial u\,\partial v} \amp = B\frac{\partial}{\partial u} + B_1\frac{\partial}{\partial v} + pF,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-4">\frac{\partial^2}{\partial v^2} \amp = C\frac{\partial}{\partial u} + C_1\frac{\partial}{\partial v} + pG, \tag{4}</mrow>
+            </md>
+            <!-- page 103 (PDF 107) -->
+            in denen <m>p</m> den entsprechenden Cosinus der Normale bedeutet, und die Gleichungen <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref>, <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> sind die Integrabilitätsbedingungen der Gleichungen <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref>. Bildet man diese Letzteren direct, so erhält man auch
+            <!-- Original: (5) -->
+            <md>
+                <mrow>\amp BB_1 + \frac{\partial B}{\partial u} - \frac{\partial A}{\partial v} - A_1C = fk,</mrow>
+                <mrow>\amp BB_1 + \frac{\partial B_1}{\partial v} - \frac{\partial C_1}{\partial u} - CA_1 = fk,</mrow>
+                <mrow>\amp AB_1 + A_1C_1 + \frac{\partial A_1}{\partial v} - BA_1 - B_1^2 - \frac{\partial B_1}{\partial u} = ek,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-5">\amp C_1B + CA + \frac{\partial C}{\partial u} - B_1C - B_1^2 - \frac{\partial B}{\partial v} = gk, \tag{5}</mrow>
+            </md>
+            in denen <m>k</m> das Krümmungsmass der Fläche bedeutet. Die Gleichungen <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> sind übrigens vermöge der <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> sämmtlich identisch mit der Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref>; es sind zugleich die Relationen, welche die <em>unbeschränkte Integrabilität der 6 Differentialgleichungen erster Ordnung</em> <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> <em>für die Grössen <m>e</m>, <m>f</m>, <m>g</m></em> aussprechen, wie man leicht bestätigen kann.<!-- Original: footnote *) on page 103 --><fn xml:id="voss-1895-fn-integrabilitaet">Die Gleichungen <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> geben zu folgender <em>allgemeinen</em> Bemerkung Veranlassung. Man kann aus ihnen mit Hülfe der <m>A</m>, <m>A_1</m>, <m>B</m>, <m>B_1</m>, <m>C</m>, <m>C_1</m>, <m>E</m>, <m>F</m>, <m>G</m> sofort auch <m>H = eg - f^2</m> also auch <m>e</m>, <m>f</m>, <m>g</m> selbst berechnen. Sind also die Differentialgleichungen <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref> einer Fläche gegeben, so hat man nicht nöthig, die <m>e</m>, <m>f</m>, <m>g</m> aus den Gleichungen <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> durch Integration zu bestimmen. <em>Andererseits liefern die Gleichungen</em> <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> <em>die Möglichkeit, die Bedingungen für die Integrabilität der Gleichungen</em> <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref> <em>aufstellen zu können.</em> <!-- A second paragraph in the original; its displayed formula is set inline, since a footnote holds no display. --> Sie ergeben sich, wenn man, unter Hinzuziehung der beiden nothwendigen Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> die für <m>e</m>, <m>f</m>, <m>g</m> aus <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> folgenden Werthe in die Gleichungen <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> einträgt. Diese Integrabilitätsbedingungen der Gleichungen <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref>, zu denen auch die aus den beiden ersten Gleichungen <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> folgende <m>\dfrac{\partial B + C_1}{\partial u} = \dfrac{\partial A + B_1}{\partial v}</m> gehört, scheinen bisher nicht aufgestellt zu sein.</fn>
+        </p>
+        <p>
+            Ist nun das zu Grunde gelegte Coordinatensystem ein charakteristisches, so müssen die Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> für entgegengesetzt gleiche, von Null verschiedene Werthe von <m>F</m> erfüllt sein. Darnach zerfallen die Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> in die folgenden
+            <!-- Original: (6) -->
+            <md>
+                <mrow>\amp -\frac{\partial G}{\partial u} + B_1G - CE = 0,</mrow>
+                <mrow>\amp -\frac{\partial E}{\partial v} + BE - A_1G = 0,</mrow>
+                <mrow>\amp \frac{\partial \log F}{\partial v} + B - C_1 = 0,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-6">\amp \frac{\partial \log F}{\partial u} + B_1 - A = 0. \tag{6}</mrow>
+            </md>
+            Wird
+            <md>
+                <mrow>H = eg - f^2</mrow>
+            </md>
+            <!-- page 104 (PDF 108) -->
+            gesetzt, so ergiebt sich vermöge der Relationen
+            <md>
+                <mrow>B + C_1 \amp = \frac{\partial \log \sqrt{H}}{\partial v},</mrow>
+                <mrow>B_1 + A \amp = \frac{\partial \log \sqrt{H}}{\partial u}</mrow>
+            </md>
+            aus den beiden letzten Gleichungen <xref ref="voss-1895-eq-s2-6" text="custom">(6)</xref>
+            <!-- Original: (7) -->
+            <md>
+                <mrow>\amp \frac{\partial \log \frac{F}{\sqrt{H}}}{\partial v} + 2B = 0,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-7">\amp \frac{\partial \log \frac{F}{\sqrt{H}}}{\partial u} + 2B_1 = 0. \tag{7}</mrow>
+            </md>
+        </p>
+        <!-- Original: unheaded statement in italic, from "Es sind also die Grössen" to "Function."; the display (8) stands inside it. -->
+        <theorem xml:id="voss-1895-theorem-potential">
+            <statement>
+                <p>
+                    Es sind also die Grössen
+                    <!-- Original: (8) -->
+                    <md>
+                        <mrow>2B \amp = \frac{g\frac{\partial e}{\partial v} - f\frac{\partial g}{\partial u}}{H},</mrow>
+                        <mrow xml:id="voss-1895-eq-s2-8">2B_1 \amp = \frac{e\frac{\partial g}{\partial u} - f\frac{\partial e}{\partial v}}{H} \tag{8}</mrow>
+                    </md>
+                    partielle Differentialquotienten einer bis auf eine Constante bestimmten Function.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Setzt man
+            <!-- Original: (9) -->
+            <md>
+                <mrow>B \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial v},</mrow>
+                <mrow xml:id="voss-1895-eq-s2-9">B_1 \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial u} \tag{9}</mrow>
+            </md>
+            so wird aus <xref ref="voss-1895-eq-s2-7" text="custom">(7)</xref>
+            <!-- Original: (10).  The footnote mark *) stands inside the display, after the formula; the footnote is hung on the words after it. -->
+            <md xml:id="voss-1895-eq-s2-10">
+                F = \varphi\sqrt{H}, \tag{10}
+            </md>
+            wobei<!-- Original: footnote *) on page 104, marked in the display (10) --><fn xml:id="voss-1895-fn-erste-gleichungen-6">Zugleich werden die beiden ersten Gleichungen <xref ref="voss-1895-eq-s2-6" text="custom">(6)</xref> die Form <m>\dfrac{\partial G\sqrt{\varphi}}{\partial u} + C\,E\sqrt{\varphi} = 0</m>, <m>\dfrac{\partial E\sqrt{\varphi}}{\partial v} + A_1G\sqrt{\varphi} = 0</m> annehmen.<!-- The two formulas are a display in the original, set inline here since a footnote holds no display. --></fn> die Integrationsconstante in die Function <m>\varphi</m> hineingezogen ist. Zugleich treten an Stelle der Gleichungen <xref ref="voss-1895-eq-s2-5" text="custom">(5)</xref> die folgenden:
+            <!-- Original: (5a) -->
+            <md>
+                <mrow>\amp BB_1 - A_1C = fk + \frac{\partial^2 \log F}{\partial u\,\partial v},</mrow>
+                <mrow>\amp B_1\frac{\partial \log \frac{F}{B_1}}{\partial u} + A_1\frac{\partial \log FA_1}{\partial v} = ek,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-5a">\amp B\,\frac{\partial \log \frac{F}{B}}{\partial v} + C\,\frac{\partial \log FC}{\partial u} = gk, \tag{5a}</mrow>
+            </md>
+            von denen insbesondere die erste weitere Verwendung finden wird.
+        </p>
+        <!-- page 105 (PDF 109) -->
+        <p>
+            <em>Ein charakteristisches Coordinatensystem kann also an keiner Stelle zu Tangenten der Coordinatenlinien conjugirte Richtungen besitzen.</em> Wäre nämlich <m>F</m> an irgend einer Stelle gleich Null, so würden nach <xref ref="voss-1895-eq-s2-7" text="custom">(7)</xref> auch die beiden partiellen Differentiale daselbst verschwinden, d. h. <m>F</m> wäre überhaupt gleich Null, und die Flächen würden nicht wesentlich von einander verschieden sein.
+        </p>
+        <p>
+            Ebenso kann die <em>eine</em> Schaar der Curven eines solchen Systems <em>nie aus Krümmungslinien gebildet sein.</em> Denn wenn z. B. die Curven <m>v = \text{Const.}</m> auf beiden Flächen Krümmungslinien wären, so müsste zufolge der Differentialgleichung der Krümmungslinien
+            <md>
+                <mrow>du^2(Ef - eF) - (Ge - Eg)\,du\,dv + dv^2(Fg - Gf) = 0</mrow>
+            </md>
+            sowohl <m>Ef - eF</m> als auch <m>Ef + eF</m> gleich Null sein, was nur möglich ist, wenn <m>F</m> selbst gleich Null ist.
+        </p>
+        <p>
+            In Bezug auf ein charakteristisches Coordinatensystem müssen nun die drei Coordinaten jeder der beiden Flächen sämmtlich drei partiellen Differentialgleichungen zweiter Ordnung genügen, welche sich nur dadurch von einander unterscheiden, dass die mittlere Fundamentalgrösse zweiter Ordnung das einemal mit positivem das anderemal mit negativem Zeichen eingesetzt wird.
+        </p>
+        <p>
+            <em>Insbesondere müssen also die drei Coordinaten jeder der beiden Flächen auch der Differentialgleichung</em>
+            <!-- Original: (11) -->
+            <md xml:id="voss-1895-eq-s2-11">
+                \frac{\partial^2}{\partial u\,\partial v} + \frac{1}{2}\frac{\partial \log \varphi}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2}\frac{\partial \log \varphi}{\partial u}\frac{\partial}{\partial v} = p\varphi\sqrt{H} \tag{11}
+            </md>
+            <em>genügen.</em> Anstatt in Bezug auf die zweite Fläche einen Wechsel des Vorzeichens der Wurzelgrösse rechter Hand vorzunehmen, kann man, indem man nöthigenfalls die Richtung der Flächennormale der zweiten Fläche umkehrt, oder dieselbe einer Spiegelung unterwirft, auch beidemale dasselbe Zeichen von <m>\sqrt{H}</m> voraussetzen.
+        </p>
+        <p>
+            Da nun aber
+            <md>
+                <mrow>p\sqrt{H} = \frac{\partial y}{\partial u}\frac{\partial z}{\partial v} - \frac{\partial z}{\partial u}\frac{\partial y}{\partial v} \text{ etc.} \ldots</mrow>
+            </md>
+            so ergiebt sich aus <xref ref="voss-1895-eq-s2-11" text="custom">(11)</xref>
+        </p>
+        <!-- Original: unheaded statement in italic, with the display (12) inside it. -->
+        <theorem xml:id="voss-1895-theorem-gleichungen-12">
+            <statement>
+                <p>
+                    In Bezug auf ein charakteristisches Coordinatensystem genügen die Coordinaten zweier isometrisch auf einander bezogener Flächen denselben drei partiellen Differentialgleichungen, welche aus
+                    <!-- Original: (12) -->
+                    <md xml:id="voss-1895-eq-s2-12">
+                        \frac{\partial}{\partial u}\left(\varphi\frac{\partial x}{\partial v}\right) + \frac{\partial}{\partial v}\left(\varphi\frac{\partial x}{\partial u}\right) = 2\left\{\varphi\frac{\partial y}{\partial u}\cdot\varphi\frac{\partial z}{\partial v} - \varphi\frac{\partial z}{\partial u}\cdot\varphi\frac{\partial y}{\partial v}\right\} \tag{12}
+                    </md>
+                    durch cyklische Vertauschung von <m>x</m>, <m>y</m>, <m>z</m> sich ergeben.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Herr <em>Königs</em> hat neuerdings<!-- Original: footnote *) on page 105, continued on page 106 --><fn xml:id="voss-1895-fn-koenigs"><pubtitle>Comptes Rendus</pubtitle> tome 116, p. 596.<!-- XREF: Comptes Rendus, not in this book --> Dieser Satz ist selbstverständlich nicht dahin zu verstehen, als ob dies nur auf zwei isometrischen Flächen möglich wäre; dagegen dürfte es auf einem Missverständniss beruhen, wenn Herr <em>Stäckel</em> <!-- page 106 (PDF 110): the footnote continues --> (<articletitle>Ueber Abbildungen</articletitle>, diese Annalen Bd. 44, S. 563)<!-- XREF: Mathematische Annalen Bd. 44, not in this book --> denselben auch für zwei beliebig auf einander bezogene Flächen als gültig ansieht. Von solchen Flächen kann der Satz nur unter gewissen Bedingungen gelten, die leicht angebbar sind; im allgemeinen werden die Coefficienten <m>B</m> und <m>B_1</m> für beide Flächen <em>verschiedene</em> Werthe haben.</fn> wieder auf den bekannten Satz
+            <!-- page 106 (PDF 110) -->
+            aufmerksam gemacht, dass zwei isometrische Flächen immer ein gemeinsames conjugirtes Coordinatensystem besitzen, in Bezug auf welches die Coordinaten sämmtlich <em>derselben</em> partiellen Differentialgleichung
+            <md>
+                <mrow>\frac{\partial^2}{\partial u\,\partial v} = B\frac{\partial}{\partial u} + B_1\frac{\partial}{\partial v}</mrow>
+            </md>
+            genügen. Dieses System ist aber nicht immer reell.
+        </p>
+        <p>
+            Dagegen ist das charakteristische Coordinatensystem, in Bezug auf welches die Coordinaten den nur eine einzige Function <m>\varphi</m> enthaltenden Gleichungen <xref ref="voss-1895-eq-s2-12" text="custom">(12)</xref> genügen, immer reell herstellbar.
+        </p>
+        <p>
+            In Bezug auf den Zusammenhang zwischen beiden Anschauungen mag noch bemerkt werden:
+        </p>
+        <!-- Original: unheaded statement in italic. -->
+        <theorem xml:id="voss-1895-theorem-harmonisch">
+            <statement>
+                <p>
+                    Die Richtungen des gemeinsamen conjugirten Coordinatensystems zweier isometrischen Flächen bilden das gemeinsame harmonische Paar zu den beiden reellen oder imaginären Paaren von Richtungslinien der charakteristischen Coordinatensysteme, welche durch den betrachteten Punkt hindurchgehen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die conjugirten Coordinatensysteme auf einer Fläche, welche auf den zu ihr isometrischen Flächen in conjugirte Systeme übergehen, scheinen sich nicht einfach definiren zu lassen; sie sind nämlich durch die Bedingung definirt, dass die Gleichungen <xref ref="voss-1895-eq-s2-6" text="custom">(6)</xref>
+            <md>
+                <mrow>-\frac{\partial G}{\partial u} + B_1G - CE \amp = 0,</mrow>
+                <mrow>-\frac{\partial E}{\partial v} + BE - A_1G \amp = 0,</mrow>
+                <mrow>EG \amp = \Omega</mrow>
+            </md>
+            mehrere gemeinsame Lösungen für die <m>E</m>, <m>G</m> zulassen, was die Existenz complicirter Bedingungen für die <m>e</m>, <m>f</m>, <m>g</m> voraussetzt.
+        </p>
+        <p>
+            Dagegen kann man die charakteristischen Coordinatensysteme auf einer Fläche in folgender Weise definiren:
+        </p>
+        <!-- Original: unheaded definition in italic. -->
+        <definition xml:id="voss-1895-definition-charakteristisch">
+            <statement>
+                <p>
+                    Die charakteristischen Coordinatensysteme auf einer Fläche sind diejenigen, in Bezug auf welche die Coordinaten der partiellen Differentialgleichung <xref ref="voss-1895-eq-s2-11" text="custom">(11)</xref> oder <xref ref="voss-1895-eq-s2-12" text="custom">(12)</xref> genügen.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Ist nämlich diese Gleichung erfüllt, so lehrt die Vergleichung mit den allgemeinen Gleichungen <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref> der Flächentheorie, dass
+            <md>
+                <mrow>F \amp = \varphi\sqrt{H},</mrow>
+                <mrow>B \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial v},</mrow>
+                <mrow>B_1 \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial u}</mrow>
+            </md>
+            <!-- page 107 (PDF 111) -->
+            ist. Dann aber reduciren sich die Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref>, denen die Grössen <m>E</m> und <m>G</m> genügen, auf
+            <md>
+                <mrow>-\frac{\partial G}{\partial u} + B_1G - C\,E \amp = 0,</mrow>
+                <mrow>-\frac{\partial E}{\partial v} + B\,E - A_1G \amp = 0,</mrow>
+            </md>
+            die unter den angegebenen Voraussetzungen mit der Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref> verträglich sein werden. Wird diesen Gleichungen genügt, durch Werthe von <m>E</m> und <m>G</m>, von denen wenigstens <em>einer nicht Null ist</em>, so hat man ein charakteristisches Coordinatensystem. Sind aber die Werthe von <m>E</m> und <m>G</m> beide Null, so ist die Fläche auf das System ihrer <em>Haupttangentencurven</em> bezogen. Dieses Coordinatensystem ist also ein <em>singuläres charakteristisches</em>,<!-- Original: footnote *) on page 107 --><fn xml:id="voss-1895-fn-zweite-art">Eine <em>zweite Art singulärer charakteristischer Coordinatensysteme</em> ist in <xref ref="voss-1895-section-4" text="custom">§ 4</xref> angegeben. Sie werden von den conjugirten Coordinatensystemen mit gleichen Invarianten gebildet, und gehen aus den eigentlichen dadurch hervor, dass die in <m>F</m> enthaltene Constante gleich Null gewählt wird.</fn> in Bezug auf welches der gegebenen Fläche keine zu ihr isometrische und wesentlich von ihr verschiedene entspricht, während zu jedem anderen eine von der gegebenen wesentlich verschiedene Fläche gehört, falls nur <m>F</m> nicht selbst gleich Null war. Hierbei mag daran erinnert werden, dass in Bezug auf die Haupttangentencurven, wie aus den Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> unmittelbar hervorgeht, die Coordinaten der Fläche <em>immer</em> der Differentialgleichung <xref ref="voss-1895-eq-s2-11" text="custom">(11)</xref> genügen.
+        </p>
+        <p>
+            <em>Die Aufgabe, alle zu einer Fläche isometrischen Flächen hinsichtlich ihrer Fundamentalgrössen zu bestimmen, kann man daher als ein Transformationsproblem jener Differentialgleichung in sich selbst bezeichnen, und folgendermassen formuliren:</em>
+        </p>
+        <p>
+            <em>Eine Fläche ist auf ihre Haupttangentencurven bezogen, in Bezug auf welche ihre Coordinaten der Gleichung</em>
+            <!-- Original: (11), printed a second time with the same label -->
+            <md xml:id="voss-1895-eq-s2-11-repeat">
+                \frac{\partial^2}{\partial u\,\partial v} + \frac{1}{2}\frac{\partial \log \varphi}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2}\frac{\partial \log \varphi}{\partial u}\frac{\partial}{\partial v} = p\varphi\sqrt{H} \tag{11}
+            </md>
+            <em>genügen; man soll durch Uebergang zu neuen Variabeln <m>u'</m>, <m>v'</m>, deren Functionaldeterminante</em>
+            <md>
+                <mrow>k = \frac{\partial u'}{\partial u}\frac{\partial v'}{\partial v} - \frac{\partial u'}{\partial v}\frac{\partial v'}{\partial u}</mrow>
+            </md>
+            <em>nicht verschwindet, bewirken, dass jene Differentialgleichung invariant bleibt, also die Gestalt</em>
+            <!-- Original: (12), printed with the label (12) a second time; the next label printed is (14), and no (13) is printed. -->
+            <md xml:id="voss-1895-eq-s2-12-second">
+                \frac{\partial^2}{\partial u'\,\partial v'} + \frac{1}{2}\frac{\partial \log \varphi_1}{\partial v'}\frac{\partial}{\partial u'} + \frac{1}{2}\frac{\partial \log \varphi_1}{\partial u'}\frac{\partial}{\partial v'} = p\varphi_1\sqrt{H_1} \tag{12}
+            </md>
+            <em>annimmt</em>, wo <m>\sqrt{H_1}</m> der Coefficient des entsprechenden Flächenelements ist, der mit <m>\sqrt{H}</m> durch die Gleichung
+            <!-- page 108 (PDF 112) -->
+            <md>
+                <mrow>k\sqrt{H_1} = \sqrt{H}</mrow>
+            </md>
+            zusammenhängt.
+        </p>
+        <p>
+            Es hat keine Schwierigkeit, die Differentialgleichungen für die <m>u'</m>, <m>v'</m> aufzustellen. Setzt man nämlich
+            <!-- Original: (14) -->
+            <md>
+                <mrow>m \amp = \frac{\partial u}{\partial u'}\frac{\partial v}{\partial v'} + \frac{\partial u}{\partial v'}\frac{\partial v}{\partial u'} = \frac{M}{k^2},</mrow>
+                <mrow xml:id="voss-1895-eq-s2-14">M \amp = \frac{\partial u'}{\partial u}\frac{\partial v'}{\partial v} + \frac{\partial u'}{\partial v}\frac{\partial v'}{\partial u} \tag{14}</mrow>
+            </md>
+            so wird
+            <md>
+                <mrow>\frac{\partial}{\partial u'} \amp = \frac{\partial u}{\partial u'}\frac{\partial}{\partial u} + \frac{\partial v}{\partial u'}\frac{\partial}{\partial v},</mrow>
+                <mrow>\frac{\partial^2}{\partial u'\,\partial v'} \amp = \frac{\partial u}{\partial u'}\frac{\partial u}{\partial v'}\frac{\partial^2}{\partial u^2} + m\frac{\partial^2}{\partial u\,\partial v} + \frac{\partial v}{\partial u'}\frac{\partial v}{\partial v'}\frac{\partial^2}{\partial v^2}</mrow>
+                <mrow>\amp \phantom{=}+ \frac{\partial^2 u}{\partial u'\,\partial v'}\frac{\partial}{\partial u} + \frac{\partial^2 v}{\partial u'\,\partial v'}\frac{\partial}{\partial v}.</mrow>
+            </md>
+            Trägt man hier für die zweiten Differentialquotienten der Coordinaten ihre aus <xref ref="voss-1895-eq-s2-4" text="custom">(4)</xref> unter der Voraussetzung <m>E = G = 0</m> folgenden Werthe ein, so ergiebt sich:
+            <!-- Original: (15) -->
+            <md xml:id="voss-1895-eq-s2-15">
+                \frac{\partial^2}{\partial u'\,\partial v'} = P\frac{\partial}{\partial u'} + Q\frac{\partial}{\partial v'} + p\frac{M}{k^2}\varphi\sqrt{H}, \tag{15}
+            </md>
+            wobei zufolge der Gleichungen
+            <!-- Original: (16) -->
+            <md>
+                <mrow>\amp \frac{\partial v}{\partial v'} = \frac{\partial u'}{\partial u}\frac{1}{k}, \qquad \frac{\partial v}{\partial u'} = -\frac{\partial v'}{\partial u}\frac{1}{k},</mrow>
+                <mrow xml:id="voss-1895-eq-s2-16">\amp \frac{\partial u}{\partial u'} = \frac{\partial v'}{\partial v}\frac{1}{k}, \qquad \frac{\partial u}{\partial v'} = -\frac{\partial u'}{\partial v'}\frac{1}{k} \tag{16}</mrow>
+            </md>
+            die Grössen <m>P</m>, <m>Q</m> durch die Gleichungen
+            <!-- Original: (17) -->
+            <md>
+                <mrow>k^2P \amp = -A\,\frac{\partial v'}{\partial v}\frac{\partial u'}{\partial v} + B\,M - C\,\frac{\partial v'}{\partial u}\frac{\partial u'}{\partial u} + \frac{\partial^2 u}{\partial u'\,\partial v'}k^2,</mrow>
+                <mrow xml:id="voss-1895-eq-s2-17">k^2Q \amp = -A_1\frac{\partial v'}{\partial v}\frac{\partial u'}{\partial v} + B_1M - C_1\frac{\partial v'}{\partial u}\frac{\partial u'}{\partial u} + \frac{\partial^2 v}{\partial u'\,\partial v'}k^2 \tag{17}</mrow>
+            </md>
+            bestimmt sind. Setzt man in <xref ref="voss-1895-eq-s2-15" text="custom">(15)</xref> noch
+            <md>
+                <mrow>\frac{\partial}{\partial u} \amp = \frac{\partial u'}{\partial u}\frac{\partial}{\partial u'} + \frac{\partial v'}{\partial u}\frac{\partial}{\partial v'},</mrow>
+                <mrow>\frac{\partial}{\partial v} \amp = \frac{\partial u'}{\partial v}\frac{\partial}{\partial u'} + \frac{\partial v'}{\partial v}\frac{\partial}{\partial v'},</mrow>
+            </md>
+            so sind die zu erfüllenden Gleichungen
+            <!-- Original: (18) -->
+            <md>
+                <mrow>\amp P\frac{\partial u'}{\partial u} + Q\frac{\partial u'}{\partial v} = -\frac{1}{2}\frac{\partial \log \varphi'}{\partial v'} = \phantom{-}\frac{1}{2}k\left[\frac{\partial \log \varphi'}{\partial u}\frac{\partial u'}{\partial v} - \frac{\partial \log \varphi'}{\partial v}\frac{\partial u'}{\partial u}\right],</mrow>
+                <mrow xml:id="voss-1895-eq-s2-18">\amp P\frac{\partial v'}{\partial u} + Q\frac{\partial v'}{\partial v} = -\frac{1}{2}\frac{\partial \log \varphi'}{\partial u'} = -\frac{1}{2}k\left[\frac{\partial \log \varphi'}{\partial u}\frac{\partial v'}{\partial v} - \frac{\partial \log \varphi'}{\partial v}\frac{\partial v'}{\partial u}\right] \tag{18}</mrow>
+            </md>
+            <!-- page 109 (PDF 113) -->
+            während <m>\varphi'</m> durch die Gleichung
+            <md>
+                <mrow>\varphi_1\sqrt{H_1} = \frac{M}{k^2}\varphi\sqrt{H}</mrow>
+            </md>
+            oder
+            <!-- Original: (18), printed a second time; the text below cites this equation as (19). -->
+            <md xml:id="voss-1895-eq-s2-18-second">
+                \varphi_1 = \frac{M}{k} \tag{18}
+            </md>
+            zu bestimmen ist. Setzt man noch
+            <md>
+                <mrow>\frac{\partial^2 u}{\partial u'\,\partial v'} = \frac{\partial}{\partial v'}\left(\frac{\partial u}{\partial u'}\right) = \frac{\partial\, \frac{\partial v'}{\partial v}\frac{1}{k}}{\partial v'},</mrow>
+            </md>
+            so ergiebt sich nach <xref ref="voss-1895-eq-s2-16" text="custom">(16)</xref>
+            <!-- Original: (20).  The denominator of the factor before the bracket is printed with a δ, and the last fraction reads ∂k'/∂u; both kept as printed. -->
+            <md xml:id="voss-1895-eq-s2-20">
+                k^2\frac{\partial^2 u}{\partial u'\,\partial v'} = -\frac{\partial^2 v'}{\partial u\,\partial v}\frac{\partial u'}{\partial v} + \frac{\partial^2 v'}{\partial v^2}\frac{\partial u'}{\partial u} + \frac{\partial v'}{\delta v}\left(\frac{\partial \log k}{\partial u}\frac{\partial u'}{\partial v} - \frac{\partial \log k}{\partial v}\frac{\partial k'}{\partial u}\right). \tag{20}
+            </md>
+            Ferner folgt aus <xref ref="voss-1895-eq-s2-18" text="custom">(18)</xref>
+            <md>
+                <mrow>k^2P \amp = \frac{\partial \log \varphi_1}{\partial u}\frac{\partial u'}{\partial v}\frac{\partial v'}{\partial v} - \frac{1}{2}\frac{\partial \log \varphi_1}{\partial v}M,</mrow>
+                <mrow>k^2Q \amp = \frac{\partial \log \varphi_1}{\partial v}\frac{\partial v'}{\partial u}\frac{\partial u'}{\partial u} - \frac{1}{2}\frac{\partial \log \varphi_1}{\partial u}M.</mrow>
+            </md>
+            Trägt man in der ersten dieser Gleichungen aus <xref ref="voss-1895-eq-s2-18-second" text="custom">(19)</xref><!-- As printed: "(19)"; no (19) is printed, and the value of φ₁ is the second display labelled (18). --> den Werth von <m>\varphi_1</m> ein, setzt man linker Hand in dem Ausdrucke für <m>k^2P</m> <xref ref="voss-1895-eq-s2-17" text="custom">(17)</xref> den aus <xref ref="voss-1895-eq-s2-20" text="custom">(20)</xref> folgenden Werth des zweiten Differentialquotienten von <m>u</m> nach <m>u'</m>, <m>v'</m> ein, und benutzt man endlich die Gleichungen
+            <md>
+                <mrow>B \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial v}, \amp B_1 \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial u},</mrow>
+                <mrow>A \amp = \frac{\partial \log \sqrt{H\varphi}}{\partial u}, \amp C_1 \amp = \frac{\partial \log \sqrt{H\varphi}}{\partial v},</mrow>
+            </md>
+            so ergiebt sich
+            <md>
+                <mrow>\amp -\frac{\partial \log\left(\varphi\sqrt{H\varphi}\,\frac{M}{k^2}\right)}{\partial u}\frac{\partial u'}{\partial v}\frac{\partial v'}{\partial u} - C\frac{\partial v'}{\partial u}\frac{\partial u'}{\partial u} - \frac{\partial^2 v'}{\partial u\,\partial v}\frac{\partial u'}{\partial v} + \frac{\partial^2 v'}{\partial v^2}\frac{\partial u'}{\partial u}</mrow>
+                <mrow>\amp \qquad = \frac{\partial \log k}{\partial v}\left\{\frac{M}{2} + \frac{\partial u'}{\partial u}\frac{\partial v'}{\partial v}\right\} - \frac{1}{2}\frac{\partial M}{\partial v}.</mrow>
+            </md>
+            Giebt man der rechten Seite die Form
+            <md>
+                <mrow>\frac{1}{2}\frac{\partial(k + M)}{\partial v} + M\frac{\partial \log \frac{k}{M}}{\partial v},</mrow>
+            </md>
+            so lässt sich die vorstehende Gleichung in die Form
+            <md>
+                <mrow>-\frac{\partial \log\left(\varphi\sqrt{H\varphi}\,\frac{M}{k^2}\right)}{\partial u}\frac{\partial u'}{\partial v}\frac{\partial v'}{\partial v} - C\frac{\partial v'}{\partial u}\frac{\partial u'}{\partial u} - \frac{\partial}{\partial u}\left(\frac{\partial v'}{\partial v}\frac{\partial u'}{\partial v}\right) = M\frac{\partial \log \frac{k}{M}}{\partial v}</mrow>
+            </md>
+            bringen. Setzt man jetzt
+            <!-- page 110 (PDF 114) -->
+            <md>
+                <mrow>z = \frac{\frac{\partial u'}{\partial u}}{\frac{\partial u'}{\partial v}}, \qquad z' = \frac{\frac{\partial v'}{\partial v}}{\frac{\partial v'}{\partial u}},</mrow>
+            </md>
+            so ergiebt sich nach einfacher Reduction, indem man durch <m>\frac{\partial u'}{\partial v}\frac{\partial v'}{\partial v}</m> dividirt:
+            <!-- Original: (21) -->
+            <md xml:id="voss-1895-eq-s2-21">
+                -\frac{\partial \log\left(\frac{\varphi\sqrt{H\varphi}\,z'}{(1 + zz')\Theta^2}\right)}{\partial u} - C\frac{z}{z'} = \frac{1 + zz'}{z'}\frac{\partial \log \Theta}{\partial v} \tag{21}
+            </md>
+            und durch Vertauschung von <m>u</m> mit <m>v</m>, <m>z</m> mit <m>z'</m>
+            <!-- Original: (21').  The last denominator is printed "du" with an upright d, not ∂; kept as printed. -->
+            <md xml:id="voss-1895-eq-s2-21p">
+                -\frac{\partial \log\left(\frac{\varphi\sqrt{H\varphi}\,z}{(1 + zz')\Theta^2}\right)}{\partial v} - A_1\frac{z'}{z} = \frac{1 + zz'}{z}\frac{\partial \log \Theta}{du}, \tag{21'}
+            </md>
+            wo zur Abkürzung
+            <md>
+                <mrow>\Theta = \frac{zz' - 1}{zz' + 1}</mrow>
+            </md>
+            gesetzt ist. Setzt man noch
+            <md>
+                <mrow>\lambda = \frac{2z'}{1 + zz'}, \quad \mu = \frac{2z}{1 + zz'}, \quad \lambda\mu - 1 = -\Theta^2,</mrow>
+            </md>
+            so erhält man zur Bestimmung von <m>\lambda</m> und <m>\mu</m> die Gleichungen
+            <md>
+                <mrow>\amp \frac{\partial \log \frac{\varphi\sqrt{H\varphi}\,\lambda}{\lambda\mu - 1}}{\partial u} + C\,\frac{\mu}{\lambda} = -\frac{1}{\lambda}\frac{\partial \log(\lambda\mu - 1)}{\partial v},</mrow>
+                <mrow>\amp \frac{\partial \log \frac{\varphi\sqrt{H\varphi}\,\mu}{\lambda\mu - 1}}{\partial v} + A_1\frac{\lambda}{\mu} = -\frac{1}{\mu}\frac{\partial \log(\lambda\mu - 1)}{\partial u}.</mrow>
+            </md>
+            Integrirt man dann noch die Gleichungen
+            <md>
+                <mrow>\frac{\partial u'}{\partial u} - z\frac{\partial u'}{\partial v} = 0, \quad \frac{\partial v'}{\partial v} - z'\frac{\partial v'}{\partial u} = 0</mrow>
+            </md>
+            d. h. bestimmt man die Multiplicatoren <m>m</m>, <m>m_1</m>, welche die Gleichungen
+            <md>
+                <mrow>z\,du + \phantom{z'}dv \amp = m\,du',</mrow>
+                <mrow>du + z'dv \amp = m_1dv'</mrow>
+            </md>
+            zu Identitäten machen, so hat man die Functionen <m>u'</m>, <m>v'</m> gefunden.
+        </p>
+        <p>
+            Um die zuletzt gefundenen Gleichungen auf eine einfachere Form zu bringen, setze man
+            <md>
+                <mrow>S = \varphi\sqrt{H\varphi}, \quad \xi = \frac{S\lambda}{\lambda\mu - 1}, \quad \eta = \frac{S\mu}{\lambda\mu - 1},</mrow>
+                <mrow>1 + \frac{2}{\lambda\mu - 1} = \sqrt{1 + \frac{4\xi\eta}{S^2}} = W,</mrow>
+            </md>
+            so entsteht, wenn man dieselben mit <m>\lambda</m> resp. <m>\mu</m> multiplicirt, und durch <m>\lambda\mu - 1</m> dividirt,
+            <!-- page 111 (PDF 115) -->
+            <md>
+                <mrow>\frac{\partial \xi}{\partial u} + C\eta \amp = \frac{1}{2}S\frac{\partial W}{\partial v},</mrow>
+                <mrow>\frac{\partial \eta}{\partial v} + A_1\xi \amp = \frac{1}{2}S\frac{\partial W}{\partial u}.</mrow>
+            </md>
+            Diese Gleichungen aber sind dieselben, auf welche man durch die Aufgabe geführt wird, die Fundamentalgrössen <m>E</m>, <m>F</m>, <m>G</m> aller zu der gegebenen Fläche isometrischen zu bestimmen. Führt man nämlich in die Gleichungen <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> die Werthe von <m>B</m>, <m>B_1</m>, <m>A</m>, <m>C_1</m> ein und setzt
+            <md>
+                <mrow>EG - F^2 = -H\varphi^2,</mrow>
+            </md>
+            so nehmen dieselben die Gestalt an
+            <md>
+                <mrow>\frac{\partial G\sqrt{\varphi}}{\partial u} + C\,E\sqrt{\varphi} \amp = S\,\frac{\partial \frac{F}{\varphi\sqrt{H}}}{\partial v},</mrow>
+                <mrow>\frac{\partial E\sqrt{\varphi}}{\partial v} + A_1G\sqrt{\varphi} \amp = S\,\frac{\partial \frac{F}{\varphi\sqrt{H}}}{\partial u}</mrow>
+            </md>
+            und gehen vermöge der Substitutionen
+            <md>
+                <mrow>G\sqrt{\varphi} = 2\xi, \qquad E\sqrt{\varphi} = 2\eta,</mrow>
+                <mrow>\frac{F}{\varphi\sqrt{H}} = \sqrt{1 + \frac{4\xi\eta}{S^2}} = W</mrow>
+            </md>
+            in die vorhin angegebenen über, wie übrigens vorauszusehen war.
+        </p>
+        <p>
+            In speciellen Fällen kann natürlich die Lösung der Gleichungen <xref ref="voss-1895-eq-s2-21" text="custom">(21)</xref> sich unmittelbar darbieten. Soll denselben z. B. durch constante Werthe <m>z = \alpha</m>, <m>z' = \beta</m> genügt werden, so folgt sofort aus jenen Gleichungen die Bedingung
+            <md>
+                <mrow>\frac{\partial \log S}{\partial u} + C\frac{\alpha}{\beta} = 0, \qquad \frac{\partial \log S}{\partial v} + A_1\frac{\beta}{\alpha} = 0.</mrow>
+            </md>
+            Dieselbe ist z. B. erfüllt bei den Minimalflächen, deren Bogenelement in Bezug auf die Haupttangentencurven von der Form <m>e(du^2 + dv^2)</m> ist; man erhält hier unmittelbar, indem man <m>\alpha = -\beta</m> setzt, das einfach unendliche System charakteristischer Curven
+            <md>
+                <mrow>u' \amp = \alpha u + \phantom{\alpha}v,</mrow>
+                <mrow>v' \amp = \phantom{\alpha}u - \alpha v.</mrow>
+            </md>
+            Eine besonders einfache Form erhalten die Gleichungen bei den Flächen zweiten Grades, bei denen die Haupttangentencurven zugleich geodätisch, also <m>A_1</m> und <m>C</m> gleich Null sind. Ich gehe nicht darauf ein, da auch hier nur diejenigen einfach unendlich vielen isometrischen Flächen entstehen, die auch sonst als Biegungen der Flächen zweiten Grades bekannt sind.
+        </p>
+    </section>
+
+    <!-- page 112 (PDF 116) -->
+    <!-- Original: § 3. -->
+    <section xml:id="voss-1895-section-3">
+        <title>Charakteristische Coordinatensysteme auf verschiedenen Flächengattungen</title>
+            <p>
+                Während im vorigen Paragraphen die charakteristischen Coordinatensysteme auf einer gegebenen Fläche allgemein durch die invariante Natur einer gewissen partiellen Differentialgleichung zweiter Ordnung definirt wurden, soll jetzt umgekehrt vorausgesetzt werden, dass auf zwei wesentlich verschiedenen isometrisch auf einander bezogenen Flächen ein gemeinsames Coordinatensystem dieser Art durch die Curven <m>u</m>, <m>v</m> gebildet wird. Alsdann entsteht die Frage, <em>welche besonderen Eigenschaften den Flächen zukommen, wenn das Coordinatensystem durch gewisse Eigenschaften ausgezeichnet wird, oder auch welche Eigenschaften das Coordinatensystem aufweist, wenn über die beiden Flächen gewisse Voraussetzungen gemacht werden.</em>
+            </p>
+            <p>
+                Bei derartigen Fragen kann man sich zunächst das zu Grunde gelegte charakteristische System reell denken. Sollen indessen dieselben allgemein sein, so wird man auch complex conjugirte Systeme zulassen müssen. Denn es kann sehr wohl stattfinden, dass gewisse Eigenschaften nur dem <em>einen</em> der beiden möglichen Systeme, welches ja auch imaginär sein kann, zukommen, während sie bei dem anderen keineswegs erfüllt sind.<!-- Original: footnote *) on page 112 --><fn xml:id="voss-1895-fn-beispiele">Vgl. die unter <xref ref="voss-1895-nr-2" text="custom">Nr. 2</xref> gegebenen Beispiele.</fn>
+            </p>
+
+        <!-- Original: Nr. 1. (run-in heading) -->
+        <paragraphs xml:id="voss-1895-nr-1">
+            <title>Nr. 1</title>
+            <p>
+                <em>Die eine Schaar von Curven eines charakteristischen Systems werde von Haupttangentencurven der Fläche gebildet.</em> Besteht diese Schaar aus den Curven <m>v = \text{Const.}</m>, so ist <m>E = 0</m>. Dann folgt aber nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, <xref ref="voss-1895-eq-s2-2" text="custom">(2)</xref> auch <m>A_1 = 0</m>, d. h. diese Haupttangentencurven sind auch geodätisch, mithin geradlinig.
+            </p>
+            <p>
+                Es kann daher nur auf den <em>Regelflächen</em> die eine Schaar der Curven des Systems von Haupttangentencurven gebildet werden. Zugleich erhält man aus den Gleichungen des vorigen Paragraphen unter der Annahme
+                <md>
+                    <mrow>v' = v</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\frac{\partial v'}{\partial u} = 0, \quad \frac{\partial v'}{\partial v} = 1</mrow>
+                </md>
+                zur Bestimmung von <m>u'</m> die Gleichung
+                <md>
+                    <mrow>\frac{\partial}{\partial u}\log\left(\frac{\partial u'}{\partial v}\right) + \frac{\partial}{\partial u}\left(\log \varphi\sqrt{H\varphi}\right) = 0</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\frac{\partial u'}{\partial v} = \varphi V\sqrt{H\varphi}</mrow>
+                </md>
+                wo <m>V</m> nur von <m>v</m> abhängt. Wählt man diese Function gleich Eins, so folgt
+                <!-- page 113 (PDF 117) -->
+                <md>
+                    <mrow>u' = U + \int dv\,\varphi\sqrt{H\varphi}</mrow>
+                </md>
+                wo <m>U</m> eine willkürliche Function von <m>u</m> ist. Diese Gleichung liefert alle diejenigen charakteristischen Systeme der Regelflächen, bei denen die eine Schaar der Coordinatenlinien aus den Erzeugenden <m>v = \text{Const.}</m> gebildet wird; sie entspricht dem Falle, wo die Regelfläche so gebogen wird, dass die Erzeugenden wieder in Erzeugende übergehen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 2. (run-in heading) -->
+        <paragraphs xml:id="voss-1895-nr-2">
+            <title>Nr. 2</title>
+            <p>
+                Herr <em>Bonnet</em><!-- Original: footnote *) on page 113 --><fn xml:id="voss-1895-fn-bonnet-73">Vgl. <em>Bonnet</em> a. a. O. S. 73 u. ff.</fn> hat zuerst diejenigen <em>Flächen</em> untersucht, <em>welche isometrisch sind und in correspondirenden Punkten gleiche Hauptkrümmungshalbmesser besitzen.</em> Bei der Beziehung auf ein charakteristisches Coordinatensystem, für das gleiche <m>E</m> und <m>G</m>, aber entgegengesetzte <m>F</m> vorausgesetzt werden, muss nun
+                <md>
+                    <mrow>\frac{Eg + Ge - 2fF}{H} = \frac{Eg + Ge + 2fF}{H},</mrow>
+                </md>
+                also <m>f</m> gleich Null sein, und umgekehrt sind zwei isometrische Flächen von der <em>Bonnet</em>'schen Eigenschaft dadurch charakterisirt, dass jenes charakteristische Coordinatensystem <em>orthogonal</em> ist.
+            </p>
+            <p>
+                Da aber die Ausdrücke <m>B</m> und <m>B_1</m> partielle Differentialquotienten einer Function sind, so folgt
+                <md>
+                    <mrow>\frac{\partial^2 \log \frac{e}{g}}{\partial u\,\partial v} = 0</mrow>
+                </md>
+                und hieraus:
+            </p>
+            <!-- Original: unheaded statement in italic. -->
+            <theorem xml:id="voss-1895-theorem-bonnet-isotherm">
+                <statement>
+                    <p>
+                        Jenes charakteristische Coordinatensystem zweier isometrischen Flächen von der <em>Bonnet</em>'schen Gattung ist isotherm und orthogonal, und umgekehrt.<!-- The name is spaced (gesperrt) in the italic statement; em turns it upright in the build. -->
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Setzt man jetzt <m>e = g</m>, indem man die Variabeln <m>u</m> und <m>v</m> in geeigneter Weise ändert, so folgt
+                <md>
+                    <mrow>2B = \frac{1}{e}\frac{\partial e}{\partial v}, \quad 2B_1 = \frac{1}{e}\frac{\partial e}{\partial u}<!-- A speck stands between "=" and the fraction; it is not a minus sign. --></mrow>
+                </md>
+                also
+                <md>
+                    <mrow>\varphi = \frac{c}{e} \quad\text{und}\quad \sqrt{H} = e</mrow>
+                </md>
+                wo <m>c</m> eine willkürliche Constante. <em>Hiernach wird die Fundamentalgrösse <m>F</m> gleich der Constanten <m>c</m>.</em>
+            </p>
+            <p>
+                Die Differentialgleichungen für die beiden anderen Fundamentalgrössen <m>E</m> und <m>G</m> werden nun
+                <!-- Original: (1); the numbering of the equations restarts here. -->
+                <md>
+                    <mrow>\amp 2\frac{\partial E}{\partial v} - \left(\frac{E + G}{e}\right)\frac{\partial e}{\partial v} = 0,</mrow>
+                    <mrow xml:id="voss-1895-eq-s3-1">\amp 2\frac{\partial G}{\partial u} - \left(\frac{E + G}{e}\right)\frac{\partial e}{\partial u} = 0. \tag{1}</mrow>
+                </md>
+                <!-- page 114 (PDF 118) -->
+                Unter der Voraussetzung, dass <m>E + G</m> eine Function von <m>e</m> allein ist, lassen sich diese Gleichungen leicht lösen. Setzt man nämlich
+                <md>
+                    <mrow>E + G = e\psi'(e)</mrow>
+                </md>
+                wo <m>\psi'(e)</m> die Derivirte einer Function <m>\psi(e)</m> nach <m>e</m> ist, so wird nach <xref ref="voss-1895-eq-s3-1" text="custom">(1)</xref> durch Integration
+                <md>
+                    <mrow>2E \amp = \psi(e) + 2U,</mrow>
+                    <mrow>2G \amp = \psi(e) + 2V,</mrow>
+                </md>
+                wo <m>U(V)</m> nur von <m>u(v)</m> allein abhängen, und
+                <md>
+                    <mrow>e\psi'(e) = \psi(e) + U + V</mrow>
+                </md>
+                sein muss, also <m>e</m> eine Function von <m>U + V</m> sein wird, deren besondere Natur durch die noch zu betrachtende Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1) § 2</xref> zu bestimmen ist.
+            </p>
+            <p>
+                Hierbei ist nur der Fall ausgeschlossen, wo
+                <md>
+                    <mrow>e\psi'(e) - \psi(e)</mrow>
+                </md>
+                gleich einer Constanten <m>-2c_1</m> oder
+                <md>
+                    <mrow>\psi(e) = 2ae + 2c_1</mrow>
+                </md>
+                ist, unter <m>a</m> eine neue Constante verstanden. Alsdann ergiebt sich aus der soeben erhaltenen Gleichung
+                <md>
+                    <mrow>U \amp = -c_1 + c_2,</mrow>
+                    <mrow>V \amp = -c_1 - c_2</mrow>
+                </md>
+                wo <m>c_2</m> wieder eine Constante, mithin
+                <!-- Original: (2) -->
+                <md>
+                    <mrow>E \amp = ae + c_2,</mrow>
+                    <mrow xml:id="voss-1895-eq-s3-2">G \amp = ae - c_2, \tag{2}</mrow>
+                    <mrow>F \amp = c.</mrow>
+                </md>
+                Und die Differentialgleichung <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref>, welcher <m>e</m> genügen muss, wird jetzt
+                <!-- Original: (3) -->
+                <md xml:id="voss-1895-eq-s3-3">
+                    a^2e^2 - (c_2^2 + c^2) = -\frac{e}{2}\left(\frac{\partial^2 \log e}{\partial u^2} + \frac{\partial^2 \log e}{\partial v^2}\right). \tag{3}
+                </md>
+                Die so erhaltenen Flächen selbst sind wegen
+                <md>
+                    <mrow>E + G = 2ae</mrow>
+                </md>
+                die <em>Flächen mit der mittleren constanten Krümmung <m>a</m>.</em> Da die Gleichung <xref ref="voss-1895-eq-s3-3" text="custom">(3)</xref> nur von der Summe <m>c_2^2 + c^2</m> abhängig ist, so erhält man, wie dies <em>Bonnet</em> übrigens schon bemerkt hat, der auf diese Flächen durch ganz andere Untersuchungen geführt wurde, den Satz, <em>dass zu einem und demselben Längenelemente</em>
+                <md>
+                    <mrow>e(du^2 + dv^2)</mrow>
+                </md>
+                <m>\infty^1</m> <em>Flächenpaare der genannten Art gehören.</em> Und da umgekehrt jede Fläche constanter mittlerer Krümmung nach <em>Bonnet</em> auf <m>\infty^1</m> Arten zu Flächen derselben mittleren Krümmung isometrisch ist, so sind die hier betrachteten Eigenschaften solche, welche <em>allen</em> Flächen mittlerer constanter Krümmung zukommen.
+            </p>
+            <!-- page 115 (PDF 119) -->
+            <p>
+                Die Differentialgleichung <xref ref="voss-1895-eq-s3-3" text="custom">(3)</xref> hat aber noch eine andere Eigenschaft, die hier erwähnt zu werden verdient. <em>Sie geht durch Vertauschung von <m>e</m> mit <m>\frac{1}{e}</m> in sich über, wenn man gleichzeitig die Constanten <m>a</m> und <m>\sqrt{c^2 + c_2^2}</m> unter sich vertauscht.</em> Aus jeder Lösung derselben folgt mithin eine zweite, welche sich auf ein anderes Paar von Flächen constanter mittlerer Krümmung bezieht, welches zu dem ersten nicht isometrisch ist.
+            </p>
+            <p>
+                <em>Diese zweite Fläche entspringt durch Abbildung der ersten vermittelst paralleler Normalen.</em> Aus den Gleichungen <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, welche jetzt die Form annehmen
+                <!-- The middle factor of the first line is printed 1/2, not 1/(2e); kept as printed. -->
+                <md>
+                    <mrow>\frac{\partial^2}{\partial u^2} \amp = \phantom{-}\frac{1}{2e}\frac{\partial e}{\partial u}\frac{\partial}{\partial u} - \frac{1}{2}\frac{\partial e}{\partial v}\frac{\partial}{\partial v} + p(ae + c_2),</mrow>
+                    <mrow>\frac{\partial^2}{\partial u\,\partial v} \amp = \phantom{-}\frac{1}{2e}\frac{\partial e}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2e}\frac{\partial e}{\partial u}\frac{\partial}{\partial v} + pc,</mrow>
+                    <mrow>\frac{\partial^2}{\partial v^2} \amp = -\frac{1}{2e}\frac{\partial e}{\partial u}\frac{\partial}{\partial u} + \frac{1}{2e}\frac{\partial e}{\partial v}\frac{\partial}{\partial v} + p(ae - c_2)</mrow>
+                </md>
+                ergiebt sich nämlich durch geeignete Combination die Gleichung
+                <md>
+                    <mrow>\frac{\partial}{\partial u}\left[\frac{1}{e}\frac{\partial}{\partial u} - \frac{c_2}{ec}\frac{\partial}{\partial v}\right] = \frac{\partial}{\partial v}\left[\frac{1}{e}\frac{\partial}{\partial v} + \frac{c_2}{ec}\frac{\partial}{\partial u}\right]</mrow>
+                </md>
+                welche für alle drei Coordinaten <m>x</m>, <m>y</m>, <m>z</m> erfüllt ist. Man kann daher die Coordinaten <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> einer zweiten, durch parallele Normalen auf die erste bezogenen, Fläche durch die Gleichungen
+                <!-- Original: (4) -->
+                <md>
+                    <mrow>\amp \frac{\sqrt{c^2 + c_2^2}}{c}\frac{\partial \xi}{\partial u} = \frac{1}{e}\left(\frac{\partial x}{\partial v} + \frac{c_2}{c}\frac{\partial x}{\partial u}\right),</mrow>
+                    <mrow xml:id="voss-1895-eq-s3-4">\amp \frac{\sqrt{c^2 + c_2^2}}{c}\frac{\partial \xi}{\partial v} = \frac{1}{e}\left(\frac{\partial x}{\partial u} - \frac{c_2}{c}\frac{\partial x}{\partial v}\right), \tag{4}</mrow>
+                </md>
+                definiren. Das Längenelement dieser neuen Fläche ist
+                <md>
+                    <mrow>d\sigma^2 = \frac{1}{e}(du^2 + dv^2)</mrow>
+                </md>
+                und die entsprechenden Fundamentalgrössen zweiter Ordnung sind
+                <md>
+                    <mrow>E' \amp = \frac{1}{e}\sqrt{c^2 + c_2^2} + \frac{ac_2}{\sqrt{c^2 + c_2^2}},</mrow>
+                    <mrow>F' \amp = \frac{ac}{\sqrt{c^2 + c_2^2}},</mrow>
+                    <mrow>G' \amp = \frac{1}{e}\sqrt{c^2 + c_2^2} - \frac{ac_2}{\sqrt{c^2 + c_2^2}}.</mrow>
+                </md>
+                Das Coordinatensystem, auf welches dieselbe bezogen ist, ist wieder ein charakteristisches, da es isotherm und orthogonal und der Werth von <m>F'</m> einer Constanten gleich ist. Und dass diese Fläche wirklich
+                <!-- page 116 (PDF 120) -->
+                gerade zu denjenigen gehört, welche der obigen Vertauschung entspricht, zeigt sich, wenn man
+                <md>
+                    <mrow>\frac{ac}{\sqrt{c^2 + c_2^2}} = (c), \quad \frac{ac_2}{\sqrt{c^2 + c_2^2}} = (c_2)</mrow>
+                </md>
+                setzt, womit
+                <md>
+                    <mrow>(c)^2 + (c_2)^2 = a^2</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>E' \amp = \frac{\sqrt{c^2 + c_2^2}}{e} + (c_2),</mrow>
+                    <mrow>F' \amp = (c),</mrow>
+                    <mrow>G' \amp = \frac{\sqrt{c^2 + c_2^2}}{e} - (c_2)</mrow>
+                </md>
+                wird.
+            </p>
+            <p>
+                Es mögen nun noch zwei specielle Annahmen folgen.
+            </p>
+            <p>
+                Nimmt man die Constante <m>a</m> gleich <em>Null</em> an, so wird nach <xref ref="voss-1895-eq-s3-2" text="custom">(2)</xref>
+                <md>
+                    <mrow>E = -G = c_2, \quad F = c.</mrow>
+                </md>
+                Umgekehrt erhält man aber auch <em>alle Minimalflächen</em> durch die Annahme <m>E + G = 0</m>. Denn wegen der Gleichheit der Hauptkrümmungshalbmesser zweier isometrischen Minimalflächen muss zunächst <m>f</m> gleich Null, also auch <m>e = g</m> sein, u. s. w.
+            </p>
+            <p>
+                Man hat also den Satz:
+            </p>
+            <!-- Original: unheaded theorem ("den Satz"), in italic. -->
+            <theorem xml:id="voss-1895-theorem-minimal-constant">
+                <statement>
+                    <p>
+                        Die Fundamentalgrössen zweiter Ordnung zweier isometrisch aufeinander bezogenen Minimalflächen in Bezug auf jenes gemeinsame charakteristische Coordinatensystem sind constant.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Nur sind die durch parallele Normalen zugeordneten Flächen nicht mehr durch ein eigentliches charakteristisches System auf einander bezogen, da jetzt nach <xref ref="voss-1895-eq-s3-4" text="custom">(4)</xref> <m>F' = 0</m> wird. Man erkennt sofort, dass diese Flächen hier das constante Krümmungsmass <m>c^2 + c_2^2</m> besitzen, und erhält so die bekannte Abbildung auf die Kugelfläche.
+            </p>
+            <p>
+                Die Eigenschaft, constante Fundamentalgrössen in Bezug auf ein charakteristisches System zu besitzen, ist für die Minimalflächen charakteristisch. Man kann mit Hülfe der Formeln <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, leicht den allgemeinen Satz beweisen:
+            </p>
+            <!-- Original: unheaded theorem ("den allgemeinen Satz"), in italic, with a display inside. -->
+            <theorem xml:id="voss-1895-theorem-minimal-developpabel">
+                <statement>
+                    <p>
+                        Sind die Fundamentalgrössen <m>E</m>, <m>F</m>, <m>G</m> in Bezug auf ein charakteristisches System von der Form
+                        <md>
+                            <mrow>U, \ U_1V_1, \ V,</mrow>
+                        </md>
+                        so ist die Fläche entweder eine Minimalfläche oder eine Developpabele.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Sind nämlich <m>E</m> (<m>G</m>) Functionen von <m>u</m> (<m>v</m>) allein, so kann man, vorausgesetzt, dass keine derselben Null ist, durch geeignete Wahl der Variabeln erreichen, dass
+                <md>
+                    <mrow>E = +1, \qquad G = -1,</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>E = +1, \qquad G = +1</mrow>
+                </md>
+                <!-- page 117 (PDF 121) -->
+                wird. Im ersten Falle ist dann auch nothwendig
+                <md>
+                    <mrow>C = -B_1, \qquad A_1 = -B;</mrow>
+                </md>
+                demnach folgt nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref>
+                <md>
+                    <mrow>fk + \frac{\partial^2 \log F}{\partial u\,\partial v} = 0</mrow>
+                </md>
+                also zufolge der Voraussetzung über <m>F</m>
+                <md>
+                    <mrow>fk = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Ist aber das Krümmungsmass nicht gleich Null, so muss <m>f</m> gleich Null sein. Dann aber kann man bewirken, dass bei geeigneter Aenderung der Variabeln <m>e = g</m> wird. Dabei gehen nun <m>E</m> und <m>G</m> wieder in Functionen von <m>u</m> und <m>v</m> über, und hieraus folgt dann in Rücksicht auf die Gleichungen dieses Paragraphen, dass <m>E + G</m> gleich Null ist.
+            </p>
+            <p>
+                Aber auch im zweiten Falle ist <m>fk</m> gleich Null, womit sich im wesentlichen dieselben Schlüsse ergeben.
+            </p>
+            <p>
+                <em>Auf zwei isometrischen Minimalflächen sind übrigens immer die beiden charakteristischen Coordinatensysteme reell.</em> Wählt man nämlich auf der einen Fläche das System der Haupttangenten zu Curven <m>u</m>, <m>v</m> so ist
+                <md>
+                    <mrow>E = G = 0, \quad f = 0,</mrow>
+                </md>
+                während für die zweite
+                <md>
+                    <mrow>E'g + G'e = 0</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>E'G' - F'^2 = -F^2</mrow>
+                </md>
+                ist. Demzufolge wird die Discriminante der Gleichung <xref ref="voss-1895-eq-s1-3" text="custom">(3)</xref> des <xref ref="voss-1895-section-1" text="custom">§ 1</xref>
+                <md>
+                    <mrow>\Delta = 4(F^2F'^2 - F^4) = 4F^2(F'^2 - F^2) = 4F^2E'G'</mrow>
+                </md>
+                also <em>negativ</em>. Das eine System wird von den winkelhalbirenden Linien des anderen gebildet.<!-- Original: footnote *) on page 117 --><fn xml:id="voss-1895-fn-cosinus">Im allgemeinen wird der Cosinus des Winkels der Tangentenrichtungen des anderen Systems charakteristischer Coordinatenlinien bei den Flächen der <em>Bonnet</em>'schen Gattung gleich <m>\dfrac{E + G}{E - G}</m>.<!-- A display in the original, set inline since a footnote holds no display. --> Er wird also nur dann gleich Null, wenn die Fläche eine Minimalfläche ist. Nur auf diesen sind also die beiden charakteristischen Systeme gleichwerthig.</fn>
+            </p>
+            <p>
+                Macht man zweitens die Annahme <m>c_2 = 0</m>, so erhält man isometrische Flächen constanter mittlerer Krümmung, welche die Eigenschaft haben, sich gleichzeitig mit ihren Krümmungslinien zu entsprechen.<!-- Original: footnote **) on page 117, continued on page 118 --><fn xml:id="voss-1895-fn-minimalcurven">Bei diesen Flächen wird das zweite System charakteristischer Coordinatenlinien von den <em>Minimalcurven</em> gebildet. Soll umgekehrt ein solches aus den Minimallinien einer Fläche gebildet werden, so ist in den Formeln <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref> <m>e = g = 0</m> <!-- page 118 (PDF 122): the footnote continues --> zu setzen. Dann ergiebt sich <m>\dfrac{\partial f}{\partial v} = C_1f</m>, <m>\dfrac{\partial f}{\partial u} = Af</m>, <m>\dfrac{\partial G}{\partial u} = 0</m>, <m>\dfrac{\partial E}{\partial v} = 0</m>, <m>F = f\,\text{const.}</m>,<!-- The formulas of this footnote are displays in the original, set inline since a footnote holds no display. --> also eine Fläche mittlerer constanter Krümmung von der im Text betrachteten speciellen Art.</fn>
+            </p>
+            <!-- page 118 (PDF 122) -->
+            <p>
+                Selbstverständlich werden dabei die Hauptkrümmungshalbmesser unter sich vertauscht, die vermöge der Abbildung durch parallele Normalen entspringende Fläche ist hier von derselben Art, denn es wird
+                <md>
+                    <mrow>E' = \frac{c}{e}, \quad F' = a, \quad G' = \frac{c}{e}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 3. (run-in heading) -->
+        <paragraphs xml:id="voss-1895-nr-3">
+            <title>Nr. 3</title>
+            <p>
+                Man kann die vorstehenden Betrachtungen zum Beweise bekannter Sätze über isometrische Minimalflächen benutzen. Sind überhaupt zwei Flächen durch parallele Normalen aufeinander isometrisch bezogen, so haben sie dasselbe sphärische Bild. Bezeichnet man die Fundamentalgrössen wie früher, das Krümmungsmass mit <m>k</m>, und setzt man
+                <md>
+                    <mrow>Eg + Ge - 2fF = LH, \quad E'g + G'e - 2fF' = L'H,</mrow>
+                </md>
+                so müssen die beiden Längenelemente <m>d\sigma_1</m> und <m>d\sigma_2</m> auf der <em>Gauss</em>'schen Kugel identisch sein.
+            </p>
+            <p>
+                Daher ist
+                <md>
+                    <mrow>\amp L[E\,du^2 + 2F\,du\,dv + G\,dv^2] - k\,ds^2</mrow>
+                    <mrow>\amp \quad = L'[E'du^2 + 2F'du\,dv + G'dv^2] - k\,ds^2</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>LE \amp = L_1E_1,</mrow>
+                    <mrow>LF \amp = L_1F_1,</mrow>
+                    <mrow>LG \amp = L_1G_1.</mrow>
+                </md>
+                Hieraus folgt <m>L^2 = L_1^2</m>. Aber aus <m>L = \pm L'</m> würde folgen, dass die Flächen nicht wesentlich verschieden sind. <em>Zwei isometrische Flächen mit demselben sphärischen Bilde sind also nothwendig Minimalflächen.</em> Bezieht man diese beiden Flächen nun auf eines der gemeinsamen <em>reellen</em> charakteristischen Systeme, so folgt der isotherme und orthogonale Charakter desselben, die Constanz der Fundamentalgrössen
+                <md>
+                    <mrow>E = -G = c_2, \quad F = c</mrow>
+                </md>
+                und für <m>e</m> die Differentialgleichung
+                <md>
+                    <mrow>2e[c^2 + c_2^2] = \frac{\partial^2 \log e}{\partial u^2} + \frac{\partial^2 \log e}{\partial v^2}</mrow>
+                </md>
+                welcher eine <m>\infty^1</m> Schaar von (paarweise einander zugeordneten) isometrischen Minimalflächen entspricht, wenn man
+                <!-- page 119 (PDF 123) -->
+                <md>
+                    <mrow>c \amp = a\cos\alpha,</mrow>
+                    <mrow>c_2 \amp = a\sin\alpha</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>E = -G = a\sin\alpha, \quad F = a\cos\alpha</mrow>
+                </md>
+                setzt. Für <m>\alpha = 0</m> und <m>\alpha = \frac{\pi}{2}</m> folgt also
+                <md>
+                    <mrow>F = a, \quad E \amp = -G = 0,</mrow>
+                    <mrow>F = 0, \quad E \amp = -G = a</mrow>
+                </md>
+                und, wenn man die Coordinaten der entsprechenden Flächen durch <m>x, y, z;\ \xi, \eta, \zeta</m> bezeichnet
+                <md>
+                    <mrow>\frac{\partial^2 x}{\partial u^2} \amp = A\frac{\partial x}{\partial u} + A_1\frac{\partial x}{\partial v},</mrow>
+                    <mrow>\frac{\partial^2 x}{\partial u\,\partial v} \amp = B\frac{\partial x}{\partial u} + B_1\frac{\partial x}{\partial v} + ap,</mrow>
+                    <mrow>\frac{\partial^2 x}{\partial v^2} \amp = C\frac{\partial x}{\partial u} + C_1\frac{\partial x}{\partial v},</mrow>
+                    <mrow>\frac{\partial^2 \xi}{\partial u^2} \amp = A\frac{\partial \xi}{\partial u} + A_1\frac{\partial \xi}{\partial v} + ap,</mrow>
+                    <mrow>\frac{\partial^2 \xi}{\partial u\,\partial v} \amp = B\frac{\partial \xi}{\partial u} + B_1\frac{\partial \xi}{\partial v},</mrow>
+                    <mrow>\frac{\partial^2 \xi}{\partial v^2} \amp = C\frac{\partial \xi}{\partial u} + C_1\frac{\partial \xi}{\partial v} - ap.</mrow>
+                </md>
+                Multiplicirt man die ersten drei Gleichungen mit <m>\cos\alpha</m>, die letzten drei mit <m>\sin\alpha</m>, und addirt, setzt man ferner
+                <md>
+                    <mrow>x\cos\alpha + \xi\sin\alpha \amp = X,</mrow>
+                    <mrow>y\cos\alpha + \eta\sin\alpha \amp = Y,</mrow>
+                    <mrow>z\cos\alpha + \zeta\sin\alpha \amp = Z,</mrow>
+                </md>
+                so wird
+                <md>
+                    <mrow>\frac{\partial^2 X}{\partial u^2} \amp = A\frac{\partial X}{\partial u} + A_1\frac{\partial X}{\partial v} + ap\sin\alpha,</mrow>
+                    <mrow>\frac{\partial^2 X}{\partial u\,\partial v} \amp = B\frac{\partial X}{\partial u} + B_1\frac{\partial X}{\partial v} + ap\cos\alpha,</mrow>
+                    <mrow>\frac{\partial^2 X}{\partial v^2} \amp = C\frac{\partial X}{\partial u} + C_1\frac{\partial X}{\partial v} - ap\sin\alpha</mrow>
+                </md>
+                aus welchen Gleichungen hervorgeht, <em>dass <m>X</m>, <m>Y</m>, <m>Z</m> die Coordinaten irgend einer der isometrischen Minimalflächen sind, welche aus den beiden adjungirten Minimalflächen <m>x</m> und <m>\xi</m> hervorgehen.</em><!-- Original: footnote *) on page 119 --><fn xml:id="voss-1895-fn-darboux">Man vergl. z. B. die Herleitung dieser Sätze bei <em>Darboux</em>, <pubtitle>Théorie générale des surfaces</pubtitle> I, S. 324<ndash/>328, oder auch bei Herrn H. <em>Stahl</em>, <pubtitle>Grundformeln der Flächentheorie</pubtitle> S. 73.</fn>
+            </p>
+        </paragraphs>
+
+        <!-- page 120 (PDF 124) -->
+        <!-- Original: Nr. 4. Flächen constanter positiver Krümmung. (run-in heading, its title in italic) -->
+        <paragraphs xml:id="voss-1895-nr-4">
+            <title>Nr. 4. Flächen constanter positiver Krümmung</title>
+            <p>
+                Sollen auf zwei isometrischen Flächen die <em>Krümmungslinien entsprechende Curven</em> sein, so muss bei der Beziehung auf ein gemeinsames charakteristisches Coordinatensystem
+                <!-- As printed: "Eg = Ge" followed by "gleich Null sein". -->
+                <md>
+                    <mrow>Eg = Ge</mrow>
+                </md>
+                gleich Null sein. Denn die Gleichungen der Krümmungslinien auf den beiden Flächen
+                <md>
+                    <mrow>\amp du^2[Ef - eF] - (Ge - Eg)\,du\,dv + dv^2(Fg - Gf) = 0,</mrow>
+                    <mrow>\amp du^2[Ef + eF] - (Ge - Eg)\,du\,dv - dv^2(Fg + Gf) = 0</mrow>
+                </md>
+                können nur dann übereinstimmen, wenn die folgenden
+                <md>
+                    <mrow>du^2\,Ef - du\,dv(Ge - Eg) - dv^2Gf \amp = 0,</mrow>
+                    <mrow>e\,du^2 - g\,dv^2 \amp = 0</mrow>
+                </md>
+                für dieselben Verhältnisse der <m>du</m>, <m>dv</m> bestehen, da <m>F</m> nicht verschwinden darf, woraus die angegebene Bedingung folgt.
+            </p>
+            <p>
+                Setzt man insbesondere eine Kugel mit dem Radius Eins voraus, auf welche eine Fläche constanter positiver Krümmung isometrisch bezogen ist, so müssen, falls ein charakteristisches Coordinatensystem zu Grunde gelegt wird, die Gleichungen
+                <md>
+                    <mrow>E = e, \quad F = f, \quad G = g</mrow>
+                </md>
+                bestehen. Es gelten demnach zufolge <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, <xref ref="voss-1895-eq-s2-2" text="custom">2</xref> die Gleichungen
+                <md>
+                    <mrow>\amp -\frac{f}{eg}\frac{\partial e}{\partial v} + \frac{\partial \log g}{\partial u} + \frac{\partial \log \frac{f}{\sqrt{eg}}}{\partial u} = 0,</mrow>
+                    <mrow>\amp -\frac{f}{eg}\frac{\partial g}{\partial u} + \frac{\partial \log e}{\partial v} + \frac{\partial \log \frac{f}{\sqrt{eg}}}{\partial v} = 0</mrow>
+                </md>
+                für die Coefficienten des Längenelementes auf der Kugel. Da der Coordinatenwinkel, wie man leicht erkennt, nicht constant sein kann, so möge, um wenigstens einen vielleicht Interesse besitzenden Fall anzudeuten, <m>e</m> gleich <m>g</m> vorausgesetzt werden. Man findet dann
+                <md>
+                    <mrow>\frac{\partial \frac{1}{e}}{\partial v} \amp = \frac{\partial \frac{1}{f}}{\partial u},</mrow>
+                    <mrow>\frac{\partial \frac{1}{e}}{\partial u} \amp = \frac{\partial \frac{1}{f}}{\partial v}</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\frac{1}{e} = F - \Phi, \quad \frac{1}{f} = F + \Phi</mrow>
+                </md>
+                wo <m>F</m> nur von <m>u + v</m>, <m>\Phi</m> nur von <m>u - v</m> abhängig ist. Demnach wird das Längenelement
+                <!-- page 121 (PDF 125) -->
+                <md>
+                    <mrow>ds^2 \amp = \frac{(du^2 + dv^2)(F + \Phi) + 2\,du\,dv\,(F - \Phi)}{F^2 - \Phi^2}</mrow>
+                    <mrow>\amp = \frac{(du + dv)^2F + (du - dv)^2\Phi}{F^2 - \Phi^2}.</mrow>
+                </md>
+                <em>Die Winkelhalbirenden des charakteristischen Systems auf der Kugel sind also orthogonale und isotherme Curven eines Systems, in Bezug auf welches das Längenelement die Form</em>
+                <md>
+                    <mrow>ds^2 = \frac{du'^2 + dv'^2}{U'^2 - V'^2}</mrow>
+                </md>
+                <em>annimmt.</em> Nach Herrn <em>Dini</em><!-- Original: footnote *) on page 121 --><fn xml:id="voss-1895-fn-dini"><em>Dini</em>, Sulla teoria delle superficie, <pubtitle>Ann. di math.</pubtitle> ser. II, IV, p. 186. 1871.</fn> kommt die Aufgabe, der Kugel dieses Bogenelement zu verleihen, überein mit der Aufsuchung derjenigen Minimalflächen, auf denen die Haupttangentencurven aus geodätischen Ellipsen und Hyperbeln bestehen.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 5. Flächen, auf denen ... bestehen. (run-in heading, its title in italic) -->
+        <paragraphs xml:id="voss-1895-nr-5">
+            <title>Nr. 5. Flächen, auf denen beide Schaaren der Curven eines charakteristischen Systems aus geodätischen Linien bestehen</title>
+            <p>
+                Nimmt man der Voraussetzung gemäss
+                <md>
+                    <mrow>C = A_1 = 0</mrow>
+                </md>
+                an, so wird
+                <md>
+                    <mrow>B_1 = \frac{\partial \log \sqrt{\frac{H}{e}}}{\partial u}, \qquad B = \frac{\partial \log \sqrt{\frac{H}{g}}}{\partial v}</mrow>
+                </md>
+                also:
+                <md>
+                    <mrow>\frac{\partial^2 \log \frac{g}{e}}{\partial u\,\partial v} = 0.</mrow>
+                </md>
+                Die Curven bilden also jetzt ein geodätisches isometrisches (aber nicht orthogonales) System. Setzt man demgemäss <m>e = g</m>, so folgt aus den Bedingungen <m>A_1 = C = 0</m>
+                <md>
+                    <mrow>\frac{\partial \sqrt{e}}{\partial u} \amp = \frac{\partial}{\partial v}\left(\frac{f}{\sqrt{e}}\right),</mrow>
+                    <mrow>\frac{\partial \sqrt{e}}{\partial v} \amp = \frac{\partial}{\partial u}\left(\frac{f}{\sqrt{e}}\right)</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\frac{\partial^2 \sqrt{e}}{\partial u^2} = \frac{\partial^2 \sqrt{e}}{\partial v^2}.</mrow>
+                </md>
+                Hieraus ergiebt sich durch Integration
+                <md>
+                    <mrow>e \amp = (\Phi + \Psi)^2 = g,</mrow>
+                    <mrow>f \amp = \Phi^2 - \Psi^2</mrow>
+                </md>
+                wo <m>\Phi</m> nur von <m>u + v</m>, <m>\Psi</m> nur von <m>u - v</m> abhängt. Und zugleich wird die früher mit <m>\varphi</m> bezeichnete Function gleich <m>\frac{e}{H}</m>, also
+                <!-- page 122 (PDF 126) -->
+                <md>
+                    <mrow>F \amp = \frac{ce}{\sqrt{H}},</mrow>
+                    <mrow>E \amp = 2U\sqrt{\Phi\Psi},</mrow>
+                    <mrow>G \amp = 2V\sqrt{\Phi\Psi}.</mrow>
+                </md>
+                Demnach wird
+                <md>
+                    <mrow>H \amp = 4\Phi\Psi(\Phi + \Psi)^2,</mrow>
+                    <mrow>\frac{EG - F^2}{H} \amp = \frac{UV\Phi\Psi - \frac{c^2(\Phi + \Psi)^2}{16\Phi\Psi}}{\Psi\Phi(\Psi + \Phi)^2}</mrow>
+                </md>
+                und für das Bogenelement <m>ds</m> findet man die <em>Liouville</em>'sche Form
+                <md>
+                    <mrow>ds^2 = (\Phi + \Psi)\,[\Phi(du + dv)^2 + \Psi(du - dv)^2].</mrow>
+                </md>
+            </p>
+            <!-- Original: unheaded statement in italic. -->
+            <theorem xml:id="voss-1895-theorem-liouville">
+                <statement>
+                    <p>
+                        Die winkelhalbirenden Curven des charakteristischen Systems bilden also ein Orthogonalsystem, in Bezug auf welches der Fläche die <em>Liouville</em>'sche Form des Bogenelementes zukommt.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Die Functionen <m>u</m>, <m>v</m>, <m>\Phi</m>, <m>\Psi</m><!-- As printed: lower-case u, v (the functions are U, V). --> können nicht beliebig angenommen werden, da noch die Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref> zu erfüllen bleibt. Man kann dieselbe leicht bilden, wenn man von der <em>Liouville</em>'schen Form ausgeht, aber an Stelle der Coordinaten <m>u</m>, <m>v</m> die neuen
+                <md>
+                    <mrow>u' = u + v, \quad v' = u - v</mrow>
+                </md>
+                einführt und nun die Incremente <m>\dfrac{EG - F^2}{H}</m> durch die Coefficienten des isothermen und orthogonalen Längenelements ausdrückt. Hieraus erkennt man auch sofort, dass Flächen der genannten Art existiren, da die entsprechende Differentialgleichung jedenfalls einfache Lösungen besitzt, wenn man <m>U</m> und <m>V</m> als willkürliche Constanten, und etwa auch <m>\Psi</m> constant annimmt. Allerdings erhält man so nur Flächen, welche zu Rotationsflächen isometrisch sind; ob auch allgemeinere Lösungen vorhanden sind, soll hier nicht untersucht werden.<!-- Original: footnote *) on page 122 --><fn xml:id="voss-1895-fn-schaar">Hat man irgend ein System von Functionen <m>U</m>, <m>V</m>, <m>\Phi</m>, <m>\Psi</m> gefunden, welches der Bedingung <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref> genügt, so kann man <m>U</m> und <m>V</m> auch durch <m>U\alpha</m>, <m>\dfrac{V}{\alpha}</m> ersetzen, wo <m>\alpha</m> eine beliebige Constante. Es gehört also zu demselben Längenelemente eine einfach unendliche Schaar von Flächenpaaren.</fn>
+            </p>
+        </paragraphs>
+
+        <!-- Original: Nr. 6. Flächen, bei denen ... gleich sind. (run-in heading, its title in italic) -->
+        <paragraphs xml:id="voss-1895-nr-6">
+            <title>Nr. 6. Flächen, bei denen die Fundamentalgrössen <m>E</m> und <m>G</m> in Bezug auf ein charakteristisches Coordinatensystem unter einander gleich sind</title>
+            <p>
+                Unter der Voraussetzung <m>E = G</m> hat man nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, <xref ref="voss-1895-eq-s2-2" text="custom">2)</xref>
+                <md>
+                    <mrow>\frac{\partial \log E}{\partial u} = B_1 - C; \qquad \frac{\partial \log E}{\partial v} = B - A_1.</mrow>
+                </md>
+            </p>
+            <p>
+                Es sind also auch <m>C</m> und <m>A_1</m> partielle Differentialquotienten einer Function. Setzt man daher
+                <!-- page 123 (PDF 127) -->
+                <md>
+                    <mrow>B_1 \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial u}, \amp B \amp = -\frac{1}{2}\frac{\partial \log \varphi}{\partial v},</mrow>
+                    <mrow>C \amp = \frac{\partial \log \psi}{\partial u}, \amp A_1 \amp = \frac{\partial \log \psi}{\partial v},</mrow>
+                    <mrow>C_1 \amp = \frac{\partial \log \sqrt{H\varphi}}{\partial v}, \amp A \amp = \frac{\partial \log \sqrt{H\varphi}}{\partial u},</mrow>
+                </md>
+                so wird
+                <md>
+                    <mrow>E = G = \frac{c_1}{\psi\sqrt{\varphi}} \qquad F = \varphi\sqrt{H},</mrow>
+                </md>
+                wo <m>c_1</m> eine Constante. Jede Fläche dieser Art lässt sich durch parallele Normalen wieder auf eine Fläche derselben Art abbilden. Aus den Gleichungen des <xref ref="voss-1895-section-2" text="custom">§ 2</xref>
+                <md>
+                    <mrow>\frac{\partial^2 x}{\partial u^2} \amp = \frac{\partial \log \sqrt{H\varphi}}{\partial u}\frac{\partial x}{\partial u} + \frac{\partial \log \psi}{\partial v}\frac{\partial x}{\partial v} + pE,</mrow>
+                    <mrow>\frac{\partial^2 x}{\partial v^2} \amp = \frac{\partial \log \psi}{\partial u}\frac{\partial x}{\partial u} + \frac{\partial \log \sqrt{H\varphi}}{\partial v}\frac{\partial x}{\partial v} + pE</mrow>
+                </md>
+                folgt nämlich
+                <md>
+                    <mrow>\frac{\partial}{\partial u}\left(\frac{\psi}{\sqrt{H\varphi}}\frac{\partial x}{\partial u}\right) = \frac{\partial}{\partial v}\left(\frac{\psi}{\sqrt{H\varphi}}\frac{\partial x}{\partial v}\right),</mrow>
+                </md>
+                so dass man die Coordinaten <m>\xi</m>, <m>\eta</m>, <m>\zeta</m> einer zweiten Fläche durch
+                <md>
+                    <mrow>\frac{\partial \xi}{\partial u} \amp = \frac{\psi}{\sqrt{H\varphi}}\frac{\partial x}{\partial v},</mrow>
+                    <mrow>\frac{\partial \xi}{\partial v} \amp = \frac{\psi}{\sqrt{H\varphi}}\frac{\partial x}{\partial u}</mrow>
+                </md>
+                definiren kann. Man findet für die Grössen
+                <md>
+                    <mrow>[A], [A_1], [B], [B_1], [C], [C_1], [E], [F], [G], [H]</mrow>
+                </md>
+                derselben leicht die Werthe
+                <md>
+                    <mrow>[A] \amp = \phantom{-}\frac{\partial}{\partial u}\log\frac{\psi}{\varphi\sqrt{H}}, \amp [A_1] \amp = -\frac{\partial}{\partial v}\log\sqrt{\varphi},</mrow>
+                    <mrow>[C] \amp = -\frac{\partial}{\partial u}\log\sqrt{\varphi}, \amp [C_1] \amp = \phantom{-}\frac{\partial}{\partial v}\log\frac{\psi}{\varphi\sqrt{H}},</mrow>
+                    <mrow>[B] \amp = \phantom{-}\frac{\partial \log \psi}{\partial v}, \amp [B_1] \amp = \phantom{-}\frac{\partial \log \psi}{\partial u},</mrow>
+                    <mrow>[E] \amp = \psi\sqrt{\varphi} = [G], \amp [F] \amp = c_1\frac{\sqrt{H}}{\psi^2}, \qquad [H] = \frac{\psi^4}{\varphi^2H},</mrow>
+                </md>
+                aus denen hervorgeht, dass wieder <m>[E] = [G]</m> ist und ausserdem die Bedingungen für ein charakteristisches System erfüllt sind.
+            </p>
+            <p>
+                In dem besonderen Falle, wo bei den Flächen der <xref ref="voss-1895-nr-5" text="custom">Nr. 5</xref>
+                <md>
+                    <mrow>U = V = \text{const.}</mrow>
+                </md>
+                gesetzt wird, hat man den hier betrachteten, wo <m>E = G</m> wird. Die Flächen, welche sich unter dieser Voraussetzung durch Abbildung
+                <!-- page 124 (PDF 128) -->
+                vermöge paralleler Normalen ergeben, haben eine bemerkenswerthe Eigenschaft. Da nämlich jetzt
+                <md>
+                    <mrow>\sqrt{\varphi} = \sqrt{\frac{e}{H}} \quad\text{und}\quad \psi = 1</mrow>
+                </md>
+                wird, so folgt
+                <md>
+                    <mrow>\frac{\partial \xi}{\partial u} \amp = \frac{1}{\sqrt{e}}\frac{\partial x}{\partial v},</mrow>
+                    <mrow>\frac{\partial \xi}{\partial v} \amp = \frac{1}{\sqrt{e}}\frac{\partial x}{\partial u},</mrow>
+                </md>
+                mithin werden die Coefficienten <m>e'</m>, <m>f'</m>, <m>q'</m><!-- As printed: q', for g'. --> des Längenelementes dieser Fläche
+                <md>
+                    <mrow>e' = g' = 1, \qquad f' = \frac{f}{e},</mrow>
+                </md>
+                auf derselben entsteht demnach ein charakteristisches <em>äquidistantes</em> Curvensystem.<!-- Original: footnote *) on page 124 --><fn xml:id="voss-1895-fn-aequidistant">Vgl. über äquidistante Curvensysteme meine Bemerkungen: diese Annalen Bd. 19, S. 1, 1881,<!-- XREF: Mathematische Annalen Bd. 19, not in this book --> sowie im Katalog mathematischer Modelle<!-- The second l of "Modelle" is broken and looks like an i. -->, München 1892, S. 16<ndash/>26.</fn>
+            </p>
+            <p>
+                Die unter <xref first="voss-1895-nr-1" last="voss-1895-nr-6" text="custom">Nr. 1 bis 6</xref> angedeuteten Betrachtungen dürften geeignet sein zu zeigen, dass die Benutzung der charakteristischen Coordinatensysteme sich für verschiedene Untersuchungen nützlich erweist. Auf eine nähere Ausführung kann hier nicht eingegangen werden.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="voss-1895-section-4">
+        <title>Kleine Deformationen einer Fläche</title>
+        <p>
+            Es möge jetzt angenommen werden, dass zwei isometrische auf einander bezogene Flächen sich so verhalten, dass die Fundamentalgrössen <m>E'</m>, <m>F'</m>, <m>G'</m> der zweiten von denen der ersten <m>E</m>, <m>F</m>, <m>G</m> um Grössen abweichen, welche gegen Null convergiren können, so dass man die zweite Fläche als eine <em>kleine Deformation</em> der ersten bezeichnen kann. Setzt man demgemäss
+            <md>
+                <mrow>E' \amp = E + \Delta E,</mrow>
+                <mrow>G' \amp = G + \Delta G,</mrow>
+                <mrow>F' \amp = F + \Delta F</mrow>
+            </md>
+            und untersucht man unter dieser Voraussetzung die beiden Discriminanten
+            <md>
+                <mrow>\Delta_1 \amp = E'G + EG' - 2FF' - 2K = \Delta F^2 - \Delta E\Delta G,</mrow>
+                <mrow>\Delta_2 \amp = -(E'G + EG' - 2FF') - 2K = -[4K + \Delta F^2 - \Delta E\Delta G]</mrow>
+            </md>
+            des <xref ref="voss-1895-section-1" text="custom">§ 1</xref>, so ergiebt sich folgendes:
+        </p>
+        <p>
+            Die Grösse
+            <md>
+                <mrow>E'G + EG' - 2FF' = 2K + G\Delta E + E\Delta G - 2F\Delta F</mrow>
+            </md>
+            <!-- page 125 (PDF 129) -->
+            ist bei positivem <m>K</m> für alle genügend kleinen Werthe der <m>\Delta E</m>, <m>\Delta F</m>, <m>\Delta G</m> immer positiv. Mithin ist <m>\Delta_2</m> unter diesen Umständen immer negativ, also <m>\Delta_1</m> positiv. Da nun die Discriminante <m>\Delta_1</m> der Gleichung entspricht, welche ausdrückt, dass die beiden Flächen gleiche Fundamentalgrössen <m>E</m> und <m>G</m> erhalten sollen <mdash/> man bemerke, dass ein Wechsel im Vorzeichen der Normale oder eine Vertauschung der Vorzeichen der sämmtlichen Coordinaten jetzt nicht mehr zulässig ist, da die Stetigkeit der Beziehungen nicht verletzt werden darf, <mdash/> so folgt:
+        </p>
+        <!-- Original: unheaded statement in italic. -->
+        <theorem xml:id="voss-1895-theorem-positiv-klein">
+            <statement>
+                <p>
+                    Bei zwei positiv gekrümmten isometrischen Flächen, von denen die eine eine kleine Deformation der anderen ist, sind in Bezug auf das reelle charakteristische Coordinatensystem immer die Grössen <m>E</m> und <m>G</m> dieselben, dagegen die <m>F</m> entgegengesetzt gleich.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Lässt man nun die Grössen <m>\Delta</m> gegen Null convergiren, so wird das gemeinsame reelle charakteristische Coordinatensystem einer Grenzlage zustreben, für welche die entgegengesetzt gleichen Grössen <m>F</m> gleichfalls gegen Null convergiren müssen, während die Eigenschaft der <m>B</m> und <m>B_1</m>, partielle Differentialquotienten einer Function <m>\varphi</m> zu sein, dabei erhalten bleibt. Man hat also den Satz:
+        </p>
+        <!-- Original: unheaded theorem ("den Satz"), in italic, with the display (1) inside it. -->
+        <theorem xml:id="voss-1895-theorem-grenze-positiv">
+            <statement>
+                <p>
+                    Die Grenze der charakteristischen Coordinatensysteme einer positiv gekrümmten Fläche ist ein reelles conjugirtes Coordinatensystem derselben, in Bezug auf welches ihre drei Coordinaten derselben partiellen Differentialgleichung
+                    <!-- Original: (1); the numbering restarts in § 4.  "l" stands for the logarithm, as printed. -->
+                    <md xml:id="voss-1895-eq-s4-1">
+                        \frac{\partial^2}{\partial u\,\partial v} + \frac{1}{2}\frac{\partial l\varphi}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2}\frac{\partial l\varphi}{\partial u}\frac{\partial}{\partial v} = 0 \tag{1}
+                    </md>
+                    genügen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es sei zweitens <m>K</m> negativ. Dann ist für genügend kleine Werthe der <m>\Delta</m> der Ausdruck <m>E'G + G'E - 2FF'</m> immer negativ, also <m>\Delta_2</m> sicher positiv. Es existirt also immer ein <em>reelles</em> charakteristisches Coordinatensystem, für das die Fundamentalgrössen <m>E</m>, sowie auch <m>G</m> <em>entgegengesetzt</em> gleich sind, während <m>F</m> seinen Werth nicht ändert. Die Grenze dieser Coordinatensysteme wird daher von den <em>Haupttangentencurven</em> der negativ gekrümmten Fläche gebildet, denn die Fundamentalgrössen <m>E</m> und <m>G</m>, welche auf beiden Flächen stets entgegengesetzte gleiche Werthe besitzen, müssen jetzt gegen Null convergiren.
+        </p>
+        <p>
+            Ob auch ein <em>reelles</em> Coordinatensystem der andern Art vorhanden ist, in Bezug auf welches im Grenzfalle die Gleichung <xref ref="voss-1895-eq-s4-1" text="custom">(1)</xref> erfüllt ist, hängt davon ab, ob sich den Grössen <m>\Delta</m> solche Werthe beilegen lassen, dass der Ausdruck
+            <md>
+                <mrow>\Delta F^2 - \Delta E\Delta G</mrow>
+            </md>
+            für genügend kleine Werthe derselben immer positiv bleibt. Man hat also <em>zweierlei kleine Deformationen eines negativ gekrümmten Flächenstückes</em>
+            <!-- page 126 (PDF 130) -->
+            zu unterscheiden. Bei den Deformationen der <em>ersten Art</em> wird die Grenze der zugehörigen charakteristischen Coordinatensysteme immer von den Haupttangentencurven der Fläche gebildet. Bei den Deformationen der <em>zweiten Art</em> kann die Grenze auch von den Curven eines conjugirten Systemes gebildet werden. Handelt es sich um ein Flächenstück, dessen Ausdehnung sich in hinreichender Nähe einer regulären Stelle befindet, so wird man es, wie aus dem Folgenden hervorgeht, immer so einrichten können, dass auch Deformationen der zweiten Art möglich sind.
+        </p>
+        <p>
+            Bei den positiv gekrümmten Flächen sind nur Deformationen der <em>zweiten Art</em> möglich. <mdash/> Die Eigenschaften der besonderen conjugirten Coordinatensysteme auf einer Fläche, welche der Gleichung <xref ref="voss-1895-eq-s4-1" text="custom">(1)</xref> genügen, habe ich zuerst untersucht in meiner Arbeit über die Krümmung der Flächen (diese Annalen Band 39).<!-- XREF: Mathematische Annalen Band 39, not in this book --> Die vorstehenden Betrachtungen führen nun unmittelbar zu einem von Herrn <em>Cosserat</em><!-- Original: footnote *) on page 126 --><fn xml:id="voss-1895-fn-cosserat">Vgl. die reichhaltige Abhandlung von Herrn <em>Cosserat</em>, Sur les congruences des droites et sur la théorie des surfaces, <pubtitle>Ann. de la faculté de Toulouse</pubtitle>, tom. VI, S. 60 (1893).</fn> aufgestellten Satze, den ich in etwas anderer Form so ausspreche:
+        </p>
+        <!-- Original: unheaded theorem (Cosserat's "Satz"), in italic. -->
+        <theorem xml:id="voss-1895-theorem-cosserat">
+            <statement>
+                <p>
+                    Die Bestimmung der sämmtlichen conjugirten Coordinatensysteme mit gleichen Invarianten hängt ab von der Bestimmung der Fundamentalgrössen der infinitesimalen Deformationen der Fläche, einer Quadratur, und der Lösung zweier gewöhnlicher Differentialgleichungen.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Es sei mir gestattet, diesen Satz im Anschluss an das Vorige etwas weiter auszuführen. Dabei soll nicht, wie bisher von kleinen Deformationen gesprochen werden, welche continuirlich in die Identität übergehen, sondern von infinitesimalen Deformationen überhaupt<!-- Original: footnote **) on page 126 --><fn xml:id="voss-1895-fn-weingarten">Auf den merkwürdigen Umstand, dass der Begriff der kleinen Deformation sich nicht immer mit dem der infinitesimalen Deformationen eines Flächenstückes deckt, hat zuerst Herr <em>Weingarten</em> aufmerksam gemacht: Ueber die Deformation einer biegsamen unausdehnsamen Fläche, <pubtitle>Journal</pubtitle> von <em>Kronecker</em> Bd. 100, S. 297 u. 310, (1887).</fn>.
+        </p>
+        <p>
+            Es möge das System der Haupttangentencurven der Betrachtung zu Grunde gelegt werden. Alsdann sind die Grössen <m>E</m> und <m>G</m> gleich Null, und
+            <md>
+                <mrow>B = -\frac{1}{2}\frac{\partial \log \varphi}{\partial v}, \qquad B_1 = -\frac{1}{2}\frac{\partial \log \varphi}{\partial u},</mrow>
+            </md>
+            das Krümmungsmass ist <m>-\frac{F^2}{H}</m>. Bei einer infinitesimalen Deformation gehen nun <m>E</m>, <m>F</m>, <m>G</m> über in
+            <md>
+                <mrow>\varepsilon E', \quad F + \varepsilon F', \quad \varepsilon G',</mrow>
+            </md>
+            wobei <m>\varepsilon</m> als eine unendlich kleine Grösse zu betrachten ist. Aus der nothwendigen Gleichung
+            <!-- page 127 (PDF 131) -->
+            <md>
+                <mrow>-F^2 = \varepsilon^2E'G' - (F + \varepsilon F')^2</mrow>
+            </md>
+            folgt jetzt <m>F' = 0</m>. Mithin müssen die <m>E'</m> <m>G'</m> nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref> den Gleichungen
+            <!-- Original: (2).  The second line prints "BE₁" (for BE'); kept as printed. -->
+            <md>
+                <mrow>\amp -\frac{\partial G'}{\partial u} + B_1G' - CE' = 0,</mrow>
+                <mrow xml:id="voss-1895-eq-s4-2">\amp -\frac{\partial E'}{\partial v} + BE_1 - A_1G' = 0 \tag{2}</mrow>
+            </md>
+            genügen. Setzt man <m>G' = \lambda E'</m>, so folgt aus denselben
+            <md>
+                <mrow>\frac{\partial \log E'}{\partial u} + \frac{\partial \log \lambda}{\partial u} \amp = B_1 - C\lambda^{-1},</mrow>
+                <mrow>\frac{\partial \log E'}{\partial v} \amp = B - A_1\lambda,</mrow>
+            </md>
+            oder zur Bestimmung von <m>\lambda</m> die Gleichung
+            <!-- Original: (3) -->
+            <md xml:id="voss-1895-eq-s4-3">
+                \frac{\partial^2 \log \lambda}{\partial u\,\partial v} + \frac{\partial}{\partial v}(C\lambda^{-1}) - \frac{\partial}{\partial u}(A_1\lambda) = 0. \tag{3}
+            </md>
+            Hat man dieselbe gelöst, so ist <m>E'</m> durch die Quadratur
+            <md>
+                <mrow>\log E' = -\frac{1}{2}\log \varphi - \int\left\{du\left[C\lambda^{-1} - \frac{\partial \log \lambda}{\partial u}\right] + A_1\lambda\,dv\right\}</mrow>
+            </md>
+            und damit auch <m>G'</m> bestimmt. Um nun ein Coordinatensystem der Art <xref ref="voss-1895-eq-s4-1" text="custom">(1)</xref> zu gewinnen, wird man die Gleichung
+            <md>
+                <mrow>2F\,du\,dv = \varepsilon E'du^2 + 2F\,du\,dv + \varepsilon G'dv^2</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>E'du^2 + G'dv^2 = 0</mrow>
+            </md>
+            zu lösen haben. So lange also, wie der Gleichung <xref ref="voss-1895-eq-s4-3" text="custom">(3)</xref> durch eine Function <m>\lambda</m> genügt werden kann, welche für die in Betracht kommenden Werthe von <m>u</m> und <m>v</m> <em>negativ</em> ist, was offenbar in der Umgebung jeder Stelle möglich ist, in der sich <m>C</m> und <m>A_1</m> nicht singulär verhalten, indem man <m>\lambda</m> daselbst einen hinreichend grossen Anfangswerth ertheilt, sind dann auch <m>E'</m> und <m>G'</m> von entgegengesetztem Zeichen, so dass man
+            <md>
+                <mrow>E' = \alpha^2, \qquad G' = -\beta^2</mrow>
+            </md>
+            setzen kann. Hierbei sind reelle Verhältnisse vorausgesetzt; bei imaginären Haupttangentencurven wird ja ohnehin das betreffende Coordinatensystem immer reell. Setzt man nun
+            <!-- Original: (4) -->
+            <md>
+                <mrow>\alpha\,du + \beta\,dv \amp = 2m\,du',</mrow>
+                <mrow xml:id="voss-1895-eq-s4-4">\alpha\,du - \beta\,dv \amp = 2n\,dv', \tag{4}</mrow>
+            </md>
+            wo <m>m</m> und <m>n</m> die integrirenden Divisoren der Differentialausdrücke linker Hand bedeuten, so werden die Curven <m>u'</m>, <m>v'</m> die Grenzlage eines charakteristischen Coordinatensystems bestimmen. Dass in der That in Bezug auf dasselbe die Differentialgleichung <xref ref="voss-1895-eq-s4-1" text="custom">(1)</xref> erfüllt ist, lässt sich folgendermassen nachweisen.
+        </p>
+        <!-- page 128 (PDF 132) -->
+        <p>
+            Aus den Gleichungen <xref ref="voss-1895-eq-s4-2" text="custom">(2)</xref> hat man:
+            <md>
+                <mrow>\frac{C}{\beta^2} \amp = \frac{1}{\alpha^2}\left(\frac{2}{\beta}\frac{\partial \beta}{\partial u} - B_1\right),</mrow>
+                <mrow>\frac{A_1}{\alpha^2} \amp = \frac{1}{\beta^2}\left(\frac{2}{\alpha}\frac{\partial \alpha}{\partial v} - B\right)</mrow>
+            </md>
+            und nach <xref ref="voss-1895-eq-s4-4" text="custom">(4)</xref>
+            <!-- The second line prints u/β where n/β is expected; kept as printed. -->
+            <md>
+                <mrow>\frac{\partial}{\partial u'} \amp = \frac{m}{\alpha}\frac{\partial}{\partial u} + \frac{m}{\beta}\frac{\partial}{\partial v},</mrow>
+                <mrow>\frac{\partial}{\partial v'} \amp = \frac{n}{\alpha}\frac{\partial}{\partial u} - \frac{u}{\beta}\frac{\partial}{\partial v},</mrow>
+            </md>
+            oder
+            <!-- Original: (5) -->
+            <md>
+                <mrow>\frac{1}{m}\frac{\partial}{\partial u'} + \frac{1}{n}\frac{\partial}{\partial v'} \amp = \frac{2}{\alpha}\frac{\partial}{\partial u},</mrow>
+                <mrow xml:id="voss-1895-eq-s4-5">\frac{1}{m}\frac{\partial}{\partial u'} - \frac{1}{n}\frac{\partial}{\partial v'} \amp = \frac{2}{\beta}\frac{\partial}{\partial v}. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Man erhält also durch Bildung der zweiten Differentialquotienten nach den <m>u'</m>, <m>v'</m>
+            <!-- The first bracket has the denominator ∂v₁, as printed. -->
+            <md>
+                <mrow>2\frac{\partial^2}{\partial u'\,\partial v'} \amp = \frac{\partial}{\partial u'}\left[\frac{n}{\alpha}(A + B_1) + \frac{\partial \log \frac{m}{\alpha}}{\partial v_1} - \frac{2n}{\alpha\beta}\frac{\partial \beta}{\partial u} - \frac{n}{\beta}(B + C_1)\right.</mrow>
+                <mrow>\amp \qquad \left. + \frac{\partial \log \frac{m}{\beta}}{\partial v'} + \frac{2n}{\alpha\beta}\frac{\partial \alpha}{\partial v}\right]</mrow>
+                <mrow>\amp \quad + \frac{\partial}{\partial v'}\left[\frac{n}{\alpha}(A + B_1) + \frac{\partial \log \frac{n}{\alpha}}{\partial u'} - \frac{2m}{\alpha\beta}\frac{\partial \beta}{\partial u} + \frac{m}{\beta}(B + C_1)\right.</mrow>
+                <mrow>\amp \qquad \left. + \frac{\partial \log \frac{n}{\beta}}{\partial u'} - \frac{2n}{\alpha\beta}\frac{\partial \alpha}{\partial v}\right].</mrow>
+            </md>
+        </p>
+        <p>
+            Nach den Formeln <xref ref="voss-1895-eq-s2-6" text="custom">(6)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref> wird nun
+            <md>
+                <mrow>\frac{n}{\alpha}(A + B_1) - \frac{n}{\beta}(B + C_1) \amp = \frac{\partial \log \sqrt{H}}{\partial v'},</mrow>
+                <mrow>\frac{m}{\beta}(A + B_1) + \frac{m}{\beta}(B + C_1) \amp = \frac{\partial \log \sqrt{H}}{\partial u'},</mrow>
+            </md>
+            ferner, indem man die Formeln <xref ref="voss-1895-eq-s4-5" text="custom">(5)</xref> auf die Functionen <m>\log \beta</m> und <m>\log \alpha</m> zur Anwendung bringt,
+            <md>
+                <mrow>\frac{2n}{\alpha\beta}\frac{\partial \beta}{\partial u} \amp = \frac{n}{m}\frac{\partial \log \beta}{\partial u'} + \frac{\partial \log \beta}{\partial v'},</mrow>
+                <mrow>\frac{2n}{\alpha\beta}\frac{\partial \alpha}{\partial v} \amp = \frac{n}{m}\frac{\partial \log \alpha}{\partial u'} + \frac{\partial \log \alpha}{\partial v'},</mrow>
+            </md>
+            woraus folgt
+            <!-- page 129 (PDF 133) -->
+            <md>
+                <mrow>\frac{2n}{\alpha\beta}\left(\frac{\partial \beta}{\partial u} - \frac{\partial \alpha}{\partial v}\right) \amp = \frac{n}{m}\frac{\partial \log \frac{\beta}{\alpha}}{\partial u'} + \frac{\partial \log \alpha\beta}{\partial v'},</mrow>
+                <mrow>\frac{2m}{\alpha\beta}\left(\frac{\partial \beta}{\partial u} - \frac{\partial \alpha}{\partial v}\right) \amp = \frac{m}{n}\frac{\partial \log \frac{\beta}{\alpha}}{\partial v'} + \frac{\partial \log \alpha\beta}{\partial u'}.</mrow>
+            </md>
+            Demnach wird
+            <!-- Original: (6) -->
+            <md>
+                <mrow>2\frac{\partial^2}{\partial u'\,\partial v'} \amp = \frac{\partial}{\partial u'}\left[\frac{\partial \log \sqrt{H}}{\partial v'} + \frac{\partial \log \frac{m^2}{\alpha\beta}}{\partial v'} - \frac{n}{m}\frac{\partial \log \frac{\beta}{\alpha}}{\partial u'} - \frac{\partial \log \alpha\beta}{\partial v'}\right]</mrow>
+                <mrow xml:id="voss-1895-eq-s4-6">\amp \quad + \frac{\partial}{\partial v'}\left[\frac{\partial \log \sqrt{H}}{\partial u'} + \frac{\partial \log \frac{m^2}{\alpha\beta}}{\partial u'} - \frac{m}{n}\frac{\partial \log \frac{\beta}{\alpha}}{\partial v'} - \frac{\partial \log \alpha\beta}{\partial u'}\right]. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Da nun die Ausdrücke
+            <!-- Original: (7) -->
+            <md>
+                <mrow>du \amp = \frac{m}{\alpha}du' + \frac{n}{\alpha}dv',</mrow>
+                <mrow xml:id="voss-1895-eq-s4-7">dv \amp = \frac{m}{\beta}du' - \frac{n}{\beta}dv' \tag{7}</mrow>
+            </md>
+            vollständige Differentiale sind, so ist ferner
+            <md>
+                <mrow>\frac{\partial}{\partial v'}\left(\frac{m}{\alpha}\right) \amp = \phantom{-}\frac{\partial}{\partial u'}\left(\frac{n}{\alpha}\right),</mrow>
+                <mrow>\frac{\partial}{\partial v'}\left(\frac{m}{\beta}\right) \amp = -\frac{\partial}{\partial u'}\left(\frac{n}{\beta}\right),</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\frac{\partial m}{\partial v'} - m\frac{\partial \log \alpha}{\partial v'} \amp = \phantom{-}\frac{\partial n}{\partial u'} - n\frac{\partial \log \alpha}{\partial u'},</mrow>
+                <mrow>\frac{\partial m}{\partial v'} - m\frac{\partial \log \beta}{\partial v'} \amp = -\frac{\partial n}{\partial u'} + n\frac{\partial \log \beta}{\partial u'}.</mrow>
+            </md>
+            Hieraus folgt durch Addition und Subtraction
+            <md>
+                <mrow>2\frac{\partial \log m}{\partial v'} - \frac{\partial \log \alpha\beta}{\partial v'} \amp = \frac{n}{m}\frac{\partial \log \frac{\beta}{\alpha}}{\partial u'},</mrow>
+                <mrow>2\frac{\partial \log n}{\partial u'} - \frac{\partial \log \alpha\beta}{\partial u'} \amp = \frac{m}{n}\frac{\partial \log \frac{\beta}{\alpha}}{\partial v'}.</mrow>
+            </md>
+            Demzufolge geht die Gleichung <xref ref="voss-1895-eq-s4-6" text="custom">(6)</xref> über in
+            <md>
+                <mrow>2\frac{\partial^2}{\partial u'\,\partial v'} = \frac{\partial \log \frac{\sqrt{H}}{\alpha\beta}}{\partial v'}\frac{\partial}{\partial u'} + \frac{\partial \log \frac{\sqrt{H}}{\alpha\beta}}{\partial u'}\frac{\partial}{\partial v'},</mrow>
+            </md>
+            oder, wenn man an Stelle der <m>\alpha</m>, <m>\beta</m> jetzt wieder ihre Werthe einführt:
+            <!-- Original: (8) -->
+            <md xml:id="voss-1895-eq-s4-8">
+                \frac{\partial^2}{\partial u'\,\partial v'} = \frac{1}{2}\frac{\partial \log \sqrt{\frac{H}{-E'G'}}}{\partial v'}\frac{\partial}{\partial u'} + \frac{1}{2}\frac{\partial \log \sqrt{\frac{H}{-E'G'}}}{\partial u'}\frac{\partial}{\partial v'}. \tag{8}
+            </md>
+            Dies ist die Gleichung, welche hergeleitet werden sollte.
+        </p>
+        <!-- page 130 (PDF 134) -->
+        <p>
+            Die Grenze eines charakteristischen Coordinatensystems kann man ebenso, wie das System der Haupttangentencurven, nur als ein <em>singuläres</em> System dieser Art bezeichnen, denn es giebt hier keine zweite von der ersten verschiedene Fläche, welche der letzteren isometrisch zugeordnet ist. Dies ergiebt sich auch bei einer näheren Betrachtung der infinitesimal deformirten Fläche. Die Haupttangentencurven der ersteren gehen dabei über in Curven, denen die Fundamentalgrössen <m>\varepsilon E'</m>, <m>\varepsilon G'</m>, <m>F</m> zukommen. In der That genügt also die unendlich wenig deformirte Fläche in Bezug auf das System dieser Curven der Differentialgleichung
+            <md>
+                <mrow>\frac{\partial^2}{\partial u\,\partial v} + \frac{1}{2}\frac{\partial \log \varphi}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2}\frac{\partial \log \varphi}{\partial u}\frac{\partial}{\partial v} = Fp',</mrow>
+            </md>
+            wo <m>F = \sqrt{H}\varphi</m> ist, aber die Fundamentalgrössen <m>\varepsilon E'</m> und <m>\varepsilon G'</m> sind nicht mehr Null, wie für das System auf der ursprünglichen Fläche.
+        </p>
+        <p>
+            Betrachtet man dagegen die Curven <m>u'</m>, <m>v'</m>, so ergiebt sich folgendes. Die zu ihnen gehörigen Fundamentalgrössen der ursprünglichen Fläche <m>[E]</m>, <m>[F]</m>, <m>[G]</m> sind
+            <md>
+                <mrow>[E] \amp = 2F\frac{\partial u}{\partial u'}\frac{\partial v}{\partial u'},</mrow>
+                <mrow>[F] \amp = F\left[\frac{\partial u}{\partial u'}\frac{\partial v}{\partial v'} + \frac{\partial v}{\partial u'}\frac{\partial u}{\partial v'}\right],</mrow>
+                <mrow>[G] \amp = 2F\frac{\partial u}{\partial v'}\frac{\partial v}{\partial v'},</mrow>
+            </md>
+            oder nach <xref ref="voss-1895-eq-s4-7" text="custom">(7)</xref>
+            <md>
+                <mrow>[E] = 2F\frac{m^2}{\alpha\beta}, \quad [F] = 0, \quad [G] = -\frac{2Fn^2}{\alpha\beta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Für die Fundamentalgrössen <m>[E]'</m>, <m>[F]'</m>, <m>[G]'</m> der deformirten Fläche findet man dagegen
+            <md>
+                <mrow>[E]' = \frac{2Fm^2}{\alpha\beta}, \quad [F]' = 2\varepsilon mn, \quad [G]' = -\frac{2Fn^2}{\alpha\beta},</mrow>
+            </md>
+            und zugleich wird
+            <md>
+                <mrow>[H] = H\left(\frac{\partial u}{\partial u'}\frac{\partial v}{\partial v'} - \frac{\partial v}{\partial u'}\frac{\partial u}{\partial v'}\right)^2</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\sqrt{[H]} = 2H\frac{mn}{\alpha\beta}.</mrow>
+            </md>
+        </p>
+        <p>
+            Nach der Formel <xref ref="voss-1895-eq-s4-8" text="custom">(8)</xref> wird aber der Ausdruck <m>\varphi</m> für die Curven <m>u'</m>, <m>v'</m>, welcher ebenso durch <m>[\varphi]</m> bezeichnet werden soll,
+            <md>
+                <mrow>[\varphi] = \frac{\alpha\beta}{\sqrt{H}}.</mrow>
+            </md>
+        </p>
+        <p>
+            In der That ist nun
+            <md>
+                <mrow>[F]' = \varepsilon\sqrt{[H]}\,[\varphi] = 2\varepsilon mn.</mrow>
+            </md>
+            <!-- page 131 (PDF 135) -->
+            Auch hier genügt also die deformirte Fläche in Bezug auf das System der auf ihr liegenden Curven der Gleichung
+            <md>
+                <mrow>\frac{\partial^2}{\partial u'\,\partial v'} + \frac{1}{2}\frac{\partial \log [\varphi]}{\partial v'}\frac{\partial}{\partial u'} + \frac{1}{2}\frac{\partial \log [\varphi]}{\partial u'}\frac{\partial}{\partial v'} = p'\sqrt{[H]}\,[\varphi]\,\varepsilon</mrow>
+            </md>
+            und es ist
+            <md>
+                <mrow>[E]' = [E], \quad [G]' = [G],</mrow>
+            </md>
+            aber <m>[F]'</m> ist nicht Null, wie auf der ursprünglichen Fläche. Umgekehrt hätte man diese letztere Gleichung benutzen können, um die Gleichung
+            <md>
+                <mrow>[\varphi] = \frac{\alpha\beta}{\sqrt{H}}</mrow>
+            </md>
+            zu erkennen und so unmittelbar zu der Gleichung <xref ref="voss-1895-eq-s4-8" text="custom">(8)</xref> zu gelangen.
+        </p>
+        <p xml:id="voss-1895-p-schlussbemerkung">
+            Ich schliesse mit der folgenden Betrachtung. Sind <m>P</m> und <m>P'</m> correspondirende Punkte zweier isometrischen Flächen, deren Normalenrichtungen <em>bestimmt</em> sind, und bringt man die Tangentialebene von <m>P'</m> mit der von <m>P</m> so zur Coincidenz, dass die Berührpunkte, die Normalenrichtungen und die entsprechenden Fortschreitungsrichtungen zusammenfallen, so schneiden sich die beiden Flächen in einer Curve mit Doppelpunkt, dessen reelle oder imaginäre Tangenten den Richtungen desjenigen charakteristischen Coordinatensystems entsprechen, für das
+            <md>
+                <mrow>E = E', \quad G = G', \quad F' = -F</mrow>
+            </md>
+            ist. Bringt man dagegen die Ebenen so zur Deckung, dass die entgegengesetzten Richtungen der Normalen sich vereinigen, so erhält man ebenso die Richtungen der Curven des anderen Systems. Hierin liegt eine neue Definition der charakteristischen Curven vermöge der <em>Indicatricen</em>.
+        </p>
+        <p>
+            Wendet man diese Vorstellung auf eine Flächencalotte <m>C_1</m> an, welche eine infinitesimale Deformation der Flächencalotte <m>C</m> ist, so ergeben sich im ersteren Falle, wo sich auch die Normalen nach der Stetigkeit entsprechen, als Grenzen zwei conjugirte Richtungen auf der Fläche, im zweiten aber die beiden Haupttangenten. Man kann die zweite Deformation auch als die symmetrische der ersten gegen die Tangentialebene ansehen.
+        </p>
+        <p>
+            Dieser Satz findet sich bei <em>Bour</em><!-- Original: footnote *) on page 131 --><fn xml:id="voss-1895-fn-bour"><em>Bour</em>, Sur la déformation des surfaces, <pubtitle>Journal de l'École polytechnique</pubtitle>, Tome XXII, Cah. 39, S. 28, (1862).</fn> in der folgenden Form ausgesprochen:
+        </p>
+        <!-- Original: Bour's statement, quoted in French as an indented paragraph; parts of it in italic. -->
+        <blockquote xml:lang="fr">
+            <p>
+                Si l'on considère une <em>surface appuyée contre un de ses plans tangents supposé fixe; et que, laissant la surface dans cette position</em>, on lui fasse subir une déformation infiniment petite; la surface primitive et sa transformée se couperont suivant deux courbes tangentes à deux diamètres conjugués de l'indicatrice.
+            </p>
+        </blockquote>
+        <!-- page 132 (PDF 136) -->
+        <p>
+            Diese Behauptung von <em>Bour</em> ist mit dem vorigen nur dann in Uebereinstimmung, wenn in dem soeben angegebenen Citate die hervorgehobenen Werthe in geeigneter Weise verstanden werden, also die <em>kleine Deformation eines endlichen Flächenstücks vorliegt, das in der Nähe eines seiner Punkte betrachtet wird.</em> Bei einer infinitesimalen Calotte wird nun, je nachdem man die kleine Deformation durch die symmetrische ersetzt, als Richtung der Schnittlinien entweder das <em>Bour</em>'sche System oder das der Haupttangenten erhalten.
+        </p>
+        <p>
+            Der Fall der Developpabelen, welcher vorhin nicht mit in Betrachtung gezogen ist, vereinigt beide Möglichkeiten. Wird eine Developpabele auf das System ihrer Krümmungslinien bezogen, und entsprechen die Erzeugenden den Curven <m>v = \text{const.}</m>, so ist
+            <md>
+                <mrow>E = 0, \quad F = 0.</mrow>
+            </md>
+            Bei einer infinitesimalen Deformation gehen <m>E</m>, <m>F</m>, <m>G</m> über in
+            <md>
+                <mrow>\varepsilon E', \quad \varepsilon F', \quad G + \varepsilon G'.</mrow>
+            </md>
+            Da aber
+            <md>
+                <mrow>\varepsilon E'(G + \varepsilon G') - \varepsilon^2F'^2</mrow>
+            </md>
+            wieder Null werden muss, so ist bis auf Glieder höherer Ordnung <m>E'</m> gleich Null zu setzen. Die beiden Systeme charakteristischer Richtungen sind daher gegeben durch die Gleichungen
+            <md>
+                <mrow>G\,dv^2 \amp = 2\varepsilon F'\,du\,dv + (G + \varepsilon G')\,dv^2,</mrow>
+                <mrow>2G\,dv^2 + 2\varepsilon F'\,du\,dv + \varepsilon G'\,dv^2 \amp = 0,</mrow>
+            </md>
+            von denen die erste neben <m>dv = 0</m> noch eine im Allgemeinen von dieser verschiedene Richtung liefert, die mit ihr ein conjugirtes System bildet, während die zweite nur <m>dv = 0</m>, d. h. die doppelt gezählte Richtung der Erzeugenden giebt.
+        </p>
+        <!-- Original: place and date, set as the closing line; the place name is spaced (gesperrt). -->
+        <p>
+            <em>Würzburg</em>, im Juli 1894.
+        </p>
+    </section>
 </chapter>
