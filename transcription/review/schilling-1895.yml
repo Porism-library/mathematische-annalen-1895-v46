@@ -1,0 +1,10 @@
+entry: schilling-1895
+decisions:
+  - pdf_page: 71
+    where: "§ 3, title and first sentences: the word \"reducirt-\" (also PDF 72, 74, 76)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"reducirten\"/\"reducirtes\", the usual spelling of the time; in the bold heading and the italic line the c looks like e, so the OCR read \"redueirten\". The OCR text itself has \"reducirtes\" in the plain running text on the same page."
+summary: "The reviewer found nothing. The one finding from the worker's checks (\"reducirtes\" as possible OCR damage) is rejected: the scan prints \"reducirt-\", and the variant \"redueirt-\" comes from the OCR. The transcription is unchanged."

@@ -1,8 +1,133 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hilbert-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 91 (PDF 95) -->
     <title>Ueber die gerade Linie als kürzeste Verbindung zweier Punkte</title>
+    <!-- Byline as printed: "Von David Hilbert in Königsberg i. Pr." -->
     <author>David Hilbert</author>
+
+    <!-- Original: printed between the title and the byline, centred, in small type.  A chapter allows no subtitle, so it is kept as the first paragraph. -->
+    <p xml:id="hilbert-1895-unterzeile">
+        (Aus einem an Herrn F. Klein gerichteten Briefe).
+    </p>
+
+    <!-- The article has no divisions.  Spaced-out (gesperrt) words are written as em. -->
     <p>
-        Not yet transcribed (printed pages 91-96).
+        Nehmen wir die Punkte, die Geraden und die Ebenen als Elemente, so können zur Begründung der Geometrie die folgenden Axiome dienen:
+    </p>
+    <p xml:id="hilbert-1895-axiome-1">
+        1. <em>Die Axiome, welche die Verknüpfung dieser Elemente untereinander betreffen</em>; kurz zusammengefasst, lauten dieselben, wie folgt:
+    </p>
+    <p>
+        Irgend 2 Punkte <m>A</m> und <m>B</m> bestimmen stets eine Gerade <m>a</m>. <mdash/> Irgend 3 nicht auf einer Geraden gelegenen Punkte <m>A</m>, <m>B</m>, <m>C</m> bestimmen eine Ebene <m>\alpha</m>. <mdash/> Wenn 2 Punkte <m>A</m>, <m>B</m> einer Geraden <m>a</m> in einer Ebene <m>\alpha</m> liegen, so liegt die Gerade <m>a</m> vollständig in der Ebene <m>\alpha</m>. <mdash/> Wenn 2 Ebenen <m>\alpha</m>, <m>\beta</m> einen Punkt <m>A</m> gemein haben, so haben sie wenigstens noch einen weiteren Punkt <m>B</m> gemein. <mdash/> Auf jeder Geraden giebt es wenigstens 2 Punkte, in jeder Ebene wenigstens 3, nicht auf einer Geraden gelegene Punkte, und im Raume giebt es wenigstens 4 nicht in einer Ebene gelegene Punkte. <mdash/>
+    </p>
+    <p xml:id="hilbert-1895-axiome-2">
+        2. <em>Die Axiome, durch welche der Begriff der Strecke und der Begriff der Reihenfolge von Punkten einer Geraden eingeführt wird.</em> Diese Axiome sind von M. Pasch<!-- Original: footnote *) on page 91 --><fn xml:id="hilbert-1895-fn-pasch">Vgl. <pubtitle>Vorlesungen über neuere Geometrie</pubtitle>. Teubner 1882.</fn> zuerst aufgestellt und systematisch untersucht worden; dieselben sind im wesentlichen folgende:
+    </p>
+    <p>
+        Zwischen 2 Punkten <m>A</m>, <m>B</m> einer Geraden giebt es stets wenigstens einen dritten Punkt <m>C</m> der Geraden. <mdash/> Unter 3 Punkten einer Geraden giebt es stets einen und nur einen, welcher zwischen den beiden anderen liegt. <mdash/> Wenn <m>A</m>, <m>B</m> auf der Geraden <m>a</m> liegen, so giebt es stets einen Punkt <m>C</m> der nämlichen Geraden <m>a</m>, so dass <m>B</m> zwischen <m>A</m> und <m>C</m> liegt. <mdash/> Irgend 4 Punkte <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> einer Geraden <m>a</m>
+        <!-- page 92 (PDF 96) -->
+        können stets in der Weise angeordnet werden, dass allgemein <m>A_i</m> zwischen <m>A_h</m> und <m>A_k</m> liegt, sobald der Index <m>h</m> kleiner und <m>k</m> grösser als <m>i</m> oder umgekehrt der Index <m>k</m> kleiner und <m>h</m> grösser als <m>i</m> ist. <mdash/> Jede Gerade <m>a</m>, welche in einer Ebene <m>\alpha</m> liegt<!-- No comma is printed after "liegt". --> trennt die Punkte dieser Ebene <m>\alpha</m> in 2 Gebiete von folgender Beschaffenheit: ein jeder Punkt <m>A</m> des einen Gebietes bestimmt mit jedem Punkt <m>A'</m> des anderen Gebietes zusammen eine Strecke <m>AA'</m>, innerhalb welcher ein Punkt der Geraden <m>a</m> liegt; dagegen bestimmen irgend 2 Punkte <m>A</m> und <m>B</m> des nämlichen Gebietes eine Strecke <m>AB</m>, welche keinen Punkt der Geraden <m>a</m> enthält.
+    </p>
+    <p xml:id="hilbert-1895-axiome-3">
+        3. <em>Das Axiom der Stetigkeit</em>, welchem ich folgende Fassung gebe:
+    </p>
+    <p>
+        Wenn <m>A_1, A_2, A_3, \ldots</m> eine unendliche Reihe von Punkten einer Geraden <m>a</m> sind und <m>B</m> ein weiterer Punkt auf <m>a</m> ist, von der Art, dass allgemein <m>A_i</m> zwischen <m>A_h</m> und <m>B</m> liegt, sobald der Index <m>h</m> kleiner als <m>i</m> ist, so giebt es einen Punkt <m>C</m>, welcher folgende Eigenschaft besitzt: sämmtliche Punkte der unendlichen Reihe <m>A_2, A_3, A_4, \ldots</m> liegen zwischen <m>A_1</m> und <m>C</m> und jeder andere Punkt <m>C'</m>, für welchen dies ebenfalls zutrifft, liegt zwischen <m>C</m> und <m>B</m>.
+    </p>
+    <p>
+        Auf diese Axiome lässt sich in vollkommener Strenge die Theorie der harmonischen Punkte gründen, und wenn wir uns derselben in ähnlicher Weise bedienen, wie dies F. Lindemann<!-- Original: footnote *) on page 92 --><fn xml:id="hilbert-1895-fn-lindemann">Vgl. <pubtitle>Vorlesungen über Geometrie</pubtitle> Bd. II. Theil 1, S. 433 u. f.</fn> thut, so gelangen wir zu folgendem Satze:
+    </p>
+    <!-- Original: unheaded statement, set as an ordinary paragraph after "so gelangen wir zu folgendem Satze:"; only its last clause is italic (kept as em).  Marked up as a theorem by the book's standing rule. -->
+    <theorem xml:id="hilbert-1895-satz-abbildung">
+        <statement>
+            <p>
+                Jedem Punkte kann man 3 endliche reelle Zahlen <m>x</m>, <m>y</m>, <m>z</m> und jeder Ebene eine lineare Relation zwischen diesen 3 Zahlen <m>x</m>, <m>y</m>, <m>z</m> zuordnen, derart, dass alle Punkte, für welche die 3 Zahlen <m>x</m>, <m>y</m>, <m>z</m> die lineare Relation erfüllen, in der betreffenden Ebene liegen und dass umgekehrt allen in dieser Ebene gelegenen Punkten Zahlen <m>x</m>, <m>y</m>, <m>z</m> entsprechen, welche der linearen Relation genügen. Werden ferner <m>x</m>, <m>y</m>, <m>z</m> als die rechtwinkligen Coordinaten eines Punktes im gewöhnlichen Euklidischen Raume gedeutet, so entsprechen den Punkten des ursprünglichen Raumes Punkte im Inneren eines gewissen nirgends concaven Körpers des Euklidischen Raumes und umgekehrt entsprechen allen Punkten im Innern dieses nirgends concaven Körpers Punkte unseres ursprünglichen Raumes: <em>unser ursprünglicher Raum ist mithin auf das Innere eines nirgends concaven Körpers des Euklidischen Raumes abgebildet.</em>
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Hierbei ist unter einem nirgends concaven Körper ein Körper von der Beschaffenheit verstanden, dass, wenn man 2 im Inneren des Körpers gelegene Punkte miteinander durch eine Gerade verbindet, der zwischen diesen beiden Punkten gelegene Theil der Geraden ganz
+        <!-- page 93 (PDF 97) -->
+        in das Innere des Körpers fällt. Ich erlaube mir, Sie darauf aufmerksam zu machen, dass diesen hier auftretenden nirgends concaven Körpern auch in den zahlentheoretischen Untersuchungen von H. Minkowski<!-- Original: footnote *) on page 93 --><fn xml:id="hilbert-1895-fn-minkowski">Vgl. <pubtitle>Geometrie der Zahlen</pubtitle>. Teubner 1895.</fn> eine wichtige Rolle zukommt, und dass H. Minkowski für dieselben eine einfache analytische Definition gefunden hat.
+    </p>
+    <p>
+        Wenn umgekehrt im Euklidischen Raume ein beliebiger nirgends concaver Körper gegeben ist, so definirt derselbe eine bestimmte Geometrie, in welcher die genannten Axiome sämmtlich gültig sind: jedem Punkt im Inneren des nirgends concaven Körpers entspricht ein Punkt in jener Geometrie; jeder durch das Innere des Körpers gehenden Geraden und Ebene des Euklidischen Raumes entspricht eine Gerade bezüglich Ebene der allgemeinen Geometrie; den auf der Grenze oder ausserhalb des nirgends concaven Körpers gelegenen Punkten und den ganz ausserhalb des Körpers verlaufenden Geraden und Ebenen des Euklidischen Raumes entsprechen keine Elemente der allgemeinen Geometrie. Der <xref ref="hilbert-1895-satz-abbildung" text="custom">obige Satz</xref> über die Abbildung der Punkte in der allgemeinen Geometrie auf das Innere des nirgends concaven Körpers im Euklidischen Raume drückt somit eine Eigenschaft der Elemente der allgemeinen Geometrie aus, welche inhaltlich mit den <xref ref="hilbert-1895-axiome-1" text="custom">anfangs aufgestellten Axiomen</xref> vollkommen gleichbedeutend ist.
+    </p>
+    <p>
+        Wir definiren nun den Begriff der Länge einer Strecke <m>AB</m> in unserer allgemeinen Geometrie und bezeichnen zu dem Zwecke diejenigen beiden Punkte des Euklidischen Raumes, welche den Punkten <m>A</m> und <m>B</m> des ursprünglichen Raumes entsprechen, ebenfalls mit <m>A</m> und <m>B</m>; wir verlängern dann die Gerade <m>AB</m> im Euklidischen Raume über <m>A</m> und <m>B</m> hinaus, bis dieselbe die Begrenzung des nirgends concaven Körpers in den Punkten <m>X</m> bezüglich <m>Y</m> trifft und bezeichnen allgemein die Euklidische Entfernung zwischen irgend 2 Punkten <m>P</m> und <m>Q</m> des Euklidischen Raumes kurz mit <m>\overline{PQ}</m>; dann heisst der reelle Werth
+        <!-- The arc over AB is printed as a short round arc; written \overset{\frown}{AB} throughout.  The l is printed as an italic l (the logarithm). -->
+        <md xml:id="hilbert-1895-eq-laenge">
+            \overset{\frown}{AB} = l \left\{ \frac{\overline{YA}}{\overline{YB}} \cdot \frac{\overline{XB}}{\overline{XA}} \right\}
+        </md>
+        die <em>Länge</em> der Strecke <m>AB</m> in unserer allgemeinen Geometrie. Wegen
+        <md>
+            \frac{\overline{YA}}{\overline{YB}} \gt 1, \quad \frac{\overline{XB}}{\overline{XA}} \gt 1
+        </md>
+        ist diese Länge stets eine positive Grösse.
+    </p>
+    <p>
+        Es lassen sich leicht die Eigenschaften des Begriffs der Länge aufzählen, welche mit Nothwendigkeit auf einen Ausdruck der angegebenen Art für <m>\overset{\frown}{AB}</m> führen; doch unterlasse ich dies, damit ich durch diesen Brief nicht allzusehr Ihre Aufmerksamkeit ermüde.
+    </p>
+    <!-- page 94 (PDF 98) -->
+    <p>
+        Die <xref ref="hilbert-1895-eq-laenge" text="custom">aufgestellte Formel</xref> für <m>\overset{\frown}{AB}</m> lehrt zugleich, in welcher Weise diese Grösse von der Gestalt des nirgends concaven Körpers abhängt. Halten wir nämlich die Punkte <m>A</m> und <m>B</m> im Inneren des Körpers fest und ändern nur die Begrenzung des Körpers derart, dass der Grenzpunkt <m>X</m> sich nach <m>A</m> hinbewegt und <m>Y</m> sich dem Punkte <m>B</m> nähert, so ist klar, dass jeder der beiden Quotienten
+        <md>
+            \frac{\overline{YA}}{\overline{YB}}, \quad \frac{\overline{XB}}{\overline{XA}}
+        </md>
+        und folglich auch der Werth von <m>\overset{\frown}{AB}</m> sich vergrössert.
+    </p>
+    <p>
+        Es sei jetzt im Inneren des nirgends concaven Körpers ein Dreieck <m>ABC</m> gegeben. Die Ebene <m>\alpha</m> desselben schneidet aus dem Körper ein nirgends concaves Oval aus. Wir denken uns ferner jede der 3 Seiten <m>AB</m>, <m>AC</m>, <m>BC</m> des Dreieckes über beide Endpunkte hinaus verlängert, bis sie die Begrenzung des Ovals bezüglich in den Punkten <m>X</m> und <m>Y</m>, <m>U</m> und <m>V</m>, <m>T</m> und <m>Z</m> schneiden; dann construiren wir die geraden Verbindungslinien <m>UZ</m> und <m>TV</m> und verlängern dieselben bis zu ihrem Durchschnitt <m>W</m>; ihre Schnittpunkte mit der Geraden <m>XY</m> bezeichnen wir mit <m>X'</m> bezüglich <m>Y'</m>. Wir legen nunmehr statt des ursprünglichen nirgends concaven Ovals in der Ebene <m>\alpha</m> das Dreieck <m>UWT</m> zu Grunde und erkennen leicht, dass in der durch dieses Dreieck bestimmten ebenen Geometrie die Längen <m>\overset{\frown}{AC}</m> und <m>\overset{\frown}{BC}</m> die gleichen sind, wie in der ursprünglichen Geometrie, während die Länge der Seite <m>AB</m> durch die vorgenommene Aenderung vergrössert worden ist. Wir bezeichnen
+        <!-- page 95 (PDF 99) -->
+        die neue Länge der Seite <m>AB</m> zum Unterschiede von der ursprünglichen Länge <m>\overset{\frown}{AB}</m> mit <m>\overset{\frown}{\overset{\frown}{AB}}</m>; dann ist <m>\overset{\frown}{\overset{\frown}{AB}} \gt \overset{\frown}{AB}</m>.
+    </p>
+    <!-- Original: unnumbered, unlabelled figure, set in the text on page 94 between "bezeichnen" and "wir mit X'"; moved here, after the paragraph. -->
+    <figure xml:id="hilbert-1895-fig-oval">
+        <caption/>
+        <image source="hilbert-1895-figure-1" width="60%">
+            <description><p>Ein nirgends concaves Oval mit dem Dreieck ABC in seinem Inneren. Die Gerade AB, nach beiden Seiten verlängert, trifft das Oval links in X und rechts in Y; auf ihr liegt D zwischen A und B. Die Gerade AC trifft das Oval links unten in U und rechts in V, die Gerade BC oben in Z und rechts unten in T. Die Geraden UZ und TV sind über das Oval hinaus bis zu ihrem Schnittpunkt W oben rechts verlängert; UZ schneidet XY in X' zwischen X und A, TV schneidet XY in Y' zwischen B und Y. Eine gestrichelte Linie führt von W durch C nach D. U und T sind ausserdem geradlinig verbunden.</p></description>
+        </image>
+    </figure>
+    <p>
+        Es gilt nun für die Längen der Seiten des Dreiecks <m>ABC</m> die einfache Beziehung
+        <md>
+            \overset{\frown}{\overset{\frown}{AB}} = \overset{\frown}{AC} + \overset{\frown}{BC},
+        </md>
+        Zum Beweise verbinden wir <m>W</m> mit <m>C</m> und verlängern diese Gerade bis zum Durchschnitt <m>D</m> mit <m>AB</m>. Nach dem bekannten Satze vom Doppelverhältniss ist dann wegen der perspectiven Lage der beiden Punktreihen <m>X'</m>, <m>A</m>, <m>D</m>, <m>Y'</m> und <m>U</m>, <m>A</m>, <m>C</m>, <m>V</m>
+        <md>
+            \frac{\overline{Y'A}}{\overline{Y'D}}\, \frac{\overline{X'D}}{\overline{X'A}} = \frac{\overline{VA}}{\overline{VC}}\, \frac{\overline{UC}}{\overline{UA}}
+        </md>
+        und wegen der perspectiven Lage der beiden Punktreihen <m>Y'</m>, <m>B</m>, <m>D</m>, <m>X</m><!-- As printed: X without a prime (read at 600 dpi); the display that follows uses X'. --> und <m>T</m>, <m>B</m>, <m>C</m>, <m>Z</m> ist
+        <md>
+            \frac{\overline{X'B}}{\overline{X'D}}\, \frac{\overline{Y'D}}{\overline{Y'B}} = \frac{\overline{ZB}}{\overline{ZC}}\, \frac{\overline{TC}}{\overline{TB}}.
+        </md>
+        Die Multiplication beider Gleichungen ergiebt
+        <md>
+            \frac{\overline{Y'A}}{\overline{Y'B}}\, \frac{\overline{X'B}}{\overline{X'A}} = \frac{\overline{VA}}{\overline{VC}}\, \frac{\overline{UC}}{\overline{UA}} \cdot \frac{\overline{ZB}}{\overline{ZC}}\, \frac{\overline{TC}}{\overline{TB}}
+        </md>
+        und diese neue Gleichung beweist meine Behauptung.
+    </p>
+    <p>
+        Aus obiger Untersuchung erkennen Sie, dass lediglich auf Grund der <xref ref="hilbert-1895-axiome-1" text="custom">zu Anfang meines Briefes aufgezählten Axiome</xref> der allgemeine Satz gilt:
+    </p>
+    <!-- Original: unheaded statement, set in italics as a paragraph of its own.  Marked up as a theorem by the book's standing rule. -->
+    <theorem xml:id="hilbert-1895-satz-dreieck">
+        <statement>
+            <p>
+                In jedem Dreieck ist die Summe zweier Seiten grösser oder gleich der dritten Seite.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Zugleich ist klar, dass der Fall der Gleichheit dann und nur dann vorkommt, wenn die Ebene <m>\alpha</m> aus der Begrenzung des nirgends concaven Körpers zwei <em>gerade</em> Linienstücke <m>UZ</m> und <m>TV</m> ausschneidet. Die letztere Bedingung lässt sich auch ohne Zuhilfenahme des nirgends concaven Körpers ausdrücken. Sind nämlich irgend 2 in einer Ebene <m>\alpha</m> gelegene und in einem Punkte <m>C</m> sich schneidende Geraden <m>a</m> und <m>b</m> der ursprünglichen Geometrie gegeben, so werden im Allgemeinen in jedem der 4 in <m>\alpha</m> um <m>C</m> herum entstehenden ebenen Winkelräume solche gerade Linien vorhanden sein, welche keine der beiden Geraden <m>a</m> und <m>b</m> schneiden; sind jedoch insbesondere in 2 sich gegenüberliegenden ebenen Winkelräumen keine solchen geraden Linien vorhanden, so ist die fragliche Bedingung erfüllt, und <em>es giebt dann stets Dreiecke, für welche die Summe zweier Seiten gleich der dritten ist.</em> In dem betrachteten Falle ist also zwischen gewissen Punkten <m>A</m> und <m>B</m> ein aus 2 geradlinigen Stücken zusammengesetzter
+        <!-- page 96 (PDF 100) -->
+        Weg möglich, deren Gesammtlänge gleich der directen Entfernung der beiden Punkte <m>A</m> und <m>B</m> ist; es lässt sich ohne Schwierigkeit zeigen, dass <em>alle Wege zwischen den beiden Punkten <m>A</m> und <m>B</m> von derselben Eigenschaft sich aus den construirten Wegen zusammensetzen lassen und dass die übrigen Verbindungswege von grösserer Gesammtlänge sind.</em> Die nähere Untersuchung dieser Frage nach den kürzesten Wegen ist leicht ausführbar und bietet ein besonderes Interesse in dem Falle, dass für die Begrenzung des nirgends concaven Körpers ein Tetraeder zu Grunde gelegt wird.
+    </p>
+    <p>
+        Zum Schluss erlaube ich mir, darauf hinzuweisen, dass ich bei der vorstehenden Entwicklung stets den nirgends concaven Körper als ganz im Endlichen gelegen angenommen habe. Wenn jedoch in der durch die ursprünglichen Axiome definirten Geometrie eine Gerade und ein Punkt vorhanden ist von der Eigenschaft, dass durch diesen Punkt zu der Geraden nur eine einzige Parallele möglich ist, so ist jene Annahme nicht gerechtfertigt. Es wird leicht erkannt, welche Abänderungen meine Betrachtung dann zu erfahren hat.
+    </p>
+    <!-- Original: place and date, indented, "Kleinteich" spaced out. -->
+    <p>
+        <em>Kleinteich</em> bei Ostseebad Rauschen, den 14. August 1894.
     </p>
 </chapter>

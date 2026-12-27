@@ -1,0 +1,10 @@
+entry: picard-1895-2
+decisions:
+  - pdf_page: 525
+    where: "art. 1, sentence after display (1): \"En nous bornant au cas général c'est á dire\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed at 300 dpi: the page clearly prints \"genéral\" with no accent on the first e. The transcription set the accent anyway. It now keeps \"genéral\" as printed, with a comment, like \"précedentes\" and \"géometrie\" elsewhere in the entry."
+summary: "The reviewer's one finding was right: the page prints \"genéral\" and the transcription had silently added the accent. It is now kept as printed, with a comment. No other changes."

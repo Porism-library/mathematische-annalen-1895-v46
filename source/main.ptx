@@ -8,6 +8,10 @@
         <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
+            \newcommand{\kzch}[2]{\begin{bmatrix} #1\\ #2\end{bmatrix}}
+            \newcommand{\kzpp}[1]{(\!(#1)\!)}
+            \newcommand{\kzo}[1]{\overset{0}{#1}}
+            \newcommand{\barint}{\mathop{\overline{\int}}\nolimits}
         </macros>
     </docinfo>
 
