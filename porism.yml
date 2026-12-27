@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: mathematische-annalen-1895-v46
+scan: {provider: internet-archive, provider_id: "sim_mathematische-annalen_1895_46", sha256: ea91131485bde2b35136c62aa9b535ffe5ee33923c4a2fbf02b442de51ff97b5}
