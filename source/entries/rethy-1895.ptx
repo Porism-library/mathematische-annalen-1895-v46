@@ -1,8 +1,837 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="rethy-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 249 (PDF 253) -->
     <title>Strahlformen incompressibler reibungsloser Flüssigkeiten</title>
+    <!-- Byline as printed: "von Dr. M. Réthy in Budapest.*)" (the name in small capitals).  The footnote *) on the byline is hung on the first words of the introduction, since PreTeXt allows no footnote in an author. -->
     <author>M. Réthy</author>
-    <p>
-        Not yet transcribed (printed pages 249-272).
-    </p>
+
+    <!-- Typography: italic words are em; personal names printed letter-spaced (Kirchhoff, Auerbach, Josef Beke, Budapest at the end) are em as well.  The run-in Roman articles I.-XIII., XVII., numbered straight through the §§, are paragraphs titled with their numeral.  Equations (1)-(7) are numbered by PreTeXt; the print skips (8), so every label from (9) on is written by hand with \tag.  The decimal point "0·34" is \cdot. -->
+    <introduction>
+        <!-- The subtitle line, printed in small type between the title and the byline; a chapter has no subtitle element, so it is the introduction's first paragraph. -->
+        <p>
+            Auszüglich mitgetheilt aus den Abhandlungen der ung. Akad. der Wissenschaften
+        </p>
+        <p>
+            <!-- Original: footnote *) on the byline "Dr. M. Réthy in Budapest.*)", moved here. -->Im Anschluss<fn xml:id="rethy-1895-fn-1">Die Abhandlung wurde vom Verfasser der math. phys. Classe der ung. Akad. der Wiss. am 11. December 1893 vorgelegt; ist erschienen im ung. Original in dem <q><pubtitle>Ertekezések a Mathematikai Tudományok köréböl</pubtitle></q> 1894, Bd. XV, und erscheint in ausführlicher Uebersetzung in den Berichten aus Ungarn Bd. XII, pag. 144<ndash/>194.</fn> an die Untersuchungen von <em>Kirchhoff</em><fn xml:id="rethy-1895-fn-2"><pubtitle>Math. Phys. Mech.</pubtitle> 1876, pag. 273<ndash/>307.</fn> sollen bei denselben Voraussetzungen neue Specialfälle von wirbelfreien Strahlbildungen incompressibler reibungsloser Flüssigkeiten beschrieben werden. Auch die Bezeichnungen von <em>Kirchhoff</em> halte ich fest; bezeichne also die Coordinaten eines beliebigen Punktes in der Strömungsebene mit <m>x</m>, <m>y</m>, <mdash/> die Componenten der reciproken Geschwindigkeit in diesem Punkt mit <m>\xi</m>, <m>\eta</m>, <mdash/> endlich mit <m>\varphi = \text{const.}</m> und <m>\psi = \text{const.}</m> die Gleichungen der in ihm sich schneidenden Niveau- resp. Strömungslinien; auch sei
+            <md>
+                <mrow xml:id="rethy-1895-eq-1" number="yes">z = x + iy, \quad \zeta = \xi + i\eta, \quad w = \varphi + \psi i,</mrow>
+            </md>
+            wo zwischen <m>z</m>, <m>\zeta</m>, <m>w</m> die Beziehung stattfindet
+            <md>
+                <mrow xml:id="rethy-1895-eq-2" number="yes">\zeta = \frac{dz}{dw}.</mrow>
+            </md>
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="rethy-1895-s1">
+        <title>Strom von endlicher Breite, der Querschnitt des Dammes eine geradlinige Strecke</title>
+
+        <!-- Original: I. -->
+        <paragraphs xml:id="rethy-1895-art-1">
+            <title>I</title>
+            <p>
+                Zwischen den Bildebenen von <m>\zeta</m> und <m>w</m> möge die Gleichung bestehen:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-3" number="yes">\left(\frac{\zeta^2 - 1}{\zeta^2 + 1}\right)^2 = k^2(1 - e^w),</mrow>
+                </md>
+                wo <m>k</m> reell und <m>\gt 1</m> ist. Mittelst dieser Gleichung wird das <m>\zeta</m>-Gebiet
+                <!-- page 250 (PDF 254) -->
+                (<xref ref="rethy-1895-fig-1" text="custom">Fig. 1b</xref>), begrenzt einerseits durch die concentrischen Kreisquadranten (34) und (55) mit Radien <m>= 1</m> resp. <m>= \infty</m>, andererseits durch die unendlichen Strahlentheile (45) und (53), in den kleinsten Theilen ähnlich und bei gewissen Festsetzungen eindeutig abgebildet auf das <m>w</m>-Gebiet
+                <!-- page 251 (PDF 255) -->
+                (Parallelstreifen, <xref ref="rethy-1895-fig-1" text="custom">Fig. 1a</xref>), begrenzt durch die in beiden Richtungen unendlichen Geraden <m>\psi = 0</m> und <m>\psi = \pi</m>; es entsprechen sich die Punkte
+                <!-- One label (4) for both lines; it is written on the first. -->
+                <md>
+                    <mrow xml:id="rethy-1895-eq-4" number="yes">w_1 \amp = -\infty, \amp w_4 \amp = 0, \amp w_3 \amp = +\infty,</mrow>
+                    <mrow>\zeta_1 \amp = -i\left(\frac{1+k}{1-k}\right)^{\frac{1}{2}}, \amp \zeta_4 \amp = +1, \amp \zeta_3 \amp = -i.</mrow>
+                </md>
+            </p>
+            <p>
+                Durch die Gleichung
+                <md>
+                    <mrow>\left(\frac{Z-1}{Z+1}\right)^2 = k^2(1 - e^w)</mrow>
+                </md>
+                wird nämlich das <m>Z</m>-Gebiet (<xref ref="rethy-1895-fig-1" text="custom">Fig. 1c</xref>) begrenzt durch concentrische Halbkreise (34) und (55) mit Radien <m>= 1</m> resp. <m>= \infty</m> und durch die unendlichen Strahlentheile (45) und (53) auf das genannte <m>w</m>-Gebiet conform und eindeutig abgebildet; während durch die Gleichung <m>Z = \zeta^2</m> einem jeden Punkt des Quadranten in <m>\zeta</m> ein einziger Punkt der Halbebene <m>Z</m> zugeordnet wird.
+            </p>
+            <p>
+                Umgekehrt wird einem jeden Punkt des <m>w</m>-Gebietes ein einziger Punkt des <m>\zeta</m>-Gebietes zugeordnet mittelst der Gleichungen
+                <md>
+                    <mrow xml:id="rethy-1895-eq-5" number="yes">u = k\sqrt{1 - e^w}, \qquad \zeta = \sqrt{\frac{1+u}{1-u}},</mrow>
+                </md>
+                (die mit der Gleichung <xref ref="rethy-1895-eq-3" text="custom">(3)</xref> äquivalent sind) wenn wir festsetzen, dass
+                <md>
+                    <mrow>w = -\infty, \quad u = k, \quad \zeta = -i\left(\frac{k+1}{k-1}\right)^{\frac{1}{2}}</mrow>
+                </md>
+                einander zugeordnete Punkte sind; dadurch sind nämlich die Wurzelzeichen in diesen Punkten, daher im ganzen Gebiet eindeutig bestimmt.
+            </p>
+            <p>
+                Die Grenzen des <m>z</m>-Gebietes (<xref ref="rethy-1895-fig-1" text="custom">Fig. 1d</xref>) construiren wir mit Hilfe des aus <xref ref="rethy-1895-eq-2" text="custom">(2)</xref> sich ergebenden Integrals
+                <md>
+                    <mrow>z = \int_1^u \zeta \frac{dw}{du}\, du</mrow>
+                </md>
+                d. i. (zufolge <xref ref="rethy-1895-eq-5" text="custom">(5)</xref>) aus
+                <md>
+                    <mrow xml:id="rethy-1895-eq-6" number="yes">z = 2\int_1^u \frac{u^2 + u}{u^2 - k^2}\, \frac{du}{\sqrt{1 - u^2}},</mrow>
+                </md>
+                wo demnach dem Anfangspunkt <m>z = 0</m> der an der Grenze gelegene Punkt <m>u = 1</m> des <m>u</m>-Gebietes zugeordnet ist; hier ist <m>\zeta = \infty</m>, also die Geschwindigkeit <m>= 0</m>.
+            </p>
+            <p>
+                Die Ausführung der Rechnungen ergiebt das folgende Resultat:
+            </p>
+            <p>
+                Die Flüssigkeit strömt (<xref ref="rethy-1895-fig-1" text="custom">Fig. 1d</xref>)<fn xml:id="rethy-1895-fn-3">Die Construction der Strömungslinien in den Figuren 1<ndash/>8 wurde (mit Ausnahme der <xref ref="rethy-1895-fig-6" text="custom">Fig. 6</xref>) von Herrn Ingenieur <em>Josef Beke</em> in Budapest nach grafischer Methode ausgeführt, für welche Freundlichkeit ich ihm auch hier meinen verbindlichsten Dank ausspreche. Die übrigen Figuren (auch <xref ref="rethy-1895-fig-6" text="custom">Fig. 6</xref>) sind nur als Skizzen zu betrachten, die zur Illustration des Textes dienen sollen.</fn> aus der Unendlichkeit zwischen
+                <!-- page 252 (PDF 256) -->
+                zwei der <m>y</m>-Axe parallelen Ufern in Richtung der negativen <m>y</m>-Axe mit der Geschwindigkeit <m>\left(\frac{k-1}{k+1}\right)^{\frac{1}{2}}</m>; die Breite des Canals ist <m>\pi\left(\frac{k+1}{k-1}\right)^{\frac{1}{2}}</m>.
+            </p>
+            <p>
+                Das eine Ufer ist eine zur <m>y</m>-Axe parallele in beiden Richtungen unendliche Gerade. Das andere Ufer wird von den Schenkeln eines rechten Winkels gebildet: der eine Schenkel ist die ganze positive <m>y</m>-Axe, der zweite die von <m>x = 0</m> an bis <m>x = x_4</m> reichende Strecke der positiven Axe, die als ein Damm aufgefasst werden kann. Die Flüssigkeit strömt hier durch eine Oeffnung von der Breite
+                <md>
+                    <mrow>x_1 - x_4 = \pi + \frac{2}{(k^2 - 1)^{\frac{1}{2}}} \operatorname{arc\,cos} \frac{1}{k}</mrow>
+                </md>
+                in ruhende Flüssigkeit, und bildet einen Halbstrahl, dessen Breite im Unendlichen <m>= \pi</m> ist. Bezeichnet man demnach die Breiten des Canals, der Oeffnung und dieses Strahls im Unendlichen mit <m>c</m>, <m>n</m>, <m>s</m>, so hat man
+                <md>
+                    <mrow xml:id="rethy-1895-eq-7" number="yes">c : n : s = \left(\frac{k+1}{k-1}\right)^{\frac{1}{2}} : \left(1 + \frac{2 \operatorname{arc\,cos} \frac{1}{k}}{\pi (k^2 - 1)^{\frac{1}{2}}}\right) : 1.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Grösse <m>k</m> bestimmt das Verhältniss der Canalbreite zur Oeffnung, wie auch umgekehrt dieses Verhältniss die Grösse <m>k</m> bestimmt. Die Formel <xref ref="rethy-1895-eq-7" text="custom">(7)</xref> steht aber in Widerspruch mit einem von Herrn F. <em>Auerbach</em> ohne Beweis aufgestellten Zusammenhang, nach welchem sogar in einem (sub <xref ref="rethy-1895-art-11" text="custom">XI</xref>, pag. 15<!-- "pag. 15" is not a page of this volume (the article's art. XI is on p. 263); kept as printed. --> zu beschreibenden) allgemeinern Fall <m>n</m> das harmonische Mittel zwischen <m>c</m> und <m>s</m> sein sollte.<fn xml:id="rethy-1895-fn-4"><em>Winkelmann</em>, <pubtitle>Handbuch der Physik</pubtitle> pag. 419. Bd. I.</fn>
+            </p>
+            <p>
+                Was schliesslich die Form des Strahls anbelangt, so ist ihre freie Grenze in parametrischer Form durch folgende Gleichungen gegeben:
+                <!-- As printed: "z_4" (twice) where the text has x_4, and "(1 + z^2)" in the first line where the second has v; zoomed at 600 dpi, the page prints z. -->
+                <md>
+                    <mrow>x \amp = z_4 + \frac{2}{(k^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + z^2)^{\frac{1}{2}}}{(k^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k^2 - 1)^{\frac{1}{2}}}\right),</mrow>
+                    <mrow>y \amp = -2 \operatorname{l.} \left(v + (1 + v^2)^{\frac{1}{2}}\right) + \frac{k}{(k^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{(1 + v^2)^{\frac{1}{2}} - v\,(1 - k^{-2})^{\frac{1}{2}}}{(1 + v^2)^{\frac{1}{2}} + v\,(1 - k^{-2})^{\frac{1}{2}}},</mrow>
+                </md>
+                wo
+                <md>
+                    <mrow>z_4 = \pi\left(\frac{k+1}{k-1}\right)^{\frac{1}{2}} - \pi - \frac{2}{(k^2 - 1)^{\frac{1}{2}}} \operatorname{arc\,cos} \frac{1}{k}.</mrow>
+                </md>
+                Wächst <m>v</m> von 0 ins Unendliche, so beschreiben diese Gleichungen die freie Grenze der Flüssigkeit.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-1">
+            <caption>Fig. 1a, 1b, 1c, 1d. (<m>k = 2</m>, <m>c = \sqrt{3}</m>, <m>s = 1</m>, <m>x_4 = 0{\cdot}34</m>, <m>n = 1{\cdot}383</m>.)</caption>
+            <!-- Fig. 1a-1d are printed together on p. 250 (PDF 254); the parameter line below them is the caption. -->
+            <image source="rethy-1895-figure-1" width="70%">
+                <description><p>Four panels. Fig. 1a: the w-strip, two horizontal lines psi = 0 and psi = pi, with the points w1, w4 = 0, w3 marked on the lower line. Fig. 1b: the zeta-region, a quadrant bounded by a quarter circle of radius 1 and rays to infinity. Fig. 1c: the Z-region, a half-annulus between half-circles. Fig. 1d: the flow, a canal between a vertical wall on the right and, on the left, a wall turning into a short horizontal dam, with the free boundary of the jet curving down from the end of the dam.</p></description>
+            </image>
+        </figure>
+
+        <!-- page 253 (PDF 257) -->
+        <!-- Original: II. -->
+        <paragraphs xml:id="rethy-1895-art-2">
+            <title>II</title>
+            <p>
+                Mittelst Spiegelung des <m>z</m>-Gebietes an der Geraden <m>z_1 z_2 z_3</m> erhält man den Ausfluss einer Flüssigkeit aus einem Canal durch eine in der Mitte des Dammes angebrachte Oeffnung von beliebiger Grösse (<xref ref="rethy-1895-fig-2" text="custom">Fig. 2a</xref>).
+            </p>
+            <p>
+                Der Specialfall <m>k = 1</m> liefert <m>c : n = \infty</m>; dieser Grenzfall ist der von <em>Kirchhoff</em> beschriebene Ausfluss durch eine Oeffnung angebracht an einer unendlichen Wand. Wir haben in Folge von
+                <md>
+                    <mrow>\operatorname{arc\,cos} \frac{1}{k} = \operatorname{arc\,sin} \frac{(k^2 - 1)^{\frac{1}{2}}}{k}</mrow>
+                </md>
+                in diesem Grenzfall
+                <md>
+                    <mrow>\frac{s}{n} = \frac{\pi}{2 + \pi}</mrow>
+                </md>
+                in Uebereinstimmung mit Kirchhoff.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-2">
+            <caption>Fig. 2a (<m>k = 3</m>), Fig. 2b (<m>k = 2</m>).</caption>
+            <image source="rethy-1895-figure-2" width="60%">
+                <description><p>Two flow sketches. Fig. 2a: outflow from a canal through an opening in the middle of a dam, the two free boundaries curving down from the edges of the opening. Fig. 2b: a stream between two parallel banks with a transverse wall in the middle, the free boundaries curving down from the ends of the wall.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: III. -->
+        <paragraphs xml:id="rethy-1895-art-3">
+            <title>III</title>
+            <p>
+                Mittelst Spiegelung des <m>z</m>-Gebietes an der <m>y</m>-Axe erhält man hingegen (<xref ref="rethy-1895-fig-2" text="custom">Fig. 2b</xref>) einen Strom mit zwei parallelen Ufern, in dessen Mitte senkrecht zu diesen eine unbewegliche Wand von beliebiger Breite angebracht ist. Bezeichnet man die Breiten des Stroms, dieser Wand, und der ruhenden Flüssigkeit im Unendlichen, mit <m>C</m>, <m>W</m>, <m>R</m>, so hat man
+                <md>
+                    <mrow>C : R : W = \left(\frac{k+1}{k-1}\right)^{\frac{1}{2}} : \frac{x_1 - \pi}{\pi} : \frac{x_4}{\pi},</mrow>
+                </md>
+                d. i.
+                <md>
+                    <mrow>C : R : W \amp = (k+1)^{\frac{1}{2}} : \left((k+1)^{\frac{1}{2}} - (k-1)^{\frac{1}{2}}\right)</mrow>
+                    <mrow>\amp \phantom{=}\ : \left((k+1)^{\frac{1}{2}} - (k-1)^{\frac{1}{2}}\right) - \frac{2 \operatorname{arc\,cos} \frac{1}{k}}{\pi (k+1)^{\frac{1}{2}}}.</mrow>
+                </md>
+                Für den Grenzfall <m>\operatorname{lim.} k = \infty</m> findet man
+                <md>
+                    <mrow>C : R : W = k^2 : k : \tfrac{1}{2}.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 254 (PDF 258) -->
+                Ist die Breite des Stroms <m>C</m> endlich und die Wand <m>W</m> unendlich schmal, so ist demnach im Unendlichen die Breite <m>R</m> der ruhenden Flüssigkeit unendlich klein im Vergleich zur Stromesbreite, jedoch unendlich gross in Vergleich zu jener der Querwand.
+            </p>
+            <p>
+                Auch dieser Grenzfall wurde von <em>Kirchhoff</em> behandelt: die Breite der Querwand ist da endlich, hingegen <m>C</m> und <m>R = \infty</m>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: IV. -->
+        <paragraphs xml:id="rethy-1895-art-4">
+            <title>IV</title>
+            <p>
+                Durch fortgesetzte Spiegelung des <m>z</m>-Gebietes (in <xref ref="rethy-1895-fig-2" text="custom">Fig. 2b</xref>) erhält man die in <xref ref="rethy-1895-fig-2c" text="custom">Fig. 2c</xref> dargestellte Strömung. Die Anzahl der äquidistanten Querwände von gleicher Grösse ist beliebig.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-2c">
+            <caption>Fig. 2c (<m>k = 2</m>).</caption>
+            <image source="rethy-1895-figure-3" width="50%">
+                <description><p>Flow past repeated equidistant transverse walls between two parallel banks: two copies of the jet of Fig. 2b side by side, each with its free boundaries curving down from the ends of a wall.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="rethy-1895-s2">
+        <title>Der Querschnitt des Dammes eine geradlinige Strecke (Fortsetzung)</title>
+
+        <!-- Original: V. -->
+        <paragraphs xml:id="rethy-1895-art-5">
+            <title>V</title>
+            <p>
+                Die im Eingang des <xref ref="rethy-1895-s1" text="custom">§ 1</xref> stehende Gleichung <xref ref="rethy-1895-eq-3" text="custom">(3)</xref> soll verallgemeinert werden durch die Substitution
+                <md>
+                    <mrow>\frac{k_0^2(\alpha^2 - e^w)}{\beta^2 - e^w}</mrow>
+                </md>
+                an Stelle von <m>k^2(1 - e^w)</m>. Man hat dann an Stelle der Gleichungen <xref ref="rethy-1895-eq-5" text="custom">(5)</xref> die folgenden:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-9">\zeta = \sqrt{\frac{1+u}{1-u}}, \quad u = k_0 \sqrt{\frac{\alpha^2 - e^w}{\beta^2 - e^w}}; \tag{9}</mrow>
+                </md>
+                daher ist
+                <md>
+                    <mrow xml:id="rethy-1895-eq-9a">e^w = \beta^2 \frac{u^2 - k_1^2}{u^2 - k_0^2}, \tag{9a}</mrow>
+                </md>
+                wo <m>k_1</m> die Grösse <m>\frac{k_0 \alpha}{\beta}</m> bedeutet. Dadurch sind die in den <xref ref="rethy-1895-fig-1" text="custom">Fig. 1</xref> dargestellten <m>\zeta</m> und <m>w</m>-Gebiete bei gehöriger Festsetzung bezüglich der Vorzeichen der Wurzelgrössen eindeutig aufeinander bezogen, so dass die Punkte coordinirt sind:
+                <!-- page 255 (PDF 259) -->
+                <md>
+                    <mrow>w \amp = -\infty, \amp w \amp = +\infty,</mrow>
+                    <mrow>\zeta \amp = -i\sqrt{\frac{k_1 + 1}{k_1 - 1}}, \amp \zeta \amp = -i\sqrt{\frac{k_0 + 1}{k_0 - 1}}.</mrow>
+                </md>
+                Aus <xref ref="rethy-1895-eq-9a" text="custom">(9a)</xref> folgt
+                <md>
+                    <mrow>\frac{dw}{du} = \frac{2u}{u^2 - k_1^2} - \frac{2u}{u^2 - k_0^2};</mrow>
+                </md>
+                man hat daher
+                <md>
+                    <mrow xml:id="rethy-1895-eq-9b">\frac{dz}{du} = \zeta \frac{dw}{du} = \frac{2u(1+u)}{(u^2 - k_1^2)\sqrt{1 - u^2}} - \frac{2u(1+u)}{(u^2 - k_0^2)\sqrt{1 - u^2}}. \tag{9b}</mrow>
+                </md>
+            </p>
+            <p>
+                Es besteht demnach <m>\frac{dz}{du}</m> aus zwei additiven Theilen von derselben Form wie in <xref ref="rethy-1895-s1" text="custom">§ 1</xref>. Zur Bestimmung des <m>z</m>-Gebietes setzen wir fest:
+                <md>
+                    <mrow>k_0 \gt k_1 \gt 1.</mrow>
+                </md>
+            </p>
+            <p>
+                Es ergiebt sich bei dieser Festsetzung nach der bekannten Methode des Umlaufs der Grenzen des abzubildenden Gebietes das folgende Resultat:
+            </p>
+            <p>
+                Die Flüssigkeit (<xref ref="rethy-1895-fig-3" text="custom">Fig. 3b</xref>) strömt aus der Unendlichkeit mit der Geschwindigkeit <m>\left(\frac{k_1 - 1}{k_1 + 1}\right)^{\frac{1}{2}}</m> in einem <em>Canal</em> zwischen zwei parallelen Wänden 40 und <m>4'1'</m>, welcher im Querschnitt <m>011'</m> abgeschlossen ist durch eine Querwand 01 und eine Oeffnung <m>11'</m>; die Wand <m>4'1'</m> des Canals setzt sich in unveränderter Richtung fort und bildet mit der zu ihr parallelen Wand 23 einen zweiten schmälern Canal. Die Flüssigkeit strömt aus dem ersten Canal in den zweiten und bietet inzwischen auf der einen Seite eine freie Grenze dar.
+            </p>
+            <p>
+                Bezeichnet man die Breiten der Canäle und der Oeffnung mit <m>C_1</m>, <m>C_0</m>, <m>O</m>, so bestehen die Relationen
+                <!-- page 256 (PDF 260) -->
+                <md>
+                    <mrow xml:id="rethy-1895-eq-10">C_1 : C_0 : O = \left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{2}} : \left(\frac{k_0 + 1}{k_0 - 1}\right)^{\frac{1}{2}} : \frac{x_1}{\pi}; \tag{10}</mrow>
+                </md>
+                wo der Werth von <m>x_1</m> gegeben ist durch die Formel:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-10a">x_1 = \sum_{j=0,1} \frac{(-1)^{j+1}}{(k_j^2 - 1)^{\frac{1}{2}}} \left(\pi k_j + 2 \operatorname{arc\,tg} (k_j^2 - 1)^{-\frac{1}{2}}\right). \tag{10a}</mrow>
+                </md>
+                Sind die Verhältnisse <m>C_1 : C_0 : O</m> gegeben, so sind auch <m>k_1</m> und <m>k_0</m> festgesetzt; die Strömung ist daher nur dann möglich, wenn die Projection der freien Grenze auf die Canalwand von der Länge ist:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-11">|y_2| = \sum_{j=0,1} \frac{(-1)^j k_j}{(k_j^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{k_j - (k_j^2 - 1)^{\frac{1}{2}}}{k_j + (k_j^2 - 1)^{\frac{1}{2}}}. \tag{11}</mrow>
+                </md>
+                Man findet ferner als Gleichungen der freien Grenze:
+                <!-- As printed: the first sum's index reads "i = 0, 1" (no dot visible, no descender) while its terms have j; the second line begins "g =" where y is expected (compared with y_2 in (11) at 800 dpi). -->
+                <md>
+                    <mrow xml:id="rethy-1895-eq-12">x \amp = x_1 + 2\sum_{i=0,1} \frac{(-1)^{j+1}}{(k_j^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + v^2)^{\frac{1}{2}}}{(k_j^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k_j^2 - 1)^{\frac{1}{2}}}\right), \tag{12}</mrow>
+                    <mrow>g \amp = \sum_{j=0,1} \frac{(-1)^j k_j}{(k_j^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{(1 + v^2)^{\frac{1}{2}} - v(1 - k_j^{-2})^{\frac{1}{2}}}{(1 + v^2)^{\frac{1}{2}} + v(1 - k_j^{-2})^{\frac{1}{2}}}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Fig. 3a, 3b are printed on p. 255 (PDF 259) inside the sentence "... abgeschlossen ist | durch eine Querwand ..."; placed after the article. -->
+        <figure xml:id="rethy-1895-fig-3">
+            <caption>Fig. 3a, 3b. (<m>k_1 = 1{\cdot}2</m>, <m>k_0 = 3</m>, <m>f = 1{\cdot}62</m>, <m>c_0 = 1{\cdot}414</m>. <m>c_2 = 3{\cdot}303</m>, <m>x_3 = 1{\cdot}904</m>, <m>y_2 = 0{\cdot}473</m>).</caption>
+            <!-- The parameter line is printed in the lower left of the figure, with the stop after 1·414 as printed. -->
+            <image source="rethy-1895-figure-4" width="70%">
+                <description><p>Fig. 3a: the zeta-region, a quadrant with a quarter circle and rays to infinity. Fig. 3b: the flow in a canal between two parallel walls, closed by a transverse wall from z5 = 0 to z1 and an opening; the far wall continues and, with a parallel wall from z2 to z3, forms a second narrower canal of width c0; the free boundary curves down from z1 to z2. Widths c1 and f = x1 are marked by dotted lines.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: VI. -->
+        <paragraphs xml:id="rethy-1895-art-6">
+            <title>VI</title>
+            <p>
+                Auch diese Strömung lässt sich durch Spiegelung mannigfach gestalten. Man erhält z. B. durch Spiegelung an der Wand <m>4'3'</m> den freien Ausfluss aus einem an seinem Ende verengten Canal in einen dünneren einfachen Canal; die beiden Canäle haben eine gemeinsame Axe; etc.
+            </p>
+        </paragraphs>
+
+        <!-- Original: VII. -->
+        <paragraphs xml:id="rethy-1895-art-7">
+            <title>VII</title>
+            <p>
+                Ich gehe über zur Interpretation derselben Abbildungsformeln, wenn statt <m>k_0</m> und <m>\beta</m> imaginäres gesetzt wird; an Stelle von <xref ref="rethy-1895-eq-9" text="custom">(9)</xref>, <xref ref="rethy-1895-eq-9a" text="custom">(9a)</xref>, etc. kommen dann, wenn wir mit <m>k_0</m> und <m>\beta</m> die absoluten Werthe bezeichnen:
+                <!-- One label (13) for the three lines, written on the middle one as printed.  A speck before dw/du on the middle line is not a sign. -->
+                <md>
+                    <mrow>\zeta \amp = \sqrt{\frac{1+u}{1-u}}, \quad e^w = \beta^2 \frac{u^2 - k_1^2}{u^2 + k_0^2},</mrow>
+                    <mrow xml:id="rethy-1895-eq-13">\frac{dw}{du} \amp = \frac{2(k_1^2 + k_0^2)u}{(u^2 + k_0^2)\,(u^2 - k_1^2)}, \tag{13}</mrow>
+                    <mrow>z \amp = \int_1^u \zeta \frac{dw}{du}\, du = \int_1^u \left(\frac{1}{u^2 - k_1^2} - \frac{1}{u^2 + k_0^2}\right) \frac{2u(1+u)\, du}{\sqrt{1 - u^2}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Dem Punkt <m>w = -\infty</m> entspricht demnach auf der <m>\zeta</m>-Ebene der Punkt
+                <!-- As printed: the exponent reads 1/3 at 1000 dpi (the bowl of the lower figure is rounded like a 3), where the parallel places have 1/2; possibly a worn 2.  Kept as printed. -->
+                <md>
+                    <mrow>\zeta = -i\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{3}};</mrow>
+                </md>
+                nehmen wir auch hier <m>k_1 \gt 1</m> an, so ist die Strömungsgeschwindigkeit im Unendlichen parallel zur <m>y</m>-Axe.
+            </p>
+            <p>
+                <!-- page 257 (PDF 261) -->
+                Dem Punkte <m>w = +\infty</m> hingegen entspricht auf der <m>\zeta</m>-Ebene
+                <md>
+                    <mrow>\zeta = \sqrt{\frac{1 - k_0 i}{1 + k_0 i}};</mrow>
+                </md>
+                da <m>k_0</m> reell, daher <m>|\zeta| = 1</m> ist, so endet der Strom in einem Strahl, dessen Grenzlinien zur Asymptote eine gegen die <m>y</m>-Axe geneigte Gerade haben.
+            </p>
+            <p>
+                Wir construiren die Grenzen des <m>z</m>-Gebietes bei der Annahme, dass die Grenzen des <m>w</m>-Gebietes die parallelen Geraden <m>\psi = \pi</m> und <m>\psi = 2\pi</m> sind.
+            </p>
+            <p>
+                Die Grenzen des Stromgebietes sind dann, wie folgt, festgestellt: Die Flüssigkeit strömt aus der Unendlichkeit zwischen zwei parallelen Wänden 45, <m>4'3</m>, geht bei der Querwand 51 vorüber, und strömt gegen die Oeffnung 13, wo sie in eine ruhende Flüssigkeit ausfliesst in einem Strahl mit den Grenzen <m>12\infty</m> und <m>32'\infty'</m>.
+            </p>
+            <p>
+                <!-- page 258 (PDF 262) -->
+                Die Breite des Strahls im Unendlichen ist <m>\pi</m>. Die Länge der Querwand 51 ist
+                <md>
+                    <mrow>z_1 = x_1 \amp = \int_1^0 \zeta \frac{dw}{du}\, du</mrow>
+                    <mrow xml:id="rethy-1895-eq-14">\amp = \frac{1}{(k_1^2 - 1)^{\frac{1}{2}}} \left(\pi k_1 + 2 \operatorname{arc\,tg} (k_1^2 - 1)^{-\frac{1}{2}}\right) \tag{14}</mrow>
+                    <mrow>\amp \phantom{=} - \frac{1}{(k_0^2 + 1)^{\frac{1}{2}}} \left(\pi k_0 + \operatorname{l.} \frac{(k_0^2 + 1)^{\frac{1}{2}} + 1}{(k_0^2 + 1)^{\frac{1}{2}} - 1}\right).</mrow>
+                </md>
+                Die Breite des Canals ist
+                <md>
+                    <mrow>c = \pi\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{2}};</mrow>
+                </md>
+                und die Höhe des Endpunktes 3 oberhalb der Querwand 51 ist
+                <md>
+                    <mrow>y_3 = \int_1^\infty \zeta \frac{dw}{du}\, du,</mrow>
+                </md>
+                bei welcher Integration <m>u</m> reelle Werthe durchläuft, jedoch mit Umgehung des Punktes <m>k_1</m>, da in diesem <m>\frac{dw}{du} = \infty</m> ist; man findet
+                <md>
+                    <mrow xml:id="rethy-1895-eq-15">y_3 \amp = \frac{\pi}{(k_0^2 + 1)^{\frac{1}{2}}} + \frac{2k_0}{(k_0^2 + 1)^{\frac{1}{2}}} \operatorname{l.} \left((k_1^2 + 1)^{\frac{1}{2}} - k_0\right) \tag{15}</mrow>
+                    <mrow>\amp \phantom{=} + \frac{2k_1}{(k_1^2 + 1)^{\frac{1}{2}}} \operatorname{l.} \left(k_1 + (k_1^2 - 1)^{\frac{1}{2}}\right).</mrow>
+                </md>
+                Die Gleichungen der freien Grenze <m>12\infty</m> wird in parametrischer Form
+                <!-- As printed: v_1^2 (with a subscript 1) in the terms with k_1^2, in both lines. -->
+                <md>
+                    <mrow xml:id="rethy-1895-eq-16">x \amp = x_1 + \int_0^v \left(\frac{1}{v_1^2 + k_1^2} - \frac{1}{v^2 - k_0^2}\right) \frac{2v\, dv}{\sqrt{1 + v^2}}, \tag{16}</mrow>
+                    <mrow>y \amp = \int_0^v \left(\frac{1}{v^2 - k_0^2} - \frac{1}{v_1^2 + k_1^2}\right) \frac{2v^2 dv}{\sqrt{1 + v^2}},</mrow>
+                </md>
+                bei welchen Integrationen <m>v</m> reelle Werthe durchläuft. Die Gleichungen der freien Grenze <m>32'\infty'</m> sind bei derselben Bemerkung
+                <md>
+                    <mrow xml:id="rethy-1895-eq-17">x \amp = c + \int_\infty^v \left(\frac{1}{v^2 + k_1^2} - \frac{1}{v^2 - k_0^2}\right) \frac{2v\, dv}{\sqrt{1 + v^2}}, \tag{17}</mrow>
+                    <mrow>y \amp = y_3 + \int_\infty^v \left(\frac{k_1^2}{v^2 + k_1^2} + \frac{k_0^2}{v^2 - k_0^2}\right) \frac{2\, dv}{\sqrt{1 + v^2}}.</mrow>
+                </md>
+                Die ausführlichen Rechnungen finden sich in der Originalabhandlung,
+                <!-- page 259 (PDF 263) -->
+                wo <m>y_3</m> auch auf einem zweiten Integrationsweg berechnet ist. Man sieht leicht ein, dass <m>y_3</m> bei gehöriger Wahl von <m>k_0</m> und <m>k_1</m> auch negativ ausfallen kann.
+            </p>
+            <p>
+                Bei Einführung eines Vergrösserungscoefficienten <m>a</m> erleiden die drei Grössen <m>c</m>, <m>x_1</m> und <m>y_3</m> eine <m>a</m>-fache Vergrösserung, und die Formeln enthalten ebenfalls drei zwischen gewissen Grenzen willkürliche Werthe <m>k_0</m>, <m>k_1</m> und <m>a</m>. Mit der Lösung der Aufgabe, welches die Werthe der Letzteren bei beliebig gegebenen <m>c</m>, <m>x_1</m>, <m>y_3</m> sind, habe ich mich nicht befasst.
+            </p>
+        </paragraphs>
+
+        <!-- Fig. 4a, 4b are printed on p. 257 (PDF 261) inside the sentence "... zwischen zwei parallelen | Wänden 45, ..."; placed after the article. -->
+        <figure xml:id="rethy-1895-fig-4">
+            <caption>Fig. 4a, 4b. (<m>k_1 = 2</m>, <m>k_0 = 3</m>, <m>s = \pi</m>, <m>x_2 = 0\ 332\,\pi</m> <m>y_3 = 0{\cdot}283\,\pi</m>, <m>f = 1{\cdot}4\,\pi</m>).</caption>
+            <!-- As printed: "x_2 = 0 332 π" with a space and no decimal point (800 dpi), and no comma before y_3; the figure labels the dam length x_1. -->
+            <image source="rethy-1895-figure-5" width="70%">
+                <description><p>Fig. 4a: the zeta-region, a quadrant with a quarter circle and rays to infinity. Fig. 4b: flow between two parallel walls past a transverse wall from z5 = 0 to z1; the jet leaves through the opening between z1 and z3 inclined downward to the right, with two free boundaries running to z2 = infinity and z2' = infinity, its width at infinity marked pi; the widths c, f, x1 and the height y3 are marked.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: VIII. -->
+        <paragraphs xml:id="rethy-1895-art-8">
+            <title>VIII</title>
+            <p>
+                Mittelst Spiegelung an der Linie <m>z_4 z_5</m> erhält man (<xref ref="rethy-1895-fig-5" text="custom">Fig. 5</xref>) die Zerlegung eines aus einem Canal von endlicher Breite ausfliessenden Strahls in zwei Strahlen in Folge einer festen Querwand, die in der Mitte des Canals senkrecht zur Axe angebracht ist.
+            </p>
+            <p>
+                Die Wand <m>z_5</m> kann bei gehörigen Werthen von <m>k_0</m> und <m>k_1</m> auch in<rsq/>s Innere des Canals fallen.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-5">
+            <caption>Fig. 5.</caption>
+            <image source="rethy-1895-figure-6" width="70%">
+                <description><p>A jet split in two by a transverse wall: two parallel canal walls ending at z3 and its mirror image, a short transverse wall z5 on the axis z4 z5 in the middle, and two jets running down to the left and right with dashed asymptotes.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: IX. -->
+        <paragraphs xml:id="rethy-1895-art-9">
+            <title>IX</title>
+            <p>
+                Ohne mich in ausführliche Rechnungen einzulassen, füge ich im Anschluss an die eben beschriebene die folgende Abbildung bei.
+            </p>
+            <p>
+                Es seien in den Gleichungen
+                <md>
+                    <mrow>\zeta = \sqrt{\frac{1+u}{1-u}}, \quad e^w = \beta^2 \frac{u^2 + k_1^2}{u^2 + k_0^2}</mrow>
+                </md>
+                die Grössen <m>\beta</m>, <m>k_0</m>, <m>k_1</m> reell; dann sind
+                <md>
+                    <mrow>w \amp = -\infty, \amp u \amp = -k_1 i, \amp \zeta \amp = \sqrt{\frac{1 - k_1 i}{1 + k_1 i}},</mrow>
+                    <mrow>w \amp = +\infty, \amp u \amp = -k_0 i, \amp \zeta \amp = \sqrt{\frac{1 - k_0 i}{1 + k_0 i}},</mrow>
+                    <mrow>w \amp = \operatorname{l.} \frac{\beta^2 k_1^2}{k_0^2}, \amp u \amp = 0, \amp \zeta \amp = 1</mrow>
+                </md>
+                <!-- page 260 (PDF 264) -->
+                zusammengehörige Werthe, und zwar fallen die so definirten <m>\zeta</m>-Punkte auf den Einheitskreis (<xref ref="rethy-1895-fig-6" text="custom">Fig. 6a</xref>). Daraus ergiebt sich als Skizze der Strömung die <xref ref="rethy-1895-fig-6" text="custom">Fig. 6b</xref>.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-6">
+            <caption>Fig. 6a, 6b.</caption>
+            <image source="rethy-1895-figure-7" width="70%">
+                <description><p>Fig. 6a: the zeta-region, a quadrant with points zeta1, zeta2, zeta3 on the unit circle. Fig. 6b: sketch of the flow, a stream coming down from z4 between converging lines, turning past a right-angled wall ending at z2, and leaving to the lower right towards z3.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="rethy-1895-s3">
+        <!-- The printed corner sign after "Winkelform" (a bottom stroke meeting a vertical stroke on the right) is written \rfloor. -->
+        <title>Der Querschnitt des Dammes ist von der Winkelform <m>\rfloor</m></title>
+
+        <!-- Original: X. -->
+        <paragraphs xml:id="rethy-1895-art-10">
+            <title>X</title>
+            <p>
+                Die Grenzen des <m>\zeta</m>-Gebietes (<xref ref="rethy-1895-fig-7" text="custom">Fig. 7b</xref>) seien: Ein Halbkreis, dessen Endpunkte 3 und 2 auf der <m>\xi</m>-Axe liegen; die aus den Punkten 3 und 2 in<rsq/>s Unendliche laufenden Radien des Kreises; die im Unendlichen gelegenen Quadranten <m>BB</m>; endlich die doppelt zu zählenden Radientheile <m>BA</m> resp. <m>AB</m>, deren Endpunkte <m>B</m>, <m>B</m> im Unendlichen sind, während der Punkt <m>A</m> sich vom Mittelpunkt in einer Entfernung <m>\gt 1</m> befindet.
+            </p>
+            <p>
+                Dieses <m>\zeta</m>-Gebiet ist auf einen Parallelstreifen von der Breite <m>2\pi</m> abzubilden (<xref ref="rethy-1895-fig-7" text="custom">Fig. 7a</xref>), so dass drei <em>beliebige</em> Punkte der Grenzen sich gegenseitig entsprechen. Die Gleichung <xref ref="rethy-1895-eq-3" text="custom">(3)</xref> liefert schon eine solche Abbildung nur bei specieller Zuordnung der Randpunkte. Um die Aufgabe allgemein zu lösen, haben wir nur zu setzen anstatt <m>e^{\frac{w}{2}}</m> die linear-gebrochene Function
+                <md>
+                    <mrow>\frac{\alpha + \beta e^{\frac{w}{2}}}{\gamma + \delta e^{\frac{w}{2}}},</mrow>
+                </md>
+                wo <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> zu bestimmende Constanten sind. Wir kommen so auf die Abbildungsformel
+                <md>
+                    <mrow xml:id="rethy-1895-eq-18">\zeta = \sqrt{\frac{1+u}{1-u}}, \qquad u = k\sqrt{1 - \left(\frac{\alpha + \beta e^{\frac{w}{2}}}{\gamma + \delta e^{\frac{w}{2}}}\right)^2}. \tag{18}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 261 (PDF 265) -->
+                Die daraus entspringenden mannigfaltigen Strömungen lassen sich leicht skizziren, man hat nur den Punkten <m>-\infty</m>, 0, <m>+\infty</m> des <m>w</m>-Gebietes beliebige, nur in demselben Sinne aufeinander folgende, Randpunkte des <m>\zeta</m>-Gebietes zuzuordnen.
+            </p>
+            <p>
+                Man führe ein <m>v</m>-Gebiet ein mittelst der Substitution:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-19">v = \frac{\alpha + \beta e^{\frac{w}{2}}}{\gamma + \delta e^{\frac{w}{2}}}, \tag{19}</mrow>
+                </md>
+                d. i.
+                <md>
+                    <mrow>e^{\frac{w}{2}} = \frac{-\alpha + \gamma v}{\beta - \delta v};</mrow>
+                </md>
+                aus ihr folgt
+                <md>
+                    <mrow>\frac{dw}{dv} = 2\, \frac{\alpha\delta - \beta\gamma}{(\alpha - \gamma v)(\beta - \delta v)}.</mrow>
+                </md>
+                Mit Beiziehung von <m>\zeta = \frac{dz}{dw}</m> hat man daher
+                <md>
+                    <mrow>\frac{dz}{dv} = \frac{1 + u}{\sqrt{1 - u^2}}\, \frac{2(\alpha\delta - \beta\gamma)}{(\alpha - \gamma v)(\beta - \delta v)},</mrow>
+                </md>
+                d. i.
+                <md>
+                    <mrow xml:id="rethy-1895-eq-20">\frac{dz}{dv} = \frac{2(\alpha\delta - \beta\gamma)}{(\alpha - \gamma v)(\beta - \delta v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{1 - k^2 + k^2 v^2}}. \tag{20}</mrow>
+                </md>
+                Es ist demnach <m>z</m> im Allgemeinen ein elliptisches Integral von <m>v</m>.
+            </p>
+            <p>
+                Wir berechnen ausführlich bloss die Fälle, wo bei reellem positivem <m>a_0</m> entweder
+                <md>
+                    <mrow>\text{I.} \qquad \amp \zeta = -a_0, \amp \amp \zeta = -1, \amp \amp \zeta = +1.</mrow>
+                    <mrow>\amp w = -\infty, \amp \amp w = +\infty, \amp \amp w = 0</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\text{II.} \qquad \amp \zeta = +a_0, \amp \amp \zeta = -1, \amp \amp \zeta = +1,</mrow>
+                    <mrow>\amp w = -\infty, \amp \amp w = \infty, \amp \amp w = 0</mrow>
+                </md>
+                zugeordnete Punkte sind. Es entspringen aus
+                <!-- The exponent of u in u^2/k^2 is worn (it could be taken for a 3 at 1000 dpi); read as 2. -->
+                <md>
+                    <mrow>u = \frac{\zeta^2 - 1}{\zeta^2 + 1}, \quad v^2 = 1 - \frac{u^2}{k^2} = \left(\frac{\alpha + \beta e^{\frac{w}{2}}}{\gamma + \delta e^{\frac{w}{2}}}\right)^2</mrow>
+                </md>
+                die folgenden Bestimmungsgleichungen für <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>
+                <!-- page 262 (PDF 266) -->
+                <md>
+                    <mrow>1 - \frac{1}{k^2}\left(\frac{a_0^2 - 1}{a_0^2 + 1}\right)^2 \amp = \left(\frac{\alpha}{\gamma}\right)^2,</mrow>
+                    <mrow>1 \amp = \left(\frac{\beta}{\delta}\right)^2,</mrow>
+                    <mrow>1 \amp = \left(\frac{\alpha + \beta}{\gamma + \delta}\right)^2.</mrow>
+                </md>
+            </p>
+            <p>
+                Den Gleichungen geschieht genüge, wenn entweder
+                <md>
+                    <mrow>\text{a)} \qquad \alpha = -2a, \quad \beta = 1 + a, \quad \delta = \phantom{-}1 + a, \quad \gamma = -2;</mrow>
+                </md>
+                oder
+                <md>
+                    <mrow>\text{b)} \qquad \alpha = \phantom{-}2a, \quad \beta = 1 - a, \quad \delta = -1 + a, \quad \gamma = \phantom{-}2.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- As printed: beta over gamma (1000 dpi), where beta/delta = +1 follows from a), b). -->
+                Im ersten Falle ist <m>\frac{\beta}{\gamma} = +1</m>, im zweiten <m>= -1</m>.
+            </p>
+            <p>
+                Der Werth von <m>\frac{\alpha}{\gamma}</m> ist in beiden Fällen <m>= a</m>.
+            </p>
+            <p>
+                Der Werth von <m>\frac{\alpha + \beta}{\gamma + \delta}</m> ist im ersten Fall <m>= -1</m>, im zweiten <m>= +1</m>.
+            </p>
+            <p>
+                Im Falle a) hat man
+                <md>
+                    <mrow>\alpha\delta - \beta\gamma = -2a(1 + a) + 2(1 + a) = 2(1 - a^2).</mrow>
+                </md>
+                Im Falle b)
+                <md>
+                    <mrow>\alpha\delta - \beta\gamma = \phantom{-}2a(a - 1) - 2(1 - a) = 2(a^2 - 1),</mrow>
+                </md>
+                und in derselben Reihenfolge
+                <md>
+                    <mrow xml:id="rethy-1895-eq-20a">\frac{dz}{dv} = \frac{2(1 - a)}{(v - a)\,(1 - v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{1 - k^2 + k^2 v^2}}; \tag{20a}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="rethy-1895-eq-20b">\frac{dz}{dv} = \frac{2(1 + a)}{(a - v)\,(1 + v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{1 - k^2 + k^2 v^2}}. \tag{20b}</mrow>
+                </md>
+                Diese Gleichungen gehen in einander über, wenn man statt <m>v</m>, <m>a</m> setzt <m>-v</m>, <m>-a</m>.
+            </p>
+            <p>
+                Zur ersteren Gleichung (Fall I) gehört die Substitution:
+                <!-- UNREADABLE: PDF page 266, (19a), the letter after "1 +" in the numerator is broken (it shows as a short stroke with a dot, like "!"); "a" is supplied, as beta = 1 + a in case a) requires.  The punctuation after the fraction looks like a colon; read as a semicolon. -->
+                <md>
+                    <mrow xml:id="rethy-1895-eq-19a">v = \frac{-2a + (1 + a)e^{\frac{w}{2}}}{-2 \ + (1 + a)e^{\frac{w}{2}}}; \tag{19a}</mrow>
+                </md>
+                zur zweiten (Fall II)
+                <md>
+                    <mrow xml:id="rethy-1895-eq-19b">v = \frac{2a + (1 - a)e^{\frac{w}{2}}}{2 + (-1 + a)e^{\frac{w}{2}}}. \tag{19b}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- page 263 (PDF 267) -->
+        <!-- Original: XI. -->
+        <paragraphs xml:id="rethy-1895-art-11">
+            <title>XI</title>
+            <p>
+                Im ersten Fall strömt die Flüssigkeit (<xref ref="rethy-1895-fig-7" text="custom">Fig. 7</xref>) in einem Canal von der Breite <m>c</m> aus der Unendlichkeit gegen einen Damm von der Breite <m>g</m>, der mit einer Einbiegung von der Länge <m>h</m> versehen ist, und tritt dann als freier Strahl zum Vorschein; die freie Grenze hat zur Asymptote eine zur entgegengesetzten Wand parallele Gerade; letztere gerade Wand reicht in entgegengesetzten Richtungen in<rsq/>s Unendliche.
+            </p>
+            <p>
+                <!-- page 264 (PDF 268) -->
+                Zu berechnen sind <m>c</m>, <m>g</m>, <m>h</m> und die Dicke des Strahls im Unendlichen <m>s</m>.
+            </p>
+            <p>
+                Man hat
+                <md>
+                    <mrow>s \amp = 2\pi,</mrow>
+                    <mrow>c \amp = 2\pi a_0.</mrow>
+                </md>
+            </p>
+            <p>
+                Die Breite des <m>w</m>-Streifens ist nämlich <m>= s = 2\pi</m>, und die Geschwindigkeit der Strömung hat im unendlich entfernten Querschnitt (<m>w = -\infty</m>) des Canals den Werth <m>\frac{1}{a_0}</m>.
+            </p>
+            <p>
+                Zur Berechnung von <m>g</m> und <m>h</m> setze man
+                <md>
+                    <mrow xml:id="rethy-1895-eq-20a-2">\frac{dz}{dv} = \frac{2(1 - a)}{(v - a)(1 - v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{1 - k^2 + k^2 v^2}}, \tag{20a}</mrow>
+                </md>
+                und
+                <md>
+                    <mrow xml:id="rethy-1895-eq-21">f(v) = \frac{2(1 - a) : k}{(v - a)(1 - v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{v^2 - \lambda^2}}, \tag{21}</mrow>
+                </md>
+                wo gesetzt ist
+                <md>
+                    <mrow>\lambda^2 = \frac{k^2 - 1}{k^2}.</mrow>
+                </md>
+                Da im Bereich der Breite <m>g</m> die Ungleichheiten Bestand haben:
+                <md>
+                    <mrow>-\lambda \lt v \lt +\lambda; \quad \lambda \lt 1</mrow>
+                </md>
+                demnach
+                <md>
+                    <mrow>v^2 \lt \lambda^2 \lt 1,</mrow>
+                </md>
+                so ist <m>f(v)</m> überall imaginär. Daher ist
+                <md>
+                    <mrow xml:id="rethy-1895-eq-22">g = \frac{2(1 - a)}{k} \int_{-\lambda}^{+\lambda} \frac{1}{(a - v)(1 - v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{\lambda^2 - v^2}}\, dv, \tag{22}</mrow>
+                </md>
+                wo die Wurzeln positiv zu nehmen sind.
+            </p>
+            <p>
+                Ebenso ist in allen Punkten des Einsprungs von der Tiefe <m>h</m>
+                <md>
+                    <mrow>\lambda \lt -v \lt 1,</mrow>
+                </md>
+                daher <m>f(v)</m> überall reell und demzufolge
+                <md>
+                    <mrow xml:id="rethy-1895-eq-23">h = \frac{2(1 - a)}{k} \int_\lambda^1 \frac{1}{(a + v)(1 + v)}\, \frac{1 + k\sqrt{1 - v^2}}{\sqrt{v^2 - \lambda^2}}\, dv. \tag{23}</mrow>
+                </md>
+                Die Differentialgleichungen der freien Grenze sind endlich:
+                <md>
+                    <mrow xml:id="rethy-1895-eq-24">\frac{dx}{dv} \amp = \frac{2(1 - a)}{k}\, \frac{1}{(v - a)(1 - v)\sqrt{v^2 - \lambda^2}}, \tag{24}</mrow>
+                    <mrow>\frac{dy}{dv} \amp = \frac{2(1 - a)}{k}\, \frac{\sqrt{v^2 - 1}}{(v - a)(1 - v)\sqrt{v^2 - \lambda^2}},</mrow>
+                </md>
+                wo das Zahlengebiet von <m>v</m> gegeben ist durch
+                <md>
+                    <mrow>1 \leq v^2 \leq \infty,</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Fig. 7a-7d fill p. 263 (PDF 267) inside the sentence "... versehen ist, | und tritt dann ..."; placed after the article. -->
+        <figure xml:id="rethy-1895-fig-7">
+            <caption>Fig. 7a, 7b, 7c, 7d.</caption>
+            <!-- The four panels are printed sideways on p. 263 (PDF 267); the crop keeps the page's orientation. -->
+            <image source="rethy-1895-figure-8" width="70%">
+                <description><p>Four panels, printed rotated a quarter turn. Fig. 7a: the w-strip of width 2 pi. Fig. 7b: the zeta-region, a half-disc with a small semicircular indentation between the points 3 and 2 and a doubled radial slit from A to B. Fig. 7c: the flow in a canal of width c against a dam of width g with an indentation of depth h; the free jet curves away towards z1 = infinity, its thickness at infinity s. Fig. 7d: an enlarged detail of the jet near the indentation.</p></description>
+            </image>
+        </figure>
+
+        <!-- page 265 (PDF 269) -->
+        <!-- Original: XII. -->
+        <paragraphs xml:id="rethy-1895-art-12">
+            <title>XII</title>
+            <p>
+                Bezüglich der Reduction von <m>g</m> und <m>h</m> auf Normalintegrale verweise ich auf die oben angeführte Publication. Ich unterlasse auch die nähere Beschreibung des in <xref ref="rethy-1895-fig-8" text="custom">Fig. 8</xref> skizzirten Falles, welcher der Annahme <m>a = \lambda</m> entspricht und übergehe zur Beschreibung des in <xref ref="rethy-1895-art-10" text="custom">X</xref> skizzirten zweiten Falles. Die Flüssigkeit strömt aus der Unendlichkeit in einem Canal von der Breite <m>c</m> (<xref ref="rethy-1895-fig-9" text="custom">Fig. 9</xref>) gegen eine Wand von der Länge <m>g \gt c</m>, die mit den Wänden des Canals einen rechten Winkel einschliesst und die Fortsetzung der einen Wand bildet; die Wand <m>g</m> ist ein Theil des Dammes, der zweite Theil läuft parallel den Wänden des Canals und reicht in die Unendlichkeit. Die Berechnung der Dimensionen der Strömung, wie auch die der freien Grenzen finden sich a. a. O.
+            </p>
+            <p>
+                Es versteht sich von selbst, dass man durch Spiegelung aus den bisher beschriebenen, wie auch aus den im folgenden Paragraphen zu beschreibenden Strömungen scheinbar andere Formen ableiten kann.
+            </p>
+        </paragraphs>
+
+        <figure xml:id="rethy-1895-fig-8">
+            <caption>Fig. 8.</caption>
+            <image source="rethy-1895-figure-9" width="60%">
+                <description><p>Sketch of the flow for a = lambda: a vertical wall turning into a short horizontal dam with an indentation of length h at z1; the free boundary loops round from the end of the dam and runs off to the right towards z3 = infinity above a long horizontal wall.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="rethy-1895-fig-9">
+            <caption>Fig. 9.</caption>
+            <image source="rethy-1895-figure-10" width="45%">
+                <description><p>Flow in a canal of width c against a wall of length g at a right angle to the canal walls; a second part of the dam runs parallel to the canal walls into infinity, and the free boundary turns round its end and runs back to the left; the jet width s is marked.</p></description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- page 266 (PDF 270) -->
+    <!-- Original: § 4. -->
+    <section xml:id="rethy-1895-s4">
+        <title>Allgemeinere Strömungsformen mit freier Grenze</title>
+
+        <!-- Original: XIII. -->
+        <paragraphs xml:id="rethy-1895-art-13">
+            <title>XIII</title>
+            <p>
+                Man erhält in gewisser Hinsicht eine Zusammensetzung von einfachen Strömungen auf folgende Weise:
+            </p>
+            <p>
+                Es mögen
+                <!-- As printed: the argument of f_j is omega (rounded, no serifs; compared with the w of the text at 1000 dpi). -->
+                <md>
+                    <mrow>\zeta_j = f_j(\omega); \quad (j = 1, 2, \ldots m)</mrow>
+                </md>
+                in beschränkten Gebieten im <em>Innern überall</em> isogonale Abbildungen darstellen, bei welchen einem speciellen Stücke der Geraden <m>\psi = 0</m> der <m>w</m>-Ebene in den <m>\zeta_j</m>-Ebenen, für sämmtliche <m>j</m>, Kreisbögen mit dem Radius 1 entsprechen; dann liefert die Beziehung
+                <md>
+                    <mrow>\zeta = \prod_{j=1}^m \zeta_j</mrow>
+                </md>
+                eine im Innern des schmälsten der <m>w</m>-Streifen überall isogonale Abbildung der Art, dass die Beziehung
+                <md>
+                    <mrow>z = \int \zeta\, dw</mrow>
+                </md>
+                eine Strömung mit freier Grenze beschreibt.
+            </p>
+            <p>
+                Es seien insbesondere <m>\varphi_j</m> reelle, <m>k_j</m> und <m>n_j</m> positive Zahlen, und zwar <m>n_j \lt 1</m>. Es seien ferner
+                <md>
+                    <mrow>U_j = \frac{1 + u_j}{1 - u_j}; \quad u_j = k_j (e^{\varphi_j} - e^w)^{\frac{1}{2}},</mrow>
+                    <mrow xml:id="rethy-1895-eq-zeta-prod">\zeta = \prod_{j=1}^m U_j^{n_j},</mrow>
+                </md>
+                wo <m>\Pi</m> das Symbol der Multiplication bedeutet.
+            </p>
+            <!-- As printed: "e_j" (an italic e, 1000 dpi) here and on p. 267, where phi_j is expected. -->
+            <p xml:id="rethy-1895-p-strip">
+                Wenn keines der <m>k_j</m> kleiner ist als 1, und keines der <m>e_j</m> kleiner als 0, so erhalten wir jedenfalls eine Strömung mit freier Grenze, wenn wir die Abbildung der <m>\zeta</m>-Ebene auf die <m>w</m>-Ebene, auf den zwischen <m>\psi = 0</m> und <m>\psi = h</m> befindlichen Streifen beschränken; dabei <m>h</m> so bestimmen, dass im <em>Innern</em> des Streifens kein Punkt sich befinde, in welchen <m>\frac{dz}{dw} = 0</m> oder <m>\infty</m> wird.
+            </p>
+            <p>
+                Da nämlich keiner der Factoren <m>U_j^{n_j}</m>, dem absoluten Betrag nach, <m>\lt 1</m> wird, so ist auch das Product Aller, nämlich <m>\zeta \lt 1</m>. Da ferner sämmtliche <m>u_j</m> imaginär werden, wenn <m>w</m> über einen gewissen positiven Werth <m>w_0</m> hinaus wächst, so werden auch sämmtliche <m>U_j</m>, daher auch <m>\zeta</m> gleich der complexen Einheit. <em>Jenem Theil der Geraden <m>\psi = 0</m>, auf welchem <m>\varphi \gt w_0</m> ist, entspricht daher auf der Strömungslinie eine freie Grenze;</em> denn auf dieser Linie ist die Geschwindigkeit, wie soeben
+                <!-- page 267 (PDF 271) -->
+                gezeigt wurde, <m>= 1</m>, während sie im Innern der Strömungsebene überall <m>\lt 1</m> ist. Unendlich kann <m>\zeta</m> nur in den Punkten werden, wo
+                <!-- As printed: the second sign is "=" (900 dpi), where u_j = 1 gives e^w = e^{phi_j} - 1/k_j^2. -->
+                <md>
+                    <mrow>u_j = 1, \quad \text{d. i.} \quad e^w = e^{\varphi_j} = \frac{1}{k_j^2}</mrow>
+                </md>
+                wird; hier wie auch dort, wo <m>\frac{dz}{dw} = 0</m> oder <m>= \infty</m> wird, müssen sich feste Wände befinden.
+            </p>
+            <p>
+                Die Bedingung, dass keiner der <m>k_j</m> kleiner sei als 1, und keines der <m>e_j</m> kleiner als 0, ist aber keinesfalls eine nothwendige.
+            </p>
+            <p>
+                Die Strömung wird am einfachsten, wenn sämmtliche <m>\varphi_j = 0</m> werden, und
+                <md>
+                    <mrow>n_1 + n_2 + \cdots + n_m = 1</mrow>
+                </md>
+                stattfindet; <em>die Strömungsebene wird in diesem Fall durch</em> Figur <xref ref="rethy-1895-fig-10" text="custom">10b</xref> <em>dargestellt; die Seitenanzahl des Dammpolygons ist <m>= m</m>;</em> die Grössen der Winkel werden durch die Exponenten <m>n_j</m>, die Seiten durch die Werthe von <m>n_j</m> und <m>k_j</m> bestimmt. Die Geschwindigkeit wird <m>= 0</m> <em>in allen Ecken</em> des Polygons, während sie sich auf den Seiten continuirlich ändert (<xref ref="rethy-1895-fig-10" text="custom">Fig. 10a</xref>). Der Uebergang von Damm-<em>Polygon</em> auf stetig gekrümmte Damm-<em>Curven</em> ist demzufolge auf diesem Weg nicht statthaft.
+            </p>
+            <p xml:id="rethy-1895-ex-1">
+                1. Als Beispiel zur Zusammensetzung von einfachen Strömungen diene
+                <md>
+                    <mrow>\zeta \amp = \sqrt{\frac{1 + k_1 u}{1 - k_1 u}}\, \sqrt{\frac{1 + k_2 u}{1 - k_2 u}},</mrow>
+                    <mrow>u \amp = \sqrt{1 - e^w}, \quad k_1 \gt k_2 \gt 1.</mrow>
+                </md>
+            </p>
+            <p>
+                Die <m>w</m>-Ebene sei der Parallelstreifen zwischen <m>\psi = 0</m> und <m>\psi = \pi</m>.
+            </p>
+            <p>
+                <!-- page 268 (PDF 272) -->
+                Die einzelnen
+                <md>
+                    <mrow>\zeta_j = \sqrt{\frac{1 + k_j u}{1 - k_j u}} \quad (j = 1, 2)</mrow>
+                </md>
+                werden durch <xref ref="rethy-1895-fig-1" text="custom">Fig. 1b</xref> und <xref ref="rethy-1895-fig-11" text="custom">11a</xref><m>{}_1</m>, daher die aus ihnen entspringende <m>\zeta</m>-Ebene durch <xref ref="rethy-1895-fig-7" text="custom">Fig. 7</xref> dargestellt. Die Abbildungsformel und demzufolge auch die Strömung selbst ist enthalten in der im vorigen Paragraphen zu Grunde liegenden. Ich unterdrücke den Beweis, und füge nur hinzu, dass dies auch dann zutreffen kann, wenn <m>k_1</m> und <m>k_2</m> complex conjugirt sind; auch kann das Eine von ihnen <m>\lt 1</m>, zugleich muss aber das Andere <m>\gt 1</m> sein.
+            </p>
+            <p xml:id="rethy-1895-ex-2">
+                2. Als zweites Beispiel sei angeführt
+                <md>
+                    <mrow>\zeta = \sqrt{\frac{1 + k_1 u}{1 - k_1 u}}\, \sqrt{\frac{1 + k_2 u}{1 - k_2 u}}\, \sqrt{\frac{1 + k_3 u}{1 - k_3 u}}, \quad u = \sqrt{1 - e^w},</mrow>
+                </md>
+            </p>
+            <p>
+                Die Figur <xref ref="rethy-1895-fig-11" text="custom">11a</xref> und <xref ref="rethy-1895-fig-11" text="custom">11b</xref> zeigen bei speciellen Annahmen für <m>k_1 \gt k_2 \gt k_3 \gt 1</m> die entsprechenden reciproken Geschwindigkeits- und Strömungs-Gebiete, während das <m>w</m>-Gebiet ein Parallelstreifen von der Breite <m>\pi</m> ist.
+            </p>
+            <p>
+                Dass <m>\zeta</m> und <m>u</m> (nach getroffener Wahl der Wurzelzeichen in einem Punkt) sich auf einander eindeutig beziehen, folgt daraus, dass <m>\frac{\partial\zeta}{\partial u}</m> nur in Randpunkten 0 oder <m>\infty</m> wird. Es ist nämlich
+                <md>
+                    <mrow>\frac{\partial\zeta}{\partial u} = -\frac{\zeta}{2}\left(\frac{k_1}{1 - k_1^2 u^2} + \frac{k_2}{1 - k_2^2 u^2} + \frac{k_3}{1 - k_3^2 u^2}\right);</mrow>
+                </md>
+                dies wird aber nur unendlich, wenn einer der Werthe <m>1 - k_j u</m>
+                <!-- page 269 (PDF 273) -->
+                verschwindet, also in Punkten wo <m>\zeta = \infty</m> wird d. i. in Randpunkten. Ferner wird <m>\frac{\partial\zeta}{\partial u} = 0</m> in zwei Punkten, die aber reellen <m>u</m> entsprechen, demzufolge ebenfalls Punkte der Grenzen sind; es entsprechen denselben auf der <m>\zeta</m>-Ebene die beiden Cuspidalpunkte der Grenze.
+            </p>
+            <p>
+                Ist die Anzahl der <m>\zeta_j</m> grösser als 3, so erhält man Strömungen mit freier Grenze, deren Beschreibung mittelst hyperelliptischer Integrale geschieht. Sind alle Grössen <m>k_j</m> reell, so sind auf jeden Fall sämmtliche feste Wände gerade; der allgemeinere Fall bleibt spätern Untersuchungen vorbehalten.
+            </p>
+            <p xml:id="rethy-1895-ex-3">
+                3. Zur Beschreibung der Strömung genügen hyperelliptische Integrale, sobald im allgemeinen Ausdruck für <m>\zeta</m> (Art. <xref ref="rethy-1895-art-13" text="custom">XIII</xref>, <xref ref="rethy-1895-eq-zeta-prod" text="custom">pag. 266</xref>) sämmtliche <m>n_j = \frac{1}{2}</m> sind. Ich beschränke mich auf die nähere Betrachtung des Falles, wo nur zwei <m>\zeta_j</m> auftreten, demzufolge zur Beschreibung elliptische Integrale genügen. Es sei demnach
+                <md>
+                    <mrow>\zeta \amp = \sqrt{\frac{1 + k_1 u_1}{1 - k_1 u_1}}\, \sqrt{\frac{1 + k_2 u_2}{1 - k_2 u_2}},</mrow>
+                    <mrow>u_1 \amp = \sqrt{e^{\varphi_1} - e^w};</mrow>
+                    <mrow>u_2 \amp = \sqrt{e^{\varphi_2} - e^w}.</mrow>
+                </md>
+                Man setze
+                <md>
+                    <mrow>u \amp = e^w,</mrow>
+                    <mrow>a_1 \amp = e^{\varphi_1},</mrow>
+                    <mrow>a_2 \amp = e^{\varphi_2};</mrow>
+                </md>
+                man erhält
+                <md>
+                    <mrow>\frac{dz}{du} = \frac{1}{u}\, \frac{\left(1 + k_1\sqrt{a_1 - u}\right)\left(1 + k_2\sqrt{a_2 - u}\right)}{\sqrt{\left(1 - k_1^2(a_1 - u)\right)\left(1 - k_2^2(a_2 - u)\right)}}.</mrow>
+                </md>
+                Wir setzen speciell fest, dass die Grössen <m>k_j</m> und <m>\varphi_j</m> reell seien, u. zw.
+                <md>
+                    <mrow>k_1 \gt k_2 \geq 1; \quad \varphi_1 \gt \varphi_2.</mrow>
+                </md>
+                Die Gebiete der <m>\zeta_j</m> seien dieselben wie (<xref ref="rethy-1895-fig-1" text="custom">pag. 250</xref>, <xref ref="rethy-1895-fig-4" text="custom">257</xref>) mit dem Unterschiede, dass die Punkte <m>\zeta_j = 1</m> nicht dem Punkt <m>w = 0</m> sondern <m>w = \varphi_j</m> entsprechen (<xref ref="rethy-1895-fig-12" text="custom">Fig. 12a</xref><m>{}_1</m>, <xref ref="rethy-1895-fig-12" text="custom">12a</xref><m>{}_2</m>; <xref ref="rethy-1895-fig-13a" text="custom">13a</xref><m>{}_1</m>, <xref ref="rethy-1895-fig-13a" text="custom">13a</xref><m>{}_2</m>).
+            </p>
+            <p>
+                Ist <m>\psi = 0</m>, und <m>\varphi \lt \varphi_2</m>, so beschreibt das <m>\zeta</m>-Bild des untern Randes vom <m>w</m>-Streifen dieselbe Linie wie im ersten Beispiel (<xref ref="rethy-1895-ex-1" text="custom">pag. 267</xref>); wenn hingegen
+                <md>
+                    <mrow>\varphi_1 \gt \varphi \gt \varphi_2,</mrow>
+                </md>
+                so ist <m>\zeta_2</m> gleich der complexen Einheit, während bezüglich <m>\zeta_1</m> zwei Fälle möglich sind: entweder ist <m>\zeta_1</m> reell und positiv im <em>ganzen</em> Intervall, oder es ist in der ersten Hälfte noch imaginär.
+            </p>
+            <p>
+                <!-- page 270 (PDF 274) -->
+                In <xref ref="rethy-1895-fig-12" text="custom">Fig. 12b</xref>, <xref ref="rethy-1895-fig-12" text="custom">12c</xref> ist der erste Fall, in <xref ref="rethy-1895-fig-13bc" text="custom">Fig. 13b</xref>, <xref ref="rethy-1895-fig-13bc" text="custom">13c</xref> der zweite skizzirt; ich bemerke, dass im zweiten Fall die beiden krummen Aeste
+                <!-- page 271 (PDF 275) -->
+                auf dem Rand der <m>\zeta</m>-Ebene eine gemeinschaftliche Asymptote besitzen. Eine leichte Rechnung, die ich hier unterdrücke, zeigt, dass ausser den Punkten, wo <m>\zeta = 0</m> oder <m>= \infty</m> wird, noch in jenen Punkten Singularitäten auftreten, wo die Gleichung stattfindet
+                <md>
+                    <mrow>k_2(1 - k_1^2 u_1^2)\, u_1 + k_1(1 - k_2^2 u_2^2)\, u_2 = 0;</mrow>
+                </md>
+                in diesen Punkten ist nämlich <m>\frac{dz}{dw} = 0</m>.
+            </p>
+        </paragraphs>
+
+        <!-- The figures of art. XIII are printed inside its sentences (Fig. 10 on p. 267, Fig. 11 on p. 268, Figs. 12, 13a on p. 270, Fig. 13b, 13c on p. 271); placed after the article. -->
+        <figure xml:id="rethy-1895-fig-10">
+            <caption>Fig. 10a, 10b.</caption>
+            <image source="rethy-1895-figure-11" width="70%">
+                <description><p>Fig. 10b: flow round a dam polygon: a horizontal wall from the left turning down through the polygon vertices a, b, c, d, e, f to the point 2, after which the free boundary curves out to the right towards 3 above a long horizontal wall. Fig. 10a: the corresponding zeta-region, a half-disc with a small semicircle between 2 and 3 and radial slits a, b, c, d, e, f.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="rethy-1895-fig-11">
+            <caption>Fig. 11a, 11b.</caption>
+            <image source="rethy-1895-figure-12" width="70%">
+                <description><p>Fig. 11a: the region of the reciprocal velocity, a large disc sector with a small semicircle about the centre and radial slits. Fig. 11b: the flow region, a rectangular dam outline with the free boundary turning round the point 2 and running off to the left, the regions labelled 1, z and 3.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="rethy-1895-fig-12">
+            <caption>Fig. 12a<m>{}_1</m>, 12a<m>{}_2</m>, 12b, 12c.</caption>
+            <image source="rethy-1895-figure-13" width="60%">
+                <description><p>Zeta-quadrants and flow of the first case. Fig. 12a1 and 12a2: quadrants bounded by a quarter circle and rays, regions zeta1 and zeta2. Fig. 12b: the composite zeta-region, a large sector with an indentation of two arcs meeting at 3 and a slit at M. Fig. 12c: the flow, a canal closed by a wall with the free boundary curving out from the point 3 below the points 2 and 3, the widths c and pi marked.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="rethy-1895-fig-13a">
+            <caption>Fig. 13a<m>{}_1</m>, 13a<m>{}_2</m>.</caption>
+            <image source="rethy-1895-figure-14" width="60%">
+                <description><p>Two zeta-quadrants for the second case, each bounded by a quarter circle and rays, with the points 1, 2, 3 marked.</p></description>
+            </image>
+        </figure>
+
+        <figure xml:id="rethy-1895-fig-13bc">
+            <caption>Fig. 13b, 13c.</caption>
+            <image source="rethy-1895-figure-15" width="70%">
+                <description><p>Fig. 13b: the zeta-region of the second case, a sector with an arc ending at 3 and a slit from A with two curved branches sharing an asymptote. Fig. 13c: the flow, a canal of width c closed by a wall whose end curves through 2 and 3, the free boundary running off to the left, the jet width s marked.</p></description>
+            </image>
+        </figure>
+
+        <!-- Original: XVII.  The print passes from XIII to XVII; no XIV-XVI are printed. -->
+        <paragraphs xml:id="rethy-1895-art-17">
+            <title>XVII</title>
+            <p>
+                Die eine Seite des Strömungs-Gebietes endet in den hier beschriebenen Fällen in einer freien Grenze des ausfliessenden Strahls, was eine Folge dessen ist, dass dem Punkt <m>w = \infty</m> imaginäre <m>u_j</m> Werthe entsprechen für alle <m>j</m>. Man entfernt diese Beschränkung, wenn man in den <m>\zeta</m>-Formeln an Stelle von <m>e^w</m> eine linear-gebrochene Function von <m>e^w</m> einführt. Man erhält so Strömungsebenen, die zu den ursprünglichen dieselbe Beziehung darbieten, wie Strömungen in <xref ref="rethy-1895-s2" text="custom">§ 2</xref> zu denen in <xref ref="rethy-1895-s1" text="custom">§ 1</xref>.
+            </p>
+            <p>
+                Man erhält ähnliche Strömungen von allgemeinerer Natur bei Zugrundelegung der Beziehung
+                <!-- page 272 (PDF 276) -->
+                <!-- As printed: "k_j c_j" in the denominator (600 dpi), where the numerator has k_j v_j. -->
+                <md>
+                    <mrow>\zeta \amp = \prod_{j=1}^m \left(\frac{u_j + k_j v_j}{u_j - k_j c_j}\right)^{n_j},</mrow>
+                    <mrow>u_j \amp = \left((a_{j_1} - e^w) \ldots (a_{j_p} - e^w)\right)^{\frac{1}{2}},</mrow>
+                    <mrow>v_j \amp = \left((b_{j_1} - e^w) \ldots (b_{j_p} - e^w)\right)^{\frac{1}{2}},</mrow>
+                </md>
+                wo die <m>a</m>, <m>b</m>, <m>k</m>, <m>n</m> Constante bezeichnen, und die Breite des <m>w</m>-Streifens so zu bestimmen ist (<xref ref="rethy-1895-p-strip" text="custom">pag. 266</xref>), dass die Abbildung im <em>Innern</em> überall conform bleibt.
+            </p>
+            <p>
+                <em>Budapest</em>, December 1893.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
