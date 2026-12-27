@@ -213,8 +213,9 @@
                 </md>
                 wenn <m>y'</m> die Tangentenrichtung der stationären Berührung festlegt; die Elimination von <m>\delta t</m>, <m>da_1 \dots da_5</m> aus <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref>, <xref ref="weber-1895-s1-eq-12" text="custom">(12)</xref>, <xref ref="weber-1895-s1-eq-13" text="custom">(13)</xref> führt dann auf die folgende Gleichung für <m>y'</m>:
                 <md xml:id="weber-1895-s1-eq-15">
-                    0 = \begin{vmatrix} 0 \amp V_{a_1} \amp V_{a_2} \amp \cdots \amp V_{a_5}\\ 0 \amp V_{a_1 x} + pV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ 0 \amp V_{a_1 y} + qV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ y'^2 \amp V_{a_1 xx} + 2pV_{a_1 xz} + p^2 V_{a_1 zz} + rV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ -\, y' \amp V_{a_1 xy} + qV_{a_1 xz} + \cdots \amp \cdot \amp \cdot \amp \cdot\\ 1 \amp V_{a_1 yy} + \cdots \amp \cdot \amp \cdot \amp \cdot \end{vmatrix}. \tag{15}
+                    0 = \begin{vmatrix} 0 \amp V_{a_1} \amp V_{a_3} \amp \cdots \amp V_{a_5}\\ 0 \amp V_{a_1 x} + pV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ 0 \amp V_{a_1 y} + qV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ y'^2 \amp V_{a_1 xx} + 2pV_{a_1 xz} + p^2 V_{a_1 zz} + rV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ -\, y' \amp V_{a_1 xy} + qV_{a_1 xz} + \cdots \amp \cdot \amp \cdot \amp \cdot\\ 1 \amp V_{a_1 yy} + \cdots \amp \cdot \amp \cdot \amp \cdot \end{vmatrix}. \tag{15}
                 </md>
+                <!-- The third entry of the first row is printed V_{a_3} (a_2 meant); the tiny subscript is at the limit of the scan's resolution. -->
             </p>
             <p>
                 Es giebt also 2 benachbarte Flächen, welche die ursprüngliche Fläche im Punkte <m>xyz</m> stationär berühren; die zugehörigen Richtungen <m>y'</m>, welche als Tangentenrichtungen der Schnittcurve unserer Fläche mit je einer der beiden benachbarten doppelt zählen, sind durch <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> oder auch durch
@@ -303,29 +304,29 @@
             <p>
                 Eine dritte Art der Ableitung ergiebt sich endlich durch die Frage nach Streifen <m>n</m>. O. <m>C^{(n)}</m> von der Beschaffenheit, dass alle <m>\infty^1</m> Elemente <m>E^{(n+1)}</m>, die 2 benachbarte Elemente <m>E^{(n)}</m> von <m>C^{(n)}</m> enthalten, der vorgelegten Gleichung, i. e. den Bedingungen <xref ref="weber-1895-s1-eq-3" text="custom">(3)</xref> <xref ref="weber-1895-s1" text="custom">§ 1</xref> Genüge leisten. Man erhält solcherweise<!-- Original: footnote *) on page 8 --><fn xml:id="weber-1895-fn-oben-citirt">Vgl. meine oben citirte Arbeit<!-- No full stop is printed. --><!-- XREF: Weber, Theorie der Flächenelemente, Mathematische Annalen Bd. 44, not in this book --></fn> als <q><em>Definitionsgleichungen der charakteristischen Streifen <m>C^{(n)}</m> des r-Systems</em></q><!-- "r-Systems" as printed (read at 600 dpi); the text elsewhere says "v. System". --> die folgenden:
                 <md>
-                    <mrow xml:id="weber-1895-s1-eq-19">\frac{dy}{dx} = \Lambda_v, \tag{19}</mrow>
+                    <mrow xml:id="weber-1895-s1-eq-19">\frac{dy}{dx} = \Lambda_\nu, \tag{19}</mrow>
                 </md>
                 <md>
-                    <mrow xml:id="weber-1895-s1-eq-20">\frac{d\alpha_i^{(k)}}{dx} = \alpha_i^{(k+1)} + \alpha_{i+1}^{(k+1)} \Lambda_v, \tag{20}</mrow>
+                    <mrow xml:id="weber-1895-s1-eq-20">\frac{d\alpha_i^{(k)}}{dx} = \alpha_i^{(k+1)} + \alpha_{i+1}^{(k+1)} \Lambda_\nu, \tag{20}</mrow>
                     <mrow>(i = 0, \dots k;\ k = 0, \dots n - 1),</mrow>
                 </md>
                 <md xml:id="weber-1895-s1-eq-21">
-                    \left\{\begin{aligned} \amp M + \sum_{i=0}^{n-1} (-1)^i B_{iv}\, \frac{d\alpha_i^{(n)}}{dx} = 0,\\ \amp N + \sum_{i=0}^{n-1} (-1)^i B_{iv}\, \frac{d\alpha_{i+1}^{(n)}}{dx} = 0, \end{aligned}\right. \tag{21}
+                    \left\{\begin{aligned} \amp M + \sum_{i=0}^{n-1} (-1)^i B_{i\nu}\, \frac{d\alpha_i^{(n)}}{dx} = 0,\\ \amp N + \sum_{i=0}^{n-1} (-1)^i B_{i\nu}\, \frac{d\alpha_{i+1}^{(n)}}{dx} = 0, \end{aligned}\right. \tag{21}
                 </md>
-                worin <m>\Lambda_v</m> eine Wurzel der Gleichung
+                worin <m>\Lambda_\nu</m> eine Wurzel der Gleichung
                 <md xml:id="weber-1895-s1-eq-22">
                     \varphi(\Lambda) \equiv \sum_{i=0}^{n} (-1)^i A_i^{(n)} \Lambda^{n-i} = 0 \tag{22}
                 </md>
                 bedeutet, und
                 <md xml:id="weber-1895-s1-eq-23">
-                    \frac{\varphi(\Lambda)}{\Lambda - \Lambda_v} \equiv \sum_{i=0}^{n-1} B_{iv} \Lambda^{n-1-i} \tag{23}
+                    \frac{\varphi(\Lambda)}{\Lambda - \Lambda_\nu} \equiv \sum_{i=0}^{n-1} B_{i\nu} \Lambda^{n-1-i} \tag{23}
                 </md>
                 gesetzt ist.
             </p>
             <p>
                 Für <xref ref="weber-1895-s1-eq-21" text="custom">(21)</xref> können wir auch schreiben
                 <md>
-                    <mrow xml:id="weber-1895-s1-eq-24">\frac{d\alpha_i^{(n)}}{dx} = \alpha_i^{(n+1)} + \alpha_{i+1}^{(n+1)} \Lambda_v, \tag{24}</mrow>
+                    <mrow xml:id="weber-1895-s1-eq-24">\frac{d\alpha_i^{(n)}}{dx} = \alpha_i^{(n+1)} + \alpha_{i+1}^{(n+1)} \Lambda_\nu, \tag{24}</mrow>
                     <mrow>(i = 0, 1 \dots n),</mrow>
                 </md>
                 unter den <m>\alpha_i^{(n+1)}</m> die <em>allgemeinsten</em> Functionen von <m>x \dots \alpha_n^{(n)}</m> verstanden, die <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> befriedigen. Bedeuten die <m>\alpha_i^{(n+1)}</m> jedoch insbesondere jene Grössen, welche durch successive Differentiationen der Gleichung <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> des vollst. Integrals als Functionen von <m>x \dots \alpha_n^{(n)}</m> erhalten werden, so definiren uns die Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> <q><em>die dem v. System <!-- page 9 (PDF 13) -->angehörenden charakteristischen Streifen <m>n</m>. O. oder kurzweg die Charakteristiken des vollständigen Integrals</em></q>; die <q>Trägercurven</q> dieser Streifen, oder, wie wir sagen wollen, die <em>charakteristischen Curven</em>, werden auf jeder Fläche <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> durch eine der Relation <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> ganz analog gebaute Differentialgleichung 1. O. und <m>n</m>. Grades bestimmt.<!-- Original: footnote *) on page 9 --><fn xml:id="weber-1895-fn-gl6">S. die Gl. (6) des § 6.<!-- XREF: Weber, Theorie der Flächenelemente, Mathematische Annalen Bd. 44, § 6, Gl. (6); probably that paper (this article has no § 6), not in this book --></fn>
@@ -397,7 +398,7 @@
                 </md>
                 wo <m>z_0, p_0, \dots</m> als Functionen von <m>a</m>, <m>b</m> aufzufassen sind, so wird <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref>
                 <md xml:id="weber-1895-s2-eq-3a">
-                    \begin{vmatrix} 0, \amp \frac{\partial z_0}{\partial a} + \frac{\partial p_0}{\partial a}(x - x_0) + \frac{\partial q_0}{\partial a}(y - y_0) \cdots \frac{\partial z_0}{\partial b} + \cdots\\ -y', \amp \frac{\partial p_0}{\partial a} + \frac{\partial r_0}{\partial a}(x - x_0) + \frac{\partial s_0}{\partial a}(y - y_0) \cdots \frac{\partial p_0}{\partial b} + \cdots\\ 1, \amp \frac{\partial q_0}{\partial a} + \frac{\partial s_0}{\partial a}(x - x_0) + \frac{\partial t_0}{\partial a}(y - y_0) \cdots \frac{\partial q_0}{\partial b} + \cdots \end{vmatrix} = 0. \tag{3a}
+                    \begin{vmatrix} 0, \amp \frac{\partial z_0}{\partial a} + \frac{\partial p_0}{\partial a}(x - x_0) + \frac{\partial q_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial z_0}{\partial b} + \cdots\\ -y', \amp \frac{\partial p_0}{\partial a} + \frac{\partial r_0}{\partial a}(x - x_0) + \frac{\partial s_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial p_0}{\partial b} + \cdots\\ 1, \amp \frac{\partial q_0}{\partial a} + \frac{\partial s_0}{\partial a}(x - x_0) + \frac{\partial t_0}{\partial a}(y - y_0) \cdots \amp \frac{\partial q_0}{\partial b} + \cdots \end{vmatrix} = 0. \tag{3a}
                 </md>
                 Hat man nun für einen Punkt <m>x_0 y_0 z_0</m>
                 <md xml:id="weber-1895-s2-eq-6">
@@ -570,11 +571,11 @@
                 </md>
                 worin
                 <md>
-                    <mrow>\xi \equiv a_1(x - x_0) + b_1(x - y_0),</mrow>
+                    <mrow>\xi \equiv \alpha_1(x - x_0) + b_1(x - y_0),</mrow>
                     <mrow>\eta \equiv a_2(x - x_0) + b_2(y - y_0),</mrow>
                     <mrow>a_1 = b_2 = (z_0 s_0), \quad b_1 = (z_0 t_0), \quad a_2 = (x_0 r_0)</mrow>
                 </md>
-                <!-- "b_1(x - y_0)" and "(x_0 r_0)" as printed. -->
+                <!-- "\alpha_1" (for a_1), "b_1(x - y_0)" and "(x_0 r_0)" as printed. -->
                 wenn allgemein <m>(f\varphi) = f_a \varphi_b - \varphi_a f_b</m> gesetzt wird.
             </p>
             <p>
