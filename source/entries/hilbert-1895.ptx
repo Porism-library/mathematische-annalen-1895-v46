@@ -91,7 +91,7 @@
     <p>
         Es gilt nun für die Längen der Seiten des Dreiecks <m>ABC</m> die einfache Beziehung
         <md>
-            \overset{\frown}{\overset{\frown}{AB}} = \overset{\frown}{AC} + \overset{\frown}{BC}.
+            \overset{\frown}{\overset{\frown}{AB}} = \overset{\frown}{AC} + \overset{\frown}{BC},
         </md>
         Zum Beweise verbinden wir <m>W</m> mit <m>C</m> und verlängern diese Gerade bis zum Durchschnitt <m>D</m> mit <m>AB</m>. Nach dem bekannten Satze vom Doppelverhältniss ist dann wegen der perspectiven Lage der beiden Punktreihen <m>X'</m>, <m>A</m>, <m>D</m>, <m>Y'</m> und <m>U</m>, <m>A</m>, <m>C</m>, <m>V</m>
         <md>

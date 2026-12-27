@@ -1,0 +1,16 @@
+entry: hilbert-1895
+decisions:
+  - pdf_page: 95
+    where: "byline under the title"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page prints 'Von David Hilbert in Königsberg i. Pr.'. The author element holds the name only, and the full printed byline, place included, is kept word for word in the XML comment just above it. That is the entry's way of recording a byline; adding the place to the rendered byline would be a book-wide choice, not a transcription error."
+  - pdf_page: 99
+    where: "display after 'die einfache Beziehung' (AB double arc = AC + BC)"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "On the page image the mark after BC has a descending tail, so it is a comma (the OCR also reads ','), not a full stop. Changed '.' to ','. The capital in 'Zum Beweise' that follows is normal German. I could not run ./scan zoom in this session (shell access was denied), so this was read from the full 150 dpi page. The mark does not change the mathematics."
+summary: "Two findings settled. The punctuation after the display on PDF 99 is a comma, and it is now fixed. The byline finding is rejected because the place is kept in the byline comment. No questions remain."
