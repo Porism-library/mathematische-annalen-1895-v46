@@ -1,8 +1,142 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hoyer-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Verallgemeinerung zweier Sätze aus der Theorie der Substitutionengruppen</title>
+    <!-- Byline as printed: "Von P. Hoyer in Schnepfenthal b. Waltershausen." -->
     <author>P. Hoyer</author>
+
+    <!-- page 539 (PDF 543) -->
     <p>
-        Not yet transcribed (printed pages 539-544).
+        In der Theorie der Substitutionengruppen finden zwei Sätze vielfache Anwendung, die aus dem Vorkommen gewisser Circularsubstitutionen in einer Gruppe darauf zu schliessen gestatten, dass die Gruppe symmetrisch oder alternirend ist. Diese beiden Sätze sind:
+    </p>
+
+    <!-- Original: I. (run-in, upright, no heading word) -->
+    <theorem xml:id="hoyer-1895-satz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Enthält eine Gruppe der Elemente <m>x_1 \ldots x_n</m> die Transpositionen <m>(x_1 x_2)</m>, <m>(x_1 x_3) \ldots (x_1 x_n)</m>, so ist sie symmetrisch.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- Original: II. (run-in, upright, no heading word) -->
+    <theorem xml:id="hoyer-1895-satz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Enthält eine Gruppe der Elemente <m>x_1 \ldots x_n</m> die Circularsubstitutionen <m>(x_1 x_2 x_3)</m>, <m>(x_1 x_2 x_4) \ldots (x_1 x_2 x_n)</m>, so ist sie symmetrisch oder alternirend (sie enthält die alternirende Gruppe).
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Von diesen beiden Sätzen werde ich mir im Folgenden eine Verallgemeinerung mitzutheilen erlauben, welche mittelst eines der Theorie des Zusammenhanges in Reihen angehörenden Begriffes möglich ist.
+    </p>
+    <p>
+        Es bezeichne (s. meine Abhandl. d. <pubtitle>Ann.</pubtitle> Bd. 42<!-- XREF: Hoyer's paper in Math. Ann. Bd. 42, not in this book -->)
+        <md>
+            A_1, A_2, \ldots A_n
+        </md>
+        eine transitive Reihe, die so geordnet vorausgesetzt werde, dass jedes Glied <m>A_k</m> mit der Reihe der vorangehenden <m>A_1 \ldots A_{k-1}</m> wenigstens einen Buchstaben gemeinsam hat. Finden sich die sämmtlichen Buchstaben von <m>A_k</m> auch in <m>A_1 \ldots A_{k-1}</m> vor, so wird man durch Fortlassen von <m>A_k</m> aus der Reihe <m>A_1 \ldots A_n</m> eine Reihe <m>A_1 \ldots A_{k-1} A_{k+1} \ldots A_n</m> erhalten, die wieder transitiv ist und die sämmtlichen verschiedenen Buchstaben von <m>A_1 \ldots A_n</m> enthält. Sind umgekehrt alle verschiedenen Buchstaben von <m>A_1 \ldots A_{k-1}</m> enthalten in <m>A_k</m>, so kann man mit dem gleichen Erfolge <m>A_1 \ldots A_{k-1}</m> aus der Reihe fortlassen. Verstehen wir nun unter dem <q><em>Reduciren</em></q> einer beliebigen Reihe jedes Fortlassen von Gliedern derselben, durch deren Fortfall weder die Anzahl der transitiven Gruppen vermehrt, noch die Anzahl der verschiedenen Buchstaben vermindert wird (sodass also beide Anzahlen für die neue Reihe den respectiven Anzahlen für die ursprüngliche gleich sind), so werden
+        <!-- page 540 (PDF 544) -->
+        wir unter einer <q><em>irreductibeln Reihe</em></q> eine solche zu verstehen haben, aus der man kein Glied fortlassen kann, ohne die Anzahl der transitiven Gruppen zu vermehren, oder die Anzahl der verschiedenen Buchstaben zu vermindern. Ist eine irreductible Reihe transitiv und wird dieselbe in der soeben angegebenen Weise geordnet, sodass also jedes Glied mit der Reihe der vorangehenden wenigstens einen Buchstaben gemeinsam hat, so kann in keiner solchen Anordnung, wie aus dem Vorstehenden folgt, ein Glied auftreten, dessen Buchstaben sämmtlich bereits unter den Buchstaben der vorangehenden Glieder enthalten sind, oder unter dessen Buchstaben sich alle verschiedenen Buchstaben der vorangehenden Glieder wieder vorfinden. Umgekehrt, wenn ein derartiges Glied bei keiner solchen Anordnung einer transitiven Reihe auftritt, so ist die Reihe auch irreductibel.
+    </p>
+    <p>
+        Endlich möge noch, um eine kurze Ausdrucksweise zu ermöglichen, eine Reihe als <q><em><m>k</m>-stufig</em></q> oder als <q><em>Reihe <m>k^{\text{ter}}</m> Stufe</em></q> bezeichnet werden, wenn die kleinste (von Null verschiedene) Anzahl der Buchstaben, welche zweien Gliedern der Reihe gemeinsam sind, gleich <m>k</m> ist. Eine <m>k</m>-stufige Reihe enthält also nur Glieder mit <m>k</m>, <m>k + 1</m> u. s. w. gemeinsamen Buchstaben, ausser solchen Gliedern, die keinen Buchstaben gemeinsam haben und die in der Reihe vorkommen oder fehlen können.
+    </p>
+    <p>
+        Uebertragen wir nun, wenn eine Reihe von Circularsubstitutionen <m>(A_1), (A_2), \ldots (A_n)</m> gegeben ist, die für die Reihe der Cyklen <m>A_1, A_2, \ldots A_n</m> geltenden Bezeichnungen auf die Reihe der Circularsubstitutionen, so können wir den in Rede stehenden Satz, welcher die Verallgemeinerung der obigen beiden Sätze bildet, in folgender Weise aussprechen:
+    </p>
+
+    <!-- Original: unnumbered, unheaded statement set in italics -->
+    <theorem xml:id="hoyer-1895-satz">
+        <statement>
+            <p>
+                Finden sich sämmtliche Buchstaben einer Gruppe in einer transitiven, irreductibeln Reihe von Circularsubstitutionen der Gruppe vor, so enthält die Gruppe die alternirende, wenn die Reihe dieser Circularsubstitutionen einstufig ist, oder wenn dieselbe eine Circularsubstitution dritter Ordnung enthält.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Ein specieller Fall dieses Satzes ist der, dass die sämmtlichen Buchstaben der Gruppe in einer transitiven, einfach zusammenhängenden Reihe von Circularsubstitutionen von wenigstens zwei Gliedern enthalten sind. Denn eine einfach zusammenhängende Reihe ist stets irreductibel und, sofern sie transitiv ist und mehr als ein Glied enthält, auch einstufig. Darin als specieller Fall enthalten ist aber der obige Satz <xref ref="hoyer-1895-satz-I" text="custom">I</xref>, denn die Reihe der Transpositionen <m>(x_1 x_2)</m>, <m>(x_2 x_3) \ldots (x_1 x_n)</m><!-- As printed: (x_2 x_3), where Satz I has (x_1 x_3). --> ist einfach zusammenhängend und transitiv, und die Gruppe muss natürlich symmetrisch sein, weil sie Transpositionen enthält. Ebenso aber ist Satz <xref ref="hoyer-1895-satz-II" text="custom">II</xref> als specieller Fall in unserm Satze enthalten, denn die Reihe <m>(x_1 x_2 x_3)</m>, <m>(x_1 x_2 x_4) \ldots (x_1 x_2 x_n)</m> ist transitiv, irreductibel und enthält Circularsubstitutionen dritter Ordnung.
+    </p>
+
+    <!-- page 541 (PDF 545) -->
+    <p>
+        Zum Beweise des Satzes bedürfen wir zweier Hilfssätze, die wir jetzt ableiten wollen.
+    </p>
+
+    <!-- Original: Hilfssatz I. (run-in, upright) -->
+    <lemma xml:id="hoyer-1895-hilfssatz-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Eine Gruppe, welche durch zwei Circularsubstitutionen mit einem und nur einem gemeinsamen Buchstaben bestimmt ist, ist symmetrisch oder alternirend.
+            </p>
+        </statement>
+    </lemma>
+
+    <p>
+        Sind
+        <md>
+            <mrow>S_1 = (x_{-k}, x_{-k+1} \ldots x_{-1} x_0),</mrow>
+            <mrow>S_2 = (x_0 x_1 \ldots x_l)</mrow>
+        </md>
+        die beiden Circularsubstitutionen, so enthält die Gruppe die durch <m>S_2^{\alpha} (\alpha = 1 \ldots l)</m> transformirte von <m>S_1</m>, welche gleich ist mit
+        <md>
+            (x_0 x_\alpha)\, S_1\, (x_0 x_\alpha) = S_1\, (x_{-1} x_\alpha)\, (x_0 x_\alpha).
+        </md>
+        Mithin enthält die Gruppe auch, wie durch Multiplication der erhaltenen Substitution mit <m>S_1^{-1}</m> folgt, die Circularsubstitution <m>(x_0 x_{-1} x_\alpha)\, (\alpha = 1 \ldots l)</m>, also die alternirende Gruppe von <m>x_{-1}, x_0, x_1 \ldots x_l</m>. Ebenso folgt, dass die Gruppe die alternirende Gruppe von <m>x_{-k}, x_{-k+1} \ldots x_{-1}, x_0, x_l</m> enthalten muss, sie enthält also die Circularsubstitutionen
+        <md>
+            (x_{-1} x_0 x_\alpha)\, (\alpha = 1 \ldots l, -2, -3 \ldots -k)
+        </md>
+        und folglich die alternirende Gruppe sämmtlicher Elemente.
+    </p>
+
+    <!-- Original: Hilfssatz II. (run-in, upright) -->
+    <lemma xml:id="hoyer-1895-hilfssatz-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Verbindet man mit einer Gruppe <m>G_1</m>, welche die alternirende Gruppe ihrer sämmtlichen Elemente enthält, eine Circularsubstitution <m>S</m>, welche einige, aber nicht alle Elemente der Gruppe enthält, so enthält die entstehende Gruppe <m>G_2</m> wieder die alternirende Gruppe sämmtlicher Elemente.
+            </p>
+        </statement>
+    </lemma>
+
+    <p>
+        Es sei <m>S = (x_0 x_1 \ldots x_l)</m>. Wir nehmen zunächst an, <m>S</m> habe mit <m>G_1</m> nur einen Buchstaben <m>x_0</m> gemeinsam. Dann enthält <m>G_1</m> entweder eine Transposition <m>(x_0 y)</m>, oder eine Circularsubstitution <m>(x_0 y z)</m>, wo <m>y</m>, <m>z</m> zwei beliebige Buchstaben der Gruppe <m>G_1</m> sind<!-- Original: footnote *) --><fn xml:id="hoyer-1895-fn-1">Natürlich setzen wir voraus, dass <m>G_1</m> sich nicht auf die Identität reducirt.</fn>. Wie durch Transformation mit den Potenzen von <m>S_1</m><!-- As printed: S_1, though the substitution was named S just above. --> folgt, enthält mithin die Gruppe <m>G_2</m> die Transpositionen <m>(x_\alpha y)</m>, oder die Circularsubstitutionen <m>(x_\alpha y, z)\, (\alpha = 0 \ldots l)</m><!-- As printed, with a comma between y and z. -->. Enthält <m>G_1</m> nur die beiden Elemente <m>x_0</m>, <m>y</m>, so wird daher <m>G_2</m> die symmetrische Gruppe der Elemente <m>x_0 \ldots x_l y</m>. Enthält <m>G_1</m> die Elemente <m>x_0 y_1 \ldots y_k</m>, so folgt, dass <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 \ldots x_l y_1 y_\alpha\, (\alpha \gt 1)</m> enthält. Mithin enthält <m>G_2</m> die Circularsubstitutionen <m>(x_l y_1 x_\alpha)\, (\alpha = 0, 1 \ldots l - 1)</m> und <m>(x_l y_1 y_\alpha)\, (\alpha = 2 \ldots k)</m>, und <m>G_2</m> enthält folglich die alternirende Gruppe sämmtlicher Elemente. Hat <m>S</m> mit <m>G_1</m> mehr als einen Buchstaben gemeinsam, so mögen <m>x_0</m>, <m>x_\alpha</m> zwei dieser Buchstaben sein. Dann enthält <m>G_1</m> wenigstens einen Buchstaben <m>y</m>, der sich nicht in <m>S</m> findet, und die Circularsubstitution <m>(x_0 x_\alpha y)</m>. Wird diese durch <m>S^{\beta} (\beta = 1 \ldots l)</m> transformirt, so ergiebt sich <m>(x_\beta x_{\alpha+\beta} y)</m>. Ist keine der Zahlen <m>\beta</m>, <m>\alpha + \beta</m>
+        <!-- page 542 (PDF 546) -->
+        congruent 0 oder <m>\alpha</m> mod <m>(l + 1)</m>, also <m>\beta</m> eine der Zahlen <m>1 \ldots l</m> mit Ausnahme von <m>\alpha</m> und <m>l + 1 - \alpha</m>, so ergiebt die Transformation von <m>(x_\beta x_{\alpha+\beta} y)</m> durch <m>(x_0 x_\alpha y)</m> die Circularsubstitution <m>(x_\beta x_{\alpha+\beta} x_0)</m>. Wird diese durch <m>S^{-\beta}</m> transformirt, so erhält man <m>(x_0 x_\alpha x_{l+1-\beta})</m>. Somit enthält <m>G_2</m> die Circularsubstitutionen <m>(x_0 x_\alpha y)</m> und <m>(x_0 x_\alpha x_\gamma)</m>, wo <m>\gamma</m> jede der Zahlen <m>1 \ldots l</m> sein kann mit Ausnahme von <m>l + 1 - \alpha</m> und <m>\alpha</m>. Ist <m>l + 1 - \alpha = \alpha</m>, so folgt hieraus, dass <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 x_1 \ldots x_l y</m> enthält. Ist <m>l + 1 - \alpha \gtrless \alpha</m>, so folgt, dass <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 \ldots x_{\gamma_1 - 1} x_{\gamma_1 + 1} \ldots x_l y</m> enthält, wo <m>\gamma_1 = l + 1 - \alpha</m> gesetzt ist. Ist ausserdem <m>l \gt 2</m>, so ist entweder <m>l - 1</m>, oder <m>l - 2</m> eine gerade, von Null verschiedene Zahl, und <m>G_2</m> enthält daher im ersten Falle die Circularsubstitution
+        <md>
+            S_1 = (x_{\gamma_1 + 1} \ldots x_l x_0 \ldots x_{\gamma_1 - 1}),
+        </md>
+        im zweiten die Circularsubstitution
+        <md>
+            S_2 = (x_{\gamma_1 + 1} \ldots x_l x_0 \ldots x_{\gamma_1 - 2}),
+        </md>
+        oder wenn <m>\gamma_1 = 1</m> ist, die Circularsubstitution <m>S_3 = (x_2 x_3 \ldots x_l)</m>. Im ersten Falle folgt durch Multiplication von <m>S</m> mit <m>S_1^{-1}</m>, dass <m>G_2</m> die Circularsubstitution <m>(x_{\gamma_1 - 1} x_{\gamma_1})</m> enthält, mithin enthält <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 \ldots x_l y</m>, weil <m>(x_{\gamma_1 - 1} x_{\gamma_1})</m> mit der alternirenden Gruppe der Elemente <m>x_0 \ldots x_{\gamma_1 - 1} x_{\gamma_1 + 1} \ldots x_l y</m> nur den einen Buchstaben <m>x_{\gamma_1 - 1}</m> gemeinsam hat. Im zweiten Falle folgt durch Multiplication von <m>S</m> mit <m>S_2^{-1}</m> oder <m>S_3^{-1}</m>, dass <m>G_2</m> die Circularsubstitution <m>(x_{\gamma_1 - 2} x_{\gamma_1 - 1} x_{\gamma_1})</m> oder <m>(x_l x_0 x_1)</m> enthält. <m>G_2</m> enthält daher ausser <m>(x_{\gamma_1 - 2} x_{\gamma_1 - 1} y)</m> oder <m>(x_l x_0 y)</m> noch die Circularsubstitutionen <m>(x_{\gamma_1 - 2} x_{\gamma_1 - 1} x_\gamma)</m> wo <m>\gamma</m> jede der Zahlen <m>0, 1, \ldots l</m> ausser <m>\gamma_1 - 2</m>, <m>\gamma_1 - 1</m> sein kann, oder die Circularsubstitutionen <m>(x_l x_0 x_\gamma)\, (\gamma = 1 \ldots l - 1)</m>, und es folgt wieder, dass <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 \ldots x_l y</m> enthält. Das Gleiche ergiebt sich für den Fall <m>l = 2</m> unmittelbar aus der Existenz der beiden Circularsubstitutionen <m>(x_0 x_\alpha y)</m>, wo <m>\alpha = 1</m> oder <m>= 2</m> ist, und <m>(x_0 x_1 x_2)</m>. Für den Fall <m>l = 1</m> enthält <m>G_2</m> die symmetrische Gruppe der Elemente <m>x_0, x_1, y</m>. Sind also <m>y_1 \ldots y_k</m> die nicht in <m>S</m> enthaltenen Elemente von <m>G_1</m>, so enthält <m>G_2</m> die alternirende Gruppe der Elemente <m>x_0 \ldots x_l y_\alpha</m>, wo <m>\alpha</m> jede der Zahlen <m>1 \ldots k</m> sein kann. Somit enthält <m>G_2</m> die Circularsubstitutionen <m>(x_0 x_1 x_\alpha)\, (\alpha = 2 \ldots l)</m> und <m>(x_0 x_1 y_\beta)\, (\beta = 1 \ldots k)</m>, oder doch, wenn <m>l = 1</m> ist, die Circularsubstitutionen <m>(x_0 x_1 y_\beta)\, (\beta = 1 \ldots k)</m>, jedenfalls also die alternirende Gruppe sämmtlicher Elemente <m>x_0 \ldots x_l y_1 \ldots y_k</m>.
+    </p>
+    <p>
+        Es möge nun eine Gruppe <m>G</m> eine transitive Reihe von Circularsubstitutionen <m>(A_1), (A_2) \ldots (A_n)</m> enthalten. Ordnen wir diese Reihe so, dass jedes Glied mit der Reihe der vorangehenden wenigstens einen Buchstaben gemeinsam hat, so können wir bei dieser Anordnung
+        <!-- page 543 (PDF 547) -->
+        ein beliebiges Glied, oder zwei beliebige Glieder mit wenigstens einem gemeinsamen Buchstaben an die Spitze stellen. Enthält daher die Reihe eine Circularsubstitution dritter Ordnung, so dürfen wir voraussetzen, dass <m>(A_1)</m> diese Circularsubstitution ist, und ist die Reihe einstufig, so werden wir voraussetzen dürfen, dass <m>(A_1)</m> und <m>(A_2)</m> einen einzigen Buchstaben gemeinsam haben. Ist ferner die Reihe irreductibel, so sind die Buchstaben von <m>A_1 \ldots A_{k-1}\, (k = 2 \ldots n)</m> nicht sämmtlich enthalten in <m>A_k</m>. Ist nun <m>(A_1)</m> von dritter Ordnung, so enthält die durch <m>(A_1)</m> bestimmte Gruppe die alternirende Gruppe der Elemente von <m>(A_1)</m>. Zufolge Hilfssatz <xref ref="hoyer-1895-hilfssatz-II" text="custom">II</xref> enthält dann die durch <m>(A_1), (A_2)</m> bestimmte Gruppe die alternirende Gruppe der Elemente von <m>(A_1), (A_2)</m>, nach demselben Satze die durch <m>(A_1), (A_2), (A_3)</m> bestimmte Gruppe die alternirende Gruppe der Elemente von <m>(A_1), (A_2), (A_3)</m> u. s. f., also enthält <m>G</m> die alternirende Gruppe der Elemente von <m>(A_1) \ldots (A_n)</m>. Haben <m>(A_1)</m> und <m>(A_2)</m> einen einzigen Buchstaben gemeinsam, so enthält zufolge Hilfssatz <xref ref="hoyer-1895-hilfssatz-I" text="custom">I</xref> die durch <m>(A_1)</m> und <m>(A_2)</m> bestimmte Gruppe die alternirende der Elemente von <m>(A_1)</m> und <m>(A_2)</m>. Zufolge Hilfssatz <xref ref="hoyer-1895-hilfssatz-II" text="custom">II</xref> enthält daher die durch <m>(A_1), (A_2), (A_3)</m> bestimmte Gruppe die alternirende der Elemente von <m>(A_1), (A_2), (A_3)</m>, die durch <m>(A_1) \ldots (A_4)</m> bestimmte Gruppe die alternirende der Elemente von <m>(A_1) \ldots (A_4)</m> u. s. f., also wiederum <m>G</m> die alternirende Gruppe der Elemente von <m>(A_1) \ldots (A_n)</m>. Mithin enthält <m>G</m> die alternirende Gruppe sämmtlicher Elemente, wenn <m>(A_1) \ldots (A_n)</m> sämmtliche Elemente von <m>G</m> umfasst und entweder eine Circularsubstitution dritter Ordnung enthält, oder einstufig ist. Damit ist der obige <xref ref="hoyer-1895-satz" text="custom">Satz</xref> bewiesen.
+    </p>
+    <p>
+        Bildet man also alle Gruppen, deren jede die Substitutionen einer transitiven, irreductibeln Reihe <m>R</m> von Circularsubstitutionen als erzeugende Substitutionen besitzt, so wird jede solche Gruppe symmetrisch oder alternirend, wenn die Reihe <m>R</m> eine Circularsubstitution dritter Ordnung<!-- The d of "Ordnung" is broken in the print. --> besitzt, oder einstufig ist. <em>Unter denjenigen Gruppen, für welche die Reihe <m>R</m> von einer höheren Stufe ist, giebt es aber auch stets solche, welche von der symmetrischen und alternirenden Gruppe verschieden sind</em>, sodass die erste Stufe die <em>einzige</em> ist, deren Reihen <em>sämmtlich</em> symmetrischen oder alternirenden Gruppen Entstehung geben. Um dies einzusehen, genügt es, die durch die beiden Circularsubstitutionen
+        <md>
+            (A_1) = (x_1 y_1 x_2 y_2 \ldots x_k y_k)
+        </md>
+        und
+        <md>
+            (A_2) = (x_1 z_1 x_2 z_2 \ldots x_k z_k)
+        </md>
+        bestimmte Gruppe als Beispiel anzuführen, welche imprimitiv ist und die drei Systeme der Imprimitivität <m>x_1 \ldots x_k</m>, <m>y_1 \ldots y_k</m>, <m>z_1 \ldots z_k</m> enthält. Die Reihe <m>(A_1), (A_2)</m> ist transitiv, irreductibel und von
+        <!-- page 544 (PDF 548) -->
+        <m>k^{\text{ter}}</m> Stufe. In die Classe der Gruppen, welche durch eine transitive, irreductible Reihe von Circularsubstitutionen bestimmt sind, gehört endlich auch die Gruppe vom Grade 6 und der Ordnung 120, welche nicht mit der symmetrischen Gruppe vom Grade 5 identisch ist, und welche man durch eine transitive, irreductible Reihe dritter Stufe von drei Circularsubstitutionen vierter Ordnung bestimmen kann.
+    </p>
+
+    <!-- Original: dateline, indented, the place letter-spaced -->
+    <p>
+        Schnepfenthal, Januar 1895.
     </p>
 </chapter>
