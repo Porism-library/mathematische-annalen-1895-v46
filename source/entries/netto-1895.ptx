@@ -1,8 +1,398 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="netto-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 310 (PDF 314) -->
     <title>Ueber einen Lüroth-Gordan'schen Satz</title>
+    <!-- Byline as printed: "Von Eugen Netto in Giessen." (name in small capitals) -->
     <author>Eugen Netto</author>
+
+    <!-- The article has no divisions.  Spaced-out (gesperrt) names are written as em, as in hilbert-1895.
+         Every display label is written by hand with \tag, since the article prints (E_1), (E_2), (8a) among its numbers and prints (16) twice. -->
     <p>
-        Not yet transcribed (printed pages 310-318).
+        Herr <em>Lüroth</em> hat im neunten Bande der Annalen (S. 163<ndash/>165)<!-- XREF: Mathematische Annalen, Bd. 9, S. 163-165 (Lüroth), not in this book --> den Satz bewiesen, dass man eine unicursale Curve so auf eine Gerade beziehen kann, dass die Punkte beider sich gegenseitig eindeutig entsprechen. Diesen Satz hat Herr <em>Gordan</em> in Band XXIX der Annalen (S. 318)<!-- XREF: Mathematische Annalen, Bd. 29, S. 318 (Gordan), not in this book --> dahin erweitert, dass <lq/>wenn zwei rationale Functionen
+        <md>
+            f_1(x, y, z, \ldots), \quad f_2(x, y, z, \ldots)
+        </md>
+        einer algebraischen Gleichung genügen, deren Coefficienten von <m>x, y, z, \ldots</m> unabhängig sind, <m>G(f_1, f_2) = 0</m>, dann eine rationale Function <m>\lambda</m> von <m>f_1, f_2</m> gefunden werden kann, durch welche umgekehrt <m>f_1</m> und <m>f_2</m> rational darstellbar sind.<rq/> Ich habe den Beweis des <em>Lüroth</em>'schen Satzes aufgenommen, um zu zeigen, wie derselbe bei rein algebraischer Begründung eine Wendung zulässt, der zu Folge er ohne Weiteres auch die Richtigkeit der <em>Gordan</em>'schen Erweiterung vor Augen führt. Gern hätte ich dabei den rein arithmetischen<!-- A faint speck stands at mid-height in the space between "rein" and "arithmetischen"; read as a space, not a hyphen. --> Satz, dass der grösste gemeinsame Theiler zweier ganzen Functionen von der Gestalt
+        <md>
+            \varphi_1(x)\,\psi(x') - \varphi_1(x')\,\psi(x), \qquad \varphi_2(x)\,\psi(x') - \varphi_2(x')\,\psi(x)
+        </md>
+        wieder die Form
+        <md>
+            \chi(x)\,\varpi(x') - \chi(x')\,\varpi(x)
+        </md>
+        besitzt, ohne Voraussetzung der Wurzelexistenz algebraischer Gleichungen bewiesen, doch ist mir das bisher noch nicht gelungen.
+    </p>
+
+    <!-- A short centred rule is printed here. -->
+    <p>
+        Wir wollen unter <m>\varphi_1(x)</m>, <m>\varphi_2(x)</m>, <m>\psi(x)</m> drei ganze Functionen der Variablen <m>x</m> verstehen, welche keinen, allen dreien gemeinsamen Theiler besitzen, und deren Coefficienten einem beliebigen Rationalitätsbereich angehören. Wir betrachten dann die beiden rationalen Functionen
+        <md>
+            <mrow xml:id="netto-1895-eq-1">g_1 = \frac{\varphi_1(x)}{\psi(x)}, \qquad g_2 = \frac{\varphi_2(x)}{\psi(x)}. \tag{1}</mrow>
+        </md>
+    </p>
+    <!-- page 311 (PDF 315) -->
+    <p>
+        Keine der beiden Gleichungen
+        <md>
+            <mrow xml:id="netto-1895-eq-2">\varphi_i(x)\,\psi(x') - \varphi_i(x')\,\psi(x) = 0 \qquad (i = 1, 2) \tag{2}</mrow>
+        </md>
+        hat, so lange <m>x'</m> einen unbestimmten Parameter bedeutet, eine Doppelwurzel. Wäre nämlich <m>x_0</m> eine solche, so müsste nicht nur
+        <md>
+            <mrow xml:id="netto-1895-eq-3">\varphi_i(x_0)\,\psi(x') - \varphi_i(x')\,\psi(x_0) = 0 \tag{3}</mrow>
+        </md>
+        sein, sondern es müsste auch noch
+        <md>
+            \frac{\varphi_i(x) - \varphi_i(x_0)}{x - x_0}\,\psi(x') - \frac{\psi(x) - \psi(x_0)}{x - x_0}\,\varphi_i(x')
+        </md>
+        für <m>x = x_0</m> verschwinden. Diese letzte Bedingung geht für
+        <md>
+            <mrow xml:id="netto-1895-eq-4">\varphi_i = a_i x^{p_i} + b_i x^{p_i - 1} + \cdots, \quad \psi = \alpha x^q + \beta x^{q-1} + \cdots \tag{4}</mrow>
+        </md>
+        in
+        <md>
+            <mrow>\amp \left(a_i p_i x_0^{p_i - 1} + b_i(p_i - 1)x_0^{p_i - 2} + \cdots\right)\psi(x')</mrow>
+            <mrow>\amp \quad - \left(\alpha q x_0^{q-1} + \beta(q - 1)x_0^{q-2} + \cdots\right)\varphi_i(x') = 0</mrow>
+        </md>
+        über; und hieraus würde in Verbindung mit <xref ref="netto-1895-eq-3" text="custom">(3)</xref> folgen
+        <md>
+            <mrow>\amp \left(a_i p_i x_0^{p_i - 1} + b_i(p_i - 1)x_0^{p_i - 2} + \cdots\right)\left(\alpha x_0^q + \beta x_0^{q-1} + \cdots\right)</mrow>
+            <mrow>\amp - \left(a_i x_0^{p_i} + b_i x_0^{p_i - 1} + \cdots\right)\left(\alpha q x_0^{q-1} + \beta(q - 1)x_0^{q-2} + \cdots\right)</mrow>
+            <mrow>\amp = \alpha a_i(p_i - q)x_0^{p_i + q - 1}</mrow>
+            <mrow>\amp \quad + [\alpha b_i(p_i - q - 1) + a_i\beta(p_i - q + 1)]\,x_0^{p_i + q - 2} + \cdots = 0.</mrow>
+        </md>
+        Identisch kann diese Gleichung nicht erfüllt sein, da dies nur für
+        <md>
+            p_i = q; \quad a_i : b_i : \cdots = \alpha : \beta : \cdots
+        </md>
+        möglich wäre, was durch die Voraussetzungen ausgeschlossen ist; sie kann also nur für eine endliche Anzahl von Werthen für <m>x_0</m> befriedigt werden, und daraus ergiebt sich auch nur eine endliche Anzahl von Werthen für <m>x'</m>, welche <xref ref="netto-1895-eq-3" text="custom">(3)</xref> erfüllen.
+    </p>
+    <p>
+        Wir suchen nun für die beiden ganzen Functionen
+        <md>
+            <mrow xml:id="netto-1895-eq-5">\begin{aligned} f_1(x; x') \amp = \varphi_1(x)\,\psi(x') - \varphi_1(x')\,\psi(x),\\ f_2(x; x') \amp = \varphi_2(x)\,\psi(x') - \varphi_2(x')\,\psi(x) \end{aligned} \tag{5}</mrow>
+        </md>
+        nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden
+        <md>
+            <!-- As printed: the second line reads "f_2 = f_3 Q_3 + f_3". -->
+            <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_3,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{$E_1$}</mrow>
+        </md>
+        Die <m>f_1, f_2, \ldots f_r</m>; <m>Q_2, Q_3, \ldots Q_r</m> sind dabei ganz in <m>x</m> und rational
+        <!-- page 312 (PDF 316) -->
+        in <m>x'</m>; alle diese Functionen sollen bereits auf ihre kleinsten Nenner gebracht sein. So möge
+        <md>
+            f_r(x, x') = \frac{c_0(x')\,F_r(x, x')}{d(x')}
+        </md>
+        die Form von <m>f_r</m> werden, wobei die Coefficienten von <m>F_r(x, x')</m> keinen gemeinsamen Theiler mehr besitzen. Dann ist
+        <md>
+            F_r(x, x') = c(x')x^n + c_1(x')x^{n-1} + c_2(x')x^{n-2} + \cdots + c_n(x')
+        </md>
+        der grösste gemeinsame Theiler von <m>f_1, f_2</m> nach der Variablen <m>x</m>, und also, wenn <m>\mu_i</m> eine passend gewählte ganze positive Zahl bedeutet
+        <md>
+            c(x')^{\mu_i} f_i(x, x') = F_r(x, x')\,T_i(x, x') \qquad (i = 1, 2).
+        </md>
+        Da jedoch <m>F_r</m> keinen, allen seinen Coefficienten gemeinsamen Theiler besitzt, so muss <m>c(x')^{\mu_i}</m> in allen Coefficienten von <m>T_i</m> aufgehen; hebt man ihn fort, so ergiebt sich
+        <md>
+            <mrow xml:id="netto-1895-eq-6">f_i(x, x') = F_r(x, x')\,U_i(x, x') \qquad (i = 1, 2), \tag{6}</mrow>
+        </md>
+        wobei <m>U_i</m> wie <m>F_r</m> in <m>x</m> und <m>x'</m> ganz ist.
+    </p>
+    <p>
+        <m>F_r(x, x') = 0</m> kann keine Doppelwurzeln <m>x = x_0</m> besitzen, da dies sonst bei den beiden Functionen <xref ref="netto-1895-eq-5" text="custom">(5)</xref> und folglich bei <xref ref="netto-1895-eq-3" text="custom">(3)</xref> eintreten würde. Wir wollen die Wurzeln von <m>F_r = 0</m> mit
+        <md>
+            <mrow xml:id="netto-1895-eq-7">x = x', x_1', x_2', \ldots x_{n-1}' \tag{7}</mrow>
+        </md>
+        bezeichnen. Das Auftreten von <m>x = x'</m> ist klar.
+    </p>
+    <p>
+        Vertauscht man nun in <xref ref="netto-1895-eq-6" text="custom">(6)</xref> <m>x</m> mit <m>x'</m> und berücksichtigt <xref ref="netto-1895-eq-5" text="custom">(5)</xref>, so entsteht
+        <md>
+            f_i(x, x') = -F_r(x', x)\,U_i(x', x) \qquad (i = 1, 2).
+        </md>
+        Hier haben <m>U_1(x', x)</m>, <m>U_2(x', x)</m> keinen Theiler gemeinsam; denn sonst hätten auch <m>U_1(x, x')</m>, <m>U_2(x, x')</m> einen solchen, und das widerspräche der Definition von <m>F_r(x, x')</m>. Folglich ist auch <m>F_r(x', x)</m> grösster gemeinsamer Theiler von <m>f_1, f_2</m>; und da <m>F_r(x, x')</m> keinen Factor hat, der nur von <m>x'</m> abhängt, so ist
+        <md>
+            F_r(x', x) = F_r(x, x') \cdot \text{const.}
+        </md>
+        Es steigt also auch <m>F_r(x', x)</m> nach <m>x'</m> bis zum <m>n^{\text{ten}}</m> Grade auf, und folglich auch <m>F_r(x, x')</m> nach <m>x'</m> bis zum gleichen Grade.
+    </p>
+    <p>
+        Bildet man nun
+        <md>
+            <mrow xml:id="netto-1895-eq-8">\begin{aligned} \frac{F_r(x, x')}{c(x')} \amp = x^n + \frac{c_1(x')}{c(x')}\,x^{n-1} + \frac{c_2(x')}{c(x')}\,x^{n-2} + \cdots\\ \amp = (x - x')(x - x_1')(x - x_2') \ldots (x - x_{n-1}'), \end{aligned} \tag{8}</mrow>
+        </md>
+        so bleibt jeder Coefficient als symmetrische Function der Wurzeln bei jeder Vertauschung derselben untereinander ungeändert; d. h. es ist
+        <md>
+            <mrow xml:id="netto-1895-eq-8a">\frac{c_\varkappa(x')}{c(x')} = \frac{c_\varkappa(x_1')}{c(x_1')} = \cdots = \frac{c_\varkappa(x_{n-1}')}{c(x_{n-1}')} \qquad (\varkappa = 1, 2, \ldots n), \tag{8a}</mrow>
+        </md>
+        <!-- page 313 (PDF 317) -->
+        so dass die Gleichungen
+        <md>
+            <mrow xml:id="netto-1895-eq-9">c_\varkappa(x)\,c(x') - c_\varkappa(x')\,c(x) = 0 \qquad (\varkappa = 1, 2, \ldots n) \tag{9}</mrow>
+        </md>
+        die Grössen <xref ref="netto-1895-eq-7" text="custom">(7)</xref> als Wurzeln besitzen. Da aber, wie wir bewiesen haben, <m>c(x)</m> und alle <m>c_\varkappa(x)</m> höchstens bis zum <m>n^{\text{ten}}</m> Grade aufsteigen, so ist eine jede der Gleichungen <xref ref="netto-1895-eq-9" text="custom">(9)</xref> entweder identisch erfüllt, oder die Grössen <xref ref="netto-1895-eq-7" text="custom">(7)</xref> liefern ihre sämmtlichen Wurzeln. Die erste Eventualität kann nicht für sämmtliche <m>\varkappa</m> eintreten, da sonst alle <m>c_\varkappa(x)</m> gleich <m>c(x)</m> wären und also <m>F_r(x, x')</m> einen von <m>x</m> unabhängigen Theiler hätte. Da nun <xref ref="netto-1895-eq-9" text="custom">(9)</xref> mit <m>F_r(x, x') = 0</m> alle Wurzeln gemeinsam hat, so können sich beide Polynome höchstens durch einen von <m>x'</m> allein abhängigen Factor unterscheiden; bei passend gewähltem <m>\varkappa</m> ist sonach
+        <md>
+            A(x')\,F_r(x, x') = c_\varkappa(x)\,c(x') - c_\varkappa(x')\,c(x).
+        </md>
+        Wandelt man hierin <m>x</m> in <m>x'</m> um und <m>x'</m> in <m>x</m>, so würde folgen, dass die rechte Seite von höherem als dem <m>n^{\text{ten}}</m> Grade in <m>x</m> ist, falls der Grad von <m>A</m> grösser ist als Null. Folglich hat man bis auf einen constanten Factor, den wir unterdrücken können,
+        <md>
+            <mrow xml:id="netto-1895-eq-10">F_r(x, x') = c_\lambda(x)\,c(x') - c_\lambda(x')\,c(x), \tag{10}</mrow>
+        </md>
+        wobei <m>\lambda</m> einer der Indices ist, für welche die rechte Seite nicht identisch verschwindet. Bezeichnen wir
+        <md>
+            \frac{c_\lambda(x')}{c(x')} = \lambda',
+        </md>
+        so folgt aus dem Vergleiche von <xref ref="netto-1895-eq-8" text="custom">(8)</xref> mit <xref ref="netto-1895-eq-10" text="custom">(10)</xref>, dass sich jeder Coefficient aus <xref ref="netto-1895-eq-8" text="custom">(8)</xref> als lineare ganze Function von <m>\lambda'</m> ausdrücken lässt,
+        <md>
+            <mrow xml:id="netto-1895-eq-11">\frac{c_\varkappa(x')}{c(x')} = d_\varkappa \cdot \lambda' + e_\varkappa, \tag{11}</mrow>
+        </md>
+        wobei die <m>d_\varkappa</m>, <m>e_\varkappa</m> weder <m>x</m> noch <m>x'</m> enthalten.
+    </p>
+    <p>
+        Jetzt bestimmen wir für ein willkürliches <m>x'</m> die beiden Grössen <m>g_1', g_2'</m> durch die Gleichungen
+        <md>
+            \frac{\varphi_1(x')}{\psi(x')} = g_1', \qquad \frac{\varphi_2(x')}{\psi(x')} = g_2';
+        </md>
+        dann folgt aus dem Umstande, dass die Grössen <xref ref="netto-1895-eq-7" text="custom">(7)</xref> zu den Wurzeln von <xref ref="netto-1895-eq-2" text="custom">(2)</xref> gehören
+        <md>
+            <mrow>g_1' \amp = \frac{1}{n}\left[\frac{\varphi_1(x')}{\psi(x')} + \frac{\varphi_1(x_1')}{\psi(x_1')} + \cdots + \frac{\varphi_1(x_{n-1}')}{\psi(x_{n-1}')}\right],</mrow>
+            <mrow>g_2' \amp = \frac{1}{n}\left[\frac{\varphi_2(x')}{\psi(x')} + \frac{\varphi_2(x_1')}{\psi(x_1')} + \cdots + \frac{\varphi_2(x_{n-1}')}{\psi(x_{n-1}')}\right],</mrow>
+        </md>
+        und daraus, dass <m>g_1', g_2'</m> als symmetrische Functionen der Wurzeln von <m>F_r(x, x') = 0</m> durch die Coefficienten von <xref ref="netto-1895-eq-8" text="custom">(8)</xref> und folglich wegen <xref ref="netto-1895-eq-11" text="custom">(11)</xref> durch <m>\lambda'</m> rational ausdrückbar sind, d. h. es ergiebt sich
+        <!-- page 314 (PDF 318) -->
+        <md>
+            <mrow xml:id="netto-1895-eq-12">g_1 = R_1(\lambda), \qquad g_2 = R_2(\lambda). \tag{12}</mrow>
+        </md>
+        Die Unterdrückung der Accente soll andeuten, dass man von dem <m>x'</m> zu der Bezeichnung <m>x</m> übergegangen ist.
+    </p>
+    <p>
+        An den <em>Euklid</em>'schen Algorithmus knüpfen wir noch die folgende Bemerkung: <m>f_{r+1}(x, x')</m> verschwindet für jeden Werth von <m>x'</m>. Es kann nun vorkommen, dass schon ein früheres <m>f_\alpha(x, x')</m> für gewisse Werthe <m>x' = x_0'</m> verschwindet, und zwar tritt dies stets dann und nur dann ein, wenn die sämmtlichen Coefficienten des <m>f_\alpha</m> einen und denselben Factor <m>h_\alpha(x')</m> besitzen, der durch <m>x' = x_0'</m> zum Verschwinden gebracht wird. <m>x_0'</m> gehört dann zu den singulären Werthen von <m>x'</m>, für welche die Gleichungen
+        <md>
+            f_1(x; x_0') = 0, \qquad f_2(x; x_0') = 0
+        </md>
+        mehr als <m>n</m> gemeinsame Wurzeln besitzen.
+    </p>
+    <p>
+        Wir wenden jetzt das <em>Euklid</em>'sche Verfahren auf die beiden Ausdrücke
+        <md>
+            <mrow xml:id="netto-1895-eq-13">\begin{aligned} \varphi_1(x; \gamma_1, \gamma_2) \amp = \varphi_1(x) - \gamma_1\,\psi(x),\\ \varphi_2(x; \gamma_1, \gamma_2) \amp = \varphi_2(x) - \gamma_2\,\psi(x) \end{aligned} \tag{13}</mrow>
+        </md>
+        an, in denen <m>x</m> als Variable, <m>\gamma_1, \gamma_2</m> als Parameter betrachtet werden sollen. Hierbei möge dann entstehen
+        <md>
+            <mrow xml:id="netto-1895-eq-E2">\begin{aligned} \varphi_1 \amp = \varphi_2 K_2 + \varphi_3,\\ \varphi_2 \amp = \varphi_3 K_3 + \varphi_4,\\ \amp \cdots\cdots\cdots\\ \varphi_{r-1} \amp = \varphi_r K_r + \varphi_{r+1},\\ \amp \cdots\cdots\cdots \end{aligned} \tag{$E_2$}</mrow>
+        </md>
+        alle <m>\varphi</m> und alle <m>K</m> sollen dabei ganz in <m>x</m> und rational in <m>\gamma_1, \gamma_2</m> sein, und zwar derart, dass jede einzelne Function auf ihren kleinsten Nenner gebracht ist.
+    </p>
+    <p>
+        Wir vergleichen nun die beiden ersten Gleichungen der beiden Schemata <xref ref="netto-1895-eq-E1" text="custom">(<m>E_1</m>)</xref> und <xref ref="netto-1895-eq-E2" text="custom">(<m>E_2</m>)</xref>
+        <md>
+            f_1 = f_2 Q_2 + f_3
+        </md>
+        und
+        <md>
+            \varphi_1 = \varphi_2 K_2 + \varphi_3.
+        </md>
+        Setzen wir in die letzte
+        <md>
+            <mrow xml:id="netto-1895-eq-14">\gamma_1 = \frac{\varphi_1(x')}{\psi(x')}, \qquad \gamma_2 = \frac{\varphi_2(x')}{\psi(x')} \tag{14}</mrow>
+        </md>
+        ein, so wird
+        <md>
+            <mrow>\varphi_1(x; \gamma_1, \gamma_2) \amp = \frac{f_1(x, x')}{\psi(x')},</mrow>
+            <mrow>\varphi_2(x; \gamma_1, \gamma_2) \amp = \frac{f_2(x, x')}{\psi(x')}</mrow>
+        </md>
+        und also
+        <!-- page 315 (PDF 319) -->
+        <md>
+            <mrow>f_1 = f_2 \cdot K_2(x; \gamma_1, \gamma_2) + \psi(x')\,\varphi_3(x; \gamma_1, \gamma_2),</mrow>
+            <mrow>f_2 \cdot \{Q_2(x, x') - K_2(x; \gamma_1, \gamma_2)\} + \{f_3(x, x') - \psi(x')\,\varphi_3(x; \gamma_1, \gamma_2)\} = 0.</mrow>
+        </md>
+        Der Grad von <m>f_2</m> nach <m>x</m> ist höher als der von <m>f_3</m> und der von <m>\varphi_3</m>; darum muss jede der beiden Klammern verschwinden:
+        <md>
+            <mrow>Q_2(x, x') \amp = K_2(x; \gamma_1, \gamma_2),</mrow>
+            <mrow>f_3(x, x') \amp = \psi(x')\,\varphi_3(x; \gamma_1, \gamma_2);</mrow>
+        </md>
+        d. h. wenn man in den Functionen
+        <md>
+            K_2(x; \gamma_1, \gamma_2), \qquad \varphi_3(x; \gamma_1, \gamma_2)
+        </md>
+        die Substitution <xref ref="netto-1895-eq-14" text="custom">(14)</xref> macht, gehen sie in die Functionen
+        <md>
+            Q_2(x, x'), \qquad \frac{f_3(x, x')}{\psi(x')}
+        </md>
+        über. Mit Hülfe dieses Resultates folgt aus
+        <md>
+            f_2 = f_3 Q_3 + f_4, \qquad \varphi_2 = \varphi_3 K_3 + \varphi_4
+        </md>
+        das Entsprechende für
+        <md>
+            K_3, \varphi_4 \quad \text{und} \quad Q_3, \frac{f_4(x, x')}{\psi(x')}
+        </md>
+        u. s. f. und man erhält allgemein: die Functionen
+        <md>
+            K_\alpha(x; \gamma_1, \gamma_2), \quad \varphi_{\alpha+1}(x; \gamma_1, \gamma_2) \qquad (\alpha = 2, 3, 4, \ldots)
+        </md>
+        gehen durch die Substitutionen <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in die Functionen
+        <md>
+            <!-- As printed: the index alpha+1 of f in the numerator is set raised, as a superscript. -->
+            Q_\alpha(x, x'), \qquad \frac{f^{\alpha+1}(x, x')}{\psi(x')}
+        </md>
+        über. Insbesondere wird
+        <md>
+            <!-- As printed: both denominators inside the bracket are phi(x), not psi(x'). -->
+            <mrow xml:id="netto-1895-eq-15">\varphi_{r+1}\left(x; \frac{\varphi_1(x')}{\varphi(x)}, \frac{\varphi_2(x')}{\varphi(x)}\right) = \frac{f_{r+1}(x, x')}{\psi(x')} = 0 \tag{15}</mrow>
+        </md>
+        werden. Aus diesem letzten Umstande folgt, dass in
+        <md>
+            \varphi_{r+1}(x; \gamma_1, \gamma_2) = \{t_0(\gamma_1, \gamma_2)x^\mu + t_1(\gamma_1, \gamma_2)x^{\mu-1} + \cdots\} : T(\gamma_1, \gamma_2)
+        </md>
+        alle Coefficienten <m>t_0, t_1, \ldots</m> einen gemeinsamen Theiler besitzen, der durch <xref ref="netto-1895-eq-14" text="custom">(14)</xref> identisch zu Null gemacht wird. Denn hätten sie keinen gemeinsamen Theiler, dann könnte man ganze Functionen
+        <md>
+            \tau_0(\gamma_1, \gamma_2), \quad \tau_1(\gamma_1, \gamma_2), \ldots
+        </md>
+        so bestimmen, dass
+        <md>
+            t_0(\gamma_1, \gamma_2)\,\tau_0(\gamma_1, \gamma_2) + t_1(\gamma_1, \gamma_2)\,\tau_1(\gamma_1, \gamma_2) + \cdots = u(\gamma_2)
+        </md>
+        eine ganze, nicht verschwindende Function von <m>\gamma_2</m> allein würde. Dann würde also auch
+        <md>
+            u\left(\frac{\varphi_2(x')}{\psi(x')}\right) \equiv 0
+        </md>
+        sein, was nicht möglich ist, da das Argument unendlich viele Werthe annehmen kann. Den Factor, dessen Existenz hierdurch nachgewiesen
+        <!-- page 316 (PDF 320) -->
+        ist, der also für <xref ref="netto-1895-eq-14" text="custom">(14)</xref> identisch verschwindet, wollen wir mit <m>\Phi(\gamma_1, \gamma_2)</m> bezeichnen und
+        <md>
+            <mrow xml:id="netto-1895-eq-16">\varphi_{r+1}(x; \gamma_1, \gamma_2) = \Phi(\gamma_1, \gamma_2)\,\widetilde{\varphi}_{r+1}(x; \gamma_1, \gamma_2) \tag{16}</mrow>
+        </md>
+        setzen. Jeder irreducible Theiler von <m>\Phi</m> gehört dann sicher der Eliminationsresultante von <m>x</m> für die Functionen <xref ref="netto-1895-eq-13" text="custom">(13)</xref> an.
+    </p>
+    <p>
+        Wäre umgekehrt <m>h(\gamma_1, \gamma_2)</m> ein Factor der Resultante, und unterwerfen wir die Grössen <m>\gamma_1', \gamma_2'</m> lediglich der Bedingung <m>h(\gamma_1', \gamma_2') = 0</m>, dann besitzen
+        <md>
+            \varphi_1(x) - \gamma_1'\,\psi(x) = 0, \qquad \varphi_2(x) - \gamma_2'\,\psi(x) = 0
+        </md>
+        mindestens eine gemeinsame Wurzel <m>\xi</m>, und somit haben
+        <md>
+            <mrow>\varphi_1(x)\,\psi(\xi) - \varphi_1(\xi)\,\psi(x) \amp = f_1(x; \xi),</mrow>
+            <mrow>\varphi_2(x)\,\psi(\xi) - \varphi_2(\xi)\,\psi(x) \amp = f_2(x, \xi)</mrow>
+        </md>
+        einen gemeinsamen Theiler. Setzt man daher <m>\xi</m> statt <m>x'</m> in <xref ref="netto-1895-eq-E1" text="custom">(<m>E_1</m>)</xref> ein, dann wird ein <m>f_\alpha(x, \xi)</m> verschwinden. Für <m>\alpha \leq r</m> würde dies aber, wie wir gesehen haben, nur für eine endliche Anzahl von Werthen <m>\xi</m> möglich sein. Hier haben wir nun eine unendliche Zahl von <m>\gamma_1', \gamma_2'</m> und damit unendlich viele <m>\xi</m>; folglich kann nur <m>\alpha = r + 1</m> sein, d. h. alle die unendlich vielen Lösungen von <m>h(\gamma_1, \gamma_2) = 0</m> befriedigen auch
+        <md>
+            \varphi_{r+1}(x; \gamma_1, \gamma_2) = 0,
+        </md>
+        d. h. nach <xref ref="netto-1895-eq-16" text="custom">(16)</xref> ist <m>h(\gamma_1, \gamma_2)</m> ein Factor von <m>\Phi(\gamma_1, \gamma_2)</m>. Es stimmen also die Primfactoren von <m>\Phi(\gamma_1, \gamma_2)</m> mit denen der Resultante von <xref ref="netto-1895-eq-13" text="custom">(13)</xref> überein.
+    </p>
+    <p>
+        Gleichwohl braucht <m>\Phi</m> nicht die Eliminationsresultante von <xref ref="netto-1895-eq-13" text="custom">(13)</xref> zu sein. So liefert das <em>Lüroth</em>'sche Beispiel
+        <md>
+            <!-- The exponents of x in the denominators are printed with a worn 4 (x^4); the exponent in the numerator of g_2 is tiny and read as 2, the same glyph as the x^2 beside it. -->
+            <mrow>g_1 \amp = \frac{(x^2 + 1)^2}{x^4 + 3x^2 + 1},</mrow>
+            <mrow>g_2 \amp = \frac{x(x^2 + 1)}{x^4 + 3x^2 + 1}</mrow>
+        </md>
+        als Resultante für <xref ref="netto-1895-eq-13" text="custom">(13)</xref> den Werth
+        <md>
+            (\gamma_1^2 + \gamma_1 - \gamma_2^2)^2,
+        </md>
+        während die Function <m>\Phi(\gamma_1, \gamma_2)</m> gleich
+        <md>
+            (\gamma_1^2 + \gamma_1 - \gamma_2^2)^1
+        </md>
+        wird.
+    </p>
+    <p>
+        In <xref ref="netto-1895-eq-12" text="custom">(12)</xref> haben wir bewiesen, dass <m>g_1</m> und <m>g_2</m> rationale Functionen von <m>\lambda</m> sind. Aus dem obigen Resultate, dass <m>\varphi_r(x; \gamma_1, \gamma_2)</m> durch <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in <m>f_r(x, x') : \psi(x')</m> übergeht, können wir umgekehrt den Schluss ziehen, dass <m>\lambda</m> eine rationale Function von <m>g_1</m> und <m>g_2</m> sei. In der That folgt aus
+        <md>
+            <mrow>\varphi_r\left(x; \frac{\varphi_1(x')}{\psi(x')}, \frac{\varphi_2(x')}{\psi(x')}\right) \amp = \frac{f_r(x, x')}{\psi(x')} = \frac{c_0(x')\,F_r(x, x')}{d(x')}</mrow>
+            <mrow>\amp = \frac{c_0(x')}{d(x')}\,\{c(x')\,x^n + c_1(x')\,x^{n-1} + \cdots + c_n(x')\}</mrow>
+        </md>
+        <!-- page 317 (PDF 321) -->
+        durch Vergleichung der Coefficienten, dass jeder
+        <md>
+            \frac{c_0(x')}{d(x')}\,c(x'), \quad \frac{c_0(x')}{d(x')}\,c_1(x'), \ldots \frac{c_0(x')}{d(x')}\,c_n(x')
+        </md>
+        eine rationale Function der beiden Grössen
+        <md>
+            \frac{\varphi_1(x')}{\psi(x')} = g_1(x'), \qquad \frac{\varphi_2(x')}{\psi(x')} = g_2(x')
+        </md>
+        wird. Dasselbe findet daher auch für den Quotienten
+        <md>
+            \frac{c_0(x')}{d(x')}\,c_\lambda(x') : \frac{c_0(x')}{d(x')}\,c(x') = \lambda'
+        </md>
+        statt, d. h. wir haben
+        <md>
+            <mrow xml:id="netto-1895-eq-16b">\begin{aligned} \lambda' \amp = R\bigl(g_1(x'), g_2(x')\bigr),\\ \lambda \amp = R(g_1, g_2). \end{aligned} \tag{16}</mrow>
+        </md>
+        Damit ist die ausgesprochene Behauptung bewiesen.
+    </p>
+    <!-- Original: unheaded statement, printed in italics in the same paragraph after "Damit ist die ausgesprochene Behauptung bewiesen."  Marked up as a theorem by the book's standing rule. -->
+    <theorem xml:id="netto-1895-satz-1">
+        <statement>
+            <p>
+                Man kann also, wenn zwei beliebige Functionen
+                <md>
+                    g_1 = \frac{\varphi_1(x)}{\psi(x)}, \qquad g_2 = \frac{\varphi_2(x)}{\psi(x)}
+                </md>
+                gegeben sind, eine rational aus <m>g_1, g_2</m> gebildete Grösse
+                <md>
+                    \lambda = R(g_1, g_2)
+                </md>
+                finden, durch welche umgekehrt <m>g_1</m> und <m>g_2</m> vermittels
+                <md>
+                    g_1 = R_1(\lambda), \qquad g_2 = R_2(\lambda)
+                </md>
+                rational ausgedrückt werden können.
+            </p>
+        </statement>
+    </theorem>
+
+    <!-- A short centred rule is printed here. -->
+    <p>
+        Wir wollen nun annehmen, dass in den Coefficienten von <m>\varphi_1, \varphi_2, \psi</m> in <xref ref="netto-1895-eq-1" text="custom">(1)</xref> noch beliebig viele Parameter <m>y, z, \ldots</m> vorkommen. Dagegen soll die Eliminationsresultante von <m>x</m> aus den beiden Gleichungen <xref ref="netto-1895-eq-1" text="custom">(1)</xref> nur von <m>g_1, g_2</m>, jedoch nicht von <m>y, z, \ldots</m> abhängig sein, oder mit anderen Worten, <m>g_1</m> und <m>g_2</m> sollen einer rationalen Gleichung genügen, deren Coefficienten von <m>x, y, z, \ldots</m> unabhängig sind.
+    </p>
+    <p>
+        Es sei also
+        <md>
+            <mrow xml:id="netto-1895-eq-17">g_1 = \frac{\varphi_1(x, y, \ldots)}{\psi(x, y, \ldots)}, \quad g_2 = \frac{\varphi_2(x, y, \ldots)}{\psi(x, y, \ldots)} \tag{17}</mrow>
+        </md>
+        und <m>\Phi(g_1, g_2)</m> die Eliminationsresultante nach <m>x</m>, welche von <m>y, \ldots</m> frei ist. Unter <m>a, b, \ldots</m> verstehen wir jetzt willkürliche Constanten, setzen
+        <md>
+            \mathfrak{g}_1 = \frac{\varphi_1(\xi, a, \ldots)}{\psi(\xi, a, \ldots)}, \quad \mathfrak{g}_2 = \frac{\varphi_2(\xi, a, \ldots)}{\psi(\xi, a, \ldots)}
+        </md>
+        und fragen nach den Werthepaaren <m>\mathfrak{g}_1</m> und <m>\mathfrak{g}_2</m>, für welche die Gleichungen
+        <md>
+            <mrow>\varphi_1(\xi, a, \ldots) - \mathfrak{g}_1\,\psi(\xi, a, \ldots) \amp = 0,</mrow>
+            <mrow>\varphi_2(\xi, a, \ldots) - \mathfrak{g}_2\,\psi(\xi, a, \ldots) \amp = 0</mrow>
+        </md>
+        <!-- page 318 (PDF 322) -->
+        eine gemeinsame Wurzel <m>\xi</m> besitzen. Die Elimination von <m>\xi</m> liefert<!-- A speck stands after "liefert" at the line end; no punctuation read. --> <m>\Psi(\mathfrak{g}_1, \mathfrak{g}_2)</m>, und da <m>\mathfrak{g}_1 = g_1</m>, <m>\mathfrak{g}_2 = g_2</m> die Function <m>\Psi</m> zum Verschwinden bringt, so giebt es für <m>\mathfrak{g}_1 = g_1</m>, <m>\mathfrak{g}_2 = g_2</m> eine gemeinsame Wurzel <m>\xi</m>. Man kann deshalb
+        <md>
+            \frac{\varphi_1(x, y, \ldots)}{\psi(x, y, \ldots)} = \frac{\varphi_1(\xi, a, \ldots)}{\psi(\xi, a, \ldots)}, \qquad \frac{\varphi_2(x, y, \ldots)}{\psi(x, y, \ldots)} = \frac{\varphi_2(\xi, a, \ldots)}{\psi(\xi, a, \ldots)}
+        </md>
+        setzen und kommt dadurch auf die Voraussetzungen des <em>Lüroth</em>'schen Satzes zurück.
+    </p>
+    <!-- Original: unheaded statement, printed in italics as its own paragraph.  Marked up as a theorem by the book's standing rule. -->
+    <theorem xml:id="netto-1895-satz-2">
+        <statement>
+            <p>
+                Wenn also die Functionen
+                <md>
+                    g_1 = \frac{\varphi_1(x, y, z, \ldots)}{\psi(x, y, z, \ldots)}, \qquad g_2 = \frac{\varphi_2(x, y, z, \ldots)}{\psi(x, y, z, \ldots)}
+                </md>
+                einer von <m>x, y, z, \ldots</m> unabhängigen Gleichung
+                <md>
+                    \Phi(g_1, g_2) = 0
+                </md>
+                genügen, dann kann man eine rational aus <m>g_1, g_2</m> gebildete Grösse
+                <md>
+                    \lambda = R(g_1, g_2)
+                </md>
+                finden, durch welche umgekehrt <m>g_1</m> und <m>g_2</m> vermittels
+                <md>
+                    g_1 = R_1(\lambda), \qquad g_2 = R_2(\lambda)
+                </md>
+                rational ausgedrückt werden können.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <em>Giessen</em>, den 9. Februar 1895.
     </p>
 </chapter>

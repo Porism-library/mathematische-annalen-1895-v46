@@ -1,0 +1,17 @@
+entry: netto-1895
+decisions:
+  - pdf_page: 314
+    where: "printed p. 310, first paragraph, quotation of Gordan's theorem"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints „ ... “ around a passage that contains a display (f_1(x, y, z, ...), f_2(...)). PreTeXt's <q> cannot hold an <md>, so separate <lq/> and <rq/> are the only valid markup here."
+  - pdf_page: 319
+    where: "printed p. 315, display after 'Mit Hülfe dieses Resultates folgt aus'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The full-size photograph (zooms p319-f4-sub, p319-f4-close) shows the subscript of the last f in 'f_2 = f_3 Q_3 + f_4' as a 4: a diagonal stroke, a crossbar and a stem. It has the same shape as the subscript of φ_4 beside it (p319-phi4-sub) and of f_4(x, x') in the next display (p319-f4-numerator). The subscript 1 of f_1 and γ_1 at the top of the page (p319-top-f1) is a single upright stroke with a flag and no crossbar. The page prints f_4, as the transcription has; at 150 dpi it only looked thin because of blur. This is decided on the photograph, not on the mathematics."
+summary: "The quotation markup on PDF 314 is rejected because PreTeXt's <q> cannot contain a display. The possible f_1 misprint on PDF 319 is rejected: the full-size photograph shows the subscript is a 4, as transcribed. The transcription is unchanged."
