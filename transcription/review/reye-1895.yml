@@ -1,0 +1,10 @@
+entry: reye-1895
+decisions:
+  - pdf_page: 437
+    where: "the word \"concyklischen\" (also \"concyklische\" on the same page and PDF 438)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page plainly prints „concyklischen“ / „concyklische“ (con-cyklisch, 'concyclic'); the 'coneyklischen' form the check counted is itself OCR damage of the same word. Transcription already matches the scan."
+summary: "The Claude reviewer found no errors. The one automated check (concyklischen vs coneyklischen) is rejected: the scan prints 'concyklischen', as transcribed. No changes to the entry."
