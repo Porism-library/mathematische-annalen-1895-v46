@@ -1,0 +1,24 @@
+entry: rethy-1895
+decisions:
+  - pdf_page: 262
+    where: "§ 3, art. IX, before (15): \"mit Umgehung des Punktes k_1\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints \"Um-gehung\" hyphenated across a line end; \"mit Umgehung des Punktes\" (going round the point) is correct German and the right sense."
+  - pdf_page: 266
+    where: "§ 3, art. X, display (19a), punctuation after the fraction"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The zoom shows a clear colon after the fraction. It had been changed to a semicolon. The colon is now restored as printed, with a comment."
+  - pdf_page: 267
+    where: "the whole page"
+    reviewers: [checks]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "Page 267 holds the opening of art. XI and the Fig. 7 figures (7, 7a–7d). It has no displayed formulas, so there is no missing <md>."
+summary: "Of three findings, one was real: the printed colon after (19a) had been mended to a semicolon and is now restored. The 'Umgehung' check (a correct hyphenated word) and the 'missing displays' on PDF 267 (a page of figures) were false alarms."

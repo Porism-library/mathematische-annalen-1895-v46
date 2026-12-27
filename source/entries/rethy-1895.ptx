@@ -520,9 +520,9 @@
             </p>
             <p>
                 Zur ersteren Gleichung (Fall I) gehört die Substitution:
-                <!-- UNREADABLE: PDF page 266, (19a), the letter after "1 +" in the numerator is broken (it shows as a short stroke with a dot, like "!"); "a" is supplied, as beta = 1 + a in case a) requires.  The punctuation after the fraction looks like a colon; read as a semicolon. -->
+                <!-- UNREADABLE: PDF page 266, (19a), the letter after "1 +" in the numerator is broken (it shows as a short stroke with a dot, like "!"); "a" is supplied, as beta = 1 + a in case a) requires.  The punctuation after the fraction is printed as a colon (kept as printed; a semicolon would be expected, as after (20a)). -->
                 <md>
-                    <mrow xml:id="rethy-1895-eq-19a">v = \frac{-2a + (1 + a)e^{\frac{w}{2}}}{-2 \ + (1 + a)e^{\frac{w}{2}}}; \tag{19a}</mrow>
+                    <mrow xml:id="rethy-1895-eq-19a">v = \frac{-2a + (1 + a)e^{\frac{w}{2}}}{-2 \ + (1 + a)e^{\frac{w}{2}}}: \tag{19a}</mrow>
                 </md>
                 zur zweiten (Fall II)
                 <md>
