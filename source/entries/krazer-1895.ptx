@@ -1,8 +1,557 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="krazer-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 442 (PDF 446) -->
     <title>Die quadratische Transformation der Thetafunctionen</title>
+    <!-- Byline as printed: "Von A. Krazer in Strassburg i. E." -->
     <author>A. Krazer</author>
-    <p>
-        Not yet transcribed (printed pages 442-461).
-    </p>
+
+    <!-- Notation used throughout: the characteristic [g; h] is \kzch{g}{h}, the doubled parentheses -->
+    <!-- of a theta function of several variables are \kzpp{u} (single parentheses for p = 1), and a -->
+    <!-- small 0 set over a letter is \kzo{\sigma}.  The sans-serif A, B of the original are \mathsf. -->
+    <!-- The original sets every display label at the left margin; they are hand \tag's here. -->
+    <introduction>
+        <p>
+            Der zweite Theil der Abhandlung: <pubtitle>Neue Grundlagen einer Theorie der allgemeinen Thetafunctionen</pubtitle><!-- The title is printed in „...“ quotation marks. --> (Leipzig 1892, Teubner)<!-- Original: footnote *) on page 442 --><fn xml:id="krazer-1895-fn-ng">Im Nachstehenden wird diese Abhandlung kurz mit N. G. citirt.</fn> beschäftigt sich mit dem Transformationsproblem der Thetafunctionen. Die dort im siebenten Abschnitte mitgetheilte Behandlung der nicht linearen Transformation ist nach verschiedenen Seiten hin weiterer Ausgestaltung fähig. Aus den von dem Verf. im Falle <m>p = 1</m> angestellten Untersuchungen: <articletitle>Die Transformation der Thetafunctionen einer Veränderlichen</articletitle> (<pubtitle>Mathem. Annalen</pubtitle> Bd. 43, pag. 413<ndash/>504)<!-- XREF: Mathematische Annalen Bd. 43, not in this book --> erhellt nämlich zunächst, dass die Formel (A)<!-- XREF: Krazer, Neue Grundlagen (1892), Formel (A), pag. 128; not in this book --><!-- Original: footnote **) on page 442 --><fn xml:id="krazer-1895-fn-ng-128">N. G. pag. 128.</fn> durch eine allgemeinere ersetzt werden kann, welche an Stelle der <m>n'^{\text{ten}}</m> Potenz einer ursprünglichen Thetafunction ein Product von <m>n'</m> solchen Thetafunctionen mit beliebigen Charakteristiken und an Stelle der <m>n^{\text{ten}}</m> Potenzen von transformirten Thetafunctionen Producte von <m>n</m> transformirten Thetafunctionen enthält. Von der Mittheilung dieser allgemeineren Formel mag aber vorerst abgesehen werden; weitere Untersuchungen haben nämlich dem Verf. gezeigt, dass man das bisher zur Gewinnung der Formel für die nicht lineare Transformation eingeschlagene Verfahren durch ein anderes ersetzen kann, das aus verschiedenen Gründen, insbesondere aber wegen der einfacheren Form, in der dabei die als Constanten vorkommenden Theilwerthe von Thetafunctionen auftreten, vor jenem den Vorzug verdient. Es mag für den speciellen Fall der quadratischen Transformation der Thetafunctionen einer Veränderlichen der Gedankengang in Kürze dargelegt werden, welcher den Verf. auf diese neue Methode hingewiesen hat.
+        </p>
+        <p>
+            Wenn man die zum Falle <m>p = 2</m> gehörige specielle lineare Transformation:
+            <!-- page 443 (PDF 447) -->
+            <md>
+                <mrow>Q' = \left|\begin{array}{cc|cc} \frac{\alpha}{2} \amp \frac{\alpha}{2} \amp \frac{\beta}{2} \amp \frac{\beta}{2}\\ -\frac{\alpha}{2} \amp \frac{\alpha}{2} \amp -\frac{\beta}{2} \amp \frac{\beta}{2}\\ \hline \frac{\gamma}{2} \amp \frac{\gamma}{2} \amp \frac{\delta}{2} \amp \frac{\delta}{2}\\ -\frac{\gamma}{2} \amp \frac{\gamma}{2} \amp -\frac{\delta}{2} \amp \frac{\delta}{2} \end{array}\right|,</mrow>
+            </md>
+            wobei die Zahlen <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> durch die Gleichung:
+            <md>
+                <mrow>\alpha\delta - \beta\gamma = 2</mrow>
+            </md>
+            mit einander verknüpft sind, auf eine Function <m>\vartheta\kzch{g}{h}\kzpp{u}_a</m> anwendet, bei der:
+            <md>
+                <mrow>a_{11} = a_{22} = a, \quad a_{12} = 0; \qquad u_1 = 0, \quad u_2 = u</mrow>
+            </md>
+            ist, die also, wenn man noch:
+            <md>
+                <mrow>g_1 = g', \quad h_1 = h', \quad g_2 = g, \quad h_2 = h</mrow>
+            </md>
+            setzt, in das Product <m>\vartheta\kzch{g'}{h'}(0)_a\,\vartheta\kzch{g}{h}(u)_a</m> zerfällt, so führt diese Transformation auf Functionen <m>\vartheta\kzch{k}{l}\kzpp{v}_b</m>, bei denen:
+            <md>
+                <mrow>b_{11} = b_{22} = b, \quad b_{12} = 0, \quad v_1 = v_2 = v</mrow>
+            </md>
+            ist, wenn man:
+            <md>
+                <mrow>b = \frac{\gamma\pi i + \delta a}{\alpha\pi i + \beta a}\,\pi i, \qquad v = \frac{u\pi i}{\alpha\pi i + \beta a}</mrow>
+            </md>
+            setzt, die also Producte von zwei solchen zum Falle <m>p = 1</m> gehörigen Thetafunctionen sind, wie sie bei der Transformation einer Function <m>\vartheta\kzch{g}{h}(u)_a</m> mittelst der quadratischen Transformation:
+            <md>
+                <mrow>Q = \left|\begin{array}{c|c} \alpha \amp \beta\\ \hline \gamma \amp \delta \end{array}\right|</mrow>
+            </md>
+            auftreten. Man kann folglich jede quadratische Transformation einer Thetafunction einer Veränderlichen als eine lineare Transformation einer speciellen Thetafunction zweier Veränderlichen ansehen und in Folge dessen auch die Formel für die allgemeine zum Falle <m>p = 1</m> gehörige quadratische Transformation <m>Q</m> aus der für die lineare Transformation aufgestellten Formel (L)<!-- XREF: Krazer, Neue Grundlagen (1892), Formel (L), pag. 118; not in this book --><!-- Original: footnote *) on page 443 --><fn xml:id="krazer-1895-fn-ng-118">N. G. pag. 118.</fn> ableiten; indem man darin <m>p = 2</m>,
+            <!-- page 444 (PDF 448) -->
+            <m>r = s = 2</m> setzt, an Stelle der sechzehn Zahlen <m>\alpha_{\mu\nu}</m>, <m>\beta_{\mu\nu}</m>, <m>\gamma_{\mu\nu}</m>, <m>\delta_{\mu\nu}</m> <m>(\mu, \nu = 1, 2)</m> die aus <m>Q'</m> zu entnehmenden speciellen Werthe einführt und die Argumente und Parameter der links stehenden Thetafunction in der oben angegebenen Weise specialisirt.
+        </p>
+        <p>
+            Setzt man aber weiter die lineare Transformation <m>Q'</m> in der Form:
+            <md>
+                <mrow>Q' = \left|\begin{array}{cc|cc} \frac{\alpha}{2} \amp 0 \amp \frac{\beta}{2} \amp 0\\ 0 \amp \frac{\alpha}{2} \amp 0 \amp \frac{\beta}{2}\\ \hline \gamma \amp 0 \amp \delta \amp 0\\ 0 \amp \gamma \amp 0 \amp \delta \end{array}\right| \left|\begin{array}{cc|cc} 1 \amp 1 \amp 0 \amp 0\\ -1 \amp 1 \amp 0 \amp 0\\ \hline 0 \amp 0 \amp \frac{1}{2} \amp \frac{1}{2}\\ 0 \amp 0 \amp -\frac{1}{2} \amp \frac{1}{2} \end{array}\right|</mrow>
+            </md>
+            aus zwei einfacheren linearen Transformationen zusammen, so zeigt sich noch eine andere Methode für die Gewinnung der zur Transformation <m>Q</m> gehörigen Thetaformel, die darin besteht, dass man zunächst jede der beiden Functionen <m>\vartheta\kzch{g'}{h'}(0)_a</m> und <m>\vartheta\kzch{g}{h}(u)_a</m> für sich mittelst der linearen Transformation:
+            <md>
+                <mrow>\left|\begin{array}{c|c} \frac{\alpha}{2} \amp \frac{\beta}{2}\\ \hline \gamma \amp \delta \end{array}\right|</mrow>
+            </md>
+            transformirt und hierauf, nachdem man die beiden Gleichungen mit einander multiplicirt hat, die rechts auftretenden Thetaproducte mittelst einer Formel von der Art der Formel (<m>\overline{\Pi}</m>)<!-- XREF: Krazer, Neue Grundlagen (1892), Formel (Π̄), pag. 31; not in this book --><!-- Original: footnote *) on page 444 --><fn xml:id="krazer-1895-fn-ng-31">N. G. pag. 31.</fn> in Producte von Functionen <m>\vartheta\kzch{k}{l}(v)_b</m> überführt. Dieses Verfahren kann sofort auf den Fall, wo <m>p \gt 1</m> ist, ausgedehnt werden.
+        </p>
+        <p>
+            Der in den letzten Zeilen skizzirte Weg wird in den ersten drei Artikeln zur Gewinnung der allgemeinen Formel <xref ref="krazer-1895-eq-Q" text="custom">(Q)</xref> für die quadratische Transformation der Thetafunctionen beliebig vieler Variablen eingeschlagen. Um sodann die Brauchbarkeit der so gewonnenen Formel darzuthun, wird dieselbe in Art. <xref ref="krazer-1895-art-4" text="custom">4</xref> für den speciellen Fall <m>p = 1</m> aufgestellt, und werden aus ihr in den darauf folgenden Artikeln die Formeln für jene drei einfachsten quadratischen Trans<!-- page 445 (PDF 449) -->formationen abgeleitet, welche als Repräsentanten der nicht äquivalenten Classen quadratischer Transformationen zu dienen pflegen<!-- Original: footnote *) on page 444 (its text is printed on page 445) --><fn xml:id="krazer-1895-fn-koenigsberger">Vergl. Königsberger, <pubtitle>Die Transformation, die Multiplication und die Modulargleichungen der elliptischen Functionen</pubtitle>. (Leipzig 1868, Teubner) p. 59 u. f.</fn>.
+        </p>
+        <p>
+            Die Ausdehnung dieser Methoden auf Transformationen höheren Grades bleibt späteren Mittheilungen vorbehalten.
+        </p>
+    </introduction>
+
+    <!-- Original: centred bold heading, unnumbered, standing over Arts. 1-3.  PreTeXt numbers the section (1); the articles 1-7 run on through all three headed parts, so each article is a paragraphs titled with its printed number. -->
+    <section xml:id="krazer-1895-ableitung">
+        <title>Ableitung der Formel für die allgemeinste quadratische Transformation der Thetafunctionen beliebig vieler Variablen</title>
+
+        <!-- Original: 1. -->
+        <paragraphs xml:id="krazer-1895-art-1">
+            <title>1</title>
+            <p>
+                Gegeben sei die allgemeinste ganzzahlige quadratische, d. h. zur Zahl 2 gehörige Transformation:
+                <md>
+                    <mrow>Q = \left|\begin{array}{c|c} \alpha_{\mu\nu} \amp \beta_{\mu\nu}\\ \hline \gamma_{\mu\nu} \amp \delta_{\mu\nu} \end{array}\right|,</mrow>
+                </md>
+                bei der die <m>4p^2</m> ganzen Zahlen <m>\alpha_{\mu\nu}</m>, <m>\beta_{\mu\nu}</m>, <m>\gamma_{\mu\nu}</m>, <m>\delta_{\mu\nu}</m> <m>(\mu, \nu = 1, 2, \ldots, p)</m> den <m>p(2p - 1)</m> Relationen<!-- Original: footnote **) on page 445 --><fn xml:id="krazer-1895-fn-summen">Im Nachstehenden ist allenthalben statt <m>\sum\limits_{\varepsilon=1}^{\varepsilon=p}</m>, <m>\sum\limits_{\mu=1}^{\mu=p}</m>, <m>\ldots</m> zur Abkürzung nur <m>\sum\limits_{\varepsilon}</m>, <m>\sum\limits_{\mu}</m>, <m>\ldots</m> gesetzt.</fn>:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-T1">\begin{gathered} \sum_{\varepsilon}(\alpha_{\varepsilon\mu}\gamma_{\varepsilon\mu'} - \alpha_{\varepsilon\mu'}\gamma_{\varepsilon\mu}) = 0, \quad \sum_{\varepsilon}(\beta_{\varepsilon\mu}\delta_{\varepsilon\mu'} - \beta_{\varepsilon\mu'}\delta_{\varepsilon\mu}) = 0, \qquad (\mu, \mu' = 1, 2, \ldots, p)\\ \sum_{\varepsilon}(\alpha_{\varepsilon\mu}\delta_{\varepsilon\mu'} - \gamma_{\varepsilon\mu}\beta_{\varepsilon\mu'}) = \begin{array}{l} 2, \text{ wenn } \mu' = \mu,\\ 0, \text{ wenn } \mu' \gtrless \mu, \end{array} \end{gathered} \tag{$\mathrm{T}_1$}</mrow>
+                </md>
+                oder den damit äquivalenten:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-T2">\begin{gathered} \sum_{\varepsilon}(\alpha_{\mu\varepsilon}\beta_{\mu'\varepsilon} - \alpha_{\mu'\varepsilon}\beta_{\mu\varepsilon}) = 0, \quad \sum_{\varepsilon}(\gamma_{\mu\varepsilon}\delta_{\mu'\varepsilon} - \gamma_{\mu'\varepsilon}\delta_{\mu\varepsilon}) = 0, \qquad (\mu, \mu' = 1, 2, \ldots, p)\\ \sum_{\varepsilon}(\alpha_{\mu\varepsilon}\delta_{\mu'\varepsilon} - \beta_{\mu\varepsilon}\gamma_{\mu'\varepsilon}) = \begin{array}{l} 2, \text{ wenn } \mu' = \mu,\\ 0, \text{ wenn } \mu' \gtrless \mu, \end{array} \end{gathered} \tag{$\mathrm{T}_2$}</mrow>
+                </md>
+                genügen. Die hier vorliegende Aufgabe besteht darin, die zu dieser Transformation gehörige Thetaformel aufzustellen.
+            </p>
+            <p>
+                Durch die Charakteristik:
+                <md>
+                    <mrow>\mathfrak{L} = \left|\begin{array}{c|c} \frac{\alpha_{\mu\nu}}{2} \amp \frac{\beta_{\mu\nu}}{2}\\ \hline \gamma_{\mu\nu} \amp \delta_{\mu\nu} \end{array}\right|</mrow>
+                </md>
+                <!-- page 446 (PDF 450) -->
+                wird, wie aus den Relationen <xref ref="krazer-1895-eq-T1" text="custom">(<m>\mathrm{T}_1</m>)</xref>, <xref ref="krazer-1895-eq-T2" text="custom">(<m>\mathrm{T}_2</m>)</xref> unmittelbar ersichtlich ist, eine lineare Transformation bestimmt; zu ihr gehört eine Thetaformel, welche aus der Formel (L)<!-- XREF: Krazer, Neue Grundlagen (1892), Formel (L), pag. 118; not in this book --><!-- Original: footnote *) on page 446 --><fn xml:id="krazer-1895-fn-ng-118-wurzel">N. G. pag. 118. Es muss zu dieser Formel berichtigend bemerkt werden, dass das auf der rechten Seite unter dem Wurzelzeichen stehende <m>+</m>, das verlangt, die Wurzel möge so ausgezogen werden, dass ihr reeller Theil positiv wird, fortzulassen ist. Das auf Seite 85 der N. G. stehende Product von <m>p</m> Wurzeln kann nämlich, wie ich nachträglich bemerkt habe, nicht zu einer einzigen Wurzel vereinigt werden, und es bleibt daher bezüglich des Vorzeichens der in der Transformationsformel auftretenden Wurzel die von Herrn Weber auf Seite 68 seiner Abhandlung: <articletitle>Ueber die unendlich vielen Formen der <m>\vartheta</m>-Function</articletitle> (<pubtitle>Journal für die r. u. a. Mathematik</pubtitle>, Bd. 74, pag. 57) gemachte Bemerkung in Kraft. Da im Folgenden das Vorzeichen der Wurzel keine Rolle spielt, mag hier nicht näher darauf eingegangen werden.</fn> hervorgeht, wenn man darin <m>r = 2</m> und <m>s = 1</m> setzt.
+            </p>
+            <p>
+                Aendert man dann noch die Bezeichnung in einer für die jetzigen Zwecke passenden Weise ab, so kann man derselben die Gestalt:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-L">\begin{aligned} \amp s\overline{\Delta}_{\tilde{\beta}}^{\,p-1}\,\vartheta\kzch{g}{h}\kzpp{u}_a = \sqrt{\frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}}\; e^{-\Phi} e^{\psi(g, h)} e^{\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}[\kzo{\sigma}]\\ \amp \quad \times \sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\eta_\nu\eta'_\nu\pi i + \sum\limits_{\mu}\varkappa_\mu\lambda_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\eta'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\eta_\nu)\pi i}\\ \amp \qquad \times e^{-\sum\limits_{\nu}\hat{g}_\nu\eta'_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g} + \kzo{\sigma} + \eta}{2}}{\hat{h} + \eta'}\kzpp{2v}_{2b} \end{aligned} \tag{$\mathfrak{L}$}</mrow>
+                </md>
+                geben. In dieser Formel ist zunächst:
+                <md>
+                    <mrow>v_\nu = \frac{\pi i}{\Delta_{\mathsf{A}}}\sum_{\mu}\mathsf{A}'_{\mu\nu}u_\mu, \qquad b_{\nu\nu'} = \frac{\pi i}{\Delta_{\mathsf{A}}}\sum_{\mu}\mathsf{A}'_{\mu\nu}\mathsf{B}_{\mu\nu'}, \quad (\nu, \nu' = 1, 2, \ldots, p)</mrow>
+                </md>
+                wenn man mit <m>\mathsf{A}_{\mu\nu}</m>, <m>\mathsf{B}_{\mu\nu}</m> die Ausdrücke:
+                <md>
+                    <mrow>\begin{gathered} \mathsf{A}_{\mu\nu} = \alpha_{\nu\mu}\pi i + \sum_{\varkappa}\beta_{\nu\varkappa}a_{\mu\varkappa}, \qquad \mathsf{B}_{\mu\nu} = \gamma_{\nu\mu}\pi i + \sum_{\varkappa}\delta_{\nu\varkappa}a_{\mu\varkappa},\\ (\mu, \nu = 1, 2, \ldots, p) \end{gathered}</mrow>
+                </md>
+                mit <m>\Delta_{\mathsf{A}}</m><!-- The subscript of Δ is printed as a small sloped capital A; read as the sans-serif A of the A_{μν}. --> die Determinante <m>\Sigma \pm \mathsf{A}_{11}\mathsf{A}_{22}\ldots\mathsf{A}_{pp}</m> und mit <m>\mathsf{A}'_{\mu\nu}</m> die Adjuncte von <m>\mathsf{A}_{\mu\nu}</m> in dieser Determinante bezeichnet; es ist ferner zur Abkürzung gesetzt:
+                <md>
+                    <mrow>\begin{gathered} \eta_\nu = \sum_{\mu}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu), \qquad \eta'_\nu = \sum_{\mu}(-\gamma_{\nu\mu}\varkappa_\mu + \delta_{\nu\mu}\lambda_\mu),\\ (\nu = 1, 2, \ldots, p) \end{gathered}</mrow>
+                </md>
+                <!-- page 447 (PDF 451) -->
+                <md>
+                    <mrow>\hat{g}_\nu \amp = \frac{1}{2}\sum_{\mu}\alpha_{\nu\mu}\beta_{\nu\mu} + \sum_{\mu}(\alpha_{\nu\mu}g_\mu - \beta_{\nu\mu}h_\mu),</mrow>
+                    <mrow>\hat{h}_\nu \amp = \frac{1}{2}\sum_{\mu}\gamma_{\nu\mu}\delta_{\nu\mu} + \sum_{\mu}(-\gamma_{\nu\mu}g_\mu + \delta_{\nu\mu}h_\mu),</mrow>
+                    <mrow>\Phi \amp = \frac{1}{\Delta_{\mathsf{A}}}\sum_{\mu}\sum_{\mu'}\sum_{\nu}\beta_{\nu\mu}\mathsf{A}'_{\mu'\nu}u_\mu u_{\mu'},</mrow>
+                </md>
+                <md>
+                    <mrow>\psi(g, h) \amp = \frac{1}{2}\sum_{\mu}\sum_{\mu'}\sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu'}g_\mu g_{\mu'} - 2\gamma_{\nu\mu}\beta_{\nu\mu'}g_\mu h_{\mu'} + \beta_{\nu\mu}\delta_{\nu\mu'}h_\mu h_{\mu'})\pi i</mrow>
+                    <mrow>\amp \quad - \frac{1}{2}\sum_{\nu}\sum_{\mu}\sum_{\mu'}\gamma_{\nu\mu}\delta_{\nu\mu}(\alpha_{\nu\mu'}g_{\mu'} - \beta_{\nu\mu'}h_{\mu'})\pi i,</mrow>
+                </md>
+                <md>
+                    <mrow>\tilde{\varphi}(\kzo{\sigma}) \amp = -\frac{1}{2}\sum_{\nu}\sum_{\nu'}\sum_{\varepsilon}\frac{\tilde{\delta}_{\nu\varepsilon}\tilde{\beta}'_{\nu'\varepsilon}}{\Delta_{\tilde{\beta}}}\Bigl(\kzo{\sigma}_\nu + \frac{1}{2}\sum_{\mu}\alpha_{\nu\mu}\beta_{\nu\mu}\Bigr)\Bigl(\kzo{\sigma}_{\nu'} + \frac{1}{2}\sum_{\mu'}\alpha_{\nu'\mu'}\beta_{\nu'\mu'}\Bigr)\pi i</mrow>
+                    <mrow>\amp \quad - \frac{1}{2}\sum_{\nu}\sum_{\mu}\gamma_{\nu\mu}\delta_{\nu\mu}\Bigl(\kzo{\sigma}_\nu + \frac{1}{2}\sum_{\mu'}\alpha_{\nu\mu'}\beta_{\nu\mu'}\Bigr)\pi i,</mrow>
+                </md>
+                <!-- G is printed here without the tilde that it has in (𝔏), (𝔏₀), (I) and later; kept as printed.  The Δ of the upper limit and of the exponent's denominators is printed sloped (small type); written \Delta as elsewhere. -->
+                <md>
+                    <mrow>G[\kzo{\sigma}] = \sum_{\varrho_1, \ldots, \varrho_p}^{0, 1, \ldots, \overline{\Delta}_{\tilde{\beta}} - 1} e^{-\sum\limits_{\mu}\sum\limits_{\mu'}\sum\limits_{\nu}\frac{\tilde{\alpha}_{\nu\mu}\tilde{\beta}'_{\nu\mu'}}{\Delta_{\tilde{\beta}}}\varrho_\mu\varrho_{\mu'}\pi i + 2\sum\limits_{\mu}\sum\limits_{\nu}\frac{\tilde{\beta}'_{\nu\mu}}{\Delta_{\tilde{\beta}}}\left(\kzo{\sigma}_\nu + \frac{1}{2}\sum\limits_{\varepsilon}\alpha_{\nu\varepsilon}\beta_{\nu\varepsilon}\right)\varrho_\mu\pi i},</mrow>
+                </md>
+                wobei <m>\Delta_{\tilde{\beta}}</m> die Determinante <m>\Sigma \pm \tilde{\beta}_{11}\tilde{\beta}_{22}\ldots\tilde{\beta}_{pp}</m> und <m>\tilde{\beta}'_{\mu\nu}</m> die Adjuncte von <m>\tilde{\beta}_{\mu\nu}</m> in dieser Determinante bezeichnet, und unter <m>\kzo{\sigma}_1, \ldots, \kzo{\sigma}_p</m> eine beliebige Lösung des Gleichungsystems:
+                <!-- The label is printed as a capital E with a tilde.  The σ_ν in the exponent is printed without the 0 above it.  The subscript of the second ϱ̄ in the first term is blurred; read as μ′, as in G[σ̊] above. -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-E">\left\{\begin{array}{c} e^{-\sum\limits_{\mu}\sum\limits_{\mu'}\sum\limits_{\nu}\frac{\tilde{\alpha}_{\nu\mu}\tilde{\beta}'_{\nu\mu'}}{\Delta_{\tilde{\beta}}}\bar{\varrho}^{(i)}_\mu\bar{\varrho}^{(i)}_{\mu'}\pi i + 2\sum\limits_{\mu}\sum\limits_{\nu}\frac{\tilde{\beta}'_{\nu\mu}}{\Delta_{\tilde{\beta}}}\left(\sigma_\nu + \frac{1}{2}\sum\limits_{\varepsilon}\alpha_{\nu\varepsilon}\beta_{\nu\varepsilon}\right)\bar{\varrho}^{(i)}_\mu\pi i} = 1,\\ i = 1, 2, \ldots, m, \end{array}\right. \tag{$\tilde{\mathrm{E}}$}</mrow>
+                </md>
+                zu verstehen ist, bei dem mit <m>\bar{\varrho}_1^{(i)}, \ldots, \bar{\varrho}_p^{(i)}</m> <m>(i = 1, 2, \ldots, m)</m> die sämmtlichen Normallösungen des Congruenzensystems:
+                <!-- The label is printed as a capital C with a tilde.  The first ϱ is printed without the bar of the second (its subscript is blurred and read as μ′); kept as printed. -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-C">\sum_{\mu'}\sum_{\nu}\tilde{\alpha}_{\nu 1}\tilde{\beta}'_{\nu\mu'}\varrho_{\mu'} \equiv 0\ (\text{mod.}\ \Delta_{\tilde{\beta}}), \ldots, \sum_{\mu'}\sum_{\nu}\tilde{\alpha}_{\nu p}\tilde{\beta}'_{\nu\mu'}\bar{\varrho}_{\mu'} \equiv 0\ (\text{mod.}\ \Delta_{\tilde{\beta}}), \tag{$\tilde{\mathrm{C}}$}</mrow>
+                </md>
+                mit <m>m</m> also deren Anzahl bezeichnet ist; es ist weiter bezüglich der Bedeutung des unter der Wurzel vorkommenden Buchstabens <m>\varrho</m> und der Buchstaben <m>\tilde{\alpha}</m>, <m>\tilde{\beta}</m>, <m>\tilde{\gamma}</m>, <m>\tilde{\delta}</m> das Folgende zu bemerken:
+            </p>
+            <p>
+                Fall I. Sind in der vorgelegten Transformation die Zahlen <m>\beta</m> sämmtlich der Null gleich, so ist <m>\varrho = 0</m> und
+                <!-- page 448 (PDF 452) -->
+                <md>
+                    <mrow>\tilde{\alpha}_{\mu\nu} = 0, \quad \tilde{\beta}_{\mu\nu} = -\alpha_{\mu\nu}, \quad \tilde{\gamma}_{\mu\nu} = \delta_{\mu\nu}, \quad \tilde{\delta}_{\mu\nu} = -\gamma_{\mu\nu}, \quad \left(\begin{array}{l} \mu = 1, 2, \ldots, p\\ \nu = 1, 2, \ldots, p \end{array}\right)</mrow>
+                </md>
+                zu setzen.
+            </p>
+            <p>
+                Fall II. Sind in der vorgelegten Transformation die Zahlen <m>\beta</m> nicht sämmtlich der Null gleich, und besitzt ihre Determinante
+                <md>
+                    <mrow>\Delta_\beta = \Sigma \pm \beta_{11}\beta_{22}\ldots\beta_{pp}</mrow>
+                </md>
+                einen von Null verschiedenen Werth, so ist <m>\varrho = p</m> und
+                <md>
+                    <mrow>\tilde{\alpha}_{\mu\nu} = \alpha_{\mu\nu}, \quad \tilde{\beta}_{\mu\nu} = \beta_{\mu\nu}, \quad \tilde{\gamma}_{\mu\nu} = \gamma_{\mu\nu}, \quad \tilde{\delta}_{\mu\nu} = \delta_{\mu\nu}, \quad \left(\begin{array}{l} \mu = 1, 2, \ldots, p\\ \nu = 1, 2, \ldots, p \end{array}\right)</mrow>
+                </md>
+                zu setzen.
+            </p>
+            <p>
+                Fall III. Sind in der vorgelegten Transformation die Zahlen <m>\beta</m> nicht sämmtlich der Null gleich, und besitzt die Unterdeterminante <m>q^{\text{ten}}</m> Grades <m>\nabla_\beta = \Sigma \pm \beta_{m_1 n_1}\beta_{m_2 n_2}\ldots\beta_{m_q n_q}</m> der Determinante <m>\Delta_\beta</m> einen von Null verschiedenen Werth, während alle Unterdeterminanten <m>q + 1^{\text{ten}}</m> Grades von <m>\Delta_\beta</m> verschwinden, so ist <m>\varrho = q</m> und
+                <md>
+                    <mrow>\tilde{\alpha}_{\mu\varepsilon} = \alpha_{\mu\varepsilon}, \quad \tilde{\beta}_{\mu\varepsilon} = \beta_{\mu\varepsilon}, \quad \tilde{\gamma}_{\mu\varepsilon} = \gamma_{\mu\varepsilon}, \quad \tilde{\delta}_{\mu\varepsilon} = \delta_{\mu\varepsilon}, \amp \quad \left(\begin{array}{l} \mu = 1, 2, \ldots, p\\ \varepsilon = m_1, \ldots, m_q \end{array}\right)</mrow>
+                    <mrow>\tilde{\alpha}_{\mu\eta} = \beta_{\mu\eta}, \quad \tilde{\beta}_{\mu\eta} = -\alpha_{\mu\eta}, \quad \tilde{\gamma}_{\mu\eta} = \delta_{\mu\eta}, \quad \tilde{\delta}_{\mu\eta} = -\gamma_{\mu\eta}, \amp \quad \left(\begin{array}{l} \mu = 1, 2, \ldots, p\\ \eta = m_{q+1}, \ldots, m_p \end{array}\right)</mrow>
+                </md>
+                zu setzen<!-- Original: footnote *) on page 448 --><fn xml:id="krazer-1895-fn-fall-iv">Die auf Seite 120 der N. G. an entsprechender Stelle gemachten Angaben, bei denen mit Rücksicht auf den Gang der dortigen Untersuchung der hier vorliegende dritte Fall als Fall IV und der in ihm enthaltene den Werthen <m>m_1 = n_1 = 1, \ldots, m_q = n_q = q</m><!-- Printed on a line of its own, centred; a footnote holds no display. --> entsprechende specielle Fall als Fall III bezeichnet ist, sind unrichtig und entsprechend den hier gemachten zu berichtigen.</fn>; es bezeichnet endlich <m>s</m> die Anzahl der Normallösungen des Congruenzensystems:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-eta">\eta_1 \equiv 0\ (\text{mod.}\ 2), \ldots, \eta_p \equiv 0\ (\text{mod.}\ 2). \tag{$\eta$}</mrow>
+                </md>
+            </p>
+            <p>
+                Setzt man in der Formel <xref ref="krazer-1895-eq-L" text="custom">(<m>\mathfrak{L}</m>)</xref> <m>u_1 = \cdots = u_p = 0</m> und ersetzt für <m>\mu = 1, 2, \ldots, p</m> <m>g_\mu</m> durch <m>g'_\mu</m>, <m>h_\mu</m> durch <m>h'_\mu</m>, indem man zugleich die dadurch aus <m>\hat{g}_\nu</m>, <m>\hat{h}_\nu</m> <m>(\nu = 1, 2, \ldots, p)</m> hervorgehenden Ausdrücke mit <m>\hat{g}'_\nu</m>, <m>\hat{h}'_\nu</m> <m>(\nu = 1, 2, \ldots, p)</m> bezeichnet, so erhält man, wenn man noch auf der rechten Seite die Summationsbuchstaben mit <m>\bar{\varkappa}_\nu</m><!-- As printed: subscript ν (read at 800 dpi), although the range that follows is for μ. -->, <m>\bar{\lambda}_\mu</m> <m>(\mu = 1, 2, \ldots, p)</m> bezeichnet, und unter <m>\bar{\eta}_\nu</m>, <m>\bar{\eta}'_\nu</m> <m>(\nu = 1, 2, \ldots, p)</m> Ausdrücke versteht, die aus ihnen ebenso zusammengesetzt sind, wie die <m>\eta</m>, <m>\eta'</m> aus den <m>\varkappa</m>, <m>\lambda</m> die Formel:
+                <!-- page 449 (PDF 453) -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-L0">\begin{aligned} \amp s\overline{\Delta}_{\tilde{\beta}}^{\,p-1}\,\vartheta\kzch{g'}{h'}\kzpp{0}_a = \sqrt{\frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}}\; e^{\psi(g', h')} e^{\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}[\kzo{\sigma}]\\ \amp \quad \times \sum_{\substack{\bar{\varkappa}_1, \ldots, \bar{\varkappa}_p\\ \bar{\lambda}_1, \ldots, \bar{\lambda}_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\bar{\eta}_\nu\bar{\eta}'_\nu\pi i + \sum\limits_{\mu}\bar{\varkappa}_\mu\bar{\lambda}_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\bar{\eta}'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\bar{\eta}_\nu)\pi i}\\ \amp \qquad \times e^{-\sum\limits_{\nu}\hat{g}'_\nu\bar{\eta}'_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g}' + \kzo{\sigma} + \bar{\eta}}{2}}{\hat{h}' + \bar{\eta}'}\kzpp{0}_{2b}. \end{aligned} \tag{$\mathfrak{L}_0$}</mrow>
+                </md>
+            </p>
+            <p>
+                Durch Multiplication der beiden Formeln <xref ref="krazer-1895-eq-L" text="custom">(<m>\mathfrak{L}</m>)</xref> und <xref ref="krazer-1895-eq-L0" text="custom">(<m>\mathfrak{L}_0</m>)</xref> erhält man endlich die für das folgende als Ausgangspunkt dienende Formel:
+                <!-- In the first exponential sum the last term is printed "+ Σ ĝ_ν η'_ν πi" (read at 600 dpi), while (𝔏) has the factor e^{-Σ ĝ_ν η'_ν πi}; kept as printed. -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-I">\begin{aligned} \amp s^2\overline{\Delta}_{\tilde{\beta}}^{\,2p-2}\,\vartheta\kzch{g'}{h'}\kzpp{0}_a\,\vartheta\kzch{g}{h}\kzpp{u}_a\\ \amp \quad = \frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}\, e^{-\Phi} e^{\psi(g, h) + \psi(g', h')} e^{2\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}^2[\kzo{\sigma}]\\ \amp \quad \times \sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\eta_\nu\eta'_\nu\pi i + \sum\limits_{\mu}\varkappa_\mu\lambda_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\eta'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\eta_\nu)\pi i + \sum\limits_{\nu}\hat{g}_\nu\eta'_\nu\pi i}\\ \amp \quad \times \sum_{\substack{\bar{\varkappa}_1, \ldots, \bar{\varkappa}_p\\ \bar{\lambda}_1, \ldots, \bar{\lambda}_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\bar{\eta}_\nu\bar{\eta}'_\nu\pi i + \sum\limits_{\mu}\bar{\varkappa}_\mu\bar{\lambda}_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\bar{\eta}'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\bar{\eta}_\nu)\pi i + \sum\limits_{\nu}\hat{g}'_\nu\bar{\eta}'_\nu\pi i}\\ \amp \qquad \times \vartheta\kzch{\frac{\hat{g}' + \kzo{\sigma} + \bar{\eta}}{2}}{\hat{h}' + \bar{\eta}'}\kzpp{0}_{2b}\,\vartheta\kzch{\frac{\hat{g} + \kzo{\sigma} + \eta}{2}}{\hat{h} + \eta'}\kzpp{2v}_{2b}. \end{aligned} \tag{I}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 2. -->
+        <paragraphs xml:id="krazer-1895-art-2">
+            <title>2</title>
+            <p>
+                Setzt man in der Formel (<m>\overline{\Pi}</m>)<!-- XREF: Krazer, Neue Grundlagen (1892), Formel (Π̄), pag. 31; not in this book --><!-- Original: footnote *) on page 449 --><fn xml:id="krazer-1895-fn-ng-31-b">N. G. pag. 31.</fn> <m>n = 2</m> und gleichzeitig für <m>\mu = 1, 2, \ldots, p</m> <m>g_\mu = h_\mu = \varkappa_\mu = 0</m>, so erhält man daraus bei passender Wahl der Bezeichnung die Formel:
+                <md>
+                    <mrow>2^p\,\vartheta\kzpp{v^{(1)} - v^{(2)}}_{2b}\,\vartheta\kzpp{v^{(1)} + v^{(2)}}_{2b} = \sum_{\tau_1, \ldots, \tau_p}^{0, 1}\vartheta\kzch{0}{\frac{\tau}{2}}\kzpp{v^{(1)}}_b\,\vartheta\kzch{0}{\frac{\tau}{2}}\kzpp{v^{(2)}}_b</mrow>
+                </md>
+                und aus ihr weiter, indem man
+                <!-- page 450 (PDF 454) -->
+                <md>
+                    <mrow>\text{das System } (v^{(1)}) \text{ in das System } \left(v^{(1)} + \left|\begin{matrix} \mathfrak{g} + \mathfrak{g}'\\ \dfrac{\mathfrak{h} + \mathfrak{h}'}{2} \end{matrix}\right|\right)</mrow>
+                </md>
+                <!-- Original: footnote *) on page 450, its mark set inside the display above, after the closing parenthesis; a display holds no footnote, so it is hung here. -->
+                <fn xml:id="krazer-1895-fn-symbolik">Zu der hier angewandten Symbolik vergl. N. G. pag. 6.</fn> und gleichzeitig
+                <md>
+                    <mrow>\text{das System } (v^{(2)}) \text{ in das System } \left(v^{(2)} + \left|\begin{matrix} \mathfrak{g} - \mathfrak{g}'\\ \dfrac{\mathfrak{h} - \mathfrak{h}'}{2} \end{matrix}\right|\right),</mrow>
+                </md>
+                wobei die <m>\mathfrak{g}</m>, <m>\mathfrak{g}'</m>, <m>\mathfrak{h}</m>, <m>\mathfrak{h}'</m> beliebige Constanten bezeichnen, übergehen lässt, hierauf die bekannte Hülfsformel (A)<!-- XREF: Krazer, Neue Grundlagen (1892), Hülfsformel (A), pag. 7; not in this book --><!-- Original: footnote **) on page 450 --><fn xml:id="krazer-1895-fn-ng-7">N. G. pag. 7.</fn> anwendet und sodann die den beiden Seiten der Gleichung gemeinsamen Exponentialfactoren durch Division entfernt, die allgemeinere:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-P">\begin{aligned} \amp 2^p\,\vartheta\kzch{\mathfrak{g}'}{\mathfrak{h}'}\kzpp{v^{(1)} - v^{(2)}}_{2b}\,\vartheta\kzch{\mathfrak{g}}{\mathfrak{h}}\kzpp{v^{(1)} + v^{(2)}}_{2b}\\ \amp \quad = \sum_{\tau_1, \ldots, \tau_p}^{0, 1} e^{-2\sum\limits_{\nu}\mathfrak{g}_\nu\tau_\nu\pi i}\,\vartheta\kzch{\mathfrak{g} + \mathfrak{g}'}{\frac{\mathfrak{h} + \mathfrak{h}' + \tau}{2}}\kzpp{v^{(1)}}_b\,\vartheta\kzch{\mathfrak{g} - \mathfrak{g}'}{\frac{\mathfrak{h} - \mathfrak{h}' + \tau}{2}}\kzpp{v^{(2)}}_b. \end{aligned} \tag{$\mathfrak{P}$}</mrow>
+                </md>
+            </p>
+            <p>
+                Setzt man in der Formel <xref ref="krazer-1895-eq-P" text="custom">(<m>\mathfrak{P}</m>)</xref> mit Rücksicht auf die am Ende des vorhergehenden Artikels gewonnene Formel <xref ref="krazer-1895-eq-I" text="custom">(I)</xref> für <m>\nu = 1, 2, \ldots, p</m>:<!-- The first separator after "1" may be a semicolon or a comma with a speck; read as a comma. -->
+                <!-- The subscript of ĥ in the second line is blurred (it looks like 1); read as ν, as in the line below it. -->
+                <md>
+                    <mrow>\amp v^{(1)}_\nu = v^{(2)}_\nu = v_\nu,</mrow>
+                    <mrow>\mathfrak{g}_\nu \amp = \frac{1}{2}(\hat{g}_\nu + \kzo{\sigma}_\nu + \eta_\nu), \qquad \mathfrak{h}_\nu = \hat{h}_\nu + \eta'_\nu,</mrow>
+                    <mrow>\mathfrak{g}'_\nu \amp = \frac{1}{2}(\hat{g}'_\nu + \kzo{\sigma}_\nu + \bar{\eta}_\nu), \qquad \mathfrak{h}'_\nu = \hat{h}'_\nu + \bar{\eta}'_\nu,</mrow>
+                </md>
+                so gebt<!-- As printed: "gebt" for "geht" (read at 600 dpi). --> das auf ihrer linken Seite stehende Thetaproduct in das auf der rechten Seite der Formel <xref ref="krazer-1895-eq-I" text="custom">(I)</xref> im allgemeinen Gliede vorkommende über, und man erhält so für dieses die Gleichung:
+                <!-- The first hat-letter of the exponent is broken in the print; read as ĝ_ν. -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-II">\begin{aligned} \amp 2^p\,\vartheta\kzch{\frac{\hat{g}' + \kzo{\sigma} + \bar{\eta}}{2}}{\hat{h}' + \bar{\eta}'}\kzpp{0}_{2b}\,\vartheta\kzch{\frac{\hat{g} + \kzo{\sigma} + \eta}{2}}{\hat{h} + \eta'}\kzpp{2v}_{2b}\\ \amp \quad = \sum_{\tau_1, \ldots, \tau_p}^{0, 1} e^{-\sum\limits_{\nu}(\hat{g}_\nu + \kzo{\sigma}_\nu + \eta_\nu)\tau_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g} + \hat{g}' + 2\kzo{\sigma} + \eta + \bar{\eta}}{2}}{\frac{\hat{h} + \hat{h}' + \eta' + \bar{\eta}' + \tau}{2}}\kzpp{v}_b\\ \amp \qquad \times \vartheta\kzch{\frac{\hat{g} - \hat{g}' + \eta - \bar{\eta}}{2}}{\frac{\hat{h} - \hat{h}' + \eta' - \bar{\eta}' + \tau}{2}}\kzpp{v}_b. \end{aligned} \tag{II}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 3. -->
+        <paragraphs xml:id="krazer-1895-art-3">
+            <!-- page 451 (PDF 455) -->
+            <title>3</title>
+            <p>
+                Ersetzt man nun, nachdem man vorher noch linke und rechte Seite der Gleichung <xref ref="krazer-1895-eq-I" text="custom">(I)</xref> mit <m>2^p</m> multiplicirt hat, das <m>2^p</m>-fache des dort auf der rechten Seite im allgemeinen Gliede der Summe vorkommenden Thetaproductes durch den in der Gleichung <xref ref="krazer-1895-eq-II" text="custom">(II)</xref> dafür erhaltenen Ausdruck, führt hierauf für <m>\mu = 1, 2, \ldots, p</m> an Stelle der Summationsbuchstaben <m>\varkappa_\mu</m>, <m>\lambda_\mu</m> neue <m>\hat{\varkappa}_\mu</m>, <m>\hat{\lambda}_\mu</m> mit Hülfe der Gleichungen:
+                <md>
+                    <mrow>\varkappa_\mu = \hat{\varkappa}_\mu - \bar{\varkappa}_\mu, \quad \lambda_\mu = \hat{\lambda}_\mu - \bar{\lambda}_\mu \qquad (\mu = 1, 2, \ldots, p)</mrow>
+                </md>
+                ein, wobei man jene Ausdrücke, die sich aus den <m>\hat{\varkappa}</m>, <m>\hat{\lambda}</m> ebenso zusammensetzen wie die <m>\eta</m>, <m>\eta'</m> aus den <m>\varkappa</m>, <m>\lambda</m>, mit <m>\hat{\eta}</m>, <m>\hat{\eta}'</m> bezeichnen wird, und beachtet, dass das allgemeine Glied der Summe nach den <m>\hat{\varkappa}</m>, <m>\hat{\lambda}</m> sich nicht ändert, wenn man diese Grössen durch ihre kleinsten positiven Reste nach dem Modul 2 ersetzt, dass also die Summation nach den <m>\hat{\varkappa}</m>, <m>\hat{\lambda}</m> so ausgeführt werden kann, dass jede dieser Grössen unabhängig von den anderen die Werthe 0, 1 annimmt, so erhält man, wenn man noch in den Exponentialgrössen die zusammengehörigen Glieder vereinigt, bei den Thetafunctionen die Charakteristiken auf Grund der bekannten Hülfsformel (B)<!-- XREF: Krazer, Neue Grundlagen (1892), Hülfsformel (B), pag. 7; not in this book --><!-- Original: footnote *) on page 451 --><fn xml:id="krazer-1895-fn-ng-7-b">N. G. pag. 7.</fn> ändert und die Summationen in passender Weise anordnet, die vorläufige Formel:
+                <!-- On the left Δ is printed without the bar it has in (I); in the third line the first g is printed without a hat (both read at 600 dpi); kept as printed. -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-III">\begin{aligned} \amp 2^p s^2\Delta_{\tilde{\beta}}^{2p-2}\,\vartheta\kzch{g'}{h'}\kzpp{0}_a\,\vartheta\kzch{g}{h}\kzpp{u}_a\\ \amp \quad = \frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}\, e^{-\Phi} e^{\psi(g, h) + \psi(g', h')} e^{2\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}^2[\kzo{\sigma}]\\ \amp \quad \times \sum_{\tau_1, \ldots, \tau_p}^{0, 1}\ \sum_{\substack{\hat{\varkappa}_1, \ldots, \hat{\varkappa}_p\\ \hat{\lambda}_1, \ldots, \hat{\lambda}_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\hat{\eta}_\nu\hat{\eta}'_\nu\pi i + \sum\limits_{\mu}\hat{\varkappa}_\mu\hat{\lambda}_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\hat{\eta}'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\hat{\eta}_\nu)\pi i}\\ \amp \quad \times e^{-\sum\limits_{\nu}g_\nu\hat{\eta}'_\nu\pi i + \sum\limits_{\nu}(\hat{g}_\nu + \kzo{\sigma}_\nu + \hat{\eta}_\nu)\tau_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g} + \hat{g}' + \hat{\eta}}{2}}{\frac{\hat{h} + \hat{h}' + \tau + \hat{\eta}'}{2}}\kzpp{v}_b\,\vartheta\kzch{\frac{\hat{g} - \hat{g}' + \hat{\eta}}{2}}{\frac{\hat{h} - \hat{h}' + \tau + \hat{\eta}'}{2}}\kzpp{v}_b\\ \amp \qquad \times \sum_{\substack{\bar{\varkappa}_1, \ldots, \bar{\varkappa}_p\\ \bar{\lambda}_1, \ldots, \bar{\lambda}_p}}^{0, 1} e^{-\sum\limits_{\nu}\bar{\eta}_\nu(\bar{\eta}'_\nu - \tau_\nu)\pi i}. \end{aligned} \tag{III}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 452 (PDF 456) -->
+                Die in der letzten Zeile stehende Summe nimmt, wenn man darin die Grössen <m>\bar{\eta}_\nu</m>, <m>\bar{\eta}'_\nu</m> durch ihre Ausdrücke in den <m>\bar{\varkappa}</m>, <m>\bar{\lambda}</m> ersetzt und die nach dem Modul 2 bestehenden Congruenzen:
+                <md>
+                    <mrow>\amp \sum_{\mu}\sum_{\mu'}\sum_{\nu}\alpha_{\nu\mu}\gamma_{\nu\mu'}\bar{\varkappa}_\mu\bar{\varkappa}_{\mu'} \equiv \sum_{\mu}\sum_{\nu}\alpha_{\nu\mu}\gamma_{\nu\mu}\bar{\varkappa}_\mu,</mrow>
+                    <mrow>\amp \sum_{\mu}\sum_{\mu'}\sum_{\nu}\beta_{\nu\mu}\delta_{\nu\mu'}\bar{\lambda}_\mu\bar{\lambda}_{\mu'} \equiv -\sum_{\mu}\sum_{\nu}\beta_{\nu\mu}\delta_{\nu\mu}\bar{\lambda}_\mu,</mrow>
+                    <mrow>\amp \sum_{\mu}\sum_{\mu'}\sum_{\nu}(\alpha_{\nu\mu}\delta_{\nu\mu'}\bar{\varkappa}_\mu\bar{\lambda}_{\mu'} + \beta_{\nu\mu}\gamma_{\nu\mu'}\bar{\lambda}_\mu\bar{\varkappa}_{\mu'}) \equiv 0,</mrow>
+                </md>
+                berücksichtigt, die Form:
+                <md>
+                    <mrow>\sum_{\substack{\bar{\varkappa}_1, \ldots, \bar{\varkappa}_p\\ \bar{\lambda}_1, \ldots, \bar{\lambda}_p}}^{0, 1} e^{\sum\limits_{\mu}\left[\sum\limits_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu} + \alpha_{\nu\mu}\tau_\nu)\bar{\varkappa}_\mu - \sum\limits_{\nu}(\beta_{\nu\mu}\delta_{\nu\mu} + \beta_{\nu\mu}\tau_\nu)\bar{\lambda}_\mu\right]\pi i}</mrow>
+                </md>
+                an, aus der man erkennt, dass sie nur dann einen von Null verschiedenen Werth und zwar den Werth <m>2^{2p}</m> besitzt, wenn die Zahlen <m>\tau_1, \ldots, \tau_p</m> den <m>2p</m> Congruenzen:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-tau">\begin{gathered} \sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu} + \alpha_{\nu\mu}\tau_\nu) \equiv 0\ (\text{mod.}\ 2),\\ \sum_{\nu}(\beta_{\nu\mu}\delta_{\nu\mu} + \beta_{\nu\mu}\tau_\nu) \equiv 0\ (\text{mod.}\ 2), \end{gathered} \qquad (\mu = 1, 2, \ldots, p) \tag{$\tau$}</mrow>
+                </md>
+                genügen. In der Formel <xref ref="krazer-1895-eq-III" text="custom">(III)</xref> fallen daher bei der Ausführung der Summation nach den <m>\tau</m> alle jene Glieder weg, für welche das an Stelle von <m>\tau_1, \ldots, \tau_p</m> tretende System von <m>p</m> Zahlen nicht eine Lösung der Congruenzen <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> ist, und man kann in Folge dessen die Summation nach den <m>\tau</m> auch in der Weise ausführen, dass man an Stelle des Systems der <m>p</m> Grössen <m>\tau_1, \ldots, \tau_p</m> von vorneherein nur die Normallösungen des Congruenzensystems <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> treten lässt; deren Anzahl sei in der Folge mit <m>s'</m> bezeichnet.
+            </p>
+            <p>
+                Ist aber <m>\tau'_1, \ldots, \tau'_p</m> eine erste, <m>\tau''_1, \ldots, \tau''_p</m> eine zweite dieser Lösungen, so folgt aus den Congruenzen <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> sofort:
+                <md>
+                    <mrow>\begin{gathered} \sum_{\nu}\alpha_{\nu\mu}(\tau''_\nu - \tau'_\nu) \equiv 0\ (\text{mod.}\ 2),\\ \sum_{\nu}\beta_{\nu\mu}(\tau''_\nu - \tau'_\nu) \equiv 0\ (\text{mod.}\ 2), \end{gathered} \qquad (\mu = 1, 2, \ldots, p)</mrow>
+                </md>
+                und weiter, indem man:
+                <md>
+                    <mrow>\begin{gathered} \sum_{\nu}\alpha_{\nu\mu}(\tau''_\nu - \tau'_\nu) = 2\lambda_\mu,\\ \sum_{\nu}\beta_{\nu\mu}(\tau''_\nu - \tau'_\nu) = 2\varkappa_\mu, \end{gathered} \qquad (\mu = 1, 2, \ldots, p)</mrow>
+                </md>
+                setzt, durch Auflösung mittelst der Relationen <xref ref="krazer-1895-eq-T2" text="custom">(<m>\mathrm{T}_2</m>)</xref>:
+                <md>
+                    <mrow>\begin{aligned} \tau''_\nu - \tau'_\nu \amp = \sum_{\mu}(-\gamma_{\nu\mu}\varkappa_\mu + \delta_{\nu\mu}\lambda_\mu),\\ 0 \amp = \sum_{\mu}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu); \end{aligned} \qquad (\nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                <!-- page 453 (PDF 457) -->
+                es lässt sich also mit Hülfe einer beliebigen Lösung <m>\tau'_1, \ldots, \tau'_p</m> des Congruenzensystems <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> jede andere in der Form:
+                <md>
+                    <mrow>\tau''_\nu = \tau'_\nu + \sum_{\mu}(-\gamma_{\nu\mu}\varkappa_\mu + \delta_{\nu\mu}\lambda_\mu), \quad (\nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                darstellen, wobei die <m>\varkappa</m>, <m>\lambda</m> ganze Zahlen bezeichnen, welche den <m>p</m> Bedingungen:
+                <md>
+                    <mrow>\sum_{\mu}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu) = 0 \qquad (\nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                genügen. Nun erhält aber bei der Formel <xref ref="krazer-1895-eq-III" text="custom">(III)</xref> das allgemeine Glied der auf die <m>\tau</m> bezüglichen Summe den nämlichen Werth, gleichgültig, ob man an Stelle von <m>\tau_1, \ldots, \tau_p</m> die Zahlen <m>\tau'_1, \ldots, \tau'_p</m> oder Zahlen
+                <md>
+                    <mrow>\tau''_1 = \tau'_1 + \sum_{\mu}(-\gamma_{1\mu}\varkappa_\mu + \delta_{1\mu}\lambda_\mu), \ldots, \tau''_p = \tau'_p + \sum_{\mu}(-\gamma_{p\mu}\varkappa_\mu + \delta_{p\mu}\lambda_\mu),</mrow>
+                </md>
+                bei denen die <m>\varkappa</m>, <m>\lambda</m> irgend welche den soeben angeschriebenen <m>p</m> Bedingungen genügende ganze Zahlen sind, treten lässt <mdash/> man kann nämlich den zweiten, durch Einführung der <m>\tau''</m> entstehenden Ausdruck in den ersten, durch Einführung der <m>\tau'</m> entstandenen überleiten, indem man für <m>\mu = 1, 2, \ldots, p</m> die Summationsbuchstaben <m>\hat{\varkappa}_\mu</m>, <m>\hat{\lambda}_\mu</m> durch <m>\hat{\varkappa}_\mu - \varkappa_\mu</m>, <m>\hat{\lambda}_\mu - \lambda_\mu</m> ersetzt <mdash/> und es ist daher diese Summe selbst das <m>s'</m>-fache eines beliebigen ihrer Summanden. Die Formel <xref ref="krazer-1895-eq-III" text="custom">(III)</xref> bleibt in Folge dessen richtig, wenn man auf ihrer rechten Seite das auf die <m>\tau</m> bezügliche Summenzeichen unterdrückt, in dem dahinter stehenden allgemeinen Gliede dieser Summe an Stelle von <m>\tau_1, \ldots, \tau_p</m> eine beliebige Lösung <m>\kzo{\tau}_1, \ldots, \kzo{\tau}_p</m> des Congruenzensystems <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> treten lässt und endlich der rechten Seite den Factor <m>s'</m> hinzufügt. Ersetzt man dann noch die in der letzten Zeile stehende Summe durch ihren Werth <m>2^{2p}</m> und dividirt linke und rechte Seite der entstandenen Gleichung durch <m>2^{2p}s'</m>, so erhält man die Formel:
+                <!-- On the left Δ is printed without a bar (read at 600 dpi). -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-IV">\begin{aligned} \amp \frac{s^2}{2^p s'}\Delta_{\tilde{\beta}}^{2p-2}\,\vartheta\kzch{g'}{h'}\kzpp{0}_a\,\vartheta\kzch{g}{h}\kzpp{u}_a\\ \amp \quad = \frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}\, e^{-\Phi} e^{\psi(g, h) + \psi(g', h')} e^{2\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}^2[\kzo{\sigma}]\\ \amp \quad \times \sum_{\substack{\hat{\varkappa}_1, \ldots, \hat{\varkappa}_p\\ \hat{\lambda}_1, \ldots, \hat{\lambda}_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\hat{\eta}_\nu\hat{\eta}'_\nu\pi i + \sum\limits_{\mu}\hat{\varkappa}_\mu\hat{\lambda}_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\hat{\eta}'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\hat{\eta}_\nu)\pi i}\\ \amp \quad \times e^{-\sum\limits_{\nu}\hat{g}_\nu\hat{\eta}'_\nu\pi i - \sum\limits_{\nu}(\hat{g}_\nu + \kzo{\sigma}_\nu + \hat{\eta}_\nu)\kzo{\tau}_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g} + \hat{g}' + \hat{\eta}}{2}}{\frac{\hat{h} + \hat{h}' + \kzo{\tau} + \hat{\eta}'}{2}}\kzpp{v}_b\,\vartheta\kzch{\frac{\hat{g} - \hat{g}' + \hat{\eta}}{2}}{\frac{\hat{h} - \hat{h}' + \kzo{\tau} + \hat{\eta}'}{2}}\kzpp{v}_b. \end{aligned} \tag{IV}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 454 (PDF 458) -->
+                Die Anzahl <m>s'</m> der Normallösungen des Congruenzensystems <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> hängt, wie jetzt gezeigt werden soll, in einfacher Weise mit der Anzahl <m>s</m> der Normallösungen des in Art. <xref ref="krazer-1895-art-1" text="custom">1</xref> angeschriebenen Congruenzensystems <xref ref="krazer-1895-eq-eta" text="custom">(<m>\eta</m>)</xref> zusammen. Da nämlich der Ausdruck:
+                <md>
+                    <mrow>\frac{1}{2^{2p}}\sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{\sum\limits_{\mu}\sum\limits_{\nu}[(\alpha_{\nu\mu}\gamma_{\nu\mu} + \alpha_{\nu\mu}\tau_\nu)\varkappa_\mu - (\beta_{\nu\mu}\delta_{\nu\mu} + \beta_{\nu\mu}\tau_\nu)\lambda_\mu]\pi i}</mrow>
+                </md>
+                dann und nur dann einen von Null verschiedenen Werth und zwar den Werth 1 besitzt, wenn die Zahlen <m>\tau_1, \ldots, \tau_p</m> den Congruenzen <xref ref="krazer-1895-eq-tau" text="custom">(<m>\tau</m>)</xref> genügen, so wird die Anzahl <m>s'</m> durch die Summe:
+                <md>
+                    <mrow>s' \amp = \sum_{\tau_1, \ldots, \tau_p}^{0, 1}\frac{1}{2^{2p}}\sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{\sum\limits_{\mu}\sum\limits_{\nu}[(\alpha_{\nu\mu}\gamma_{\nu\mu} + \alpha_{\nu\mu}\tau_\nu)\varkappa_\mu - (\beta_{\nu\mu}\delta_{\nu\mu} + \beta_{\nu\mu}\tau_\nu)\lambda_\mu]\pi i}</mrow>
+                    <mrow>\amp = \frac{1}{2^{2p}}\sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{\sum\limits_{\mu}\sum\limits_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\delta_{\nu\mu}\lambda_\mu)\pi i}</mrow>
+                    <mrow>\amp \quad \times \left(\sum_{\tau_1, \ldots, \tau_p}^{0, 1} e^{\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu)\tau_\nu\pi i}\right)</mrow>
+                </md>
+                geliefert. Nun besitzt aber die letzte in Klammern eingeschlossene Summe nur dann einen von Null verschiedenen Werth und zwar den Werth <m>2^p</m>, wenn bei der Ausführung der Summation nach den <m>\varkappa</m>, <m>\lambda</m> an Stelle des Systems dieser <m>2p</m> Grössen eine der Normallösungen des Congruenzensystems <xref ref="krazer-1895-eq-eta" text="custom">(<m>\eta</m>)</xref> tritt, und da weiter für jede solche auf Grund der nach dem Modul 2 geltenden Congruenz:
+                <!-- In the triple sum the second factor's subscripts are printed γ_{νμ}ϰ_μ, δ_{νμ}λ_μ without primes, although the sum runs over μ′ (read at 600 dpi); kept as printed. -->
+                <md>
+                    <mrow>\amp \sum_{\mu}\sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\delta_{\nu\mu}\lambda_\mu)</mrow>
+                    <mrow>\amp \quad \equiv \sum_{\nu}\sum_{\mu}\sum_{\mu'}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu)(-\gamma_{\nu\mu}\varkappa_\mu + \delta_{\nu\mu}\lambda_\mu) \equiv 0</mrow>
+                </md>
+                die vor der genannten, in Klammern eingeschlossenen Summe stehende Exponentialgrösse den Werth 1 hat, so erhält man zur Bestimmung von <m>s'</m> die Gleichung:
+                <md>
+                    <mrow>s' = \frac{1}{2^{2p}}\cdot s\cdot 2^p = \frac{s}{2^p}.</mrow>
+                </md>
+            </p>
+            <p>
+                Führt man diesen Werth an Stelle von <m>s'</m> in die Formel <xref ref="krazer-1895-eq-IV" text="custom">(IV)</xref> ein und ersetzt auf ihrer rechten Seite noch <m>\hat{\varkappa}</m>, <m>\hat{\lambda}</m>, <m>\hat{\eta}</m>, <m>\hat{\eta}'</m> einfacher durch <m>\varkappa</m>, <m>\lambda</m>, <m>\eta</m>, <m>\eta'</m>, so erhält man <em>die der allgemeinen quadratischen Trans<!-- page 455 (PDF 459) -->formation <m>Q</m> entsprechende Thetaformel in der folgenden endgültigen Gestalt:</em>
+                <!-- On the left Δ is printed without a bar (read at 600 dpi). -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-Q">\begin{aligned} \amp s\Delta_{\tilde{\beta}}^{2p-2}\,\vartheta\kzch{g'}{h'}\kzpp{0}_a\,\vartheta\kzch{g}{h}\kzpp{u}_a\\ \amp \quad = \frac{i^{p-\varrho}(-\pi)^p}{\Delta_{\tilde{\beta}}\Delta_{\mathsf{A}}}\, e^{-\Phi} e^{\psi(g, h) + \psi(g', h')} e^{2\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}^2[\kzo{\sigma}]\\ \amp \quad \times \sum_{\substack{\varkappa_1, \ldots, \varkappa_p\\ \lambda_1, \ldots, \lambda_p}}^{0, 1} e^{-\frac{1}{2}\sum\limits_{\nu}\eta_\nu\eta'_\nu\pi i + \sum\limits_{\mu}\varkappa_\mu\lambda_\mu\pi i + \frac{1}{2}\sum\limits_{\nu}\sum\limits_{\mu}(\alpha_{\nu\mu}\beta_{\nu\mu}\eta'_\nu - \gamma_{\nu\mu}\delta_{\nu\mu}\eta_\nu)\pi i - \sum\limits_{\nu}\hat{g}_\nu\eta'_\nu\pi i}\\ \amp \quad \times e^{-\sum\limits_{\nu}(\hat{g}_\nu + \kzo{\sigma}_\nu + \eta_\nu)\kzo{\tau}_\nu\pi i}\,\vartheta\kzch{\frac{\hat{g} + \hat{g}' + \eta}{2}}{\frac{\hat{h} + \hat{h}' + \kzo{\tau} + \eta'}{2}}\kzpp{v}_b\,\vartheta\kzch{\frac{\hat{g} - \hat{g}' + \eta}{2}}{\frac{\hat{h} - \hat{h}' + \kzo{\tau} + \eta'}{2}}\kzpp{v}_b. \end{aligned} \tag{Q}</mrow>
+                </md>
+                In dieser Formel ist zunächst:
+                <md>
+                    <mrow>v_\nu = \frac{\pi i}{\Delta_{\mathsf{A}}}\sum_{\mu}\mathsf{A}'_{\mu\nu}u_\mu, \qquad b_{\nu\nu'} = \frac{\pi i}{\Delta_{\mathsf{A}}}\sum_{\mu}\mathsf{A}'_{\mu\nu}\mathsf{B}_{\mu\nu'}, \quad (\nu, \nu' = 1, 2, \ldots, p)</mrow>
+                </md>
+                wenn man mit <m>\mathsf{A}_{\mu\nu}</m>, <m>\mathsf{B}_{\mu\nu}</m> die Ausdrücke:
+                <md>
+                    <mrow>\mathsf{A}_{\mu\nu} = \alpha_{\nu\mu}\pi i + \sum_{\varkappa}\beta_{\nu\varkappa}a_{\mu\varkappa}, \quad \mathsf{B}_{\mu\nu} = \gamma_{\nu\mu}\pi i + \sum_{\varkappa}\delta_{\nu\varkappa}a_{\mu\varkappa}, \quad (\mu, \nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                mit <m>\Delta_{\mathsf{A}}</m> die Determinante <m>\Sigma \pm \mathsf{A}_{11}\mathsf{A}_{22}\ldots\mathsf{A}_{pp}</m> und mit <m>\mathsf{A}'_{\mu\nu}</m> die Adjuncte von <m>\mathsf{A}_{\mu\nu}</m> in dieser Determinante bezeichnet; es bezeichnen ferner
+                <md>
+                    <mrow>g_\mu, \ h_\mu, \ g'_\mu, \ h'_\mu \qquad (\mu = 1, 2, \ldots, p)</mrow>
+                </md>
+                beliebige reelle Constanten, aus denen sich die Grössen
+                <md>
+                    <mrow>\hat{g}_\nu, \ \hat{h}_\nu, \ \hat{g}'_\nu, \ \hat{h}'_\nu \qquad (\nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                und <m>\psi(g, h)</m>, <m>\psi(g', h')</m> gemäss den Gleichungen:
+                <md>
+                    <mrow>\begin{aligned} \hat{g}_\nu \amp = \frac{1}{2}\sum_{\mu}\alpha_{\nu\mu}\beta_{\nu\mu} + \sum_{\mu}(\alpha_{\nu\mu}g_\mu - \beta_{\nu\mu}h_\mu),\\ \hat{h}_\nu \amp = \frac{1}{2}\sum_{\mu}\gamma_{\nu\mu}\delta_{\nu\mu} + \sum_{\mu}(-\gamma_{\nu\mu}g_\mu + \delta_{\nu\mu}h_\mu),\\ \hat{g}'_\nu \amp = \frac{1}{2}\sum_{\mu}\alpha_{\nu\mu}\beta_{\nu\mu} + \sum_{\mu}(\alpha_{\nu\mu}g'_\mu - \beta_{\nu\mu}h'_\mu),\\ \hat{h}'_\nu \amp = \frac{1}{2}\sum_{\mu}\gamma_{\nu\mu}\delta_{\nu\mu} + \sum_{\mu}(-\gamma_{\nu\mu}g'_\mu + \delta_{\nu\mu}h'_\mu), \end{aligned} \qquad (\nu = 1, 2, \ldots, p)</mrow>
+                </md>
+                <md>
+                    <mrow>\psi(g, h) \amp = \frac{1}{2}\sum_{\mu}\sum_{\mu'}\sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu'}g_\mu g_{\mu'} - 2\gamma_{\nu\mu}\beta_{\nu\mu'}g_\mu h_{\mu'} + \beta_{\nu\mu}\delta_{\nu\mu'}h_\mu h_{\mu'})\pi i</mrow>
+                    <mrow>\amp \quad - \frac{1}{2}\sum_{\nu}\sum_{\mu}\sum_{\mu'}\gamma_{\nu\mu}\delta_{\nu\mu}(\alpha_{\nu\mu'}g_{\mu'} - \beta_{\nu\mu'}h_{\mu'})\pi i,</mrow>
+                    <mrow>\psi(g', h') \amp = \frac{1}{2}\sum_{\mu}\sum_{\mu'}\sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu'}g'_\mu g'_{\mu'} - 2\gamma_{\nu\mu}\beta_{\nu\mu'}g'_\mu h'_{\mu'} + \beta_{\nu\mu}\delta_{\nu\mu'}h'_\mu h'_{\mu'})\pi i</mrow>
+                    <mrow>\amp \quad - \frac{1}{2}\sum_{\nu}\sum_{\mu}\sum_{\mu'}\gamma_{\nu\mu}\delta_{\nu\mu}(\alpha_{\nu\mu'}g'_{\mu'} - \beta_{\nu\mu'}h'_{\mu'})\pi i,</mrow>
+                </md>
+                <!-- page 456 (PDF 460) -->
+                zusammensetzen. Bezüglich der Bedeutung der Grössen <m>\Phi</m>, <m>\eta</m>, <m>\eta'</m>, <m>s</m>, <m>\varrho</m>, <m>\tilde{\alpha}</m>, <m>\tilde{\beta}</m>, <m>\tilde{\gamma}</m>, <m>\tilde{\delta}</m>, <m>\sigma</m>, <m>\tilde{\varphi}[\kzo{\sigma}]</m>, <m>\tilde{G}[\kzo{\sigma}]</m><!-- As printed: σ without the 0 above it, and φ̃ with square brackets. --> mag der Kürze halber auf das in Art. <xref ref="krazer-1895-art-1" text="custom">1</xref> Gesagte verwiesen werden, während <m>\kzo{\tau}_1, \ldots, \kzo{\tau}_p</m> eine beliebige Lösung des Congruenzensystems:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-tau-2">\begin{gathered} \sum_{\nu}(\alpha_{\nu\mu}\gamma_{\nu\mu} + \alpha_{\nu\mu}\tau_\nu) \equiv 0\ (\text{mod.}\ 2),\\ \sum_{\nu}(\beta_{\nu\mu}\delta_{\nu\mu} + \beta_{\nu\mu}\tau_\nu) \equiv 0\ (\text{mod.}\ 2) \end{gathered} \qquad (\mu = 1, 2, \ldots, p) \tag{$\tau$}</mrow>
+                </md>
+                bezeichnet.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: centred bold heading, unnumbered, standing over Art. 4.  PreTeXt numbers the section (2). -->
+    <section xml:id="krazer-1895-aufstellung">
+        <title>Aufstellung der Formel für die allgemeinste quadratische Transformation der Thetafunctionen einer Variable</title>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="krazer-1895-art-4">
+            <title>4</title>
+            <p>
+                Im speciellen Falle <m>p = 1</m> geht die im letzten Artikel gewonnene Formel <xref ref="krazer-1895-eq-Q" text="custom">(Q)</xref> in die der allgemeinen zum Falle <m>p = 1</m> gehörigen quadratischen Transformation:
+                <md>
+                    <mrow>Q_1 = \left|\begin{array}{c|c} \alpha \amp \beta\\ \hline \gamma \amp \delta \end{array}\right| \qquad (\alpha\delta - \beta\gamma = 2)</mrow>
+                </md>
+                entsprechende Thetaformel über, und man erhält so diese, wenn man dann noch <m>s</m> durch seinen Werth<!-- Original: footnote *) on page 456 --><fn xml:id="krazer-1895-fn-zweite-abh">Vergl. <articletitle>die Transformation der Thetafunctionen einer Veränderlichen. Zweite Abhandlung</articletitle>. (<pubtitle>Mathem. Annalen</pubtitle>, Bd. 43, pag. 477.)<!-- XREF: Mathematische Annalen Bd. 43, not in this book --></fn>:
+                <md>
+                    <mrow>s = 2t_{\alpha\beta},</mrow>
+                </md>
+                wobei <m>t_{\alpha\beta}</m> den grössten gemeinsamen Theiler der beiden Zahlen <m>\alpha</m> und <m>\beta</m> bezeichnet, ersetzt, in der Gestalt:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-Q1">\begin{aligned} \amp 2t_{\alpha\beta}\,\vartheta\kzch{g'}{h'}(0)_a\,\vartheta\kzch{g}{h}(u)_a\\ \amp \quad = \frac{-\pi i^{\varrho'}}{\tilde{\beta}\mathsf{A}}\, e^{-\frac{\beta u^2}{\mathsf{A}}} e^{\psi(g, h) + \psi(g', h')} e^{2\tilde{\varphi}(\kzo{\sigma})}\,\tilde{G}^2[\kzo{\sigma}]\\ \amp \quad \times \sum_{\varkappa, \lambda}^{0, 1} e^{-\frac{1}{2}\eta\eta'\pi i + \varkappa\lambda\pi i + \frac{1}{2}(\alpha\beta\eta' - \gamma\delta\eta)\pi i - \hat{g}\eta'\pi i}\\ \amp \quad \times e^{-(\hat{g} + \kzo{\sigma} + \eta)\kzo{\tau}\pi i}\,\vartheta\kzch{\frac{\hat{g} + \hat{g}' + \eta}{2}}{\frac{\hat{h} + \hat{h}' + \kzo{\tau} + \eta'}{2}}(v)_b\,\vartheta\kzch{\frac{\hat{g} - \hat{g}' + \eta}{2}}{\frac{\hat{h} - \hat{h}' + \kzo{\tau} + \eta'}{2}}(v)_b. \end{aligned} \tag{$\mathrm{Q}_1$}</mrow>
+                </md>
+                <!-- page 457 (PDF 461) -->
+                In dieser Formel ist zunächst:
+                <md>
+                    <mrow>\mathsf{A} \amp = \alpha\pi i + \beta a, \amp \mathsf{B} \amp = \gamma\pi i + \delta a,</mrow>
+                    <mrow>v \amp = \frac{\pi i}{\mathsf{A}}u, \amp b \amp = \frac{\mathsf{B}}{\mathsf{A}}\pi i,</mrow>
+                    <mrow>\eta \amp = \alpha\varkappa - \beta\lambda, \amp \eta' \amp = -\gamma\varkappa + \delta\lambda,</mrow>
+                </md>
+                es bezeichnen ferner <m>g</m>, <m>h</m>, <m>g'</m>, <m>h'</m> beliebige reelle Constanten, aus denen sich die Grössen <m>\hat{g}</m>, <m>\hat{h}</m>, <m>\hat{g}'</m>, <m>\hat{h}'</m>, <m>\psi(g, h)</m>, <m>\psi(g', h')</m> gemäss den Gleichungen:
+                <!-- As printed, the line for ĥ′ ends "− γg + δh", without the primes of the line for ĝ′ (read at 600 dpi). -->
+                <md>
+                    <mrow>\hat{g} \amp = \frac{1}{2}\alpha\beta + \alpha g - \beta h, \amp \hat{h} \amp = \frac{1}{2}\gamma\delta - \gamma g + \delta h,</mrow>
+                    <mrow>\hat{g}' \amp = \frac{1}{2}\alpha\beta + \alpha g' - \beta h', \amp \hat{h}' \amp = \frac{1}{2}\gamma\delta - \gamma g + \delta h,</mrow>
+                </md>
+                <md>
+                    <mrow>\psi(g, h) \amp = \frac{1}{2}(\alpha\gamma g^2 - 2\beta\gamma gh + \beta\delta h^2 - \alpha\gamma\delta g + \beta\gamma\delta h)\pi i,</mrow>
+                    <mrow>\psi(g', h') \amp = \frac{1}{2}(\alpha\gamma g'^2 - 2\beta\gamma g'h' + \beta\delta h'^2 - \alpha\gamma\delta g' + \beta\gamma\delta h')\pi i,</mrow>
+                </md>
+                zusammensetzen; es ist weiter:
+                <!-- In the first term the numerator is printed δ, with no tilde visible at 800 dpi. -->
+                <md>
+                    <mrow>\tilde{\varphi}(\kzo{\sigma}) = -\frac{\delta}{2\tilde{\beta}}\Bigl(\kzo{\sigma} + \frac{1}{2}\alpha\beta\Bigr)^2\pi i - \frac{1}{2}\gamma\delta\Bigl(\kzo{\sigma} + \frac{1}{2}\alpha\beta\Bigr)\pi i,</mrow>
+                </md>
+                <md>
+                    <mrow>\tilde{G}[\kzo{\sigma}] = \sum_{\varrho = 0}^{\varrho = \overline{\tilde{\beta}} - 1} e^{-\frac{\tilde{\alpha}}{\tilde{\beta}}\varrho^2\pi i + \frac{2}{\tilde{\beta}}(\kzo{\sigma} + \frac{1}{2}\alpha\beta)\varrho\pi i},</mrow>
+                </md>
+                wobei<!-- Original: footnote *) on page 457 --><fn xml:id="krazer-1895-fn-aao-466">a. a. O. pag. 466.<!-- XREF: Krazer, Die Transformation der Thetafunctionen einer Veränderlichen, Zweite Abhandlung, Mathematische Annalen Bd. 43; not in this book --></fn>:
+                <md>
+                    <mrow>\kzo{\sigma} = -\frac{t_{\alpha\beta}(t_{\alpha\beta} - 1)}{2}\alpha'\beta'</mrow>
+                </md>
+                ist, wenn man mit <m>t_{\alpha\beta}</m>, wie oben, den grössten gemeinsamen Theiler der beiden Zahlen <m>\alpha</m> und <m>\beta</m> bezeichnet und <m>\alpha = t_{\alpha\beta}\alpha'</m>, <m>\beta = t_{\alpha\beta}\beta'</m> setzt; es ist ferner bezüglich der Bedeutung des Buchstabens <m>\varrho'</m> und der Buchstaben <m>\tilde{\alpha}</m>, <m>\tilde{\beta}</m> zu bemerken:
+                <ol marker="1)">
+                    <li>Ist <m>\beta \gtrless 0</m>, so ist <m>\varrho' = 0</m>, <m>\tilde{\alpha} = \alpha</m>, <m>\tilde{\beta} = \beta</m> zu setzen,</li>
+                    <li>Ist <m>\beta = 0</m>, so ist <m>\varrho' = 1</m>, <m>\tilde{\alpha} = 0</m>, <m>\tilde{\beta} = -\alpha</m> zu setzen;</li>
+                </ol>
+                es bezeichnet endlich <m>\kzo{\tau}</m> eine beliebige Lösung der beiden Congruenzen:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-tau-3">\begin{gathered} \alpha(\gamma + \tau) \equiv 0\ (\text{mod.}\ 2),\\ \beta(\delta + \tau) \equiv 0\ (\text{mod.}\ 2); \end{gathered} \tag{$\tau$}</mrow>
+                </md>
+                man sieht leicht, dass der Werth:
+                <md>
+                    <mrow>\kzo{\tau} = 2 - t_{\alpha\beta}t_{\gamma\delta},</mrow>
+                </md>
+                <!-- page 458 (PDF 462) -->
+                wobei wie vorher <m>t_{\alpha\beta}</m> den grössten gemeinsamen Theiler der beiden Zahlen <m>\alpha</m> und <m>\beta</m>, und entsprechend <m>t_{\gamma\delta}</m> den grössten gemeinsamen Theiler der beiden Zahlen <m>\gamma</m> und <m>\delta</m> bezeichnet, stets den beiden aufgestellten Congruenzen genügt, und es soll daher unter <m>\kzo{\tau}</m> diese Zahl verstanden werden.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: centred bold heading "Beispiele.", unnumbered, standing over Arts. 5-7.  PreTeXt numbers the section (3). -->
+    <section xml:id="krazer-1895-beispiele">
+        <title>Beispiele</title>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="krazer-1895-art-5">
+            <title>5</title>
+            <p>
+                Setzt man in der Formel <xref ref="krazer-1895-eq-Q1" text="custom">(<m>\mathrm{Q}_1</m>)</xref>:
+                <md>
+                    <mrow>\alpha = 2, \quad \beta = 0, \quad \gamma = 0, \quad \delta = 1,</mrow>
+                </md>
+                so erhält man daraus die der Landen'schen Transformation:
+                <md>
+                    <mrow>Q_1' = \left|\begin{array}{c|c} 2 \amp 0\\ \hline 0 \amp 1 \end{array}\right|</mrow>
+                </md>
+                entsprechende Formel in der allgemeinen Gestalt:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-Q1p">\begin{aligned} \amp 2\vartheta\kzch{g'}{h'}(0)_a\,\vartheta\kzch{g}{h}(u)_a\\ \amp \quad = \sum_{\lambda = 0}^{\lambda = 1} e^{-2g\lambda\pi i}\,\vartheta\kzch{g + g'}{\frac{h + h' + \lambda}{2}}\left(\frac{u}{2}\right)_{\frac{a}{2}}\,\vartheta\kzch{g - g'}{\frac{h - h' + \lambda}{2}}\left(\frac{u}{2}\right)_{\frac{a}{2}}. \end{aligned} \tag{$\mathrm{Q}_1'$}</mrow>
+                </md>
+                Aus dieser Formel gehen, wenn man an Stelle von <m>g'</m>, <m>h'</m>, <m>g</m>, <m>h</m> der Reihe nach die speciellen Werthe:
+                <md>
+                    <mrow>\text{1.} \amp \qquad g' = 0, \quad h' = 0, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{2.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{3.} \amp \qquad g' = 0, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = 0;</mrow>
+                    <mrow>\text{4.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = 0;</mrow>
+                    <mrow>\text{5.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = 0, \quad h = \tfrac{1}{2};</mrow>
+                    <mrow>\text{6.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = \tfrac{1}{2}, \quad h = \tfrac{1}{2};</mrow>
+                </md>
+                einführt und gleichzeitig zur Vereinfachung für jedes auftretende Argument <m>w</m> und jeden auftretenden Parameter <m>c</m>:
+                <!-- page 459 (PDF 463) -->
+                <md>
+                    <mrow>\vartheta\kzch{0}{0}(w)_c \amp = \vartheta_{00}(w)_c, \amp \vartheta\kzch{0}{\frac{1}{2}}(w)_c \amp = \vartheta_{01}(w)_c,</mrow>
+                    <mrow>\vartheta\kzch{\frac{1}{2}}{0}(w)_c \amp = \vartheta_{10}(w)_c, \amp \vartheta\kzch{\frac{1}{2}}{\frac{1}{2}}(w)_c \amp = \vartheta_{11}(w)_c</mrow>
+                </md>
+                setzt, die sechs speciellen Transformationsgleichungen<!-- Original: footnote *) on page 459 --><fn xml:id="krazer-1895-fn-weber-ell">Vergl. Weber, <pubtitle>Elliptische Functionen und algebraische Zahlen</pubtitle> (Braunschweig 1891, Vieweg), pag. 79 u. f.</fn>:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-5-1">2\vartheta_{00}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{00}^2\left(\frac{u}{2}\right)_{\frac{a}{2}} + \vartheta_{01}^2\left(\frac{u}{2}\right)_{\frac{a}{2}}, \tag{1}</mrow>
+                    <mrow xml:id="krazer-1895-eq-5-2">2\vartheta_{10}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{10}^2\left(\frac{u}{2}\right)_{\frac{a}{2}} + \vartheta_{11}^2\left(\frac{u}{2}\right)_{\frac{a}{2}}, \tag{2}</mrow>
+                    <mrow xml:id="krazer-1895-eq-5-3">2\vartheta_{00}(0)_a\vartheta_{10}(u)_a \amp = \vartheta_{10}^2\left(\frac{u}{2}\right)_{\frac{a}{2}} - \vartheta_{11}^2\left(\frac{u}{2}\right)_{\frac{a}{2}}, \tag{3}</mrow>
+                    <mrow xml:id="krazer-1895-eq-5-4">2\vartheta_{10}(0)_a\vartheta_{10}(u)_a \amp = \vartheta_{00}^2\left(\frac{u}{2}\right)_{\frac{a}{2}} - \vartheta_{01}^2\left(\frac{u}{2}\right)_{\frac{a}{2}}, \tag{4}</mrow>
+                    <mrow xml:id="krazer-1895-eq-5-5">\vartheta_{01}(0)_a\vartheta_{01}(u)_a \amp = \vartheta_{00}\left(\frac{u}{2}\right)_{\frac{a}{2}}\vartheta_{01}\left(\frac{u}{2}\right)_{\frac{a}{2}}, \tag{5}</mrow>
+                    <mrow xml:id="krazer-1895-eq-5-6">\vartheta_{01}(0)_a\vartheta_{11}(u)_a \amp = \vartheta_{10}\left(\frac{u}{2}\right)_{\frac{a}{2}}\vartheta_{11}\left(\frac{u}{2}\right)_{\frac{a}{2}}. \tag{6}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="krazer-1895-art-6">
+            <title>6</title>
+            <p>
+                Setzt man in der Formel <xref ref="krazer-1895-eq-Q1" text="custom">(<m>\mathrm{Q}_1</m>)</xref>:
+                <md>
+                    <mrow>\alpha = 1, \quad \beta = 0, \quad \gamma = 0, \quad \delta = 2,</mrow>
+                </md>
+                so erhält man daraus die der Gauss'schen Transformation:
+                <md>
+                    <mrow>Q_1'' = \left|\begin{array}{c|c} 1 \amp 0\\ \hline 0 \amp 2 \end{array}\right|</mrow>
+                </md>
+                entsprechende Formel in der allgemeinen Gestalt:
+                <!-- As printed: no "=" stands at the head of the second line (read at 600 dpi). -->
+                <md>
+                    <mrow xml:id="krazer-1895-eq-Q1pp">\begin{aligned} \amp \vartheta\kzch{g'}{h'}(0)_a\,\vartheta\kzch{g}{h}(u)_a\\ \amp \quad \sum_{\varkappa = 0}^{\varkappa = 1}\vartheta\kzch{\frac{g + g' + \varkappa}{2}}{h + h'}(u)_{2a}\,\vartheta\kzch{\frac{g - g' + \varkappa}{2}}{h - h'}(u)_{2a}. \end{aligned} \tag{$\mathrm{Q}_1''$}</mrow>
+                </md>
+                <!-- page 460 (PDF 464) -->
+                Aus dieser Formel gehen, wenn man an Stelle von <m>g'</m>, <m>h'</m>, <m>g</m>, <m>h</m> der Reihe nach die speciellen Werthe:
+                <md>
+                    <mrow>\text{1.} \amp \qquad g' = 0, \quad h' = 0, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{2.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{3.} \amp \qquad g' = 0, \quad h' = 0, \quad g = 0, \quad h = \tfrac{1}{2};</mrow>
+                    <mrow>\text{4.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = 0, \quad h = \tfrac{1}{2};</mrow>
+                    <mrow>\text{5.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = 0;</mrow>
+                    <mrow>\text{6.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = \tfrac{1}{2};</mrow>
+                </md>
+                einführt und wieder die im vorigen Artikel eingeführte Bezeichnungsweise bei den Thetafunctionen anwendet, die sechs speciellen Transformationsgleichungen<!-- Original: footnote *) on page 460 --><fn xml:id="krazer-1895-fn-weber-aao">Vergl. Weber, a. a. O.</fn>:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-6-1">\vartheta_{00}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{00}^2(u)_{2a} + \vartheta_{10}^2(u)_{2a}, \tag{1}</mrow>
+                    <mrow xml:id="krazer-1895-eq-6-2">\vartheta_{01}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{01}^2(u)_{2a} - \vartheta_{11}^2(u)_{2a}, \tag{2}</mrow>
+                    <mrow xml:id="krazer-1895-eq-6-3">\vartheta_{00}(0)_a\vartheta_{01}(u)_a \amp = \vartheta_{01}^2(u)_{2a} + \vartheta_{11}^2(u)_{2a}, \tag{3}</mrow>
+                    <mrow xml:id="krazer-1895-eq-6-4">\vartheta_{01}(0)_a\vartheta_{01}(u)_a \amp = \vartheta_{00}^2(u)_{2a} - \vartheta_{10}^2(u)_{2a}, \tag{4}</mrow>
+                    <mrow xml:id="krazer-1895-eq-6-5">\vartheta_{10}(0)_a\vartheta_{10}(u)_a \amp = 2\vartheta_{00}(u)_{2a}\vartheta_{10}(u)_{2a}, \tag{5}</mrow>
+                    <mrow xml:id="krazer-1895-eq-6-6">\vartheta_{10}(0)_a\vartheta_{11}(u)_a \amp = 2\vartheta_{01}(u)_{2a}\vartheta_{11}(u)_{2a}. \tag{6}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="krazer-1895-art-7">
+            <title>7</title>
+            <p>
+                Setzt man in der Formel <xref ref="krazer-1895-eq-Q1" text="custom">(<m>\mathrm{Q}_1</m>)</xref>:
+                <md>
+                    <mrow>\alpha = 1, \quad \beta = 0, \quad \gamma = 1, \quad \delta = 2,</mrow>
+                </md>
+                so erhält man daraus die der Transformation:
+                <md>
+                    <mrow>Q_1''' = \left|\begin{array}{c|c} 1 \amp 0\\ \hline 1 \amp 2 \end{array}\right|</mrow>
+                </md>
+                entsprechende Formel in der allgemeinen Gestalt:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-Q1ppp">\begin{aligned} \amp \vartheta\kzch{g'}{h'}(0)_a\,\vartheta\kzch{g}{h}(u)_a = e^{\frac{1}{2}(g^2 + g'^2)\pi i - g\pi i}\\ \amp \quad \times \sum_{\varkappa = 0}^{\varkappa = 1} e^{-\frac{1}{2}\varkappa^2\pi i + g\varkappa\pi i}\,\vartheta\kzch{\frac{g + g' + \varkappa}{2}}{h + h' + \frac{1 - g - g' - \varkappa}{2}}(u)_{2a + \pi i}\,\vartheta\kzch{\frac{g - g' + \varkappa}{2}}{h - h' + \frac{1 - g + g' - \varkappa}{2}}(u)_{2a + \pi i}. \end{aligned} \tag{$\mathrm{Q}_1'''$}</mrow>
+                </md>
+                <!-- page 461 (PDF 465) -->
+                Aus dieser Formel gehen, wenn man an Stelle von <m>g'</m>, <m>h'</m>, <m>g</m>, <m>h</m> der Reihe nach die speciellen Werthe:
+                <md>
+                    <mrow>\text{1.} \amp \qquad g' = 0, \quad h' = 0, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{2.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = 0, \quad h = 0;</mrow>
+                    <mrow>\text{3.} \amp \qquad g' = 0, \quad h' = 0, \quad g = 0, \quad h = \tfrac{1}{2};</mrow>
+                    <mrow>\text{4.} \amp \qquad g' = 0, \quad h' = \tfrac{1}{2}, \quad g = 0, \quad h = \tfrac{1}{2};</mrow>
+                    <mrow>\text{5.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = 0;</mrow>
+                    <mrow>\text{6.} \amp \qquad g' = \tfrac{1}{2}, \quad h' = 0, \quad g = \tfrac{1}{2}, \quad h = \tfrac{1}{2};</mrow>
+                </md>
+                einführt und wieder die in Art. <xref ref="krazer-1895-art-5" text="custom">5</xref> eingeführte Bezeichnungsweise bei den Thetafunctionen anwendet, die sechs speciellen Transformationsgleichungen:
+                <md>
+                    <mrow xml:id="krazer-1895-eq-7-1">\vartheta_{00}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{01}^2(u)_{2a + \pi i} - i\vartheta_{10}^2(u)_{2a + \pi i}, \tag{1}</mrow>
+                    <mrow xml:id="krazer-1895-eq-7-2">\vartheta_{01}(0)_a\vartheta_{00}(u)_a \amp = \vartheta_{00}^2(u)_{2a + \pi i} + i\vartheta_{11}^2(u)_{2a + \pi i}, \tag{2}</mrow>
+                    <mrow xml:id="krazer-1895-eq-7-3">\vartheta_{00}(0)_a\vartheta_{01}(u)_a \amp = \vartheta_{00}^2(u)_{2a + \pi i} - i\vartheta_{11}^2(u)_{2a + \pi i}, \tag{3}</mrow>
+                    <mrow xml:id="krazer-1895-eq-7-4">\vartheta_{01}(0)_a\vartheta_{01}(u)_a \amp = \vartheta_{01}^2(u)_{2a + \pi i} + i\vartheta_{10}^2(u)_{2a + \pi i}, \tag{4}</mrow>
+                    <mrow xml:id="krazer-1895-eq-7-5">\vartheta_{10}(0)_a\vartheta_{10}(u)_a \amp = 2e^{-\frac{1}{4}\pi i}\vartheta_{10}(u)_{2a + \pi i}\vartheta_{01}(u)_{2a + \pi i}, \tag{5}</mrow>
+                    <mrow xml:id="krazer-1895-eq-7-6">\vartheta_{10}(0)_a\vartheta_{11}(u)_a \amp = 2e^{-\frac{1}{4}\pi i}\vartheta_{00}(u)_{2a + \pi i}\vartheta_{11}(u)_{2a + \pi i}. \tag{6}</mrow>
+                </md>
+            </p>
+            <!-- Original: place and date, indented, the place spaced out (gesperrt). -->
+            <p>
+                <em>Strassburg</em> i. E., im Juni 1894.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
