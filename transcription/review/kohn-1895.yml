@@ -1,0 +1,35 @@
+entry: kohn-1895
+decisions:
+  - pdf_page: 299
+    where: "Art. 18, second paragraph: \"ein Dreieck (und damit schon ∞^4) existirt\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["1", "4"]
+    note: "The zoom (p299inf3) clearly shows an open 4 with a crossbar as the exponent of ∞; changed ∞^1 to ∞^4 and removed the UNREADABLE comment"
+  - pdf_page: 289
+    pdf_pages: [289, 300, 301]
+    where: "the word \"Normcurve\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Normcurve is the right word. The OCR reads c as e (\"normeurve\"); the page prints c"
+  - pdf_page: 292
+    pdf_pages: [292, 295, 301, 302, 303]
+    where: "the words \"projicirt\" / \"Projicirt\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints projicirt (on PDF 299 the image shows \"projicirbar\" where the OCR has \"projieirbar\"). The OCR confuses c and e"
+  - pdf_page: 297
+    pdf_pages: [297, 298, 299, 310, 311]
+    where: "the word \"inducirt\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The page prints inducirt (checked on PDF 299, where the OCR has \"indueirt\"). This is the same c/e OCR confusion"
+summary: "One real error: the exponent of ∞ on PDF 299 is 4, not 1, which is now fixed. The worker's flags on spelling (Normcurve, projicirt, inducirt) come from the OCR reading c as e and are rejected."
