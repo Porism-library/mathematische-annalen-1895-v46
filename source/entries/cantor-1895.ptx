@@ -1,8 +1,1679 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="cantor-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Title as printed: "Beiträge zur Begründung der transfiniten Mengenlehre." with "(Erster Artikel.)" set below the byline. -->
     <title>Beiträge zur Begründung der transfiniten Mengenlehre (Erster Artikel)</title>
+    <!-- Byline as printed: "Von Georg Cantor in Halle a./S." -->
     <author>Georg Cantor</author>
-    <p>
-        Not yet transcribed (printed pages 481-512).
-    </p>
+
+    <!-- page 481 (PDF 485) -->
+    <!-- Three epigraphs, printed without attributions, in small bold type at the right. -->
+    <!-- The schema allows no epigraph in a chapter here; the three epigraphs are blockquotes of an introduction. -->
+    <introduction>
+        <blockquote xml:lang="la">
+            <p><q>Hypotheses non fingo.</q></p>
+            <p><q>Neque enim leges intellectui aut rebus damus ad arbitrium nostrum, sed tanquam scribae fideles ab ipsius naturae voce latas et prolatas excipimus et describimus.</q></p>
+            <p><q>Veniet tempus, quo ista quae nunc latent, in lucem dies extrahat et longioris aevi diligentia.</q></p>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="cantor-1895-s1">
+        <title>Der Mächtigkeitsbegriff oder die Cardinalzahl</title>
+        <p>
+            Unter einer <sq>Menge</sq> verstehen wir jede Zusammenfassung <m>M</m> von bestimmten wohlunterschiedenen Objecten <m>m</m> unsrer Anschauung oder unseres Denkens (welche die <sq>Elemente</sq> von <m>M</m> genannt werden) zu einem Ganzen.
+        </p>
+        <p>
+            In Zeichen drücken wir dies so aus:
+            <md xml:id="cantor-1895-s1-eq-1">
+                M = \{m\}. \tag{1}
+            </md>
+            Die Vereinigung mehrerer Mengen <m>M</m>, <m>N</m>, <m>P</m>, <m>\ldots</m>, die keine gemeinsamen Elemente haben, zu einer einzigen bezeichnen wir mit
+            <md xml:id="cantor-1895-s1-eq-2">
+                (M, N, P, \ldots). \tag{2}
+            </md>
+            Die Elemente dieser Menge sind also die Elemente von <m>M</m>, von <m>N</m>, von <m>P</m> etc. zusammengenommen.
+        </p>
+        <p>
+            <sq>Theil</sq> oder <sq>Theilmenge</sq> einer Menge <m>M</m> nennen wir jede <em>andere</em> Menge <m>M_1</m>, deren Elemente zugleich Elemente von <m>M</m> sind.
+        </p>
+        <p>
+            Ist <m>M_2</m> ein Theil von <m>M_1</m>, <m>M_1</m> ein Theil von <m>M</m>, so ist auch <m>M_2</m> ein Theil von <m>M</m>.
+        </p>
+        <p>
+            Jeder Menge <m>M</m> kommt eine bestimmte <sq>Mächtigkeit</sq> zu, welche wir auch ihre <sq>Cardinalzahl</sq> nennen.
+        </p>
+        <p>
+            <em><sq>Mächtigkeit</sq> oder <sq>Cardinalzahl</sq> von <m>M</m> nennen wir den Allgemeinbegriff, welcher mit Hülfe unseres activen Denkvermögens dadurch aus der Menge <m>M</m> hervorgeht, dass von der Beschaffenheit ihrer verschiedenen Elemente <m>m</m> und von der Ordnung ihres Gegebenseins abstrahirt wird.</em>
+        </p>
+        <!-- page 482 (PDF 486) -->
+        <p>
+            Das Resultat dieses zweifachen Abstractionsacts, die Cardinalzahl oder Mächtigkeit von <m>M</m>, bezeichnen wir mit
+            <md xml:id="cantor-1895-s1-eq-3">
+                \overline{\overline{M}}. \tag{3}
+            </md>
+        </p>
+        <p>
+            Da aus jedem einzelnen Elemente <m>m</m>, wenn man von seiner Beschaffenheit absieht, eine <sq>Eins</sq> wird, so ist die Cardinalzahl <m>\overline{\overline{M}}</m> selbst eine bestimmte aus lauter Einsen zusammengesetzte Menge, die als intellectuelles Abbild oder Projection der gegebenen Menge <m>M</m> in unserm Geiste Existenz hat.
+        </p>
+        <p>
+            <em>Zwei Mengen <m>M</m> und <m>N</m> nennen wir <sq>äquivalent</sq> und bezeichnen dies mit</em>
+            <md xml:id="cantor-1895-s1-eq-4">
+                M \sim N \quad\textit{oder}\quad N \sim M, \tag{4}
+            </md>
+            <em>wenn es möglich ist, dieselben gesetzmässig in eine derartige Beziehung zu einander zu setzen, dass jedem Element der einen von ihnen ein und nur ein Element der andern entspricht.</em>
+        </p>
+        <p>
+            Jedem Theil <m>M_1</m> von <m>M</m> entspricht alsdann ein bestimmter äquivalenter Theil <m>N_1</m> von <m>N</m> und umgekehrt.
+        </p>
+        <p>
+            Hat man ein solches Zuordnungsgesetz zweier äquivalenten Mengen, so lässt sich dasselbe (abgesehen von dem Falle, dass jede von ihnen aus nur einem Elemente besteht) mannigfach modificiren. Namentlich kann stets die Vorsorge getroffen werden, dass einem besonderen Elemente <m>m_0</m> von <m>M</m> irgend ein besonderes Element <m>n_0</m> von <m>N</m> entspricht. Denn entsprechen bei dem anfänglichen Gesetze die Elemente <m>m_0</m> und <m>n_0</m> noch nicht einander, vielmehr dem Elemente <m>m_0</m> von <m>M</m> das Element <m>n_1</m> von <m>N</m>, dem Elemente <m>n_0</m> von <m>N</m> das Element <m>m_1</m> von <m>M</m>, so nehme man das modificirte Gesetz, wonach <m>m_0</m> und <m>n_0</m> und ebenso <m>m_1</m> und <m>n_1</m> entsprechende Elemente beider Mengen werden, an den übrigen Elementen jedoch das erste Gesetz erhalten bleibt. Hierdurch ist jener Zweck erreicht.
+        </p>
+        <p>
+            <em>Jede Menge ist sich selbst äquivalent:</em>
+            <md xml:id="cantor-1895-s1-eq-5">
+                M \sim M. \tag{5}
+            </md>
+            <em>Sind zwei Mengen einer dritten äquivalent, so sind sie auch unter einander äquivalent:</em>
+            <md xml:id="cantor-1895-s1-eq-6">
+                \textit{aus}\quad M \sim P \quad\textit{und}\quad N \sim P \quad\textit{folgt}\quad M \sim N. \tag{6}
+            </md>
+        </p>
+        <p>
+            Von fundamentaler Bedeutung ist es, <em>dass zwei Mengen <m>M</m> und <m>N</m> dann und nur dann dieselbe Cardinalzahl haben, wenn sie äquivalent sind:</em>
+            <md xml:id="cantor-1895-s1-eq-7">
+                \textit{aus}\quad M \sim N \quad\textit{folgt}\quad \overline{\overline{M}} = \overline{\overline{N}}, \tag{7}
+            </md>
+            <em>und</em>
+            <md xml:id="cantor-1895-s1-eq-8">
+                \textit{aus}\quad \overline{\overline{M}} = \overline{\overline{N}} \quad\textit{folgt}\quad M \sim N. \tag{8}
+            </md>
+            <em>Die Aequivalenz von Mengen bildet also das nothwendige und untrügliche Criterium für die Gleichheit ihrer Cardinalzahlen.</em>
+        </p>
+        <!-- page 483 (PDF 487) -->
+        <p>
+            In der That bleibt nach der obigen Definition der Mächtigkeit die Cardinalzahl <m>\overline{\overline{M}}</m> ungeändert, wenn an Stelle eines Elementes oder auch an Stelle mehrerer, selbst aller Elemente <m>m</m> von <m>M</m> je ein anderes Ding substituirt wird.
+        </p>
+        <p>
+            Ist nun <m>M \sim N</m>, so liegt ein Zuordnungsgesetz zu Grunde, durch welches <m>M</m> und <m>N</m> gegenseitig eindeutig auf einander bezogen sind; dabei entspreche dem Elemente <m>m</m> von <m>M</m> das Element <m>n</m> von <m>N</m>. Wir können uns alsdann an Stelle jedes Elementes <m>m</m> von <m>M</m> das entsprechende Element <m>n</m> von <m>N</m> substituirt denken, und es verwandelt sich dabei <m>M</m> in <m>N</m> ohne Aenderung der Cardinalzahl; es ist folglich
+            <md>
+                \overline{\overline{M}} = \overline{\overline{N}}.
+            </md>
+        </p>
+        <p>
+            Die Umkehrung des Satzes ergiebt sich aus der Bemerkung, dass zwischen den Elementen von <m>M</m> und den verschiedenen Einsen ihrer Cardinalzahl <m>\overline{\overline{M}}</m> ein gegenseitig eindeutiges Zuordnungsverhältniss besteht. Denn es wächst gewissermassen, wie wir sahen, <m>\overline{\overline{M}}</m> so aus <m>M</m> heraus, dass dabei aus jedem Elemente <m>m</m> von <m>M</m> eine besondere Eins von <m>\overline{\overline{M}}</m> wird. Wir können daher sagen, dass
+            <md xml:id="cantor-1895-s1-eq-9">
+                M \sim \overline{\overline{M}}. \tag{9}
+            </md>
+            Ebenso ist <m>N \sim \overline{\overline{N}}</m>. Ist also <m>\overline{\overline{M}} = \overline{\overline{N}}</m>, so folgt nach <xref ref="cantor-1895-s1-eq-6" text="custom">(6)</xref> <m>M \sim N</m>.
+        </p>
+        <p>
+            Wir heben noch den aus dem Begriff der Aequivalenz unmittelbar folgenden Satz hervor:
+        </p>
+        <!-- Original: unnumbered statement in italics, introduced as "Satz", page 483 -->
+        <theorem xml:id="cantor-1895-s1-theorem-union">
+            <statement>
+                <p>
+                    Sind <m>M</m>, <m>N</m>, <m>P</m>, <m>\ldots</m> Mengen, die keine gemeinsamen Elemente haben, <m>M'</m>, <m>N'</m>, <m>P'</m>, <m>\ldots</m> ebensolche jenen entsprechende Mengen, und ist
+                    <md>
+                        M \sim M', \quad N \sim N', \quad P \sim P', \ldots,
+                    </md>
+                    so ist auch immer
+                    <md>
+                        (M, N, P, \ldots) \sim (M', N', P', \ldots).
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="cantor-1895-s2">
+        <title>Das <sq>Grösser</sq> und <sq>Kleiner</sq> bei Mächtigkeiten</title>
+        <p>
+            Sind bei zwei Mengen <m>M</m> und <m>N</m> mit den Cardinalzahlen <m>\mathfrak{a} = \overline{\overline{M}}</m> und <m>\mathfrak{b} = \overline{\overline{N}}</m> die <em>zwei</em> Bedingungen erfüllt:
+            <ol marker="1)">
+                <li><em>es giebt keinen Theil von <m>M</m>, der mit <m>N</m> äquivalent ist,</em></li>
+                <li><em>es giebt einen Theil <m>N_1</m> von <m>N</m>, so dass <m>N_1 \sim M</m>,</em></li>
+            </ol>
+            so ist zunächst ersichtlich, dass dieselben erfüllt bleiben, wenn in ihnen <m>M</m> und <m>N</m> durch zwei denselben äquivalente Mengen <m>M'</m> und <m>N'</m> ersetzt werden; <em>sie drücken daher eine bestimmte Beziehung der Cardinalzahlen <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> zu einander aus.</em>
+        </p>
+        <!-- page 484 (PDF 488) -->
+        <p>
+            Ferner <em>ist die Aequivalenz von <m>M</m> und <m>N</m>, also die Gleichheit von <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> ausgeschlossen;</em> denn wäre <m>M \sim N</m>, so hätte man, weil <m>N_1 \sim M</m>, auch <m>N_1 \sim N</m> und es müsste wegen <m>M \sim N</m> auch ein Theil <m>M_1</m> von <m>M</m> existiren, so dass <m>M_1 \sim M</m>, also auch <m>M_1 \sim N</m> wäre, was der Bedingung 1) widerspricht.
+        </p>
+        <p>
+            Drittens <em>ist die Beziehung von <m>\mathfrak{a}</m> zu <m>\mathfrak{b}</m> eine solche, dass sie dieselbe Beziehung von <m>\mathfrak{b}</m> zu <m>\mathfrak{a}</m> unmöglich macht;</em> denn wenn in 1) und 2) die Rollen von <m>M</m> und <m>N</m> vertauscht werden, so entstehen daraus zwei Bedingungen, die jenen contradictorisch entgegengesetzt sind.
+        </p>
+        <p>
+            <em>Wir drücken die durch</em> 1) <em>und</em> 2) <em>charakterisirte Beziehung von <m>\mathfrak{a}</m> zu <m>\mathfrak{b}</m> so aus, dass wir sagen: <m>\mathfrak{a}</m> ist kleiner als <m>\mathfrak{b}</m> oder auch <m>\mathfrak{b}</m> ist grösser als <m>\mathfrak{a}</m>,</em> in Zeichen:
+            <md xml:id="cantor-1895-s2-eq-1">
+                \mathfrak{a} \lt \mathfrak{b} \quad\text{oder}\quad \mathfrak{b} \gt \mathfrak{a}. \tag{1}
+            </md>
+            Man beweist leicht, dass
+            <md xml:id="cantor-1895-s2-eq-2">
+                \text{wenn}\quad \mathfrak{a} \lt \mathfrak{b}, \quad \mathfrak{b} \lt \mathfrak{c}, \quad\text{dann immer}\quad \mathfrak{a} \lt \mathfrak{c}. \tag{2}
+            </md>
+            Ebenso folgt ohne Weiteres aus jener Definition, dass, <em>wenn <m>P_1</m> Theil einer Menge <m>P</m> ist, aus <m>\mathfrak{a} \lt \overline{\overline{P}}_1</m> immer auch <m>\mathfrak{a} \lt \overline{\overline{P}}</m> und aus <m>\overline{\overline{P}} \lt \mathfrak{b}</m> immer auch <m>\overline{\overline{P}}_1 \lt \mathfrak{b}</m> sich ergiebt.</em>
+        </p>
+        <p>
+            Wir haben gesehen, dass von den drei Beziehungen
+            <md>
+                \mathfrak{a} = \mathfrak{b}, \quad \mathfrak{a} \lt \mathfrak{b}, \quad \mathfrak{b} \lt \mathfrak{a}
+            </md>
+            jede einzelne die beiden anderen ausschliesst.
+        </p>
+        <p>
+            <em>Dagegen versteht es sich keineswegs von selbst und dürfte an dieser Stelle unseres Gedankenganges kaum zu beweisen sein, dass bei irgend zwei Cardinalzahlen <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> eine von jenen drei Beziehungen nothwendig realisirt sein müsse.</em>
+        </p>
+        <!-- The rest of § 2, from "Erst später" to the end of Satz E, is set in small type. -->
+        <p>
+            Erst später, wenn wir einen Ueberblick über die aufsteigende Folge der transfiniten Cardinalzahlen und eine Einsicht in ihren Zusammenhang gewonnen haben werden, wird sich die Wahrheit des Satzes ergeben:
+        </p>
+        <!-- Original: A. (small type) -->
+        <theorem xml:id="cantor-1895-s2-theorem-a">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Sind <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> zwei beliebige Cardinalzahlen, so ist entweder <m>\mathfrak{a} = \mathfrak{b}</m> oder <m>\mathfrak{a} \lt \mathfrak{b}</m> oder <m>\mathfrak{a} \gt \mathfrak{b}</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Auf's Einfachste lassen sich aus diesem Satze die folgenden ableiten, von denen wir aber vorläufig keinerlei Gebrauch machen dürfen:
+        </p>
+        <!-- Original: B. (small type) -->
+        <theorem xml:id="cantor-1895-s2-theorem-b">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Sind zwei Mengen <m>M</m> und <m>N</m> so beschaffen, dass <m>M</m> mit einem Theil <m>N_1</m> von <m>N</m> und <m>N</m> mit einem Theil <m>M_1</m> von <m>M</m> äquivalent ist, so sind auch <m>M</m> und <m>N</m> äquivalent.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: C. (small type) -->
+        <theorem xml:id="cantor-1895-s2-theorem-c">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Ist <m>M_1</m> ein Theil einer Menge <m>M</m>, <m>M_2</m> ein Theil der Menge <m>M_1</m>, und sind die Mengen <m>M</m> und <m>M_2</m> äquivalent, so ist auch <m>M_1</m> den Mengen <m>M</m> und <m>M_2</m> äquivalent.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: D. (small type) -->
+        <theorem xml:id="cantor-1895-s2-theorem-d">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Ist bei zwei Mengen <m>M</m> und <m>N</m> die Bedingung erfüllt, dass <m>N</m> weder mit <m>M</m> selbst, noch mit einem Theile von <m>M</m> äquivalent ist, so giebt es einen Theil <m>N_1</m> von <m>N</m>, der mit <m>M</m> äquivalent ist.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: E. (small type) -->
+        <theorem xml:id="cantor-1895-s2-theorem-e">
+            <title>E</title>
+            <statement>
+                <p>
+                    <q>Sind zwei Mengen <m>M</m> und <m>N</m> nicht äquivalent, und giebt es einen Theil <m>N_1</m> von <m>N</m>, der mit <m>M</m> äquivalent ist, so ist kein Theil von <m>M</m> mit <m>N</m> äquivalent.</q>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 485 (PDF 489) -->
+    <!-- Original: § 3. -->
+    <section xml:id="cantor-1895-s3">
+        <title>Die Addition und Multiplication von Mächtigkeiten</title>
+        <p>
+            Die Vereinigung zweier Mengen <m>M</m> und <m>N</m>, die keine gemeinschaftlichen Elemente haben, wurde in <xref ref="cantor-1895-s1" text="custom">§ 1</xref>, <xref ref="cantor-1895-s1-eq-2" text="custom">(2)</xref> mit <m>(M, N)</m> bezeichnet. Wir nennen sie die <sq><em>Vereinigungsmenge von <m>M</m> und <m>N</m></em></sq>.
+        </p>
+        <p>
+            Sind <m>M'</m>, <m>N'</m> zwei andere Mengen ohne gemeinschaftliche Elemente, und ist <m>M \sim M'</m>, <m>N \sim N'</m>, so sahen wir, dass auch
+            <md>
+                (M, N) \sim (M', N').
+            </md>
+            Daraus folgt, dass die Cardinalzahl von <m>(M, N)</m> nur von den Cardinalzahlen <m>\overline{\overline{M}} = \mathfrak{a}</m> und <m>\overline{\overline{N}} = \mathfrak{b}</m> abhängt.
+        </p>
+        <p>
+            Dies führt zur Definition der Summe von <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m>, indem wir setzen:
+            <md xml:id="cantor-1895-s3-eq-1">
+                \mathfrak{a} + \mathfrak{b} = (\overline{\overline{M, N}}). \tag{1}
+            </md>
+            Da im Mächtigkeitsbegriff von der Ordnung der Elemente abstrahirt ist, so folgt ohne Weiteres
+            <md xml:id="cantor-1895-s3-eq-2">
+                \mathfrak{a} + \mathfrak{b} = \mathfrak{b} + \mathfrak{a} \tag{2}
+            </md>
+            und für je drei Cardinalzahlen <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m>, <m>\mathfrak{c}</m>
+            <md xml:id="cantor-1895-s3-eq-3">
+                \mathfrak{a} + (\mathfrak{b} + \mathfrak{c}) = (\mathfrak{a} + \mathfrak{b}) + \mathfrak{c}. \tag{3}
+            </md>
+        </p>
+        <p>
+            Wir kommen zur Multiplication.
+        </p>
+        <p>
+            Jedes Element <m>m</m> einer Menge <m>M</m> lässt sich mit jedem Elemente <m>n</m> einer andern Menge <m>N</m> zu einem neuen Elemente <m>(m, n)</m> verbinden; für die Menge aller dieser Verbindungen <m>(m, n)</m> setzen wir die Bezeichnung <m>(M \,.\, N)</m> fest. Wir nennen sie die <sq><em>Verbindungsmenge von <m>M</m> und <m>N</m></em></sq>. Es ist also
+            <md xml:id="cantor-1895-s3-eq-4">
+                (M \,.\, N) = \{(m, n)\}. \tag{4}
+            </md>
+            Man überzeugt sich, dass auch die Mächtigkeit von <m>(M \,.\, N)</m> nur von den Mächtigkeiten <m>\overline{\overline{M}} = \mathfrak{a}</m>, <m>\overline{\overline{N}} = \mathfrak{b}</m> abhängt; denn ersetzt man die Mengen <m>M</m> und <m>N</m> durch die ihnen äquivalenten Mengen
+            <md>
+                M' = \{m'\} \quad\text{und}\quad N' = \{n'\}
+            </md>
+            und betrachtet man <m>m</m>, <m>m'</m> sowie <m>n</m>, <m>n'</m> als zugeordnete Elemente, so wird die Menge
+            <md>
+                (M' \,.\, N') = \{(m', n')\}
+            </md>
+            dadurch in ein gegenseitig eindeutiges Zuordnungsverhältniss zu <m>(M \,.\, N)</m> gebracht, dass man <m>(m, n)</m> und <m>(m', n')</m> als einander entsprechende Elemente ansieht; es ist also
+            <md xml:id="cantor-1895-s3-eq-5">
+                (M' \,.\, N') \sim (M \,.\, N). \tag{5}
+            </md>
+        </p>
+        <p>
+            Wir definiren nun das Product <m>\mathfrak{a} \,.\, \mathfrak{b}</m> durch die Gleichung
+            <md xml:id="cantor-1895-s3-eq-6">
+                \mathfrak{a} \,.\, \mathfrak{b} = (\overline{\overline{M \,.\, N}}). \tag{6}
+            </md>
+        </p>
+        <!-- page 486 (PDF 490) -->
+        <p>
+            Eine Menge mit der Cardinalzahl <m>\mathfrak{a} \,.\, \mathfrak{b}</m> lässt sich aus zwei Mengen <m>M</m> und <m>N</m> mit den Cardinalzahlen <m>\mathfrak{a}</m> und <m>\mathfrak{b}</m> auch nach folgender Regel herstellen: man gehe von der Menge <m>N</m> aus und ersetze in ihr jedes Element <m>n</m> durch eine Menge <m>M_n \sim M</m>; fasst man die Elemente aller dieser Mengen <m>M_n</m> zu einem Ganzen <m>S</m> zusammen, so sieht man leicht, dass
+            <md xml:id="cantor-1895-s3-eq-7">
+                S \sim (M \,.\, N), \tag{7}
+            </md>
+            folglich
+            <md>
+                \overline{\overline{S}} = \mathfrak{a} \,.\, \mathfrak{b}.
+            </md>
+            Denn wird bei irgend einem zu Grunde liegenden Zuordnungsgesetze der beiden äquivalenten Mengen <m>M</m> und <m>M_n</m> das dem Elemente <m>m</m> von <m>M</m> entsprechende Element von <m>M_n</m> mit <m>m_n</m> bezeichnet, so hat man:
+            <md xml:id="cantor-1895-s3-eq-8">
+                S = \{m_n\}, \tag{8}
+            </md>
+            und es lassen sich daher die Mengen <m>S</m> und <m>(M \,.\, N)</m> dadurch gegenseitig eindeutig auf einander beziehen, dass <m>m_n</m> und <m>(m, n)</m> als entsprechende Elemente angesehen werden.
+        </p>
+        <p>
+            Aus unseren Definitionen folgen leicht die Sätze:
+            <md>
+                <mrow xml:id="cantor-1895-s3-eq-9">\mathfrak{a} \,.\, \mathfrak{b} \amp = \mathfrak{b} \,.\, \mathfrak{a}, \tag{9}</mrow>
+                <mrow xml:id="cantor-1895-s3-eq-10">\mathfrak{a} \,.\, (\mathfrak{b} \,.\, \mathfrak{c}) \amp = (\mathfrak{a} \,.\, \mathfrak{b}) \,.\, \mathfrak{c}, \tag{10}</mrow>
+                <mrow xml:id="cantor-1895-s3-eq-11">\mathfrak{a}(\mathfrak{b} + \mathfrak{c}) \amp = \mathfrak{a}\mathfrak{b} + \mathfrak{a}\mathfrak{c}, \tag{11}</mrow>
+            </md>
+            weil
+            <md>
+                <mrow>(M \,.\, N) \amp \sim (N \,.\, M),</mrow>
+                <mrow>\bigl(M \,.\, (N \,.\, P)\bigr) \amp \sim \bigl((M \,.\, N) \,.\, P\bigr),</mrow>
+                <mrow>\bigl(M \,.\, (N, P)\bigr) \amp \sim \bigl((M \,.\, N), (M \,.\, P)\bigr).</mrow>
+            </md>
+            <em>Addition und Multiplication von Mächtigkeiten unterliegen also allgemein dem commutativen, associativen und distributiven Gesetze.</em>
+        </p>
+    </section>
+    <!-- Original: § 4. -->
+    <section xml:id="cantor-1895-s4">
+        <title>Die Potenzirung von Mächtigkeiten</title>
+        <p>
+            Unter einer <sq><em>Belegung der Menge <m>N</m> mit Elementen der Menge <m>M</m></em></sq> oder einfacher ausgedrückt, unter einer <sq><em>Belegung von <m>N</m> mit <m>M</m></em></sq> verstehen wir ein Gesetz, durch welches mit jedem Elemente <m>n</m> von <m>N</m> je ein bestimmtes Element von <m>M</m> verbunden ist, wobei ein und dasselbe Element von <m>M</m> wiederholt zur Anwendung kommen kann. Das mit <m>n</m> verbundene Element von <m>M</m> ist gewissermassen eine eindeutige Function von <m>n</m> und kann etwa mit <m>f(n)</m> bezeichnet werden; sie heisse <sq><em>Belegungsfunction</em> von <m>n</m></sq>; die entsprechende Belegung von <m>N</m> werde <m>f(N)</m> genannt.
+        </p>
+        <!-- page 487 (PDF 491) -->
+        <p>
+            Zwei Belegungen <m>f_1(N)</m> und <m>f_2(N)</m> heissen dann und nur dann gleich, wenn <em>für alle Elemente <m>n</m> von <m>N</m></em> die Gleichung erfüllt ist:
+            <md xml:id="cantor-1895-s4-eq-1">
+                f_1(n) = f_2(n), \tag{1}
+            </md>
+            so dass, wenn auch nur für ein einziges besonderes Element <m>n = n_0</m> diese Gleichung nicht besteht, <m>f_1(N)</m> und <m>f_2(N)</m> als verschiedene Belegungen von <m>N</m> charakterisirt sind.
+        </p>
+        <p>
+            Beispielsweise kann, wenn <m>m_0</m> ein besonderes Element von <m>M</m> ist, festgesetzt sein, dass für alle <m>n</m>
+            <md>
+                f(n) = m_0
+            </md>
+            sei; dieses Gesetz constituirt eine besondere Belegung von <m>N</m> mit <m>M</m>.
+        </p>
+        <p>
+            Eine andere Art von Belegungen ergiebt sich, wenn <m>m_0</m> und <m>m_1</m> zwei verschiedene besondere Elemente von <m>M</m> sind, <m>n_0</m> ein besonderes Element von <m>N</m> ist, durch die Festsetzung:
+            <md>
+                <mrow>f(n_0) \amp = m_0,</mrow>
+                <mrow>f(n) \amp = m_1</mrow>
+            </md>
+            für alle <m>n</m>, die von <m>n_0</m> verschieden sind.
+        </p>
+        <p>
+            Die Gesammtheit aller verschiedenen Belegungen von <m>N</m> mit <m>M</m> bildet eine bestimmte Menge mit den Elementen <m>f(N)</m>; wir nennen sie die <sq><em>Belegungsmenge von <m>N</m> mit <m>M</m></em></sq> und bezeichnen sie durch <m>(N \mid M)</m>. Es ist also:
+            <md xml:id="cantor-1895-s4-eq-2">
+                (N \mid M) = \{f(N)\}. \tag{2}
+            </md>
+            Ist <m>M \sim M'</m> und <m>N \sim N'</m>, so findet man leicht, dass auch
+            <md xml:id="cantor-1895-s4-eq-3">
+                (N \mid M) \sim (N' \mid M'). \tag{3}
+            </md>
+            Die Cardinalzahl von <m>(N \mid M)</m> hängt also nur von den Cardinalzahlen <m>\overline{\overline{M}} = \mathfrak{a}</m> und <m>\overline{\overline{N}} = \mathfrak{b}</m> ab; sie dient uns zur Definition der Potenz <m>\mathfrak{a}^{\mathfrak{b}}</m>:
+            <md xml:id="cantor-1895-s4-eq-4">
+                \mathfrak{a}^{\mathfrak{b}} = (\overline{\overline{N \mid M}}). \tag{4}
+            </md>
+            Für drei beliebige Mengen <m>M</m>, <m>N</m> und <m>P</m> beweist man leicht die Sätze:
+            <md>
+                <mrow xml:id="cantor-1895-s4-eq-5">\bigl((N \mid M) \,.\, (P \mid M)\bigr) \amp \sim \bigl((N, P) \mid M\bigr), \tag{5}</mrow>
+                <mrow xml:id="cantor-1895-s4-eq-6">\bigl((P \mid M) \,.\, (P \mid N)\bigr) \amp \sim \bigl(P \mid (M \,.\, N)\bigr), \tag{6}</mrow>
+                <mrow xml:id="cantor-1895-s4-eq-7">\bigl(P \mid (N \mid M)\bigr) \amp \sim \bigl((P \,.\, N) \mid M\bigr), \tag{7}</mrow>
+            </md>
+            aus denen, wenn <m>\overline{\overline{P}} = \mathfrak{c}</m> gesetzt wird, auf Grund von <xref ref="cantor-1895-s4-eq-4" text="custom">(4)</xref> und im Hinblick auf <xref ref="cantor-1895-s3" text="custom">§ 3</xref>, die für drei beliebige Cardinalzahlen <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m> und <m>\mathfrak{c}</m> gültigen Sätze sich ergeben:
+            <md>
+                <mrow xml:id="cantor-1895-s4-eq-8">\mathfrak{a}^{\mathfrak{b}} \,.\, \mathfrak{a}^{\mathfrak{c}} \amp = \mathfrak{a}^{\mathfrak{b} + \mathfrak{c}}, \tag{8}</mrow>
+                <mrow xml:id="cantor-1895-s4-eq-9">\mathfrak{a}^{\mathfrak{c}} \,.\, \mathfrak{b}^{\mathfrak{c}} \amp = (\mathfrak{a} \,.\, \mathfrak{b})^{\mathfrak{c}}, \tag{9}</mrow>
+                <mrow xml:id="cantor-1895-s4-eq-10">(\mathfrak{a}^{\mathfrak{b}})^{\mathfrak{c}} \amp = \mathfrak{a}^{\mathfrak{b} \,.\, \mathfrak{c}}. \tag{10}</mrow>
+            </md>
+        </p>
+        <!-- page 488 (PDF 492) -->
+        <!-- The rest of § 4 (all of page 488) is set in small type. -->
+        <p>
+            Wie inhaltreich und weittragend diese einfachen auf die Mächtigkeiten ausgedehnten Formeln sind, erkennt man an folgendem Beispiel:
+        </p>
+        <p>
+            <!-- The page prints the double-barred signs ≧ and ≦; written \geq, \leq. -->
+            Bezeichnen wir die Mächtigkeit des Linearcontinuums <m>X</m> (d. h. des Inbegriffs <m>X</m> aller reellen Zahlen <m>x</m>, die <m>\geq 0</m> und <m>\leq 1</m> sind) mit <m>\mathfrak{o}</m>, so überzeugt man sich leicht, dass sie sich unter anderm durch die Formel
+            <md xml:id="cantor-1895-s4-eq-11">
+                \mathfrak{o} = 2^{\aleph_0} \tag{11}
+            </md>
+            darstellen lässt, wo über die Bedeutung von <m>\aleph_0</m> der <xref ref="cantor-1895-s6" text="custom">§ 6</xref> Aufschluss giebt.
+        </p>
+        <p>
+            In der That ist <m>2^{\aleph_0}</m> nach <xref ref="cantor-1895-s4-eq-4" text="custom">(4)</xref> nichts anderes als die Mächtigkeit aller Darstellungen
+            <md xml:id="cantor-1895-s4-eq-12">
+                x = \frac{f(1)}{2} + \frac{f(2)}{2^2} + \cdots + \frac{f(\nu)}{2^\nu} + \cdots \qquad \bigl(\text{wo } f(\nu) = 0 \text{ oder } 1\bigr) \tag{12}
+            </md>
+            der Zahlen <m>x</m> im Zweiersystem. Beachten wir hierbei, dass jede Zahl <m>x</m> nur einmal zur Darstellung kommt, mit Ausnahme der Zahlen <m>x = \frac{2\nu + 1}{2^\mu} \lt 1</m>, die zweimal dargestellt werden, so haben wir, wenn wir die <q>abzählbare</q> Gesammtheit der letzteren mit <m>\{s_\nu\}</m> bezeichnen, zunächst
+            <md>
+                2^{\aleph_0} = \overline{\overline{(\{s_\nu\}, X)}}.
+            </md>
+            Hebt man aus <m>X</m> irgend eine <q>abzählbare</q> Menge <m>\{t_\nu\}</m> heraus und bezeichnet den Rest mit <m>X_1</m>, so ist
+            <md>
+                <mrow>X = (\{t_\nu\}, X_1) \amp = (\{t_{2\nu-1}\}, \{t_{2\nu}\}, X_1),</mrow>
+                <mrow>(\{s_\nu\}, X) \amp = (\{s_\nu\}, \{t_\nu\}, X_1),</mrow>
+                <mrow>\{t_{2\nu-1}\} \sim \{s_\nu\}, \amp \quad \{t_{2\nu}\} \sim \{t_\nu\}, \quad X_1 \sim X_1,</mrow>
+            </md>
+            mithin
+            <md>
+                X \sim (\{s_\nu\}, X),
+            </md>
+            also (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>)
+            <md>
+                2^{\aleph_0} = \overline{\overline{X}} = \mathfrak{o}.
+            </md>
+        </p>
+        <p>
+            Aus <xref ref="cantor-1895-s4-eq-11" text="custom">(11)</xref> folgt durch Quadriren (nach <xref ref="cantor-1895-s6" text="custom">§ 6</xref>, <xref ref="cantor-1895-s6-eq-6" text="custom">(6)</xref>)
+            <md>
+                \mathfrak{o} \cdot \mathfrak{o} = 2^{\aleph_0} \cdot 2^{\aleph_0} = 2^{\aleph_0 + \aleph_0} = 2^{\aleph_0} = \mathfrak{o}
+            </md>
+            und hieraus durch fortgesetzte Multiplication mit <m>\mathfrak{o}</m>
+            <md xml:id="cantor-1895-s4-eq-13">
+                \mathfrak{o}^\nu = \mathfrak{o}, \tag{13}
+            </md>
+            wo <m>\nu</m> irgend eine endliche Cardinalzahl ist.
+        </p>
+        <p>
+            Erhebt man beide Seiten von <xref ref="cantor-1895-s4-eq-11" text="custom">(11)</xref> zur Potenz <m>\aleph_0</m>, so erhält man
+            <md>
+                \mathfrak{o}^{\aleph_0} = \bigl(2^{\aleph_0}\bigr)^{\aleph_0} = 2^{\aleph_0 \cdot \aleph_0}.
+            </md>
+            Da aber nach <xref ref="cantor-1895-s6" text="custom">§ 6</xref>, <xref ref="cantor-1895-s6-eq-8" text="custom">(8)</xref> <m>\aleph_0 \cdot \aleph_0 = \aleph_0</m>, so ist
+            <md xml:id="cantor-1895-s4-eq-14">
+                \mathfrak{o}^{\aleph_0} = \mathfrak{o}. \tag{14}
+            </md>
+            Die Formeln <xref ref="cantor-1895-s4-eq-13" text="custom">(13)</xref> und <xref ref="cantor-1895-s4-eq-14" text="custom">(14)</xref> haben aber keine andere Bedeutung als diese: <q><m>\nu</m>-dimensionale sowohl, wie das <m>\aleph_0</m>-dimensionale Continuum haben die Mächtigkeit des eindimensionalen Continuums.</q> Es wird also <em>der ganze Inhalt</em> der Arbeit im 84ten<!-- "ten" is set as a superscript: 84^ten --> Bande des <pubtitle>Crelle'schen Journals</pubtitle>, pag. 242<!-- XREF: Cantor, "Ein Beitrag zur Mannigfaltigkeitslehre", Crelle's Journal 84 (1878), outside this book --> <em>mit diesen wenigen Strichen</em> aus den <em>Grundformeln des Rechnens mit Mächtigkeiten</em> rein algebraisch abgeleitet.
+        </p>
+    </section>
+
+    <!-- page 489 (PDF 493) -->
+    <!-- Original: § 5. -->
+    <section xml:id="cantor-1895-s5">
+        <title>Die endlichen Cardinalzahlen</title>
+        <p>
+            Es soll zunächst gezeigt werden, wie die dargelegten Principien, auf welchen später die Lehre von den actual unendlichen oder transfiniten Cardinalzahlen aufgebaut werden soll, auch die natürlichste, kürzeste und strengste Begründung der endlichen Zahlenlehre liefern.
+        </p>
+        <p>
+            Einem einzelnen Ding <m>e_0</m>, wenn wir es unter den Begriff einer Menge <m>E_0 = (e_0)</m> subsumiren, entspricht als Cardinalzahl das, was wir <sq>Eins</sq> nennen und mit 1 bezeichnen; wir haben:
+            <md xml:id="cantor-1895-s5-eq-1">
+                1 = \overline{\overline{E}}_0. \tag{1}
+            </md>
+            Man vereinige nun mit <m>E_0</m> ein anderes Ding <m>e_1</m>, die Vereinigungsmenge heisse <m>E_1</m>, so dass
+            <md xml:id="cantor-1895-s5-eq-2">
+                E_1 = (E_0, e_1) = (e_0, e_1). \tag{2}
+            </md>
+            Die Cardinalzahl von <m>E_1</m> heisst <sq>Zwei</sq> und wird mit 2 bezeichnet
+            <md xml:id="cantor-1895-s5-eq-3">
+                2 = \overline{\overline{E}}_1. \tag{3}
+            </md>
+        </p>
+        <p>
+            Durch Hinzufügung neuer Elemente erhalten wir die Reihe der Mengen
+            <md>
+                E_2 = (E_1, e_2), \quad E_3 = (E_2, e_3), \ldots,
+            </md>
+            welche in unbegrenzter Folge uns successive die übrigen, mit 3, 4, 5, <m>\ldots</m> bezeichneten, sogenannten <em>endlichen Cardinalzahlen</em> liefern. Die hierbei vorkommende hülfsweise Verwendung derselben Zahlen als Indices rechtfertigt sich daraus, dass eine Zahl erst dann in dieser Bedeutung gebraucht wird, nachdem sie als Cardinalzahl definirt worden ist. Wir haben, wenn unter <m>\nu - 1</m> die der Zahl <m>\nu</m> in jener Reihe nächstvorangehende verstanden wird,
+            <md>
+                <mrow xml:id="cantor-1895-s5-eq-4">\nu \amp = \overline{\overline{E}}_{\nu-1}, \tag{4}</mrow>
+                <mrow xml:id="cantor-1895-s5-eq-5">E_\nu \amp = (E_{\nu-1}, e_\nu) = (e_0, e_1, \ldots e_\nu). \tag{5}</mrow>
+            </md>
+            Aus der Summendefinition in <xref ref="cantor-1895-s3" text="custom">§ 3</xref> folgt:
+            <md xml:id="cantor-1895-s5-eq-6">
+                \overline{\overline{E}}_\nu = \overline{\overline{E}}_{\nu-1} + 1, \tag{6}
+            </md>
+            d. h. jede endliche Cardinalzahl (ausser 1) ist die Summe aus der nächst vorhergehenden und 1.
+        </p>
+        <p>
+            Bei unserm Gedankengange treten nun folgende drei Sätze in den Vordergrund:
+        </p>
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1895-s5-theorem-a">
+            <title>A</title>
+            <statement>
+                <p>
+                    <lq/>Die Glieder der unbegrenzten Reihe endlicher Cardinalzahlen
+                    <md>
+                        1, 2, 3, \ldots \nu, \ldots
+                    </md>
+                    sind alle unter einander verschieden (d. h. die in <xref ref="cantor-1895-s1" text="custom">§ 1</xref> aufgestellte Aequivalenzbedingung ist an den entsprechenden Mengen nicht erfüllt)<rq/>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 490 (PDF 494) -->
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1895-s5-theorem-b">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Jede dieser Zahlen <m>\nu</m> ist grösser, als die ihr vorangehenden und kleiner, als die auf sie folgenden (<xref ref="cantor-1895-s2" text="custom">§ 2</xref>).</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1895-s5-theorem-c">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Es giebt keine Cardinalzahlen, welche ihrer Grösse nach zwischen zwei benachbarten <m>\nu</m> und <m>\nu + 1</m> lägen (<xref ref="cantor-1895-s2" text="custom">§ 2</xref>).</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Die Beweise dieser Sätze stützen wir auf die zwei folgenden <xref ref="cantor-1895-s5-theorem-d" text="custom">D</xref> und <xref ref="cantor-1895-s5-theorem-e" text="custom">E</xref>, welche daher zunächst zu erhärten sind.
+        </p>
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1895-s5-theorem-d">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Ist <m>M</m> eine Menge von solcher Beschaffenheit, dass sie mit keiner von ihren Theilmengen gleiche Mächtigkeit hat, so hat auch die Menge <m>(M, e)</m>, welche aus <m>M</m> durch Hinzufügung eines einzigen neuen Elementes <m>e</m> hervorgeht, dieselbe Beschaffenheit, mit keiner von ihren Theilmengen gleiche Mächtigkeit zu haben.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1895-s5-theorem-e">
+            <title>E</title>
+            <statement>
+                <p>
+                    <q>Ist <m>N</m> eine Menge mit der endlichen Cardinalzahl <m>\nu</m>, <m>N_1</m> irgend eine Theilmenge von <m>N</m>, so ist die Cardinalzahl von <m>N_1</m> gleich einer der vorangehenden Zahlen <m>1, 2, 3, \ldots \nu - 1</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: "Beweis von D." (spaced), after Satz E -->
+        <proof ref="cantor-1895-s5-theorem-d">
+            <p>
+                Nehmen wir an, es hätte die Menge <m>(M, e)</m> mit einer ihrer Theilmengen, wir wollen sie <m>N</m> nennen, gleiche Mächtigkeit, so sind zwei Fälle zu unterscheiden, die beide auf einen Widerspruch führen:
+            </p>
+            <p>
+                1) Die Menge <m>N</m> enthält <m>e</m> als Element; es sei <m>N = (M_1, e)</m>; dann ist <m>M_1</m> ein Theil von <m>M</m>, weil <m>N</m> ein Theil von <m>(M, e)</m> ist. Wie wir in <xref ref="cantor-1895-s1" text="custom">§ 1</xref> sahen, lässt sich das Zuordnungsgesetz der beiden äquivalenten Mengen <m>(M, e)</m> und <m>(M_1, e)</m> so modificiren, dass das Element <m>e</m> der einen demselben Element <m>e</m> der andern entspricht; alsdann sind von selbst auch <m>M</m> und <m>M_1</m> gegenseitig eindeutig auf einander bezogen. Dies streitet aber gegen die Voraussetzung, dass <m>M</m> mit seinem Theile <m>M_1</m> nicht gleiche Mächtigkeit hat.
+            </p>
+            <p>
+                2) Die Theilmenge <m>N</m> von <m>(M, e)</m> enthält <m>e</m> nicht als Element, so ist <m>N</m> entweder <m>M</m> oder ein Theil von <m>M</m>. Bei dem zu Grunde liegenden Zuordnungsgesetze zwischen <m>(M, e)</m> und <m>N</m> möge das Element <m>e</m> der ersteren dem Elemente <m>f</m> der letzteren entsprechen. Sei <m>N = (M_1, f)</m>; dann wird gleichzeitig die Menge <m>M</m> in gegenseitig eindeutige Beziehung zu <m>M_1</m> gesetzt sein; <m>M_1</m> ist aber als Theil von <m>N</m> jedenfalls auch ein Theil von <m>M</m>. Es wäre auch hier <m>M</m> einem seiner Theile äquivalent, gegen die Voraussetzung.
+            </p>
+        </proof>
+        <!-- Original: "Beweis von E." (spaced) -->
+        <proof ref="cantor-1895-s5-theorem-e">
+            <p>
+                Es werde die Richtigkeit des Satzes bis zu einem gewissen <m>\nu</m> vorausgesetzt und dann auf die Gültigkeit für das nächstfolgende <m>\nu + 1</m> wie folgt geschlossen.
+            </p>
+            <p>
+                Als Menge mit der Cardinalzahl <m>\nu + 1</m> werde <m>E_\nu = (e_0, e_1, \ldots e_\nu)</m> zu Grunde gelegt; ist der Satz für diese richtig, so folgt ohne Weiteres (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) auch seine Gültigkeit für jede andere Menge mit derselben Cardinalzahl <m>\nu + 1</m>. Sei <m>E'</m> irgend ein Theil von <m>E_\nu</m>; wir unterscheiden folgende Fälle:
+            </p>
+            <p>
+                <!-- As printed: "dann ist E entweder", with no prime on E (checked at 600 dpi); E' is meant. -->
+                1) <m>E'</m> enthält <m>e_\nu</m> nicht als Element, dann ist <m>E</m> entweder <m>E_{\nu-1}</m>
+                <!-- page 491 (PDF 495) -->
+                oder ein Theil von <m>E_{\nu-1}</m>, hat also zur Cardinalzahl entweder <m>\nu</m> oder eine der Zahlen <m>1, 2, 3, \ldots \nu - 1</m>, weil wir ja unsern Satz als richtig für die Menge <m>E_{\nu-1}</m> mit der Cardinalzahl <m>\nu</m> voraussetzen.
+            </p>
+            <p>
+                2) <m>E'</m> besteht aus dem einzigen Element <m>e_\nu</m>, dann ist <m>\overline{\overline{E'}} = 1</m>.
+            </p>
+            <p>
+                3) <m>E'</m> besteht aus <m>e_\nu</m> und einer Menge <m>E''</m>, so dass <m>E' = (E'', e_\nu)</m> <m>E''</m> ist ein Theil von <m>E_{\nu-1}</m>, hat also vorausgesetztermassen zur Cardinalzahl eine der Zahlen <m>1, 2, 3, \ldots \nu - 1</m>.
+            </p>
+            <p>
+                Nun ist aber <m>\overline{\overline{E'}} = \overline{\overline{E''}} + 1</m>, daher hat <m>E'</m> zur Cardinalzahl eine der Zahlen <m>2, 3, \ldots \nu</m>.
+            </p>
+        </proof>
+        <!-- Original: "Beweis von A." (spaced) -->
+        <proof ref="cantor-1895-s5-theorem-a">
+            <p>
+                Jede der von uns mit <m>E_\nu</m> bezeichneten Mengen hat die Beschaffenheit, mit keiner ihrer Theilmengen äquivalent zu sein. Denn nimmt man an, dass dies für ein gewisses <m>\nu</m> richtig sei, so folgt aus dem Satze <xref ref="cantor-1895-s5-theorem-d" text="custom">D</xref> dasselbe für das nächstfolgende <m>\nu + 1</m>.
+            </p>
+            <p>
+                Für <m>\nu = 1</m> erkennt man aber unmittelbar, dass die Menge <m>E_1 = (e_0, e_1)</m> keiner ihrer Theilmengen, die hier <m>(e_0)</m> und <m>(e_1)</m> sind, äquivalent ist.
+            </p>
+            <p>
+                Betrachten wir nun irgend zwei Zahlen <m>\mu</m> und <m>\nu</m> der Reihe <m>1, 2, 3, \ldots</m> und ist <m>\mu</m> die frühere, <m>\nu</m> die spätere, so ist <m>E_{\mu-1}</m> eine Theilmenge von <m>E_{\nu-1}</m>; es sind daher <m>E_{\mu-1}</m> und <m>E_{\nu-1}</m> nicht äquivalent; die zugehörigen Cardinalzahlen <m>\mu = \overline{\overline{E}}_{\mu-1}</m> und <m>\nu = \overline{\overline{E}}_{\nu-1}</m> sind somit nicht gleich.
+            </p>
+        </proof>
+        <!-- Original: "Beweis von B." (spaced) -->
+        <proof ref="cantor-1895-s5-theorem-b">
+            <p>
+                Ist von den beiden endlichen Cardinalzahlen <m>\mu</m> und <m>\nu</m> die erste die frühere, die zweite die spätere, so ist <m>\mu \lt \nu</m>. Denn betrachten wir die beiden Mengen <m>M = E_{\mu-1}</m> und <m>N = E_{\nu-1}</m>, so ist an ihnen jede der beiden Bedingungen in <xref ref="cantor-1895-s2" text="custom">§ 2</xref> für <m>\overline{\overline{M}} \lt \overline{\overline{N}}</m> erfüllt. Die Bedingung 1) ist erfüllt, weil nach Satz <xref ref="cantor-1895-s5-theorem-e" text="custom">E</xref> eine Theilmenge von <m>M = E_{\mu-1}</m> nur eine von den Cardinalzahlen <m>1, 2, 3, \ldots \mu - 1</m> haben, also der Menge <m>N = E_{\nu-1}</m> nach Satz <xref ref="cantor-1895-s5-theorem-a" text="custom">A</xref> nicht äquivalent sein kann. Die Bedingung 2) ist erfüllt, weil hier <m>M</m> selbst ein Theil von <m>N</m> ist.
+            </p>
+        </proof>
+        <!-- Original: "Beweis von C." (spaced) -->
+        <proof ref="cantor-1895-s5-theorem-c">
+            <p>
+                Sei <m>\mathfrak{a}</m> eine Cardinalzahl, die kleiner ist als <m>\nu + 1</m>. Wegen der Bedingung 2) des <xref ref="cantor-1895-s2" text="custom">§ 2</xref> giebt es eine Theilmenge von <m>E_\nu</m> mit der Cardinalzahl <m>\mathfrak{a}</m>. Nach Satz <xref ref="cantor-1895-s5-theorem-e" text="custom">E</xref> kommt einer Theilmenge von <m>E_\nu</m> nur eine der Cardinalzahlen <m>1, 2, 3, \ldots \nu</m> zu.
+            </p>
+            <p>
+                Es ist also <m>\mathfrak{a}</m> gleich einer von den Zahlen <m>1, 2, 3, \ldots \nu</m>.
+            </p>
+            <p>
+                Nach Satz <xref ref="cantor-1895-s5-theorem-b" text="custom">B</xref> ist keine von diesen grösser als <m>\nu</m>.
+            </p>
+            <p>
+                Folglich giebt es keine Cardinalzahl <m>\mathfrak{a}</m>, die kleiner als <m>\nu + 1</m> und grösser als <m>\nu</m> wäre. <mdash/>
+            </p>
+        </proof>
+        <p>
+            Von Bedeutung für das Spätere ist folgender Satz:
+        </p>
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1895-s5-theorem-f">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Ist <m>K</m> irgend eine Menge von verschiedenen endlichen Cardinalzahlen, so giebt es unter ihnen eine <m>\varkappa_1</m>, die kleiner als die übrigen, also die kleinste von allen ist.</q>
+                </p>
+            </statement>
+            <!-- page 492 (PDF 496) -->
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Die Menge <m>K</m> enthält entweder die Zahl 1, dann ist diese die kleinste, <m>\varkappa_1 = 1</m>; oder nicht. Im letzteren Falle sei <m>J</m> der Inbegriff <em>aller</em> derjenigen Cardinalzahlen unsrer Reihe <m>1, 2, 3, \ldots</m>, welche kleiner sind, als die in <m>K</m> vorkommenden. Gehört eine Zahl <m>\nu</m> zu <m>J</m>, so gehören auch alle Zahlen <m>\lt \nu</m> zu <m>J</m>. Es muss aber <m>J</m> ein Element <m>\nu_1</m> haben, so dass <m>\nu_1 + 1</m> und folglich auch alle grösseren Zahlen nicht zu <m>J</m> gehören, weil sonst <m>J</m> die Gesammtheit aller endlichen Zahlen umfassen würde, während doch die zu <m>K</m> gehörigen Zahlen nicht in <m>J</m> enthalten sind. <m>J</m> ist also nichts anderes als der Abschnitt <m>(1, 2, 3, \ldots \nu_1)</m>. Die Zahl <m>\nu_1 + 1 = \varkappa_1</m> ist nothwendig ein Element von <m>K</m> und kleiner als die übrigen.
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Aus <xref ref="cantor-1895-s5-theorem-f" text="custom">F</xref> schliesst man auf:
+        </p>
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1895-s5-theorem-g">
+            <title>G</title>
+            <statement>
+                <p>
+                    <lq/>Jede Menge <m>K = \{\varkappa\}</m> von verschiedenen endlichen Cardinalzahlen lässt sich in die Reihenform
+                    <md>
+                        K = (\varkappa_1, \varkappa_2, \varkappa_3, \ldots)
+                    </md>
+                    bringen, so dass
+                    <md>
+                        \varkappa_1 \lt \varkappa_2 \lt \varkappa_3 \ldots
+                    </md>
+                    <!-- The closing quotation mark stands at the end of the display in the original. --><rq/>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="cantor-1895-s6">
+        <title>Die kleinste transfinite Cardinalzahl Alef-null</title>
+        <p>
+            Die Mengen mit endlicher Cardinalzahl heissen <sq><em>endliche Mengen</em></sq>, alle anderen wollen wir <sq><em>transfinite Mengen</em></sq> und die ihnen zukommenden Cardinalzahlen <sq><em>transfinite Cardinalzahlen</em></sq> nennen.
+        </p>
+        <p>
+            Die Gesammtheit <em>aller endlichen Cardinalzahlen <m>\nu</m></em> bietet uns das nächstliegende Beispiel einer transfiniten Menge; wir nennen die ihr zukommende Cardinalzahl (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) <sq><em>Alef-null</em></sq>, in Zeichen <m>\aleph_0</m>, definiren also
+            <md xml:id="cantor-1895-s6-eq-1">
+                \aleph_0 = \overline{\overline{\{\nu\}}}. \tag{1}
+            </md>
+            Dass <m>\aleph_0</m> eine <em>transfinite</em> Zahl, d. h. <em>keiner endlichen</em> Zahl <m>\mu</m> <em>gleich</em> ist, folgt aus der einfachen Thatsache, dass, wenn zu der Menge <m>\{\nu\}</m> ein neues Element <m>e_0</m> hinzugefügt wird, die Vereinigungsmenge <m>(\{\nu\}, e_0)</m> der ursprünglichen <m>\{\nu\}</m> äquivalent ist. Denn es lässt sich zwischen beiden die gegenseitig eindeutige Beziehung denken, wonach dem Elemente <m>e_0</m> der ersten das Element 1 der zweiten, dem Element <m>\nu</m> der ersten das Element <m>\nu + 1</m> der andern entspricht. Nach <xref ref="cantor-1895-s3" text="custom">§ 3</xref> haben wir daher:
+            <md xml:id="cantor-1895-s6-eq-2">
+                \aleph_0 + 1 = \aleph_0. \tag{2}
+            </md>
+            In <xref ref="cantor-1895-s5" text="custom">§ 5</xref> wurde aber gezeigt, dass <m>\mu + 1</m> stets von <m>\mu</m> verschieden ist, daher ist <m>\aleph_0</m> keiner endlichen Zahl <m>\mu</m> gleich.
+        </p>
+        <p>
+            <em>Die Zahl <m>\aleph_0</m> ist grösser als jede endliche Zahl <m>\mu</m>:</em>
+            <md xml:id="cantor-1895-s6-eq-3">
+                \aleph_0 \gt \mu. \tag{3}
+            </md>
+            <!-- page 493 (PDF 497) -->
+            <!-- A reader's pencil "2?" stands above "§ 3" in the first line of page 493; not transcribed. -->
+            Dies folgt im Hinblick auf <xref ref="cantor-1895-s3" text="custom">§ 3</xref> daraus, dass <m>\mu = \overline{\overline{(1, 2, 3, \ldots \mu)}}</m>, kein Theil der Menge <m>(1, 2, 3, \ldots \mu)</m> äquivalent der Menge <m>\{\nu\}</m> und dass <m>(1, 2, 3, \ldots \mu)</m> selbst ein Theil von <m>\{\nu\}</m> ist.
+        </p>
+        <p>
+            Andrerseits ist <m>\aleph_0</m> <em>die kleinste transfinite Cardinalzahl.</em>
+        </p>
+        <p>
+            Ist <m>\mathfrak{a}</m> irgend eine von <m>\aleph_0</m> verschiedene transfinite Cardinalzahl, so ist immer
+            <md xml:id="cantor-1895-s6-eq-4">
+                \aleph_0 \lt \mathfrak{a}. \tag{4}
+            </md>
+            Dies beruht auf folgenden Sätzen:
+        </p>
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1895-s6-theorem-a">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Jede transfinite Menge <m>T</m> hat Theilmengen mit der Cardinalzahl <m>\aleph_0</m></q>.
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Hat man nach irgend einer Regel eine endliche Zahl von Elementen <m>t_1, t_2, \ldots t_{\nu-1}</m> aus <m>T</m> entfernt, so bleibt stets die Möglichkeit, ein ferneres Element <m>t_\nu</m> herauszunehmen. Die Menge <m>\{t_\nu\}</m>, worin <m>\nu</m> eine beliebige endliche Cardinalzahl bedeutet, ist eine Theilmenge von <m>T</m> mit der Cardinalzahl <m>\aleph_0</m>, weil <m>\{t_\nu\} \sim \{\nu\}</m> (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>).
+                </p>
+            </proof>
+        </theorem>
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1895-s6-theorem-b">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Ist <m>S</m> eine transfinite Menge mit der Cardinalzahl <m>\aleph_0</m>, <m>S_1</m> irgend eine transfinite Theilmenge von <m>S</m>, so ist auch <m>\overline{\overline{S}}_1 = \aleph_0</m>.</q>
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Vorausgesetzt ist, dass <m>S \sim \{\nu\}</m>; bezeichnen wir, unter Zugrundelegung eines Zuordnungsgesetzes zwischen diesen beiden Mengen, mit <m>s_\nu</m> dasjenige Element von <m>S</m>, welches dem Elemente <m>\nu</m> von <m>\{\nu\}</m> entspricht, so ist
+                    <md>
+                        S = \{s_\nu\}.
+                    </md>
+                    Die Theilmenge <m>S_1</m> von <m>S</m> besteht aus gewissen Elementen <m>s_\varkappa</m> von <m>S</m> und die Gesammtheit aller Zahlen <m>\varkappa</m> bildet einen transfiniten Theil <m>K</m> der Menge <m>\{\nu\}</m>. Nach Satz <xref ref="cantor-1895-s5-theorem-g" text="custom">G</xref>, <xref ref="cantor-1895-s5" text="custom">§ 5</xref> lässt sich die Menge <m>K</m> in die Reihenform bringen
+                    <md>
+                        K = \{\varkappa_\nu\},
+                    </md>
+                    wo
+                    <md>
+                        \varkappa_\nu \lt \varkappa_{\nu+1},
+                    </md>
+                    folglich ist auch
+                    <md>
+                        S_1 = \{s_{\varkappa_\nu}\}.
+                    </md>
+                    Daraus folgt, dass <m>S_1 \sim S</m>, mithin <m>\overline{\overline{S}}_1 = \aleph_0</m>. <mdash/>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Aus <xref ref="cantor-1895-s6-theorem-a" text="custom">A</xref> und <xref ref="cantor-1895-s6-theorem-b" text="custom">B</xref> ergiebt sich die Formel <xref ref="cantor-1895-s6-eq-4" text="custom">(4)</xref> im Hinblick auf <xref ref="cantor-1895-s2" text="custom">§ 2</xref>.
+        </p>
+        <p>
+            Aus <xref ref="cantor-1895-s6-eq-2" text="custom">(2)</xref> schliesst man durch Hinzufügung von 1 auf beiden Seiten
+            <md>
+                \aleph_0 + 2 = \aleph_0 + 1 = \aleph_0,
+            </md>
+            und indem man diese Betrachtung wiederholt,
+            <md xml:id="cantor-1895-s6-eq-5">
+                \aleph_0 + \nu = \aleph_0. \tag{5}
+            </md>
+            Wir haben aber auch
+            <md xml:id="cantor-1895-s6-eq-6">
+                \aleph_0 + \aleph_0 = \aleph_0. \tag{6}
+            </md>
+            <!-- page 494 (PDF 498) -->
+            Denn nach <xref ref="cantor-1895-s3-eq-1" text="custom">(1)</xref> <xref ref="cantor-1895-s3" text="custom">§ 3</xref> ist <m>\aleph_0 + \aleph_0</m> die Cardinalzahl <m>\overline{\overline{(\{a_\nu\}, \{b_\nu\})}}</m>, weil
+            <md>
+                \overline{\overline{\{a_\nu\}}} = \overline{\overline{\{b_\nu\}}} = \aleph_0.
+            </md>
+            Nun hat man offenbar
+            <md>
+                <mrow>\{\nu\} \amp = (\{2\nu - 1\}, \{2\nu\}),</mrow>
+                <mrow>(\{2\nu - 1\}, \{2\nu\}) \amp \sim (\{a_\nu\}, \{b_\nu\}),</mrow>
+            </md>
+            also
+            <md>
+                \overline{\overline{(\{a_\nu\}, \{b_\nu\})}} = \overline{\overline{\{\nu\}}} = \aleph_0.
+            </md>
+            Die Gleichung <xref ref="cantor-1895-s6-eq-6" text="custom">(6)</xref> kann auch so geschrieben werden:
+            <md>
+                \aleph_0 \cdot 2 = \aleph_0
+            </md>
+            und, indem man zu beiden Seiten wiederholt <m>\aleph_0</m> addirt, findet man, dass
+            <md xml:id="cantor-1895-s6-eq-7">
+                \aleph_0 \cdot \nu = \nu \cdot \aleph_0 = \aleph_0. \tag{7}
+            </md>
+            Wir haben aber auch
+            <md xml:id="cantor-1895-s6-eq-8">
+                \aleph_0 \cdot \aleph_0 = \aleph_0. \tag{8}
+            </md>
+        </p>
+        <!-- Original: "Beweis." (spaced), the proof of (8) -->
+        <proof>
+            <p>
+                Nach <xref ref="cantor-1895-s3-eq-6" text="custom">(6)</xref> des <xref ref="cantor-1895-s3" text="custom">§ 3</xref> ist <m>\aleph_0 \cdot \aleph_0</m> die der Verbindungsmenge
+                <md>
+                    \{(\mu, \nu)\}
+                </md>
+                zukommende Cardinalzahl, wo <m>\mu</m> und <m>\nu</m> unabhängig von einander zwei beliebige endliche Cardinalzahlen sind. Ist auch <m>\lambda</m> Repräsentant einer beliebigen endlichen Cardinalzahl (so dass <m>\{\lambda\}</m>, <m>\{\mu\}</m> und <m>\{\nu\}</m> nur verschiedene Bezeichnungen für dieselbe Gesammtheit aller endlichen Cardinalzahlen sind), so haben wir zu zeigen, dass
+                <md>
+                    \{(\mu, \nu)\} \sim \{\lambda\}.
+                </md>
+                Bezeichnen wir <m>\mu + \nu</m> mit <m>\varrho</m>, so nimmt <m>\varrho</m> die sämmtlichen Zahlenwerthe <m>2, 3, 4, \ldots</m> an, und es giebt im Ganzen <m>\varrho - 1</m> Elemente <m>(\mu, \nu)</m>, für welche <m>\mu + \nu = \varrho</m>, nämlich diese:
+                <md>
+                    (1, \varrho - 1), (2, \varrho - 2), \ldots (\varrho - 1, 1).
+                </md>
+                In dieser Reihenfolge denke man sich zuerst das eine Element <m>(1, 1)</m> gesetzt, für welches <m>\varrho = 2</m>, dann die beiden Elemente, für welche <m>\varrho = 3</m>, dann die drei Elemente, für welche <m>\varrho = 4</m> u. s. w., so erhält man sämmtliche Elemente <m>(\mu, \nu)</m> in einfacher Reihenform:
+                <md>
+                    (1, 1); \ (1, 2), (2, 1); \ (1, 3), (2, 2), (3, 1); \ (1, 4), (2, 3), \ldots,
+                </md>
+                und zwar kommt hier, wie man leicht sieht, das Element <m>(\mu, \nu)</m> an die <m>\lambda^{\text{te}}</m> Stelle, wo
+                <md xml:id="cantor-1895-s6-eq-9">
+                    \lambda = \mu + \frac{(\mu + \nu - 1)(\mu + \nu - 2)}{2}. \tag{9}
+                </md>
+                <m>\lambda</m> nimmt jeden Zahlwerth <m>1, 2, 3, \ldots</m> einmal an; es besteht also vermöge <xref ref="cantor-1895-s6-eq-9" text="custom">(9)</xref> eine gegenseitig eindeutige Beziehung zwischen den beiden Mengen <m>\{\lambda\}</m> und <m>\{(\mu, \nu)\}</m>. <mdash/>
+            </p>
+        </proof>
+        <!-- page 495 (PDF 499) -->
+        <p>
+            Werden die beiden Seiten der Gleichung <xref ref="cantor-1895-s6-eq-8" text="custom">(8)</xref> mit <m>\aleph_0</m> multiplicirt, so erhält man <m>\aleph_0^3 = \aleph_0^2 = \aleph_0</m> und durch wiederholte Multiplication mit <m>\aleph_0</m> die für jede endliche Cardinalzahl <m>\nu</m> gültige Gleichung:
+            <md xml:id="cantor-1895-s6-eq-10">
+                \aleph_0^\nu = \aleph_0. \tag{10}
+            </md>
+        </p>
+        <p>
+            Die Sätze <xref ref="cantor-1895-s5-theorem-e" text="custom">E</xref> und <xref ref="cantor-1895-s5-theorem-a" text="custom">A</xref> des <xref ref="cantor-1895-s5" text="custom">§ 5</xref> führen zu dem Satze über <em>endliche</em> Mengen:
+        </p>
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1895-s6-theorem-c">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Jede endliche Menge <m>E</m> ist so beschaffen, dass sie mit keiner von ihren Theilmengen äquivalent ist.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Diesem Satz steht scharf der folgende für <em>transfinite</em> Mengen gegenüber:
+        </p>
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1895-s6-theorem-d">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Jede transfinite Menge <m>T</m> ist so beschaffen, dass sie Theilmengen <m>T_1</m> hat, die ihr äquivalent sind.</q>
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Nach Satz <xref ref="cantor-1895-s6-theorem-a" text="custom">A</xref> dieses Paragraphen giebt es eine Theilmenge <m>S = \{t_\nu\}</m> von <m>T</m> mit der Cardinalzahl <m>\aleph_0</m>. Sei <m>T = (S, U)</m>, so dass <m>U</m> aus denjenigen Elementen von <m>T</m> zusammengesetzt ist, welche von den Elementen <m>t_\nu</m> verschieden sind. Setzen wir <m>S_1 = \{t_{\nu+1}\}</m>, <m>T_1 = (S_1, U)</m>, so ist <m>T_1</m> eine Theilmenge von <m>T</m> und zwar die durch Fortlassung des einzigen Elementes <m>t_1</m> aus <m>T</m> hervorgehende. Da <m>S \sim S_1</m> (Satz <xref ref="cantor-1895-s6-theorem-b" text="custom">B</xref> dieses Paragraphen) und <m>U \sim U</m>, so ist auch (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) <m>T \sim T_1</m>.
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            In diesen Sätzen <xref ref="cantor-1895-s6-theorem-c" text="custom">C</xref> und <xref ref="cantor-1895-s6-theorem-d" text="custom">D</xref> tritt die wesentliche Verschiedenheit von endlichen und transfiniten Mengen am Deutlichsten zu Tage, auf welche bereits im Jahre 1877 im 84sten<!-- "sten" is set as a superscript: 84^sten --> Bande des <pubtitle>Crelle'schen Journals</pubtitle> pag. 242<!-- XREF: Cantor, "Ein Beitrag zur Mannigfaltigkeitslehre", Crelle's Journal 84, outside this book --> hingewiesen wurde.
+        </p>
+        <p>
+            Nachdem wir die kleinste transfinite Cardinalzahl <m>\aleph_0</m> eingeführt und ihre nächstliegenden Eigenschaften abgeleitet haben, entsteht die Frage nach den höheren Cardinalzahlen und ihrem Hervorgang aus <m>\aleph_0</m>.
+        </p>
+        <p>
+            Es soll gezeigt werden, dass die transfiniten Cardinalzahlen sich nach ihrer Grösse ordnen lassen und in dieser Ordnung, wie die endlichen, jedoch in einem erweiterten Sinne, eine <sq><em>wohlgeordnete Menge</em></sq> bilden.
+        </p>
+        <p>
+            Aus <m>\aleph_0</m> geht nach einem bestimmten Gesetze die <em>nächstgrössere</em> Cardinalzahl <m>\aleph_1</m>, aus dieser nach demselben Gesetze die <em>nächstgrössere</em> <m>\aleph_2</m> hervor und so geht es weiter.
+        </p>
+        <p>
+            Aber auch die unbegrenzte Folge der Cardinalzahlen
+            <md>
+                \aleph_0, \aleph_1, \aleph_2, \ldots, \aleph_\nu, \ldots
+            </md>
+            erschöpft nicht den Begriff der transfiniten Cardinalzahl. Es wird die Existenz einer Cardinalzahl nachgewiesen werden, die wir mit <m>\aleph_\omega</m> bezeichnen und welche sich als die zu <em>allen</em> <m>\aleph_\nu</m> <em>nächstgrössere</em> ausweist; aus ihr geht in derselben Weise wie <m>\aleph_1</m> aus <m>\aleph_0</m> eine nächstgrössere <m>\aleph_{\omega+1}</m> hervor und so geht es ohne Ende fort.
+        </p>
+        <!-- page 496 (PDF 500) -->
+        <p>
+            Zu <em>jeder transfiniten Cardinalzahl</em> <m>\mathfrak{a}</m> giebt es eine nach einheitlichem Gesetz aus ihr hervorgehende <em>nächstgrössere;</em> aber auch zu jeder unbegrenzt aufsteigenden wohlgeordneten Menge <m>\{\mathfrak{a}\}</m> von transfiniten Cardinalzahlen <m>\mathfrak{a}</m> giebt es eine <em>nächstgrössere</em>, einheitlich daraus hervorgehende.
+        </p>
+        <p>
+            Zur strengen Begründung dieses im Jahre 1882 gefundenen und in dem Schriftchen <q><pubtitle>Grundlagen einer allgemeinen Mannigfaltigkeitslehre</pubtitle>, Leipzig 1883</q>, sowie im XXI. Bande der <pubtitle>Math. Annalen</pubtitle><!-- XREF: Mathematische Annalen, Band XXI, not in this book --> ausgesprochenen Sachverhaltes bedienen wir uns der sogenannten <sq><em>Ordnungstypen</em></sq>, deren Theorie wir zunächst in den folgenden Paragraphen auseinander zu setzen haben. <mdash/>
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="cantor-1895-s7">
+        <title>Die Ordnungstypen einfach geordneter Mengen</title>
+        <p>
+            Eine Menge <m>M</m> nennen wir <sq><em>einfach geordnet</em></sq>, wenn unter ihren Elementen <m>m</m> eine bestimmte <sq><em>Rangordnung</em></sq> herrscht, in welcher von je zwei beliebigen Elementen <m>m_1</m> und <m>m_2</m> das eine den <sq><em>niedrigeren</em></sq>, das andere den <sq><em>höheren</em></sq> Rang einnimmt und zwar so, dass wenn von drei Elementen <m>m_1</m>, <m>m_2</m> und <m>m_3</m> etwa <m>m_1</m> dem Range nach niedriger ist als <m>m_2</m>, dieses niedriger als <m>m_3</m>, alsdann auch immer <m>m_1</m> niedrigeren Rang hat als <m>m_3</m>.
+        </p>
+        <p>
+            Die Beziehung zweier Elemente <m>m_1</m> und <m>m_2</m>, bei welcher <m>m_1</m> den niedrigeren, <m>m_2</m> den höheren Rang in der gegebenen Rangordnung hat, soll durch die Formeln ausgedrückt werden
+            <!-- The order signs have curved arms (conventions: ≺ / ≻, not settled; flagged). -->
+            <md xml:id="cantor-1895-s7-eq-1">
+                m_1 \prec m_2, \qquad m_2 \succ m_1. \tag{1}
+            </md>
+            So ist beispielsweise jede in einer unendlichen Geraden definirte Punktmenge <m>P</m> eine einfach geordnete Menge, wenn von zwei zu ihr gehörigen Punkten <m>p_1</m> und <m>p_2</m> demjenigen der niedrigere Rang zugewiesen wird, dessen Coordinate (unter Zugrundelegung eines Nullpunktes und einer positiven Richtung) die kleinere ist. <mdash/>
+        </p>
+        <p>
+            Es leuchtet ein, dass eine und dieselbe Menge nach den verschiedensten Gesetzen <sq>einfach geordnet</sq> werden kann. Nehmen wir zum Beispiel die Menge <m>R</m> aller positiven rationalen Zahlen <m>\frac{p}{q}</m> (wo <m>p</m> und <m>q</m> theilerfremd seien), die grösser als 0 und kleiner als 1 sind, so hat man einmal ihre <sq>natürliche</sq> Rangordnung der Grösse nach. Dann lassen sie sich aber auch etwa so ordnen (und in dieser Ordnung wollen wir die Menge mit <m>R_0</m> bezeichnen), dass von zwei Zahlen <m>\frac{p_1}{q_1}</m> und <m>\frac{p_2}{q_2}</m>, bei denen die Summen <m>p_1 + q_1</m> und <m>p_2 + q_2</m> verschiedene Werthe haben, diejenige Zahl den niedrigeren Rang erhält, für welche die betreffende Summe die kleinere ist, und dass wenn <m>p_1 + q_1 = p_2 + q_2</m>, alsdann die kleinere der beiden rationalen Zahlen die niedrigere sei.
+        </p>
+        <!-- page 497 (PDF 501) -->
+        <p>
+            In dieser Rangordnung hat unsere Menge, da zu einem und demselben Werth von <m>p + q</m> immer nur eine endliche Anzahl von verschiedenen rationalen Zahlen <m>\frac{p}{q}</m> gehört, offenbar die Form
+            <md>
+                R_0 = (r_1, r_2, \cdots, r_\nu, \cdots) = \Bigl(\frac{1}{2}, \frac{1}{3}, \frac{1}{4}, \frac{2}{3}, \frac{1}{5}, \frac{1}{6}, \frac{2}{5}, \frac{3}{4}, \cdots\Bigr),
+            </md>
+            wo
+            <md>
+                r_\nu \prec r_{\nu+1}. \quad\text{—}
+            </md>
+        </p>
+        <p>
+            Stets also, wenn wir von einer <em>einfach geordneten</em> Menge <m>M</m> sprechen, denken wir uns eine <em>bestimmte Rangordnung</em> ihrer Elemente in dem erklärten Sinne zu Grunde gelegt. <mdash/>
+        </p>
+        <p>
+            Es giebt zweifach, dreifach, <m>\nu</m>-fach, <m>\mathfrak{a}</m>-fach geordnete Mengen, von diesen sehen wir aber vorläufig in unserer Untersuchung ab. Daher sei es uns auch erlaubt, im Folgenden den kürzeren Ausdruck <sq>geordnete Menge</sq> zu gebrauchen, während wir die <sq>einfach geordnete Menge</sq> im Sinne haben. <mdash/>
+        </p>
+        <p>
+            Jeder geordneten Menge <m>M</m> kommt ein bestimmter <sq><em>Ordnungstypus</em></sq> oder kürzer ein bestimmter <sq><em>Typus</em></sq> zu, den wir mit
+            <md xml:id="cantor-1895-s7-eq-2">
+                \overline{M} \tag{2}
+            </md>
+            bezeichnen wollen; hierunter verstehen wir <em>den Allgemeinbegriff, welcher sich aus <m>M</m> ergiebt, wenn wir nur von der Beschaffenheit der Elemente <m>m</m> abstrahiren, die Rangordnung unter ihnen aber beibehalten.</em>
+        </p>
+        <p>
+            Darnach ist der Ordnungstypus <m>\overline{M}</m> <em>selbst eine geordnete Menge,</em> deren Elemente <em>lauter Einsen</em> sind, die dieselbe Rangordnung unter einander haben, wie die entsprechenden Elemente von <m>M</m>, aus denen sie durch Abstraction hervorgegangen sind.
+        </p>
+        <p>
+            Zwei geordnete Mengen <m>M</m> und <m>N</m> nennen wir <sq><em>ähnlich</em></sq>, wenn sie sich gegenseitig eindeutig einander so zuordnen lassen, dass wenn <m>m_1</m> und <m>m_2</m> irgend zwei Elemente von <m>M</m>, <m>n_1</m> und <m>n_2</m> die entsprechenden Elemente von <m>N</m> sind, alsdann immer die Rangbeziehung von <m>m_1</m> zu <m>m_2</m> innerhalb <m>M</m> dieselbe ist, wie die von <m>n_1</m> zu <m>n_2</m> innerhalb <m>N</m>. Eine solche Zuordnung ähnlicher Mengen nennen wir eine <sq>Abbildung</sq> derselben auf einander. Dabei entspricht jeder Theilmenge <m>M_1</m> von <m>M</m> (die offenbar auch als geordnete Menge erscheint) eine ihr ähnliche Theilmenge <m>N_1</m> von <m>N</m>.
+        </p>
+        <p>
+            Die Aehnlichkeit zweier geordneten Mengen <m>M</m> und <m>N</m> drücken wir durch die Formel aus:
+            <!-- The sign of similarity is a tilde over a short bar; written \simeq. -->
+            <md xml:id="cantor-1895-s7-eq-3">
+                M \simeq N. \tag{3}
+            </md>
+            <em>Jede geordnete Menge ist sich selbst ähnlich.</em>
+        </p>
+        <p>
+            <em>Sind zwei geordnete Mengen einer dritten ähnlich, so sind sie auch einander ähnlich.</em>
+        </p>
+        <!-- page 498 (PDF 502) -->
+        <p>
+            Eine einfache Ueberlegung zeigt, dass <em>zwei geordnete Mengen dann und nur dann denselben Ordnungstypus haben, wenn sie ähnlich sind, so dass von den beiden Formeln</em>
+            <md xml:id="cantor-1895-s7-eq-4">
+                \overline{M} = \overline{N}, \quad M \simeq N \tag{4}
+            </md>
+            <em>immer die eine eine Folge der andern ist.</em>
+        </p>
+        <p>
+            Abstrahirt man an einem Ordnungstypus <m>\overline{M}</m> auch noch von der Rangordnung der Elemente, so erhält man (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) die Cardinalzahl <m>\overline{\overline{M}}</m> der geordneten Menge <m>M</m>, welche zugleich Cardinalzahl des Ordnungstypus <m>\overline{M}</m> ist.
+        </p>
+        <p>
+            Aus <m>\overline{M} = \overline{N}</m> folgt immer <m>\overline{\overline{M}} = \overline{\overline{N}}</m>, d. h. geordnete Mengen von gleichem Typus haben immer dieselbe Mächtigkeit oder Cardinalzahl; die Aehnlichkeit geordneter Mengen begründet stets ihre Aequivalenz. Hingegen können zwei geordnete Mengen äquivalent sein, ohne ähnlich zu sein.
+        </p>
+        <p>
+            Wir werden zur Bezeichnung der Ordnungstypen die kleinen Buchstaben des griechischen Alphabets gebrauchen.
+        </p>
+        <p>
+            Ist <m>\alpha</m> ein Ordnungstypus, so verstehen wir unter
+            <md xml:id="cantor-1895-s7-eq-5">
+                \overline{\alpha} \tag{5}
+            </md>
+            die zugehörige Cardinalzahl.
+        </p>
+        <p>
+            Die Ordnungstypen endlicher einfach geordneter Mengen bieten kein besonderes Interesse. Denn man überzeugt sich leicht, dass für eine und dieselbe endliche Cardinalzahl <m>\nu</m> alle einfach geordneten Mengen einander ähnlich sind, also einen und denselben Typus haben. Die endlichen einfachen Ordnungstypen sind daher denselben Gesetzen unterworfen wie die endlichen Cardinalzahlen, und es wird erlaubt sein, für sie dieselben Zeichen <m>1, 2, 3, \ldots, \nu, \ldots</m> zu gebrauchen, wenn sie auch begrifflich von den Cardinalzahlen verschieden sind.
+        </p>
+        <p>
+            Ganz anders verhält es sich mit den <em>transfiniten Ordnungstypen;</em> denn zu einer und derselben transfiniten Cardinalzahl giebt es unzählig viele verschiedene Typen einfach geordneter Mengen, die in ihrer Gesammtheit eine besondere <sq><em>Typenclasse</em></sq> constituiren.
+        </p>
+        <p>
+            Jede dieser Typenclassen ist also bestimmt durch die transfinite Cardinalzahl <m>\mathfrak{a}</m>, welche allen einzelnen zur Classe gehörigen Typen gemeinsam ist; wir nennen sie daher kurz Typenclasse <m>[\mathfrak{a}]</m>.
+        </p>
+        <p>
+            Diejenige von ihnen, welche sich uns naturgemäss zuerst darbietet, und deren vollständige Erforschung daher auch das nächste besondere Ziel der transfiniten Mengenlehre sein muss, ist die Typenclasse <m>[\aleph_0]</m>, welche alle Typen mit der kleinsten transfiniten Cardinalzahl <m>\aleph_0</m> umfasst.
+        </p>
+        <p>
+            Wir haben zu unterscheiden von der Cardinalzahl <m>\mathfrak{a}</m>, welche die Typenclasse <m>[\mathfrak{a}]</m> <em>bestimmt</em>, diejenige Cardinalzahl <m>\mathfrak{a}'</m>, welche <em>ihrerseits
+            <!-- page 499 (PDF 503) -->
+            durch die Typenclasse <m>[\mathfrak{a}]</m> bestimmt ist;</em> es ist die Cardinalzahl, welche (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) der Typenclasse <m>[\mathfrak{a}]</m> zukommt, sofern sie eine <em>wohldefinirte Menge</em> darstellt, <em>deren Elemente die sämmtlichen Typen <m>\alpha</m> mit der Cardinalzahl <m>\mathfrak{a}</m> sind.</em> Wir werden sehen, dass <m>\mathfrak{a}'</m> von <m>\mathfrak{a}</m> verschieden und zwar immer grösser als <m>\mathfrak{a}</m> ist. <mdash/>
+        </p>
+        <p>
+            Werden in einer geordneten Menge <m>M</m> alle Rangbeziehungen ihrer Elemente umgekehrt, so dass überall aus dem <sq>niedriger</sq> ein <sq>höher</sq> und aus dem <sq>höher</sq> ein <sq>niedriger</sq> wird, so erhält man wieder eine geordnete Menge, die wir mit
+            <md xml:id="cantor-1895-s7-eq-6">
+                {}^*M \tag{6}
+            </md>
+            bezeichnen und die <sq><em>inverse</em></sq> von <m>M</m> nennen wollen.
+        </p>
+        <p>
+            Den Ordnungstypus von <m>{}^*M</m> bezeichnen wir, wenn <m>\alpha = \overline{M}</m> ist, mit
+            <md xml:id="cantor-1895-s7-eq-7">
+                {}^*\alpha. \tag{7}
+            </md>
+            Es kann vorkommen, dass <m>{}^*\alpha = \alpha</m>, wie z. B. bei den endlichen Typen oder bei dem Typus der Menge <m>R</m> aller rationalen Zahlen, die grösser als 0 und kleiner als 1 sind, in ihrer natürlichen Rangordnung, den wir unter der Bezeichnung <m>\eta</m> untersuchen werden.
+        </p>
+        <p>
+            Wir bemerken ferner, dass zwei ähnliche geordnete Mengen entweder auf eine einzige Weise oder auf mehrere Weisen auf einander abgebildet werden können; im ersten Falle ist der betreffende Typus sich selbst nur auf eine Weise ähnlich, im andern auf mehrere Weisen.
+        </p>
+        <p>
+            So sind nicht nur alle endlichen Typen, sondern die Typen der transfiniten <sq>wohlgeordneten Mengen</sq>, welche uns später beschäftigen werden und die wir transfinite Ordnungszahlen nennen, von der Art, nur eine einzige Abbildung auf sich selbst zuzulassen. Dagegen ist jener Typus <m>\eta</m> sich selbst auf unzählig viele Weisen ähnlich.
+        </p>
+        <p>
+            Wir wollen diesen Unterschied an zwei einfachen Beispielen verdeutlichen.
+        </p>
+        <p>
+            Unter <m>\omega</m> verstehen wir den Typus einer wohlgeordneten Menge
+            <md>
+                (e_1, e_2, \ldots, e_\nu, \ldots),
+            </md>
+            in welcher
+            <md>
+                e_\nu \prec e_{\nu+1}
+            </md>
+            und wo <m>\nu</m> Repräsentant aller endlichen Cardinalzahlen ist.
+        </p>
+        <p>
+            Eine andere wohlgeordnete Menge
+            <md>
+                (f_1, f_2, \ldots, f_\nu, \ldots)
+            </md>
+            mit der Bedingung
+            <md>
+                f_\nu \prec f_{\nu+1}
+            </md>
+            vom nämlichen Typus <m>\omega</m> kann offenbar auf jene nur so <sq>abgebildet</sq> werden, dass <m>e_\nu</m> und <m>f_\nu</m> entsprechende Elemente sind. Denn das dem Range nach niedrigste Element <m>e_1</m> der ersten muss bei der Abbildung dem niedrigsten Element <m>f_1</m> der zweiten, das dem Range nach auf <m>e_1</m> nächstfolgende <m>e_2</m> dem auf <m>f_1</m> nächstfolgenden <m>f_2</m> u. s. w. zugeordnet werden.
+        </p>
+        <!-- page 500 (PDF 504) -->
+        <p>
+            Jede andere gegenseitig eindeutige Zuordnung der beiden äquivalenten Mengen <m>\{e_\nu\}</m> und <m>\{f_\nu\}</m> ist keine <sq>Abbildung</sq> in dem Sinne, wie wir ihn oben für die Typentheorie fixirt haben.
+        </p>
+        <p>
+            Nehmen wir dagegen eine geordnete Menge von der Form
+            <md>
+                \{e_{\nu'}\},
+            </md>
+            wo <m>\nu'</m> Repräsentant aller positiven und negativen endlichen ganzen Zahlen mit Einschluss der 0 ist und wo ebenfalls
+            <md>
+                e_{\nu'} \prec e_{\nu'+1}.
+            </md>
+        </p>
+        <p>
+            Diese Menge hat kein dem Range nach niedrigstes und kein höchstes Element. Ihr Typus ist nach der Summendefinition, die im <xref ref="cantor-1895-s8" text="custom">§ 8</xref> gegeben werden wird, dieser:
+            <md>
+                {}^*\omega + \omega.
+            </md>
+            Er ist sich selbst auf unzählig viele Weisen ähnlich.
+        </p>
+        <p>
+            Denn betrachten wir eine Menge von demselben Typus
+            <md>
+                \{f_{\nu'}\},
+            </md>
+            wo
+            <md>
+                f_{\nu'} \prec f_{\nu'+1},
+            </md>
+            so können die beiden geordneten Mengen so aufeinander abgebildet werden, dass, unter <m>\nu_0'</m> eine bestimmte der Zahlen <m>\nu'</m> verstanden, dem Elemente <m>e_{\nu'}</m> der ersten das Element <m>f_{\nu_0' + \nu'}</m> der zweiten entspricht. Bei der Willkürlichkeit von <m>\nu_0'</m> haben wir also hier unendlich viele Abbildungen.
+        </p>
+        <p>
+            Der hier entwickelte Begriff des <q>Ordnungstypus</q> umfasst, wenn er in gleicher Weise auf <q>mehrfach geordnete Mengen</q> übertragen wird, neben dem in <xref ref="cantor-1895-s1" text="custom">§ 1</xref> eingeführten Begriff der <q>Cardinalzahl oder Mächtigkeit</q>, alles <q>Anzahlmässige</q>, das überhaupt denkbar ist und lässt in diesem Sinne keine weitere Verallgemeinerung zu. Er enthält nichts Willkürliches, sondern ist die naturgemässe Erweiterung des Anzahlbegriffs. <em>Es verdient besonders betont zu werden, dass das Gleichheitskriterium</em> <xref ref="cantor-1895-s7-eq-4" text="custom">(4)</xref> <em>mit absoluter Nothwendigkeit aus dem Begriffe des Ordnungstypus folgt und daher keinerlei Abänderung zulässt.</em> In dem Verkennen dieses Sachverhaltes ist die Hauptursache der schweren Irrthümer zu erblicken, welche sich in dem Werke des Herrn G. Veronese<!-- The name is letter-spaced. --> <q><pubtitle>Grundzüge der Geometrie</pubtitle></q> finden (Deutsch von A. Schepp, Leipzig 1894).
+        </p>
+        <p>
+            Auf pag. 30 wird dort die <q>Anzahl oder Zahl einer geordneten Gruppe</q> ganz in Uebereinstimmung mit dem, was wir <q>Ordnungstypus einer einfach geordneten Menge</q> genannt haben, erklärt. (<pubtitle>Zur Lehre vom Transfiniten</pubtitle>, Halle 1890, pag. 68<ndash/>75, Abdruck aus der <pubtitle>Ztschr. f. Philos. u. philos. Kritik</pubtitle>, vom Jahre 1887).
+        </p>
+        <!-- page 501 (PDF 505) -->
+        <p>
+            Dem Kriterium der Gleichheit vermeint aber Herr V. einen Zusatz geben zu müssen. Er sagt pag. 31: <q>Zahlen, deren Einheiten sich eindeutig und in derselben Ordnung entsprechen <em>und von denen die eine nicht ein Theil der andern oder einem Theil der andern gleich ist</em>, sind gleich.</q><!-- Original: footnote *) on page 501 --><fn xml:id="cantor-1895-fn-veronese">In der italienischen Originalausgabe (pag. 27) lautet diese Stelle wörtlich: <q><foreign xml:lang="it">Numeri le unità dei quali si corrispondono univocamente e nel medesimo ordine, e di cui l'uno non è parte o uguale ad una parte dell' altro, sono uguali.</foreign></q></fn>
+        </p>
+        <p>
+            Diese Definition der Gleichheit enthält einen <em>Cirkel</em> und wird daher zu einem <em>Nonsens</em>.
+        </p>
+        <p>
+            Was heisst denn in seinem Zusatz <q><em>einem Theil der andern nicht gleich</em></q>?
+        </p>
+        <p>
+            Um diese Frage zu beantworten, muss man vor allem wissen, wann zwei Zahlen gleich oder nicht gleich sind. <em>Es setzt also seine Definition der Gleichheit</em> (abgesehen von ihrer Willkürlichkeit) <em>eine Definition der Gleichheit voraus, die wiederum eine Definition der Gleichheit voraussetzt, bei welcher man von neuem wissen muss, was gleich und ungleich ist, u. s. w., u. s. w., in infinitum.</em>
+        </p>
+        <p>
+            Nachdem Herr V. auf solche Weise das unentbehrliche Fundament für die Vergleichung von Zahlen so zu sagen <em>freiwillig preisgegeben</em> hat, darf man sich über die Regellosigkeit nicht wundern, in welcher er des Weiteren mit seinen pseudotransfiniten Zahlen operirt und den letzteren Eigenschaften zuschreibt, die sie aus dem einfachen Grunde nicht besitzen können, weil sie, in der von ihm fingirten Form, selbst keinerlei Existenz, es sei denn auf dem Papiere, haben. Auch wird hiermit die auffallende Aehnlichkeit verständlich, welche seinen Zahlbildungen mit den höchst absurden <q>unendlichen Zahlen</q> Fontenelle's<!-- The name is letter-spaced. --> in dessen <q><pubtitle>Géometrie de L'Infini</pubtitle>, Paris 1727</q><!-- As printed: "Géometrie", with one accent. --> anhaftet.
+        </p>
+        <p>
+            Kürzlich hat auch Herr W. Killing<!-- The name is letter-spaced. --> in dem <q><pubtitle>Index lectionum</pubtitle></q> der Akademie in Münster (für 1895<ndash/>96) seinen Bedenken gegen die Grundlage des Veronese'schen Buches dankenswerthen Ausdruck gegeben.
+        </p>
+    </section>
+
+    <!-- Original: § 8. -->
+    <section xml:id="cantor-1895-s8">
+        <title>Addition und Multiplication von Ordnungstypen</title>
+        <p>
+            Die Vereinigungsmenge <m>(M, N)</m> zweier Mengen <m>M</m> und <m>N</m> lässt sich, wenn die letzteren geordnet sind, selbst als eine geordnete Menge auffassen, in welcher die Rangbeziehungen der Elemente von <m>M</m> unter einander, ebenso die Rangbeziehungen der Elemente von <m>N</m> unter einander dieselben wie in <m>M</m> resp. <m>N</m> geblieben sind, dagegen alle Elemente von <m>M</m> niedrigeren Rang als alle Elemente von <m>N</m> haben. Sind <m>M'</m> und <m>N'</m> zwei andere geordnete Mengen, <m>M \simeq M'</m>, <m>N \simeq N'</m>,
+            <!-- page 502 (PDF 506) -->
+            <!-- A speck stands above the next similarity sign; read as \simeq. -->
+            so ist auch <m>(M, N) \simeq (M', N')</m>; der Ordnungstypus von <m>(M, N)</m> hängt also nur von den Ordnungstypen <m>\overline{M} = \alpha</m>, <m>\overline{N} = \beta</m> ab; wir definiren also:
+            <md xml:id="cantor-1895-s8-eq-1">
+                \alpha + \beta = (\overline{M, N}). \tag{1}
+            </md>
+            In der Summe <m>\alpha + \beta</m> heisst <m>\alpha</m> der <sq><em>Augendus</em></sq>, <m>\beta</m> der <sq><em>Addendus</em></sq>.
+        </p>
+        <p>
+            Für drei beliebige Typen beweist man leicht das associative Gesetz
+            <md xml:id="cantor-1895-s8-eq-2">
+                \alpha + (\beta + \gamma) = (\alpha + \beta) + \gamma. \tag{2}
+            </md>
+            Dagegen ist das commutative Gesetz bei der Addition von Typen im Allgemeinen nicht gültig. Wir sehen dies bereits am folgenden einfachen Beispiel.
+        </p>
+        <p>
+            Ist <m>\omega</m> der im <xref ref="cantor-1895-s7" text="custom">§ 7</xref> bereits erwähnte Typus der wohlgeordneten Menge
+            <md>
+                E = (e_1, e_2, \ldots, e_\nu, \ldots), \quad e_\nu \prec e_{\nu+1}
+            </md>
+            so ist <m>1 + \omega</m> nicht gleich <m>\omega + 1</m>.
+        </p>
+        <p>
+            Denn ist <m>f</m> ein neues Element, so hat man nach <xref ref="cantor-1895-s8-eq-1" text="custom">(1)</xref>
+            <md>
+                <mrow>1 + \omega \amp = (\overline{f, E}),</mrow>
+                <mrow>\omega + 1 \amp = (\overline{E, f}).</mrow>
+            </md>
+        </p>
+        <p>
+            Die Menge
+            <md>
+                (f, E) = (f, e_1, e_2, \ldots, e_\nu, \ldots)
+            </md>
+            ist aber der Menge <m>E</m> ähnlich, folglich
+            <md>
+                1 + \omega = \omega.
+            </md>
+        </p>
+        <p>
+            Dagegen sind die Mengen <m>E</m> und <m>(E, f)</m> nicht ähnlich, weil erstere kein dem Range nach höchstes Glied, letztere aber das höchste Glied <m>f</m> hat. <m>\omega + 1</m> ist also von <m>\omega = 1 + \omega</m> verschieden.
+        </p>
+        <p>
+            Aus zwei geordneten Mengen <m>M</m> und <m>N</m> mit den Typen <m>\alpha</m> und <m>\beta</m> lässt sich eine geordnete Menge <m>S</m> dadurch herstellen, dass in <m>N</m> an Stelle jedes Elementes <m>n</m> eine geordnete Menge <m>M_n</m> substituirt wird, welche denselben Typus <m>\alpha</m> wie <m>M</m> hat, also
+            <md xml:id="cantor-1895-s8-eq-3">
+                \overline{M}_n = \alpha, \tag{3}
+            </md>
+            und dass über die Rangordnung in
+            <md xml:id="cantor-1895-s8-eq-4">
+                S = \{M_n\} \tag{4}
+            </md>
+            folgende Bestimmungen getroffen werden:
+            <ol marker="1)">
+                <li>je zwei Elemente von <m>S</m>, welche einer und derselben Menge <m>M_n</m> angehören, behalten in <m>S</m> dieselbe Rangbeziehung wie in <m>M_n</m>,</li>
+                <li>je zwei Elemente von <m>S</m>, welche zwei verschiedenen Mengen <m>M_{n_1}</m> und <m>M_{n_2}</m> angehören, erhalten in <m>S</m> die Rangbeziehung, welche <m>n_1</m> und <m>n_2</m> in <m>N</m> haben.</li>
+            </ol>
+        </p>
+        <p>
+            Der Ordnungstypus von <m>S</m> hängt, wie leicht zu sehen, nur von den Typen <m>\alpha</m> und <m>\beta</m> ab; wir definiren:
+            <md xml:id="cantor-1895-s8-eq-5">
+                \alpha \cdot \beta = \overline{S}. \tag{5}
+            </md>
+        </p>
+        <!-- page 503 (PDF 507) -->
+        <p>
+            In diesem Producte heisst <m>\alpha</m> der <sq><em>Multiplicandus</em></sq> und <m>\beta</m> der <sq><em>Multiplicator</em></sq>.
+        </p>
+        <p>
+            Unter Zugrundelegung irgend einer <em>Abbildung</em> von <m>M</m> auf <m>M_n</m> sei <m>m_n</m> das dem Elemente <m>m</m> von <m>M</m> entsprechende Element von <m>M_n</m>.
+        </p>
+        <p>
+            Wir können dann auch schreiben
+            <md xml:id="cantor-1895-s8-eq-6">
+                S = \{m_n\}. \tag{6}
+            </md>
+        </p>
+        <p>
+            Nehmen wir eine dritte geordnete Menge <m>P = \{p\}</m> mit dem Ordnungstypus <m>\overline{P} = \gamma</m> hinzu, so ist nach <xref ref="cantor-1895-s8-eq-5" text="custom">(5)</xref>
+            <md>
+                <mrow>\alpha \cdot \beta = \overline{\{m_n\}}, \quad \beta \cdot \gamma = \overline{\{n_p\}}, \quad (\alpha \cdot \beta) \cdot \gamma = \overline{\{(m_n)_p\}},</mrow>
+                <mrow>\alpha \cdot (\beta \cdot \gamma) = \overline{\{m_{(n_p)}\}}.</mrow>
+            </md>
+            Die beiden geordneten Mengen <m>\{(m_n)_p\}</m> und <m>\{m_{(n_p)}\}</m> sind aber ähnlich und werden auf einander abgebildet, indem man ihre Elemente <m>(m_n)_p</m> und <m>m_{(n_p)}</m> als entsprechende ansieht.
+        </p>
+        <p>
+            Es besteht folglich für drei Typen <m>\alpha</m>, <m>\beta</m> und <m>\gamma</m> das <em>associative Gesetz</em>
+            <md xml:id="cantor-1895-s8-eq-7">
+                (\alpha \cdot \beta) \cdot \gamma = \alpha \cdot (\beta \cdot \gamma). \tag{7}
+            </md>
+            Aus <xref ref="cantor-1895-s8-eq-1" text="custom">(1)</xref> und <xref ref="cantor-1895-s8-eq-5" text="custom">(5)</xref> folgt auch leicht das <em>distributive Gesetz</em>
+            <md xml:id="cantor-1895-s8-eq-8">
+                \alpha \cdot (\beta + \gamma) = \alpha \cdot \beta + \alpha \cdot \gamma \tag{8}
+            </md>
+            jedoch nur in dieser Form, wo <em>der zweigliedrige Factor die Rolle des Multiplicators</em> hat.
+        </p>
+        <p>
+            Dagegen hat bei Typen das <em>commutative Gesetz</em> ebensowenig bei der Multiplication wie bei der Addition allgemeine Geltung.
+        </p>
+        <p>
+            <!-- The page prints "2 . ω", "ω . 2" in the text and in the first display, but "ω · 2" in the second display. -->
+            Beispielsweise sind <m>2 \,.\, \omega</m> und <m>\omega \,.\, 2</m> verschiedene Typen; denn nach <xref ref="cantor-1895-s8-eq-5" text="custom">(5)</xref> ist
+            <md>
+                2 \,.\, \omega = \overline{(e_1, f_1;\ e_2, f_2;\ \ldots;\ e_\nu, f_\nu;\ \ldots)} = \omega;
+            </md>
+            dagegen ist
+            <md>
+                \omega \cdot 2 = \overline{(e_1, e_2, \ldots, e_\nu, \ldots;\ f_1, f_2, \ldots, f_\nu, \ldots)}
+            </md>
+            offenbar von <m>\omega</m> verschieden.
+        </p>
+        <p>
+            Vergleicht man die in <xref ref="cantor-1895-s3" text="custom">§ 3</xref> gegebenen Definitionen der Elementaroperationen für Cardinalzahlen mit den hier aufgestellten für Ordnungstypen, so erkennt man leicht, dass die Cardinalzahl der Summe zweier Typen gleich ist der Summe der Cardinalzahlen der einzelnen Typen und dass die Cardinalzahl des Products zweier Typen gleich ist dem Product der Cardinalzahlen der einzelnen Typen.
+        </p>
+        <p>
+            Jede aus den beiden Elementaroperationen hervorgehende Gleichung zwischen Ordnungstypen bleibt also auch richtig, wenn man darin sämmtliche Typen durch ihre Cardinalzahlen ersetzt.
+        </p>
+    </section>
+
+    <!-- page 504 (PDF 508) -->
+    <!-- Original: § 9. -->
+    <section xml:id="cantor-1895-s9">
+        <title>Der Ordnungstypus <m>\eta</m> der Menge <m>R</m> aller rationalen Zahlen, die grösser als 0 und kleiner als 1 sind, in ihrer natürlichen Rangordnung</title>
+        <p>
+            Unter <m>R</m> verstehen wir, wie in <xref ref="cantor-1895-s7" text="custom">§ 7</xref>, das System aller rationalen Zahlen <m>\frac{p}{q}</m> (<m>p</m> und <m>q</m> als theilerfremd gedacht) die <m>\gt 0</m> und <m>\lt 1</m>, <em>in ihrer natürlichen Rangordnung</em>, wo die Grösse der Zahl ihren Rang bestimmt. Den Ordnungstypus von <m>R</m> bezeichnen wir mit <m>\eta</m>:
+            <md xml:id="cantor-1895-s9-eq-1">
+                \eta = \overline{R}. \tag{1}
+            </md>
+            Wir haben aber dort dieselbe Menge auch in eine andere Rangordnung gesetzt, in welcher wir sie <m>R_0</m> nennen, wobei in erster Linie die Grösse von <m>p + q</m>, in zweiter Linie, nämlich bei rationalen Zahlen, für welche <m>p + q</m> denselben Werth hat, die Grösse von <m>\frac{p}{q}</m> selbst den Rang bestimmt. <m>R_0</m> hat die Form einer wohlgeordneten Menge vom Typus <m>\omega</m>:
+            <md>
+                <mrow xml:id="cantor-1895-s9-eq-2">R_0 \amp = (r_1, r_2, \ldots, r_\nu, \ldots), \quad \text{wo} \quad r_\nu \prec r_{\nu+1}, \tag{2}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-3">\overline{R}_0 \amp = \omega. \tag{3}</mrow>
+            </md>
+            <m>R</m> und <m>R_0</m> haben, weil sie sich nur in der Rangordnung der Elemente unterscheiden, dieselbe Cardinalzahl, und da offenbar <m>\overline{\overline{R}}_0 = \aleph_0</m>, so ist auch
+            <md xml:id="cantor-1895-s9-eq-4">
+                \overline{\overline{R}} = \overline{\eta} = \aleph_0. \tag{4}
+            </md>
+            Der Typus <m>\eta</m> gehört also in die Typenclasse <m>[\aleph_0]</m>.
+        </p>
+        <p>
+            Wir bemerken zweitens, dass in <m>R</m> weder ein dem Range nach niedrigstes, noch ein dem Range nach höchstes Element vorkommt.
+        </p>
+        <p>
+            Drittens hat <m>R</m> die Eigenschaft, dass <em>zwischen</em> je zweien seiner Elemente dem Range nach andere liegen; diese Beschaffenheit drücken wir mit den Worten aus: <em><m>R</m> ist <sq>überalldicht</sq></em>.
+        </p>
+        <p>
+            Es soll nun gezeigt werden, dass diese drei Merkmale den Typus <m>\eta</m> von <m>R</m> kennzeichnen, so dass folgender Satz besteht:
+        </p>
+        <!-- Original: unnumbered statement in quotation marks, upright type, page 504 -->
+        <theorem xml:id="cantor-1895-s9-theorem-eta">
+            <statement>
+                <p>
+                    <lq/>Hat man eine einfach geordnete Menge <m>M</m>, welche die drei Bedingungen erfüllt:
+                    <ol marker="1)">
+                        <li><m>\overline{\overline{M}} = \aleph_0</m>.</li>
+                        <li><m>M</m> hat kein dem Range nach niedrigstes und kein höchstes Element.</li>
+                        <li><m>M</m> ist überalldicht,</li>
+                    </ol>
+                    so ist der Ordnungstypus von <m>M</m> gleich <m>\eta</m>:
+                    <md>
+                        \overline{M} = \eta.
+                    </md>
+                    <!-- The closing quotation mark stands at the end of the display in the original. --><rq/>
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Wegen der Bedingung 1) lässt sich <m>M</m> in die Form
+                    <!-- page 505 (PDF 509) -->
+                    einer wohlgeordneten Menge vom Typus <m>\omega</m> bringen; in einer solchen Form zu Grunde gelegt, bezeichnen wir <m>M</m> mit <m>M_0</m> und setzen
+                    <md xml:id="cantor-1895-s9-eq-5">
+                        M_0 = (m_1, m_2, \ldots, m_\nu, \ldots). \tag{5}
+                    </md>
+                    Wir haben nun zu zeigen, dass
+                    <md xml:id="cantor-1895-s9-eq-6">
+                        M \simeq R. \tag{6}
+                    </md>
+                    D. h. es muss bewiesen werden, dass sich <m>M</m> auf <m>R</m> <em>abbilden</em> lässt, so dass das Rangverhältniss je zweier Elemente in <m>M</m> dasselbe ist, wie das Rangverhältniss der beiden entsprechenden Elemente in <m>R</m>.
+                </p>
+                <p>
+                    Das Element <m>r_1</m> in <m>R</m> möge dem Elemente <m>m_1</m> in <m>M</m> zugeordnet werden.
+                </p>
+                <p>
+                    <m>r_2</m> hat eine bestimmte Rangbeziehung zu <m>r_1</m> in <m>R</m>; wegen der Bedingung 2) giebt es unzählig viele Elemente <m>m_\nu</m> von <m>M</m>, welche zu <m>m_1</m> dieselbe Rangbeziehung in <m>M</m> haben, wie <m>r_2</m> zu <m>r_1</m> in <m>R</m>; <em>von ihnen</em> wählen wir dasjenige, welches in <m>M_0</m> den kleinsten Index hat, es sei <m>m_{\iota_2}</m> und ordnen es dem <m>r_2</m> zu.
+                </p>
+                <p>
+                    <m>r_3</m> hat in <m>R</m> bestimmte Rangbeziehungen zu <m>r_1</m> und <m>r_2</m>; wegen der Bedingungen 2) und 3) giebt es unzählig viele Elemente <m>m_\nu</m> von <m>M</m>, welche in <m>M</m> zu <m>m_1</m> und <m>m_{\iota_2}</m> dieselben Rangbeziehungen haben, wie <m>r_3</m> zu <m>r_1</m> und <m>r_2</m> in <m>R</m>; wir wählen dasjenige von ihnen, es sei <m>m_{\iota_3}</m>, welches in <m>M_0</m> den kleinsten Index hat, dieses ordnen wir dem <m>r_3</m> zu.
+                </p>
+                <p>
+                    Nach diesem Gesetze denken wir uns das Zuordnungsverfahren fortgesetzt; sind den <m>\nu</m> Elementen
+                    <md>
+                        r_1, r_2, r_3, \ldots, r_\nu
+                    </md>
+                    von <m>R</m> bestimmte Elemente
+                    <md>
+                        m_1, m_{\iota_2}, m_{\iota_3}, \ldots, m_{\iota_\nu}
+                    </md>
+                    von <m>M</m> als Bilder zugewiesen, welche in <m>M</m> dieselben Rangbeziehungen unter einander haben wie die entsprechenden in <m>R</m>, so werde dem Elemente <m>r_{\nu+1}</m> von <m>R</m> das in <m>M_0</m> mit dem kleinsten Index versehene Element <m>m_{\iota_{\nu+1}}</m> von <m>M</m> als Bild zugewiesen, welches zu
+                    <md>
+                        m_1, m_{\iota_2}, m_{\iota_3}, \ldots, m_{\iota_\nu}
+                    </md>
+                    dieselben Rangbeziehungen in <m>M</m> hat, wie <m>r_{\nu+1}</m> zu <m>r_1, r_2, \ldots, r_\nu</m> in <m>R</m>.
+                </p>
+                <p>
+                    Wir haben auf diese Weise <em>allen</em> Elementen <m>r_\nu</m> von <m>R</m> bestimmte Elemente <m>m_{\iota_\nu}</m> von <m>M</m> als Bilder zugewiesen und die Elemente <m>m_{\iota_\nu}</m> haben in <m>M</m> dieselbe Rangordnung wie die entsprechenden Elemente <m>r_\nu</m> in <m>R</m>.
+                </p>
+                <p>
+                    Es muss aber noch gezeigt werden, dass die Elemente <m>m_{\iota_\nu}</m> <em>alle Elemente <m>m_\nu</m> von <m>M</m></em> umfassen oder, was dasselbe ist, dass die Reihe
+                    <md>
+                        1, \iota_2, \iota_3, \ldots, \iota_\nu, \ldots
+                    </md>
+                    <!-- page 506 (PDF 510) -->
+                    nur eine <em>Permutation</em> der Reihe
+                    <md>
+                        1, 2, 3, \ldots, \nu, \ldots
+                    </md>
+                    ist.
+                </p>
+                <p>
+                    Dies beweisen wir durch eine <em>vollständige Induction</em>, indem wir zeigen, dass <em>wenn</em> die Elemente <m>m_1, m_2, \ldots, m_\nu</m> bei der Abbildung zur Geltung kommen, <em>dasselbe auch bei dem folgenden Elemente <m>m_{\nu+1}</m> der Fall ist.</em>
+                </p>
+                <p>
+                    Sei <m>\lambda</m> so gross, dass unter den Elementen
+                    <md>
+                        m_1, m_{\iota_2}, m_{\iota_3}, \ldots, m_{\iota_\lambda}
+                    </md>
+                    die Elemente
+                    <md>
+                        m_1, m_2, \ldots, m_\nu,
+                    </md>
+                    (welche vorausgesetztermassen zur Abbildung gelangen) vorkommen. Es kann sein, dass sich auch <m>m_{\nu+1}</m> darunter vorfindet; dann kommt <m>m_{\nu+1}</m> bei der Abbildung zur Geltung.
+                </p>
+                <p>
+                    <em>Findet sich aber <m>m_{\nu+1}</m> nicht unter den Elementen</em>
+                    <md>
+                        m_1, m_{\iota_2}, m_{\iota_3}, \ldots, m_{\iota_\lambda},
+                    </md>
+                    so hat <m>m_{\nu+1}</m> zu diesen Elementen innerhalb <m>M</m> eine bestimmte Rangstellung; dieselbe Rangstellung zu <m>r_1, r_2, \ldots, r_\lambda</m> in <m>R</m> haben unzählig viele Elemente von <m>R</m>, unter ihnen sei das in <m>R_0</m> mit dem kleinsten Index versehene <m>r_{\lambda+\sigma}</m>.
+                </p>
+                <p>
+                    Dann hat <m>m_{\nu+1}</m>, wie man sich leicht überzeugt, auch zu
+                    <md>
+                        m_1, m_{\iota_2}, m_{\iota_3}, \ldots, m_{\iota_{\lambda+\sigma-1}}
+                    </md>
+                    dieselbe Rangstellung in <m>M</m>, wie <m>r_{\lambda+\sigma}</m> zu
+                    <md>
+                        r_1, r_2, \ldots, r_{\lambda+\sigma-1}
+                    </md>
+                    in <m>R</m>. Da <m>m_1, m_2, \ldots, m_\nu</m> bereits zur Abbildung gelangt sind, so ist <m>m_{\nu+1}</m> das mit dem kleinsten Index in <m>M_0</m> versehene Element, welches diese Rangstellung zu
+                    <md>
+                        m_1, m_{\iota_2}, \ldots, m_{\iota_{\lambda+\sigma-1}}
+                    </md>
+                    hat. Folglich ist nach unserm Zuordnungsgesetze
+                    <md>
+                        m_{\iota_{\lambda+\sigma}} = m_{\nu+1}.
+                    </md>
+                </p>
+                <p>
+                    Es kommt also auch in diesem Falle das Element <m>m_{\nu+1}</m> bei der Abbildung zur Geltung und zwar ist <m>r_{\lambda+\sigma}</m> das ihm zugeordnete Element von <m>R</m>.
+                </p>
+                <p>
+                    So sehen wir, dass durch unsern Zuordnungsmodus <em>die ganze Menge <m>M</m></em> auf <em>die ganze Menge <m>R</m></em> abgebildet wird; <m>M</m> und <m>R</m> sind ähnliche Mengen, w. z. b. w.
+                </p>
+            </proof>
+        </theorem>
+        <!-- A short horizontal rule separates the proof from what follows. -->
+        <p>
+            Aus dem soeben bewiesenen Satze ergeben sich beispielsweise die folgenden:
+        </p>
+        <!-- page 507 (PDF 511) -->
+        <!-- Original: four unnumbered statements in quotation marks, upright type, page 507; marked as corollaries of the Satz above. -->
+        <corollary xml:id="cantor-1895-s9-corollary-1">
+            <statement>
+                <p>
+                    <q><m>\eta</m> ist der Ordnungstypus der Menge aller negativen und positiven rationalen Zahlen, mit Einschluss der Null, in ihrer natürlichen Rangordnung.</q>
+                </p>
+            </statement>
+        </corollary>
+        <corollary xml:id="cantor-1895-s9-corollary-2">
+            <statement>
+                <p>
+                    <q><m>\eta</m> ist der Ordnungstypus der Menge aller rationalen Zahlen, welche grösser als <m>a</m> und kleiner als <m>b</m> sind, in ihrer natürlichen Rangordnung, wo <m>a</m> und <m>b</m> irgend zwei reelle Zahlen sind, <m>a \lt b</m>.</q>
+                </p>
+            </statement>
+        </corollary>
+        <corollary xml:id="cantor-1895-s9-corollary-3">
+            <statement>
+                <p>
+                    <q><m>\eta</m> ist der Ordnungstypus der Menge aller reellen algebraischen Zahlen in ihrer natürlichen Rangordnung.</q>
+                </p>
+            </statement>
+        </corollary>
+        <corollary xml:id="cantor-1895-s9-corollary-4">
+            <statement>
+                <p>
+                    <q><m>\eta</m> ist der Ordnungstypus der Menge aller reellen algebraischen Zahlen, welche grösser als <m>a</m> und kleiner als <m>b</m> sind, in ihrer natürlichen Rangordnung, wo <m>a</m> und <m>b</m> irgend zwei reelle Zahlen sind, <m>a \lt b</m>.</q>
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Denn alle diese geordneten Mengen erfüllen die drei in unserm Satze für <m>M</m> geforderten Bedingungen (M. v. <pubtitle>Crelle's Journal</pubtitle> Bd. 77, pag. 258<!-- XREF: Crelle's Journal, Band 77, outside this book -->).
+        </p>
+        <p>
+            Betrachten wir ferner nach den in <xref ref="cantor-1895-s8" text="custom">§ 8</xref> gegebenen Definitionen Mengen mit den Typen <m>\eta + \eta</m>, <m>\eta\eta</m>, <m>(1 + \eta)\eta</m>, <m>(\eta + 1)\eta</m>, <m>(1 + \eta + 1)\eta</m> so finden sich auch bei ihnen jene drei Bedingungen erfüllt. Wir haben somit die Sätze:
+            <md>
+                <mrow xml:id="cantor-1895-s9-eq-7">\eta + \eta \amp = \eta, \tag{7}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-8">\eta\eta \amp = \eta, \tag{8}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-9">(1 + \eta)\eta \amp = \eta, \tag{9}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-10">(\eta + 1)\eta \amp = \eta, \tag{10}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-11">(1 + \eta + 1)\eta \amp = \eta. \tag{11}</mrow>
+            </md>
+            Die wiederholte Anwendung von <xref ref="cantor-1895-s9-eq-7" text="custom">(7)</xref> und <xref ref="cantor-1895-s9-eq-8" text="custom">(8)</xref> giebt für jede endliche Zahl <m>\nu</m>:
+            <md>
+                <mrow xml:id="cantor-1895-s9-eq-12">\eta \cdot \nu \amp = \eta, \tag{12}</mrow>
+                <mrow xml:id="cantor-1895-s9-eq-13">\eta^\nu \amp = \eta. \tag{13}</mrow>
+            </md>
+            Dagegen sind, wie man leicht sieht, für <m>\nu \gt 1</m>, die Typen <m>1 + \eta</m>, <m>\eta + 1</m>, <m>\nu \cdot \eta</m>, <m>1 + \eta + 1</m> sowohl unter sich, wie auch von <m>\eta</m> verschieden. Andrerseits ist
+            <md xml:id="cantor-1895-s9-eq-14">
+                \eta + 1 + \eta = \eta, \tag{14}
+            </md>
+            dagegen <m>\eta + \nu + \eta</m> für <m>\nu \gt 1</m> von <m>\eta</m> verschieden.
+        </p>
+        <p>
+            Endlich verdient hervorgehoben zu werden, dass
+            <md xml:id="cantor-1895-s9-eq-15">
+                {}^*\eta = \eta. \tag{15}
+            </md>
+        </p>
+    </section>
+    <!-- page 508 (PDF 512) -->
+    <!-- Original: § 10. -->
+    <section xml:id="cantor-1895-s10">
+        <title>Die in einer transfiniten geordneten Menge enthaltenen Fundamentalreihen</title>
+        <p>
+            Legen wir irgend eine einfach geordnete transfinite Menge <m>M</m> zu Grunde. Jede Theilmenge von <m>M</m> ist selbst eine geordnete Menge. Für das Studium des Typus <m>\overline{M}</m> scheinen diejenigen Theilmengen von <m>M</m>, denen die Typen <m>\omega</m> und <m>{}^*\omega</m> zukommen, besonders werthvoll zu sein; wir nennen sie <sq><em>in <m>M</m> enthaltene Fundamentalreihen erster Ordnung</em></sq> und zwar die ersteren (vom Typus <m>\omega</m>) <sq><em>steigende</em></sq>, die anderen (vom Typus <m>{}^*\omega</m>) <sq><em>fallende</em></sq>.
+        </p>
+        <p>
+            Da wir uns auf die Betrachtung von Fundamentalreihen <em>erster Ordnung</em> beschränken (in späteren Untersuchungen werden auch solche <em>höherer Ordnung</em> zur Geltung kommen), so wollen wir sie hier einfach <sq><em>Fundamentalreihen</em></sq> nennen.
+        </p>
+        <p>
+            Eine <sq>steigende Fundamentalreihe</sq> hat also die Form
+            <md xml:id="cantor-1895-s10-eq-1">
+                \{a_\nu\}, \quad \text{wo} \quad a_\nu \prec a_{\nu+1}, \tag{1}
+            </md>
+            eine <sq>fallende Fundamentalreihe</sq> ist von der Form
+            <md xml:id="cantor-1895-s10-eq-2">
+                \{b_\nu\}, \quad \text{wo} \quad b_\nu \succ b_{\nu+1}. \tag{2}
+            </md>
+            <m>\nu</m> hat überall in unseren Betrachtungen (sowie auch <m>\varkappa</m>, <m>\lambda</m>, <m>\mu</m>) die Bedeutung einer beliebigen endlichen Cardinalzahl oder auch eines endlichen Typus resp. einer endlichen Ordnungszahl.
+        </p>
+        <p>
+            Zwei in <m>M</m> enthaltene steigende Fundamentalreihen <m>\{a_\nu\}</m> und <m>\{a'_\nu\}</m> nennen wir <sq><em>zusammengehörig</em></sq>, in Zeichen
+            <md xml:id="cantor-1895-s10-eq-3">
+                \{a_\nu\} \parallel \{a'_\nu\}, \tag{3}
+            </md>
+            wenn sowohl zu jedem Elemente <m>a_\nu</m> Elemente <m>a'_\lambda</m> existiren, so dass
+            <md>
+                a_\nu \prec a'_\lambda,
+            </md>
+            wie auch zu jedem Elemente <m>a'_\nu</m> Elemente <m>a_\mu</m> vorhanden sind, so dass
+            <md>
+                a'_\nu \prec a_\mu.
+            </md>
+        </p>
+        <p>
+            Zwei in <m>M</m> enthaltene fallende Fundamentalreihen <m>\{b_\nu\}</m> und <m>\{b'_\nu\}</m> heissen <sq><em>zusammengehörig</em></sq>, in Zeichen
+            <md xml:id="cantor-1895-s10-eq-4">
+                \{b_\nu\} \parallel \{b'_\nu\}, \tag{4}
+            </md>
+            wenn zu jedem Elemente <m>b_\nu</m> Elemente <m>b'_\lambda</m> vorhanden sind, so dass
+            <md>
+                b_\nu \succ b'_\lambda,
+            </md>
+            und zu jedem Elemente <m>b'_\nu</m> Elemente <m>b_\mu</m> existiren, so dass
+            <md>
+                b'_\nu \succ b_\mu.
+            </md>
+        </p>
+        <p>
+            Eine steigende Fundamentalreihe <m>\{a_\nu\}</m> und eine fallende <m>\{b_\nu\}</m> nennen wir dann <sq><em>zusammengehörig</em></sq>, in Zeichen
+            <!-- page 509 (PDF 513) -->
+            <md xml:id="cantor-1895-s10-eq-5">
+                \{a_\nu\} \parallel \{b_\nu\}, \tag{5}
+            </md>
+            wenn 1) für alle <m>\nu</m> und <m>\mu</m>
+            <md>
+                a_\nu \prec b_\mu
+            </md>
+            und 2) in <m>M</m> <em>höchstens ein</em> Element <m>m_0</m> (also entweder nur eines oder gar kein solches) existirt, so dass für alle <m>\nu</m>
+            <md>
+                a_\nu \prec m_0 \prec b_\nu.
+            </md>
+        </p>
+        <p>
+            Es bestehen dann die Sätze:
+        </p>
+        <!-- Original: A. -->
+        <theorem xml:id="cantor-1895-s10-theorem-a">
+            <title>A</title>
+            <statement>
+                <p>
+                    <q>Sind zwei Fundamentalreihen zusammengehörig mit einer dritten, so sind sie auch unter einander zusammengehörig.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: B. -->
+        <theorem xml:id="cantor-1895-s10-theorem-b">
+            <title>B</title>
+            <statement>
+                <p>
+                    <q>Zwei gleichgerichtete Fundamentalreihen, von denen die eine Theilmenge der andern ist, sind stets zusammengehörig.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Existirt in <m>M</m> ein Element <m>m_0</m>, welches zu der steigenden Fundamentalreihe <m>\{a_\nu\}</m> eine solche Stellung hat, dass
+        </p>
+        <p>
+            1) für jedes <m>\nu</m>
+            <md>
+                a_\nu \prec m_0,
+            </md>
+        </p>
+        <p>
+            <!-- The page prints the double-barred sign ≧ here and below; written \geq. -->
+            2) für jedes Element <m>m</m> von <m>M</m> das <m>\prec m_0</m>, eine gewisse Zahl <m>\nu_0</m> existirt, so dass
+            <md>
+                a_\nu \succ m, \quad \text{für} \quad \nu \geq \nu_0,
+            </md>
+            so wollen wir <m>m_0</m> <sq><em>Grenzelement von <m>\{a_\nu\}</m> in <m>M</m></em></sq> und zugleich ein <sq><em>Hauptelement von <m>M</m></em></sq> nennen.
+        </p>
+        <p>
+            Ebenso nennen wir auch <m>m_0</m> ein <sq><em>Hauptelement von <m>M</m></em></sq> und zugleich <sq><em>Grenzelement von <m>\{b_\nu\}</m> in <m>M</m></em></sq>, wenn die Bedingungen erfüllt sind:
+        </p>
+        <p>
+            1) für jedes <m>\nu</m>
+            <md>
+                b_\nu \succ m_0,
+            </md>
+        </p>
+        <p>
+            2) für jedes Element <m>m</m> von <m>M</m>, das <m>\succ m_0</m>, existirt eine gewisse Zahl <m>\nu_0</m>, so dass
+            <md>
+                b_\nu \prec m, \quad \text{für} \quad \nu \geq \nu_0.
+            </md>
+        </p>
+        <p>
+            Eine Fundamentalreihe kann <em>nie mehr als ein</em> Grenzelement in <m>M</m> haben; <m>M</m> aber hat im Allgemeinen viele Hauptelemente.
+        </p>
+        <p>
+            Man überzeugt sich von der Wahrheit folgender Sätze:
+        </p>
+        <!-- Original: C. -->
+        <theorem xml:id="cantor-1895-s10-theorem-c">
+            <title>C</title>
+            <statement>
+                <p>
+                    <q>Hat eine Fundamentalreihe ein Grenzelement in <m>M</m>, so haben alle mit ihr zusammengehörigen Fundamentalreihen dasselbe Grenzelement in <m>M</m>.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: D. -->
+        <theorem xml:id="cantor-1895-s10-theorem-d">
+            <title>D</title>
+            <statement>
+                <p>
+                    <q>Haben zwei Fundamentalreihen (gleichgerichtete oder verschiedengerichtete) ein und dasselbe Grenzelement in <m>M</m>, so sind sie zusammengehörig.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sind <m>M</m> und <m>M'</m> zwei ähnliche geordnete Mengen, so dass
+            <md xml:id="cantor-1895-s10-eq-6">
+                \overline{M} = \overline{M'}, \tag{6}
+            </md>
+            und legt man <em>irgend eine Abbildung</em> der beiden Mengen zu Grunde, so gelten, wie man leicht sieht, folgende Sätze:
+        </p>
+        <!-- page 510 (PDF 514) -->
+        <!-- Original: E. -->
+        <theorem xml:id="cantor-1895-s10-theorem-e">
+            <title>E</title>
+            <statement>
+                <p>
+                    <q>Jeder Fundamentalreihe in <m>M</m> entspricht als Bild eine Fundamentalreihe in <m>M'</m> und umgekehrt; jeder steigenden eine steigende, jeder fallenden eine fallende; zusammengehörigen Fundamentalreihen in <m>M</m> entsprechen als Bilder zusammengehörige Fundamentalreihen in <m>M'</m> und umgekehrt.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: F. -->
+        <theorem xml:id="cantor-1895-s10-theorem-f">
+            <title>F</title>
+            <statement>
+                <p>
+                    <q>Gehört zu einer Fundamentalreihe in <m>M</m> ein Grenzelement in <m>M</m>, so gehört auch zu der entsprechenden Fundamentalreihe in <m>M'</m> ein Grenzelement in <m>M'</m> und umgekehrt; und diese beiden Grenzelemente sind Bilder von einander bei der Abbildung.</q>
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: G. -->
+        <theorem xml:id="cantor-1895-s10-theorem-g">
+            <title>G</title>
+            <statement>
+                <p>
+                    <q>Den Hauptelementen von <m>M</m> entsprechen als Bilder Hauptelemente von <m>M'</m> und umgekehrt.</q>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- The quotation opens with a single mark and closes with a double one ("Menge.“"); set as single quotes. -->
+            Besteht eine Menge <m>M</m> aus lauter Hauptelementen, so dass jedes ihrer Elemente ein Hauptelement ist, so nennen wir sie eine <sq><em>insichdichte Menge.</em></sq>
+        </p>
+        <p>
+            Giebt es zu jeder Fundamentalreihe in <m>M</m> ein Grenzelement in <m>M</m>, so nennen wir <m>M</m> eine <sq><em>abgeschlossene Menge</em></sq>.
+        </p>
+        <p>
+            Eine Menge, die sowohl <sq>insichdicht</sq>, wie auch <sq>abgeschlossen</sq> ist, heisse eine <sq><em>perfecte Menge</em></sq>.
+        </p>
+        <p>
+            Hat eine Menge eins von diesen drei Prädicaten, so kommt dasselbe Prädicat auch jeder ähnlichen Menge zu; es lassen sich dieselben Prädicate daher auch den entsprechenden Ordnungstypen zuschreiben, und es giebt somit <sq><em>insichdichte Typen</em></sq>, <sq><em>abgeschlossene Typen</em></sq>, <sq><em>perfecte Typen</em></sq>, desgleichen auch <sq><em>überalldichte Typen</em></sq> (<xref ref="cantor-1895-s9" text="custom">§ 9</xref>).
+        </p>
+        <p>
+            So ist z. B. <m>\eta</m> ein <sq>insichdichter</sq> Typus; wie in <xref ref="cantor-1895-s9" text="custom">§ 9</xref> gezeigt, ist er auch <sq>überalldicht</sq>, aber nicht <sq>abgeschlossen</sq>.
+        </p>
+        <p>
+            <m>\omega</m> und <m>{}^*\omega</m> haben keine Hauptelemente (Haupteinsen); dagegen haben <m>\omega + \nu</m> und <m>\nu + {}^*\omega</m> je ein Hauptelement und sind <sq>abgeschlossene</sq> Typen.
+        </p>
+        <p>
+            Der Typus <m>\omega \cdot 3</m> hat zwei Hauptelemente, ist aber nicht <sq>abgeschlossen</sq>; der Typus <m>\omega \cdot 3 + \nu</m> hat drei Hauptelemente und ist <sq>abgeschlossen</sq>.
+        </p>
+    </section>
+
+    <!-- Original: § 11. -->
+    <section xml:id="cantor-1895-s11">
+        <title>Der Ordnungstypus <m>\theta</m> des Linearcontinuums <m>X</m></title>
+        <p>
+            <!-- The page prints the double-barred signs ≧ and ≦; written \geq, \leq. -->
+            Wir wenden uns zur Untersuchung des Ordnungstypus der Menge <m>X = \{x\}</m> aller reellen Zahlen <m>x</m>, die <m>\geq 0</m> und <m>\leq 1</m> sind, in ihrer natürlichen Rangordnung, so dass bei zwei beliebigen Elementen <m>x</m> und <m>x'</m> derselben
+            <md xml:id="cantor-1895-s11-eq-1">
+                x \prec x', \quad \text{falls} \quad x \lt x'. \tag{1}
+            </md>
+            Die Bezeichnung dieses Typus sei
+            <!-- As printed: this display is also labelled (1); the next label on the page is (2). -->
+            <md xml:id="cantor-1895-s11-eq-1-second">
+                \overline{X} = \theta. \tag{1}
+            </md>
+        </p>
+        <!-- page 511 (PDF 515) -->
+        <p>
+            Aus den Elementen der rationalen und irrationalen Zahlenlehre weiss man, dass jede Fundamentalreihe <m>\{x_\nu\}</m> in <m>X</m> ein Grenzelement <m>x_0</m> in <m>X</m> hat, und dass auch umgekehrt jedes Element <m>x</m> von <m>X</m> Grenzelement von zusammengehörigen Fundamentalreihen in <m>X</m> ist. Somit ist <m>X</m> eine <sq><em>perfecte Menge</em></sq>, <m>\theta</m> ein <sq><em>perfecter Typus</em></sq>.
+        </p>
+        <p>
+            Damit ist <m>\theta</m> aber noch nicht ausreichend charakterisirt, wir haben vielmehr noch folgende Eigenschaft von <m>X</m> ins Auge zu fassen:
+        </p>
+        <p>
+            <m>X</m> <em>enthält</em> die in <xref ref="cantor-1895-s9" text="custom">§ 9</xref> untersuchte Menge <m>R</m> vom Ordnungstypus <m>\eta</m> als Theilmenge und zwar <em>im Besondern so, dass zwischen je zwei beliebigen Elementen</em> <m>x_0</m> und <m>x_1</m> von <m>X</m> Elemente von <m>R</m> dem Range nach liegen.
+        </p>
+        <p>
+            Es soll nun gezeigt werden, dass <em>diese Merkmale zusammengenommen</em> in erschöpfender Weise den Ordnungstypus <m>\theta</m> des Linearcontinuums <m>X</m> kennzeichnen, so dass der Satz gilt:
+        </p>
+        <!-- Original: unnumbered statement in quotation marks, italic, page 511 -->
+        <theorem xml:id="cantor-1895-s11-theorem-theta">
+            <statement>
+                <p>
+                    <q>Hat eine geordnete Menge <m>M</m> ein solches Gepräge, dass sie 1) <sq>perfect</sq> ist, 2) in ihr eine Menge <m>S</m> mit der Cardinalzahl <m>\overline{\overline{S}} = \aleph_0</m> enthalten ist, welche zu <m>M</m> in der Beziehung steht, dass zwischen je zwei beliebigen Elementen <m>m_0</m> und <m>m_1</m> von <m>M</m> Elemente von <m>S</m> dem Range nach liegen, so ist <m>\overline{M} = \theta</m>.</q>
+                </p>
+            </statement>
+            <!-- Original: "Beweis." (spaced) -->
+            <proof>
+                <p>
+                    Sollte <m>S</m> ein niedrigstes oder ein höchstes Element haben, so würden sie wegen 2) auch denselben Charakter als Elemente von <m>M</m> tragen; wir könnten sie alsdann von <m>S</m> entfernen, ohne dass diese Menge dadurch die in 2) ausgedrückte Beziehung zu <m>M</m> verliert.
+                </p>
+                <p>
+                    Wir setzen daher <m>S</m> von vornherein ohne niedrigstes und höchstes Element voraus; <m>S</m> hat alsdann nach <xref ref="cantor-1895-s9" text="custom">§ 9</xref> den Ordnungstypus <m>\eta</m>.
+                </p>
+                <p>
+                    Denn da <m>S</m> ein Theil von <m>M</m> ist, so müssen nach 2) zwischen je zwei beliebigen Elementen <m>s_0</m> und <m>s_1</m> von <m>S</m> dem Range nach andere Elemente von <m>S</m> liegen. Ausserdem haben wir nach 2) <m>\overline{\overline{S}} = \aleph_0</m>.
+                </p>
+                <p>
+                    Die beiden Mengen <m>S</m> und <m>R</m> sind daher einander <sq><em>ähnlich</em></sq>,
+                    <md xml:id="cantor-1895-s11-eq-2">
+                        S \simeq R. \tag{2}
+                    </md>
+                    Wir denken uns irgend eine <sq><em>Abbildung</em></sq> von <m>R</m> auf <m>S</m> zu Grunde gelegt und behaupten, dass dieselbe zugleich eine bestimmte <sq><em>Abbildung</em></sq> von <m>X</m> auf <m>M</m> ergiebt, und zwar in folgender Weise:
+                </p>
+                <p>
+                    Alle Elemente von <m>X</m>, die gleichzeitig der Menge <m>R</m> angehören, mögen als Bilder denjenigen Elementen von <m>M</m> entsprechen, welche zugleich Elemente von <m>S</m> sind und bei der vorausgesetzten Abbildung von <m>R</m> auf <m>S</m> jenen Elementen von <m>R</m> entsprechen.
+                </p>
+                <p>
+                    Ist aber <m>x_0</m> ein nicht zu <m>R</m> gehöriges Element von <m>X</m>, so lässt sich dasselbe als Grenzelement einer in <m>X</m> enthaltenen Fundamentalreihe <m>\{x_\nu\}</m> ansehen, welche durch eine in <m>R</m> enthaltene mit ihr zusammengehörige Fundamentalreihe <m>\{r_{\varkappa_\nu}\}</m> ersetzt werden kann. Der
+                    <!-- page 512 (PDF 516) -->
+                    letzteren entspricht als Bild eine Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m> in <m>S</m> und <m>M</m>, welche wegen 1) von einem Elemente <m>m_0</m> in <m>M</m> begrenzt wird, das nicht zu <m>S</m> gehört. (<xref ref="cantor-1895-s10-theorem-f" text="custom">F</xref>, <xref ref="cantor-1895-s10" text="custom">§ 10</xref>). Dieses Element <m>m_0</m> in <m>M</m> (welches dasselbe bleibt, wenn an Stelle der Fundamentalreihen <m>\{x_\nu\}</m> und <m>\{r_{\varkappa_\nu}\}</m> andere von demselben Elemente <m>x_0</m> in <m>X</m> begrenzte gedacht werden, [<xref ref="cantor-1895-s10-theorem-e" text="custom">E</xref>, <xref ref="cantor-1895-s10-theorem-c" text="custom">C</xref>, <xref ref="cantor-1895-s10-theorem-d" text="custom">D</xref>, <xref ref="cantor-1895-s10" text="custom">§ 10</xref>]) gelte als Bild von <m>x_0</m> in <m>X</m>. Umgekehrt gehört zu jedem Elemente <m>m_0</m> von <m>M</m>, welches nicht in <m>S</m> vorkommt, ein ganz bestimmtes Element <m>x_0</m> von <m>X</m>, welches nicht zu <m>R</m> gehört und von welchem <m>m_0</m> das Bild ist.
+                </p>
+                <p>
+                    Auf diese Weise ist zwischen <m>X</m> und <m>M</m> eine gegenseitig eindeutige Beziehung hergestellt, von der zu zeigen ist, dass sie eine <sq>Abbildung</sq> dieser Mengen begründet.
+                </p>
+                <p>
+                    Dies steht von vornherein für diejenigen Elemente von <m>X</m> und <m>M</m> fest, welche gleichzeitig den Mengen <m>R</m> resp. <m>S</m> angehören.
+                </p>
+                <p>
+                    Vergleichen wir ein Element <m>r</m> von <m>R</m> mit einem nicht zu <m>R</m> gehörigen Elemente <m>x_0</m> von <m>X</m>; die zugehörigen Elemente von <m>M</m> seien <m>s</m> und <m>m_0</m>.
+                </p>
+                <p>
+                    <!-- Signs as printed: straight < > between real numbers (r, x_0), curved ≺ ≻ between elements of M. -->
+                    Ist <m>r \lt x_0</m>, so giebt es eine steigende Fundamentalreihe <m>\{r_{\varkappa_\nu}\}</m>, welche von <m>x_0</m> begrenzt wird, und es ist von einem gewissen <m>\nu_0</m> an
+                    <md>
+                        r \lt r_{\varkappa_\nu} \quad \text{für} \quad \nu \geq \nu_0.
+                    </md>
+                    <!-- As printed: "welch ein M" (for "welche in M"). -->
+                    Das Bild von <m>\{r_{\varkappa_\nu}\}</m> in <m>M</m> ist eine steigende Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m>, welch ein <m>M</m> von <m>m_0</m> begrenzt wird, und man hat (<xref ref="cantor-1895-s10" text="custom">§ 10</xref>) erstens <m>s_{\lambda_\nu} \prec m_0</m> für jedes <m>\nu</m> und andrerseits <m>s \prec s_{\lambda_\nu}</m>, für <m>\nu \geq \nu_0</m>, daher (<xref ref="cantor-1895-s7" text="custom">§ 7</xref>) <m>s \prec m_0</m>.
+                </p>
+                <p>
+                    Ist <m>r \gt x_0</m>, so schliesst man ähnlich, dass <m>s \succ m_0</m>.
+                </p>
+                <p>
+                    Betrachten wir endlich zwei nicht zu <m>R</m> gehörige Elemente <m>x_0</m> und <m>x_0'</m> und die ihnen in <m>M</m> entsprechenden Elemente <m>m_0</m> und <m>m_0'</m>, so zeigt man durch eine analoge Betrachtung, dass wenn <m>x_0 \lt x_0'</m>, alsdann <m>m_0 \prec m_0'</m>.
+                </p>
+                <p>
+                    Damit wäre der Beweis der Aehnlichkeit von <m>X</m> und <m>M</m> erbracht, und es ist daher
+                    <md>
+                        \overline{M} = \theta.
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+        <!-- Place and date, with "Halle" letter-spaced. -->
+        <p>
+            Halle, März 1895.
+        </p>
+    </section>
 </chapter>
