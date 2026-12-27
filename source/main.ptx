@@ -12,6 +12,8 @@
             \newcommand{\kzpp}[1]{(\!(#1)\!)}
             \newcommand{\kzo}[1]{\overset{0}{#1}}
             \newcommand{\barint}{\mathop{\overline{\int}}\nolimits}
+            \newcommand{\subsumed}{\mathrel{\isinE}}
+            \newcommand{\relsum}{\mathbin{\jmath\mkern-7mu{\scriptscriptstyle -}\mkern1mu}}
         </macros>
     </docinfo>
 
