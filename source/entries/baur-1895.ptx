@@ -806,7 +806,7 @@
             </md>
             so erhält man für <m>\Omega</m> eine neue Grundgleichung
             <md>
-                <mrow xml:id="baur-1895-eq-1-1">F_1(y_1, x_1) = y_1^3 + f_{21}(x_1)\,y_1 + f_{31}(x_1) = 0 \tag{1_1}</mrow>
+                <mrow xml:id="baur-1895-eq-1-1">F_1(y_1, x_1) = y_1^3 + f_{21}(x_1)\,y_1 + f_{31}(x_1) = 0 \tag{$1_1$}</mrow>
             </md>
             und es hat <m>y_1</m> in Bezug auf <m>x_1</m> ebenfalls den Exponenten <m>r_2</m>,<fn xml:id="baur-1895-fn-8">Darin ist die Thatsache enthalten: Ist <m>y</m> eine ganze Function von <m>x</m> mit dem Exponenten <m>r_2</m> und setzt man <m>x = \frac{x_1}{1 - c_1x_1}</m>, so ist <m>y_1 = y(1 - c_1x_1)^{r_2}</m> eine ganze Function von <m>x_1</m> und <m>r_2</m> die niedrigste ganze Zahl, für welche dies statt<!-- the footnote continues at the foot of page 50 (PDF 54) -->findet. Weiter ist der Exponent von <m>y_1</m> in Bezug auf <m>x_1</m> gleich dem von <m>y</m> in Bezug auf <m>x</m>. Dies ergiebt sich direct nach Ausführung der Substitution aus der Grundgleichung. Das oben auseinandergesetzte Verfahren dürfte sich aber für die Praxis am Besten eignen.</fn> während jetzt <m>\bar{D}(\bar{y}_1)</m> nicht mehr durch <m>\bar{x}_1</m> theilbar ist.
         </p>
@@ -831,7 +831,7 @@
             die beiden Gleichungen
             <md>
                 <mrow>\bar{y}_2^3 + \bar{f}_{22}(\bar{x}_2)\,\bar{y}_2 + \bar{f}_{32}(\bar{x}_2) \amp = 0,</mrow>
-                <mrow xml:id="baur-1895-eq-1-1p">y_2^3 + f_{22}(x_2)\,y_2 + f_{32}(x_2) \amp = 0 \tag{1_1'}</mrow>
+                <mrow xml:id="baur-1895-eq-1-1p">y_2^3 + f_{22}(x_2)\,y_2 + f_{32}(x_2) \amp = 0 \tag{$1_1'$}</mrow>
             </md>
             herleiten, wo jetzt wiederum das entsprechende <m>\bar{D}(\bar{y}_2)</m> nicht durch <m>\bar{x}_2</m> theilbar, der <em>Exponent von <m>y_2</m></em> in Bezug auf <m>x_2</m> aber gleich <m>r'</m> und mithin <em>kleiner wie</em> <m>r_2</m> ist. Nunmehr wird <xref ref="baur-1895-eq-1-1p" text="custom">(<m>1_1'</m>)</xref> als Grundgleichung für <m>\Omega</m> angenommen. Bildet man nun wiederum zu <m>1</m>, <m>y_2</m> als 3te<!-- printed with "te" superscript --> Basisfunction das zugehörige <m>\lambda_2 = y_2'</m>, so schlägt man, falls der Exponent <m>r''</m> der dritten Basisfunction <m>y_2'</m> wieder kleiner als der der zweiten Basisfunction <m>y_2</m> d. i. kleiner als <m>r'</m> sein sollte, wiederum dasselbe Verfahren ein. Man kommt so zu immer neuen Grundgleichungen. Da sich aber hierbei der Exponent der zweiten Basisfunction fortwährend erniedrigt, so kommt man jedenfalls nach einer endlichen Anzahl von Wiederholungen zu einer solchen Basis <m>1</m>, <m>y_\nu</m>, <m>y_\nu'</m> für das System <m>\mathfrak{o}_\nu</m> der ganzen Functionen von <m>x_\nu</m>, bei der der Exponent der dritten Basisfunction <m>y_\nu'</m> in Bezug auf die Variable <m>x_\nu</m> nicht kleiner ist wie der der zweiten Basisfunction <m>y_\nu</m>, während gleichzeitig das entsprechende <m>\bar{D}(\bar{y}_\nu)</m> den Factor <m>\bar{x}_\nu</m> nicht enthält. Dabei ist <m>x_\nu</m> eine gebrochene lineare Function von <m>x</m>,
             <!-- page 51 (PDF 55) -->
