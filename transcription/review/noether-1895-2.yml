@@ -1,0 +1,10 @@
+entry: noether-1895-2
+decisions:
+  - pdf_page: 560
+    where: "§ 6, closing dateline"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page letter-spaces 'Erlangen' in the dateline; the entry's notation comment sets gesperrt words as em, so the place is now <em>Erlangen</em>."
+summary: "The single finding was confirmed on the scan and fixed: the letter-spaced place in the closing dateline is now em, following the entry's own rule. No other changes."
