@@ -1,0 +1,10 @@
+entry: runge-1895
+decisions:
+  - pdf_page: 180
+    where: "Sideways table, left half (Dem Tangententrapez entsprechend), last two rows"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: structure
+    note: "The heavy rule runs across the whole table between the 11/20 row and the row 0.4 | 1.0854 | 0.4175, level with the rule under 0.0674 / 0.2188 in the right half. No rule is printed under the last row. The heavy rule now sits under the 11/20 row, and the final row has none."
+summary: "One finding, confirmed on the scan and fixed: the heavy rule in the left half of the sideways table on PDF 180 was one row too low."
