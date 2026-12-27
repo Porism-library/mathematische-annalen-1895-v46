@@ -1,8 +1,695 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="enriques-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="enriques-1895" xml:lang="it-IT" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sui sistemi lineari di superficie algebriche ad intersezioni variabili iperellittiche</title>
+    <!-- Byline as printed: "Nota di Federigo Enriques a Bologna.*)"; the footnote *) on the byline is hung on the first words of no. 1, since an author element holds no footnote. -->
     <author>Federigo Enriques</author>
-    <p>
-        Not yet transcribed (printed pages 179-199).
-    </p>
+
+    <introduction>
+        <!-- page 179 (PDF 183) -->
+        <!-- Original: 1.  Nos. 1-3 stand before § I; an introduction holds no paragraphs element, so each number is kept as text at the head of its first paragraph. -->
+            <p xml:id="enriques-1895-nr-1">
+                1. Lo studio<!-- Original: footnote *) on the byline "Nota di Federigo Enriques a Bologna.*)", page 179 --><fn xml:id="enriques-1895-fn-rifacimento">Questo lavoro è un rifacimento di tre note inserite nei <pubtitle>Rendiconti dell'Accademia dei Lincei</pubtitle><!-- Printed "del" at a line end and "l' Accademia" on the next line, with no hyphen. --> (Decembre 93. Maggio-Giugno 94) con aggiunte tratte anche da recenti lavori del sigr Castelnuovo.</fn> dei sistemi lineari di curve piane ha richiamato molte volte l'attenzione dei geometri; a questo infatti si collegano importanti teorie come la teoria delle trasformazioni cremoniane e dei loro gruppi, quella delle superficie razionali, delle involuzioni ecc.
+            </p>
+            <p>
+                Appunto dall'uso delle trasformazioni cremoniane e dalla loro decomponibilità in fattori quadratici viene caratterizzata una serie di ricerche inaugurate con un noto procedimento del sigr Noether, e proseguite dai sigi Bertini, Guccia, Jung, Martinetti,<!-- Original: footnote **) on page 179 --><fn xml:id="enriques-1895-fn-noether-bertini">Noether, <articletitle>Zur Theorie der eindeutigen Ebenentransformationen</articletitle> (<pubtitle>Math. Ann.</pubtitle> Bd. V). Bertini, <articletitle>Ricerche sulle trasformazioni univoche involutorie nel piano</articletitle> (<pubtitle>Annali di Mat.</pubtitle> serie IIª t. 8). Guccia, <articletitle>Generalizzazione di un teorema di Noether; Sulla riduzione dei sistemi lineari di curve ellittiche</articletitle> (<pubtitle>Circolo di Palermo</pubtitle> t. I). Jung (<pubtitle>Istituto lombardo</pubtitle>, Marzo 87 e Maggio 88, e <pubtitle>Annali di Mat.</pubtitle> serie IIª ti 15 e 16). Martinetti (<pubtitle>Ist. lomb.</pubtitle> Marzo 87, e <pubtitle>Circolo di Palermo</pubtitle> t. I).</fn> le quali ricerche hanno per iscopo di <em>classificare</em> i sistemi lineari di curve piane di genere <m>0</m>, <m>1</m>, <m>2</m>, riconducendoli a <em>tipi</em> (d'ordine minimo) irriducibili per trasformazioni birazionali del piano. I resultati ottenuti in tal modo si traducono in teoremi di natura proiettiva relativi alle superficie razionali a sezioni di genere <m>0, 1, 2</m> e s'incontrano cosi<!-- As printed, without the accent that "così" has elsewhere. --> con quelli cui giungevano quasi contemporaneamente i sigi Picard<!-- Original: footnote ***) on page 179 --><fn xml:id="enriques-1895-fn-picard-crelle">
+                <pubtitle>Cr. J.</pubtitle> Bd. C. Cfr. anche Guccia (<pubtitle>Circolo di Palermo</pubtitle> t. I. 13 Giugno 1886).</fn> e Del Pezzo.<!-- Original: footnote †) on page 179 --><fn xml:id="enriques-1895-fn-del-pezzo-nordine"><articletitle>Sulle superficie dell'<m>n</m>º ordine immerse nello spazio di <m>n</m> dimensioni</articletitle> (<pubtitle>Circolo di Palermo</pubtitle> t. I).</fn> Spetta al sigr Segre di aver rilevato in tutta la sua estensione questo fecondo legame per il quale <q>la geometria proiettiva delle superficie razionali in un <m>S_n</m> equivale alla geometria
+                <!-- page 180 (PDF 184) -->
+                dei sistemi lineari di curve piane (rappresentativi) rispetto al gruppo delle trasformazioni birazionali del piano</q>; e poco dopo il sigr Castelnuovo ne faceva delle applicazioni allo studio dei sistemi lineari di curve piane iperellittiche e di genere tre<!-- Original: footnote *) on page 180 --><fn xml:id="enriques-1895-fn-segre-principio">Cfr. Segre (<pubtitle>Circolo Matematico di Palermo</pubtitle> t. I) e Castelnuovo (<pubtitle>Circolo Matematico di Palermo</pubtitle> t. IV. <pubtitle>Accad. d. Scienze di Torino, Atti</pubtitle>, 1890); nel penultimo lavoro citato trovasi anche una nota del sigr Segre contenente più esplicitamente l'osservazione indicata. Cfr. anche Segre <articletitle>Introduzione alla geometria sopra un ente algebrico semplicemente infinito</articletitle>, (<pubtitle>Annali di Matematica</pubtitle> 1894). Nel cap. I §i 3, 4, 6)<!-- As printed: a closing parenthesis with no opening one. --> della citata memoria del sigr Segre si troveranno sviluppate molte considerazioni utili per l'intelligenza di questo lavoro. In particolare mi limito a ricordare il seguente principio di frequentissima applicazione. <q>Dato un sistema lineare <m>\infty^r</m><!-- The exponent is small and broken; read as r, the letter of the bracket that follows. --> <m>(r \gt 2)</m> di curve piane (ed analogamente si dica per un sistema di superficie nello spazio ecc.) esiste sempre in <m>S_n</m> una superficie razionale semplice o multipla che può ritenersi <em>rappresentata</em> sul piano dal detto sistema (essendo le curve del sistema immagini delle sezioni iperplanari della superficie): la detta superficie è semplice se il passaggio per un punto delle curve del sistema non trae il loro passaggio per altri punti variabili con esso; inoltre essa è <em>normale</em> (cioè non proiezione di un altra dello stesso ordine appartenente ad uno spazio più elevato) se il sistema di curve piane è determinato completamente dai punti base (e viceversa). Una superficie proiezione in uno spazio inferiore di una data superficie normale, viene rappresentata sul piano da un sistema lineare di curve contenuto in quello rappresentativo della superficie normale ecc.</q></fn>.
+            </p>
+
+        <!-- Original: 2. -->
+            <p xml:id="enriques-1895-nr-2">
+                2. Volendo iniziare per i sistemi lineari di superficie ricerche analoghe a quelle (di geometria piana) di cui ho parlato, ho fissato la mia attenzione sopra i sistemi lineari di superficie algebriche le cui intersezioni variabili sono curve iperellittiche, e mi sono proposto di classificarli riconducendoli a <em>tipi</em> (mediante trasformazioni birazionali dello spazio).
+            </p>
+            <p>
+                Non potevo qui trarre grandi aiuti dalla teoria delle trasformazioni, nella quale (nonostante i classici lavori dei sigi Cremona e Noether) rimangono ancora insoluti capitali problemi; era dunque naturale che cercassi invece un ausilio nello studio proiettivo delle varietà (di 3 dimensioni) a curve sezioni (cogli <m>S_{n-2}</m> in <m>S_n</m>) iperellittiche, escludendo così quei sistemi di superficie (a intersezioni iperellittiche) pei quali il passaggio di una superficie per un punto generico trae il passaggio di essa per altri punti variabili col primo; limitandomi cioè ai sistemi <em>semplici</em> per cui ciò non accade.
+            </p>
+
+        <!-- Original: 3. -->
+            <p xml:id="enriques-1895-nr-3">
+                3. <q>Classificare dal punto di vista proiettivo le varietà <m>V</m> (di 3 dimensioni appartenenti ad un <m>S_n</m>, <m>n \gt 3</m>) a curve sezioni iperellittiche, e stabilire (ove sia possibile) la loro rappresentazione punto per punto sullo spazio <m>S_3</m></q>: ecco un problema per un lato più generale di quello proposto (in quanto concerne anche le <m>V</m> non razionali), dalla cui risoluzione dipende la determinazione dei tipi di sistemi semplici di superficie ad intersezioni variabili iperellittiche; infatti due tali
+                <!-- page 181 (PDF 185) -->
+                sistemi saranno o nò trasformabili l'uno nell'altro birazionalmente secondochè sono rappresentativi di varietà <m>V</m> proiettive o nò.
+            </p>
+            <p>
+                Lo studio delle varietà <m>V</m> è intimamente legato a quello delle superficie sezioni iperplanari di esse; così la questione proposta viene a riannodarsi a quelle relative alle superficie a sezioni iperellittiche (di cui ho fatto cenno). Ma una questione preliminare mi si imponeva innanzi di poter applicare quei resultati relativi a superficie (a sezioni iperellittiche) razionali, la questione cioè di decidere <q>quando le superficie a sezioni iperellittiche sieno razionali</q>.
+            </p>
+            <p>
+                Ho potuto risolvere tale questione pel caso generale in cui il genere delle nominate sezioni è <m>\gt 1</m>, e poco dopo il sigr Castelnuovo estendeva (per altra via) il mio resultato alle superficie a sezioni ellittiche, dimodochè resta stabilito che <q>tutte le superficie non rigate a sezioni iperellittiche di genere <m>p\,(\geq 0)</m> sono razionali</q>.
+            </p>
+            <p>
+                Il lettore troverà dimostrato questo teorema nel <xref ref="enriques-1895-s1" text="custom">§º I</xref> del presente lavoro ed in esso troverà pure la classificazione e lo studio delle superficie razionali a sezioni iperellittiche, ellittiche e razionali; resultati noti che vengono qui presentati in una trattazione semplice ed uniforme, atta a servire d'introduzione al successivo studio delle varietà di 3 dimensioni a curve sezioni iperellittiche.<!-- Original: footnote *) on page 181 --><fn xml:id="enriques-1895-fn-cenno-castelnuovo">Nel nº <xref ref="enriques-1895-nr-8" text="custom">8</xref> (<xref ref="enriques-1895-s1" text="custom">§º I</xref>) ho creduto far cenno di altri resultati importanti recentemente conseguiti dal sigr Castelnuovo relativi alle superficie che contengono un sistema lineare <m>\infty^2</m> (rete) di curve iperellittiche perchè essi si collegano all'argomento, sebbene non ne comparisca applicazione nel seguito.</fn>
+            </p>
+            <p>
+                Questo studio riempie i 3 §i successivi dove si distinguono i 3 casi delle varietà <m>V</m> a curve sezioni razionali, di quelle a curve sezioni ellittiche, e di quelle a curve sezioni iperellittiche<!-- A speck below the line after "iperellittiche" is not a mark. --> di genere <m>p \gt 1</m>. <q>Tali varietà sono razionali o contengono un fascio (serie semplice <m>\infty^1</m>) di piani, ad eccezione (forse) della varietà cubica di <m>S_4</m></q>.
+            </p>
+            <p>
+                Dalla rappresentazione delle <m>V</m> razionali in <m>S_3</m> scaturiscono tutti i tipi di sistemi lineari semplici di superficie ad intersezioni iperellittiche, ellittiche e razionali; nella enumerazione dei quali manca forse il sistema che eventualmente rappresenta la varietà cubica di <m>S_4</m> senza punti doppi (ove questa sia razionale): la varietà cubica di <m>S_4</m> con un punto doppio viene notoriamente rappresentata (per proiezione) dal sistema delle superficie cubiche con sestica base sopra une<!-- As printed: "une" for "una". --> quadrica.<!-- Original: footnote **) on page 181 --><fn xml:id="enriques-1895-fn-segre-cubica">Cfr. Segre, <articletitle>Sulla varietà cubica dello spazio a 4 dimensioni ecc.</articletitle> (<pubtitle>Accademia di Torino. Memorie</pubtitle> 1888).</fn>
+            </p>
+    </introduction>
+
+    <!-- Original: I. -->
+    <section xml:id="enriques-1895-s1">
+        <title>Le superficie a sezioni iperellittiche</title>
+
+        <!-- Original: 4. -->
+        <paragraphs xml:id="enriques-1895-nr-4">
+            <title>4</title>
+            <p>
+                <em>Superficie a sezioni razionali.</em> A base dello studio delle superficie a sezioni razionali o ellittiche, che rientrano come caso particolare
+                <!-- page 182 (PDF 186) -->
+                nella famiglia delle superficie a sezioni iperellittiche, poniamo il seguente <em>teorema di</em> Kronecker<!-- Original: footnote *) on page 182 --><fn xml:id="enriques-1895-fn-kronecker">La dimostrazione che il Kronecker diede di questo teorema non fu pubblicata; l'illustre geometra si riserbava di ritoccarla quando la morte lo colse. Una dimostrazione del teorema fondata probabilmente su concetti diversi fu data dal sigr Castelnuovo (<articletitle>Sulle superficie algebriche che ammettono un sistema doppiamente infinito di sezioni piane riduttibili</articletitle> <pubtitle>Rendic. Accad. d. Lincei</pubtitle> Genn 1894). Questi anzi mi prega di aggiungere alle notizie che egli diede sul teorema di Kronecker quella qui contenuta che egli deve alla cortesia del prof. G. Loria.</fn>:
+            </p>
+            <!-- Original: unheaded italic statement (Kronecker's theorem), page 182 -->
+            <theorem xml:id="enriques-1895-thm-kronecker">
+                <statement>
+                    <p>
+                        Una superficie (di <m>S_3</m>) contenente <m>\infty^2</m> sezioni piane riduttibili è rigata o è la superficie di Steiner (del 4º ordine con 3 rette doppie passanti per un punto triplo).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Da questo teorema segue subito il
+            </p>
+            <!-- Original: "Teorema di Picard**)." in italic, with the name spaced; the footnote on the heading is hung on the first words of the statement. -->
+            <theorem xml:id="enriques-1895-thm-picard">
+                <creator>Picard</creator>
+                <statement>
+                    <p>
+                        Una superficie<!-- Original: footnote **) on page 182, on the heading "Teorema di Picard" --><fn xml:id="enriques-1895-fn-picard-unicursales">Sur les surfaces algébriques dont toutes les sections planes sont unicursales (<pubtitle>Crelle J.</pubtitle> Bd. C). Cfr. anche Guccia, <pubtitle>Circolo di Palermo</pubtitle> t. I.</fn> (di <m>S_3</m>) a sezioni razionali è una rigata (razionale) o la superficie di Steiner.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Infatti una superficie a sezioni razionali viene segata secondo una curva riduttibile da ogni piano tangente.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 5. -->
+        <paragraphs xml:id="enriques-1895-nr-5">
+            <title>5</title>
+            <p>
+                <em>Superficie a sezioni ellittiche.</em><!-- Original: footnote ***) on page 182 --><fn xml:id="enriques-1895-fn-castelnuovo-ellittiche">Il ragionamento e la conclusione di questo nº sono tolti dalla nota del sigr Castelnuovo <articletitle>Sulle superficie algebriche le cui sezioni piane sono curve ellittiche</articletitle> (<pubtitle>Rendic. Acc. dei Lincei</pubtitle>, Genn. 1894).</fn>
+            </p>
+            <p>
+                Sia <m>F</m> una superficie d'ordine <m>n \gt 3</m> (in <m>S_3</m>) le cui sezioni piane generiche sono ellittiche: in ciascun piano generico vi è allora <em>una</em> curva <m>C</m> d'ordine <m>n - 3</m> aggiunta alla sezione <m>K</m> di <m>F</m>, la quale non incontra la <m>K</m> fuori dei punti multipli, ciò vale anche per un piano tangente ad <m>F</m> ma segante <m>F</m> secondo una curva irreduttibile, purchè (volendo ancora considerare <m>K</m> come avente il genere <em>virtuale</em> 1) si consideri come aggiunta alla <m>K</m> la curva <m>C</m> d'ordine <m>n - 3</m> che ha un punto <m>(i - 1)</m> plo in ogni punto <m>i</m> plo di <m>K</m> tranne nel punto (doppio) di contatto del piano. Ora le <m>\infty^3</m> curve <m>C</m> o sono le sezioni piane d'una superficie <m>\varphi_{n-3}</m> d'ordine <m>n - 3</m> (aggiunta ad <m>F</m>) o invadono coi loro punti tutto lo spazio: in quest'ultimo caso (per ogni punto ed in particolare) per un punto <m>O</m> su <m>F</m> vi sono <m>\infty^1</m> curve <m>C</m>, le quali incontrano in <m>O</m> le corrispondenti sezioni di <m>F</m>; queste debbono dunque essere spezzate, e perciò la <m>F</m> ha <m>\infty^2</m> sezioni riduttibili, quindi (non essendo la superficie di Steiner la quale ha le sezioni razionali) la <m>F</m> è una rigata ellittica.
+            </p>
+            <p>
+                Dunque se la <m>F</m> non è rigata le <m>\infty^3</m> curve <m>C</m> d'ordine <m>n - 3</m> aggiunte alle sezioni piane di <m>F</m> sono le sezioni piane d'una superficie (aggiunta) <m>\varphi_{n-3}</m>.
+            </p>
+            <p>
+                Ciò posto si consideri una retta generica <m>r</m> e su questa si fissino <m>n - 2</m> punti <m>A_1 \dots A_{n-2}</m> di cui <m>A_1</m> almeno fuori di <m>\varphi_{n-3}</m>. In un piano
+                <!-- page 183 (PDF 187) -->
+                generico per <m>r</m> vi sono <m>\infty^1</m> curve d'ordine <m>n-2</m> aggiunte alla sezione di <m>F</m>, passanti per <m>A_1 \dots A_{n-2}</m>; si può tra queste fissarne una <m>C'</m> colla condizione che essa sia tangente ad un piano generico <m>\alpha</m> per <m>A_1</m>: allora il luogo delle <m>C'</m>, variando il piano per <m>r</m>, è una superficie d'ordine <m>\geq n - 2</m>. Se però l'ordine di essa superficie superasse <m>n - 2</m>, ad essa apparterrebbe <m>r</m> e vi sarebbe qualche piano che la toccherebbe secondo <m>r</m>, nel quale piano la <m>C'</m> sarebbe spezzata in <m>r</m> ed in una <m>C</m> (aggiunta d'ordine <m>n - 3</m>) passante per <m>A_1</m>; ma ciò è assurdo perchè <m>A_1</m> non appartiene a <m>\varphi_{n-3}</m>. Si conclude che il luogo della <m>C'</m> è una superficie <m>\varphi_{n-2}</m> d'ordine <m>n - 2</m>, aggiunta ad <m>F</m>. E si deduce che esiste (almeno) una superficie irreduttibile <m>\varphi_{n-2}</m> aggiunta ad <m>F</m>, segante sopra un piano generico (come è un piano per <m>r</m>) una data curva <m>C'</m> d'ordine <m>n - 2</m> aggiunta alla sezione di <m>F</m>; ma per questa <m>C'</m> passa ancora la <m>\varphi_{n-2}</m> composta del piano di <m>C'</m> e della <m>\varphi_{n-3}</m>, onde per <m>C'</m> passa un fascio di <m>\varphi_{n-2}</m>. Quindi le superficie <m>\varphi_{n-2}</m> d'ordine <m>n-2</m> aggiunte ad <m>F</m>, compongono un sistema lineare <m>\infty^{n-1}</m>, nè possono essere di più giacchè vi è una sola <m>\varphi_{n-3}</m>.
+            </p>
+            <p>
+                Le intersezioni variabili di <m>F</m> colle <m>\varphi_{n-2}</m> sono curve d'ordine <m>n</m>, componenti un sistema lineare cui appartengono le sezioni piane di <m>F</m>; due di esse s'incontrano in <m>n</m> punti (variabili): perciò se queste curve (considerate come elementi di un sistema lineare) si riferiscono <em>proiettivamente</em><!-- Original: footnote *) on page 183 --><fn xml:id="enriques-1895-fn-proiettivamente">In modo che alle curve d'un sistema lineare <m>\infty^{n-2}</m> contenuto nel dato corrispondano gli iperpiani per un punto in <m>S_{n-1}</m>.</fn> agli iperpiani di un <m>S_{n-1}</m>, si otterrà in <m>S_{n-1}</m> una superficie <m>\Phi</m> d'ordine <m>n</m> di cui la <m>F</m> può considerarsi come proiezione (da punti esterni). Le sezioni iperplanari della <m>\Phi</m> essendo <em>normali</em> (come curve ellittiche d'ordine <m>n-1</m> in <m>S_{n-1}</m>) anche la <m>\Phi</m> sarà <em>normale</em>, cioè non potrà ottenersi come proiezione d'un'altra superficie dello stesso ordine appartenente ad uno spazio più elevato.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 6. -->
+        <paragraphs xml:id="enriques-1895-nr-6">
+            <title>6</title>
+            <p>
+                Rivolgiamoci ora allo studio delle superficie <m>\Phi</m> (non rigate) a sezioni ellittiche d'ordine <m>n \gt 3</m>, appartenenti ad <m>S_n</m> (e non ad uno spazio inferiore).<!-- Original: footnote **) on page 183 --><fn xml:id="enriques-1895-fn-del-pezzo-risultati">I resultati di questo nº sono dovuti al sigr Del Pezzo (<articletitle>Sulle superficie dell'<m>n</m>º ordine immerse nello spazio di <m>n</m> dimensioni,</articletitle> <pubtitle>Circolo di Palermo</pubtitle> t. I) che li dedusse servendosi della proiezione da punti della <m>\Phi</m> sopra una superficie cubica di <m>S_3</m>: quì essi vengono stabiliti direttamente con metodo estendibile alle varietà (a curve sezioni ellittiche) di più dimensioni.</fn>
+            </p>
+            <p>
+                a) Per <m>n = 4</m> la <m>\Phi</m> è intersezione di due quadriche di <m>S_4</m> (superficie base d'un fascio).
+            </p>
+            <p>
+                Infatti per una quartica sezione di <m>\Phi</m> con un <m>S_3</m> passano <m>\infty^1</m> superficie del 2º ordine: se <m>\varphi</m> è una di queste, per <m>\varphi</m> passano <m>\infty^5</m> quadriche di <m>S_4</m>, le quali segano su <m>\Phi</m> le <m>\infty^4</m> quartiche sezioni iperpianali (il cui sistema normale, non è contenuto in un sistema più ampio di
+                <!-- page 184 (PDF 188) -->
+                quartiche perchè è completa la serie <m>g_4^3</m> che gli iperpiani di <m>S_4</m> segano sopra una delle nominate quartiche sezioni); per ciascuna quartica sezione iperplanare di <m>\Phi</m>, e per la <m>\varphi</m>, passano dunque <m>\infty^1</m> quadriche di <m>S_4</m>, e quindi vi è una quadrica di <m>S_4</m> passante per <m>\varphi</m> e contenente la <m>\Phi</m>: segue che <m>\Phi</m> è base per un fascio di quadriche cdd.
+            </p>
+            <p>
+                La <m>\Phi</m> è dunque la nota superficie studiata dal sigr Segre<!-- Original: footnote *) on page 184 --><fn xml:id="enriques-1895-fn-segre-math-ann-24"><pubtitle>Math. Annalen</pubtitle> Bd. 24.</fn>, la quale (in ogni caso) contiene delle rette. Proiettando <m>\Phi</m> da una sua retta <m>a</m>, essa viene rappresentata univocamente sopra un piano, e le immagini delle sue quartiche sezioni sono le <m>\infty^4</m> cubiche (con 5 punti base) proiezioni di queste ciascuna dal punto su <m>a</m>.
+            </p>
+            <p>
+                b) Per <m>n \gt 4</m> alla <m>\Phi</m> appartengono delle cubiche gobbe o delle quartiche razionali normali in <m>S_4</m>.
+            </p>
+            <p>
+                A stabilire il fatto enunciato bastano le considerazioni seguenti.
+            </p>
+            <p>
+                Anzitutto, se una sezione iperplanare di <m>\Phi</m> si spezza, le sue componenti sono curve razionali normali: infatti se vi fosse una curva <m>C</m> d'ordine <m>r \lt n</m> sezione iperplanare parziale di <m>\Phi</m> la quale appartenesse ad uno spazio <m>S_\varrho</m> di dimensione <m>\varrho \lt r</m>, le intersezioni residue degli iperpiani per <m>S_\varrho</m> con <m>\Phi</m> costituirebbero su <m>\Phi</m> un sisteme<!-- As printed: "sisteme" for "sistema". --> lineare di curve d'ordine <m>n - r</m>, di dimensione <m>n - \varrho - 1 \geq n - r</m>, il che è assurdo perchè le sezioni (ellittiche) di <m>\Phi</m> non possono contenere una serie <m>g_{n-r}</m> di dimensione <m>\gt n - r - 1</m>.
+            </p>
+            <p>
+                Essendo <m>n \gt 4</m> vi sono infiniti iperpiani bitangenti a <m>\Phi</m> che la toccano in un dato punto generico <m>O</m>: le sezioni di questi sono spezzate in due curve razionali normali passanti per <m>O</m> ed aventi <em>un</em> altro punto comune; nessuna di queste è una retta perchè <m>\Phi</m> non è rigata. Ogni iperpiano passante per una <m>C</m> di tali curve incontra <m>\Phi</m> in una altra curva <m>C'</m> che ha con <m>C</m> <em>due</em> punti comuni (è bitangente a <m>\Phi</m>). Quindi se <m>r</m> è l'ordine di una <m>C</m> di queste curve, <m>r - 1</m> è la dimensione del sistema lineare cui appartiene su <m>\Phi</m>. E parimente se <m>s</m> è l'ordine dell'altra componente <m>C'</m>, è <m>s - 1</m> la dimensione del sistema lineare cui <m>C'</m> appartiene su <m>\Phi</m>.
+            </p>
+            <p>
+                I due sistemi lineari di curve cui <m>C</m>, <m>C'</m> appartengono su <m>\Phi</m> possono essere contenuti l'uno nell'altro o coincidere; ma poichè una <m>C</m> incontra una <m>C'</m> in <em>due</em> punti, uno dei due sistemi ha la dimensione <m>\leq 3</m> e quindi una delle due curve <m>C</m>, <m>C'</m> ha l'ordine <m>\leq 4</m>. Perciò se nessuna delle due curve è una conica, una di esse è una cubica o una quartica razionale normale. Nel caso opposto si proverà l'esistenza d'una cubica o d'una quartica razionale normale su <m>\Phi</m> nel seguente modo.
+            </p>
+            <p>
+                Sia <m>C'</m> una conica e <m>C</m> abbia l'ordine <m>\gt 4</m> ed appartenga quindi ad un sistema lineare di dimensione <m>\gt 3</m>. In questo sistema vi sono delle curve aventi un punto doppio in un punto generico di <m>\Phi</m> le
+                <!-- page 185 (PDF 189) -->
+                quali si spezzano in due curve razionali normali d'ordine <m>\geq 2</m> aventi (soltanto) il detto punto comune. Ciascuna di queste due componenti ha <em>un</em> punto comune con <m>C'</m> altrimenti una di esse incontrerebbe <m>C'</m> in due punti e l'altra apparterrebbe ad un sistema lineare di dimensione uguale al suo ordine. Ora poichè le due curve d'ordini <m>r'</m>, <m>s'</m> s'incontrano in un punto e appartengono a sistemi risp. <m>\infty^{r'-1}</m>, <m>\infty^{s'-1}</m>, uno almeno dei due numeri <m>r'</m>, <m>s'</m> è <m>\leq 3</m>. Se poi una delle due curve nominate è una conica, un iperpiano speciale passante per l'altra (<m>C''</m>) sega <m>\Phi</m> secondo due coniche (quella nominata e la <m>C'</m>) onde un iperpiano generico per <m>C''</m> sega <m>\Phi</m> secondo una quartica razionale normale.
+            </p>
+            <p>
+                Rimane così effettivamente provata l'esistenza su <m>\Phi</m> di una cubica gobba o d'una quartica razionale normale segante in due punti l'intersezione iperplanare residua.
+            </p>
+            <p>
+                Se su <m>\Phi</m> vi è<!-- The accent is worn and looks like a circumflex. --> una cubica gobba, l'intersezione residua di <m>\Phi</m> con un iperpiano generico è una curva irreduttibile <m>C_{n-3}</m> razionale normale d'ordine <m>n-3</m> in <m>S_{n-3}</m>, dalla quale la <m>\Phi</m> viene proiettata univocamente sopra un piano, poichè la <m>C_{n-3}</m> ha colla cubica due punti comuni e quindi la cubica stessa viene incontrata in <em>un</em> punto da un iperpiano per <m>C_{n-3}</m>. In tal caso la <m>\Phi</m> viene rappresentata sul piano mediante un sistema lineare di cubiche proiezioni (dalle intersezioni con <m>C_{n-3}</m>) delle sezioni iperplanari di <m>\Phi</m>.
+            </p>
+            <p>
+                Se su <m>\Phi</m> vi è una quartica razionale normale di <m>S_4</m>, l'intersezione residua di <m>\Phi</m> con un iperpiano generico per essa quartica è una curva irreduttibile <m>C_{n-4}</m> razionale normale d'ordine <m>n - 4</m> in <m>S_{n-4}</m>, dalla quale la <m>\Phi</m> viene proiettata univocamente sopra una quadrica <m>Q</m> di <m>S_3</m>: in questa rappresentazione le immagini delle sezioni iperplanari di <m>\Phi</m> (proiezioni di queste dalle intersezioni con <m>C_{n-4}</m>) sono quartiche ellittiche. Ma allora certo <m>n \leq 8</m>, e se <m>n \lt 8</m> queste quartiche (sezioni di <m>Q</m> con altre quadriche di <m>S_3</m>) hanno qualche punto comune: se da un tal punto si proietta <m>Q</m> sopra un piano si ottiene la rappresentazione di <m>\Phi</m> sul piano, dove immagini delle sezioni iperplanari sono cubiche: questo caso non conduce dunque ad un resultato diverso dal precedente tranne per <m>n = 8</m>. Per <m>n \lt 8</m> si desumerà dalla rappresentazione di <m>\Phi</m> mediante cubiche piane, l'esistenza su di essa di una <m>C_{n-3}</m> dalla quale <m>\Phi</m> viene proiettata univocamente sopra un piano ecc.
+            </p>
+            <p>
+                Si noti poi che dovrà aversi in ogni caso <m>n \leq 9</m>, poichè <m>\infty^9</m> sono tutte le cubiche del piano.
+            </p>
+            <p>
+                Riepilogando le cose dette ed includendo anche il caso noto <m>n = 3</m><!-- Original: footnote *) on page 185 --><fn xml:id="enriques-1895-fn-cremona">Cfr. Cremona, <pubtitle>Cr. J.</pubtitle> Bd. 68.</fn>, possiamo dunque enunciare il
+            </p>
+            <!-- Original: "Teorema di Castelnuovo-Del Pezzo**)." in italic, with the names spaced; the footnote on the heading is hung on the first words of the statement. The statement runs onto page 186. -->
+            <theorem xml:id="enriques-1895-thm-castelnuovo-del-pezzo">
+                <creator>Castelnuovo-Del Pezzo</creator>
+                <statement>
+                    <p>
+                        Ogni superficie<!-- Original: footnote **) on page 185, on the heading "Teorema di Castelnuovo-Del Pezzo" --><fn xml:id="enriques-1895-fn-castelnuovo-lincei-1894">Castelnuovo, <pubtitle>Accad. dei Lincei</pubtitle>, Gennaio 1894.</fn> algebrica d'ordine <m>n</m> a sezioni ellittiche, non rigata, è razionale e può rappresentarsi sul piano:
+                    </p>
+                    <!-- page 186 (PDF 190) -->
+                    <p>
+                        1º) o con un sistema lineare di cubiche con <m>9 - n</m> punti base <m>(n \leq 9)</m>,
+                    </p>
+                    <p>
+                        2º) o con un sistema lineare di quartiche con due punti base doppi <m>(n = 8)</m><!-- Original: footnote *) on page 186 --><fn xml:id="enriques-1895-fn-del-pezzo-palermo">Del Pezzo, <pubtitle>Circolo di Palermo</pubtitle> t. I.</fn> (rappresentazione equivalente a quella sopra una quadrica mediante un sistema di quartiche ellittiche senza punti base).
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Possiamo aggiungere che ove la superficie in questione <m>\Phi</m> sia normale ed <m>n \gt 3</m> la rappresentazione viene data:
+            </p>
+            <p>
+                1º) nel 1º caso proiettando la <m>\Phi</m> sopra un piano da una sua curva irreduttibile <m>C_{n-3}</m> razionale normale d'ordine <m>n - 3</m> (in <m>S_{n-3}</m>),
+            </p>
+            <p>
+                2º) nel 2º caso proiettando la <m>\Phi</m> sopra un piano da una sua quartica irreduttibile di <m>S_4</m> e da un punto.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 7. -->
+        <paragraphs xml:id="enriques-1895-nr-7">
+            <title>7</title>
+            <p>
+                <em>Superficie a sezioni iperellittiche di genere <m>p \gt 1</m></em><!-- Original: footnote **) on page 186 --><fn xml:id="enriques-1895-fn-mia-nota-1893">Cfr. la mia Nota <articletitle>Sui sistemi lineari di superficie algebriche le cui intersezioni variabili sono curve iperellittiche</articletitle> (<pubtitle>Accad. dei Lincei</pubtitle>, Dec. 1893), nº 2.<!-- XREF: the author's note in the Rendiconti dei Lincei, not in this book --></fn>. Rivolgiamoci allo studio delle superficie a sezioni iperellittiche (di genere <m>p \gt 1</m>): sia <m>F</m> una tal superficie che può supporsi appartenente ad <m>S_3</m> (ove in caso opposto si proietterebbe da punti esterni).
+            </p>
+            <p>
+                Anzitutto si supponga che <m>F</m> sia razionale. Nella rappresentazione piana le immagini delle sezioni di <m>F</m> sono curve iperellittiche <m>C</m> di genere <m>p</m> e d'un certo ordine <m>n</m>: vi sono <m>\infty^{p-1}</m> curve <m>K</m> d'ordine <m>n - 3</m> aggiunte alle nominate d'ordine <m>n</m>; una <m>K</m> sega ogni <m>C</m> in coppie di punti coniugati (sulla curva iperellittica <m>C</m>); perciò della <m>K</m> passante per un punto <m>O</m> del piano fa parte il luogo dei punti coniugati di <m>O</m> sulle curve <m>C</m> passanti per <m>O</m>; segue che le curve <m>K</m> si compongono di <m>p - 1</m> curve d'un fascio ciascuna delle quali sega in <em>due</em> punti coniugati le <m>C</m>: in conseguenza su <m>F</m> vi è un fascio (lineare) di coniche e la conica del fascio passante per un punto è il luogo dei punti coniugati di esso sulle sezioni di <m>F</m><!-- Original: footnote ***) on page 186 --><fn xml:id="enriques-1895-fn-castelnuovo-palermo-1890">Cfr. Castelnuovo, <pubtitle>Circolo Matematico di Palermo</pubtitle> 1890.</fn>.
+            </p>
+            <p>
+                Prescindiamo ora dalla ipotesi della razionalità di <m>F</m>. Allora possono farsi due ipotesi:
+            </p>
+            <p>
+                1º) I coniugati d'un punto generico <m>O</m> di <m>F</m> sulle sezioni per esso invadono tutta la superficie:
+            </p>
+            <p>
+                2º) I coniugati d'un punto generico <m>O</m> di <m>F</m> sulle sezioni per esso descrivono una linea.
+            </p>
+            <p>
+                Nella 1ª ipotesi mentre in ogni piano generico per <m>O</m> vi è <em>un</em> coniugato di <m>O</m> sulla curva sezione di <m>F</m>, inversamente ogni punto di <m>F</m> è il coniugato di <m>O</m> sopra un certo numero finito <m>m</m> di sezioni piane per <m>O</m>: in tal guisa i punti della superficie <m>F</m> vengono a corrispondere ai gruppi d'una involuzione (di grado <m>m</m>) nella stella di centro <m>O</m>, e poichè una tale involuzione (come ogni involuzione in un ente
+                <!-- page 187 (PDF 191) -->
+                algebrico razionale <m>\infty^2</m>) è razionale<!-- Original: footnote *) on page 187 --><fn xml:id="enriques-1895-fn-castelnuovo-involuzioni">Castelnuovo <articletitle>Sulla razionalità delle involuzioni piane</articletitle> (<pubtitle>Math. Ann.</pubtitle> Bd. 44, 1893).</fn>, così la <m>F</m> è una superficie razionale. Ma tale conclusione per quanto è stato innanzi osservato, contrasta all'ipotesi che i coniugati di <m>O</m> sulle sezioni di <m>F</m> invadano tutta la superficie. Pertanto la 1ª delle ipotesi fatte deve scartarsi.
+            </p>
+            <p>
+                Discutiamo la 2ª ipotesi.
+            </p>
+            <p>
+                I coniugati d'un punto generico <m>O</m> di <m>F</m> sulle sezioni per <m>O</m> descrivono una linea <m>C</m> d'un certo ordine <m>n</m>: il punto <m>O</m> con ogni punto della linea <m>C</m> dà una coppia di punti coniugati sopra ogni sezione di <m>F</m>, sicchè questa è incontrata in <em>un</em> punto fuori di<!-- A speck after "di" looks like a full stop. --> <m>O</m> dai piani per <m>O</m> e quindi ha il punto <m>O</m> come <m>(n-1)</m> plo; la <m>C</m> è dunque una linea piana o si compone d'una linea piana e di rette per <m>O</m>, ma queste possono (eventualmente) non computarsi come facenti parte della <m>C</m>. Ad ogni punto <m>O</m> della <m>F</m> corrisponde una siffatta curva <m>C</m>, e sussiste la proprietà fondamentale che se la curva <m>C</m> corrispondente ad <m>O</m> passa per il punto <m>O'</m> di <m>F</m>, la curva <m>C'</m> corrispondente ad <m>O'</m> passa per <m>O</m>. Da questa proprietà si deduce che deve essere <m>n = 1</m> o <m>n = 2</m>: altrimenti (per <m>n \gt 2</m>) la curva piana <m>C'</m> avrebbe in <m>O'</m> almeno un punto doppio, e però tutti i piani tangenti ad <m>F</m> nei punti della curva piana <m>C</m> passerebbero per <m>O</m>; ciò è assurdo perchè la <m>C</m> (d'ordine <m>n</m>) ha <m>O</m> come <m>(n - 1)</m> plo e non si compone (interamente) di rette per <m>O</m>.
+            </p>
+            <p>
+                Ciò posto distinguiamo i due casi:
+            </p>
+            <p>
+                1º) <m>n = 1</m>. La curva <m>C</m> corrispondente ad un punto generico <m>O</m> di <m>F</m> è una retta: ogni punto <m>O'</m> di <m>C</m> ha come corrispondente una retta <m>C'</m> per <m>O</m> la quale è fissa al variare di <m>O'</m> su <m>C'</m><!-- As printed: "su C'" (with the prime), where O' was taken on C. --> (altrimenti <m>F</m> sarebbe un cono col vertice nel punto generico <m>O</m>). In questo caso la <m>F</m> è dunque una rigata iperellittica di genere <m>p</m>, e su di essa le rette <m>C</m>, <m>C'</m>, sono rette coniugate.
+            </p>
+            <p>
+                2º) <m>n = 2</m>. Ogni punto <m>O</m> di <m>F</m> ha come corrispondente una conica <m>C</m> su <m>F</m> passante per esso. Dico che ogni punto <m>O'</m> di <m>C</m> ha come corrispondente le<!-- As printed: "le" for "la". --> stessa conica <m>C</m> di guisa che le coniche <m>C</m> formano un fascio lineare su <m>F</m> e perciò la <m>F</m> è razionale (per un noto teorema del sigr Noether<!-- Original: footnote **) on page 187 --><fn xml:id="enriques-1895-fn-noether-schaaren"><articletitle>Ueber Flächen, welche Schaaren rationaler Curven besitzen</articletitle> (<pubtitle>Math. Ann.</pubtitle> Bd. III).</fn>).
+            </p>
+            <p>
+                Suppongasi invero il contrario: ai punti <m>O'</m> di <m>C</m> corrispondono allora (nel senso indicato) <m>\infty^1</m> coniche <m>C'</m> su <m>F</m> passanti per <m>O</m>. Due coniche <m>C'</m> (non giacendo in uno stesso piano) hanno comune al più un sol punto variabile e quindi o formano un fascio (razionale) ed allora la <m>F</m> è razionale pel citato teorema di Noether, oppure s'incontrano due a due in <em>un</em> punto fuori di <m>O</m>, e per ogni punto di <m>F</m> ne passa un
+                <!-- page 188 (PDF 192) -->
+                certo numero <m>v \gt 1</m>, ed ancora la <m>F</m> è razionale perchè i suoi punti vengono riferiti ai gruppi d'una involuzione <m>\infty^2</m> <m>g_v^2</m> sopra un sostegno razionale (la <m>\infty^1</m> delle coniche)<!-- Original: footnote *) on page 188 --><fn xml:id="enriques-1895-fn-luroth">La razionalità delle involuzioni sopra un sostegno razionale <m>\infty^1</m> è stata stabilita dal sigr Lüroth (<pubtitle>Math. Ann.</pubtitle> Bd. 9). Secondo un teorema più generale di Castelnuovo sono anche razionali le involuzioni più volte infinite, non composte, sopra una curva di genere qualunque (<pubtitle>Atti dell'Accad. di Torino</pubtitle>, Giugno 1893). Sigr Humbert (<pubtitle>Journ. da Math.</pubtitle> 1893) e<!-- As printed: "e", without the accent of "è". --> giunto contemporaneamente allo stesso resultato.</fn>. In tutti i casi dunque si conclude che la <m>F</m> è razionale, onde, per ciò che è stato osservato in principio, sulla <m>F</m> le coniche <m>C</m> formano un fascio.
+            </p>
+            <p>
+                Possiamo ora enunciare il seguente teorema generale nel quale sotto la denominazione di curve iperellittiche includiamo anche le curve razionali ed ellittiche (casi particolari della famiglia):
+            </p>
+            <!-- Original: unheaded italic statement, page 188 -->
+            <theorem xml:id="enriques-1895-thm-superficie-iperellittiche">
+                <statement>
+                    <p>
+                        Ogni superficie algebrica le cui sezioni (piane o iperplanari) sono curve iperellittiche di genere <m>p\,(\geq 0)</m>,
+                    </p>
+                    <p>
+                        1º) è una rigata di genere <m>p</m>,
+                    </p>
+                    <p>
+                        2º) oppure una superficie razionale, ed in questo 2º caso per <m>p \gt 1</m> contiene un fascio lineare di coniche.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 8. -->
+        <paragraphs xml:id="enriques-1895-nr-8">
+            <title>8</title>
+            <p>
+                <em>Cenno di ulteriori resultati.</em> Sebbene non necessario pel seguito, credo possa riuscire interessante per il lettore un breve cenno di ulteriori resultati conseguiti dal sigr Castelnuovo<!-- Original: footnote **) on page 188 --><fn xml:id="enriques-1895-fn-castelnuovo-rete"><articletitle>Sulle superficie algebriche che contengono una rete di curve iperellittiche</articletitle> (<pubtitle>Rend. Accad. dei Lincei</pubtitle>, maggio 1894).</fn> che si collegano all'argomento di cui stiamo trattando.
+            </p>
+            <p>
+                Il teorema concernente la razionalità delle superficie non rigate a sezioni iperellitiche<!-- As printed, with one t. --> (ellittiche o razionali) può essere riguardato dal punto di vista della così detta <em>geometria sopra una superficie</em> (geometria delle trasformazioni birazionali) come una proprietà delle superficie contenenti un sistema lineare <m>\infty^3</m> di curve iperellittiche. Allora si può cercare un teorema analogo per le superficie contenenti un sistema più ristretto di curve iperellitiche<!-- As printed, with one t. -->: esso è stato dato appunto dal sigr Castelnuovo sotto la forma seguente:
+            </p>
+            <!-- Original: unheaded italic statement (Castelnuovo's theorem), page 188 -->
+            <theorem xml:id="enriques-1895-thm-castelnuovo-rete">
+                <statement>
+                    <p>
+                        Una superficie contenente una rete di curve iperellittiche di genere <m>p</m> <m>(\geq 0)</m> a serie caratteristica non speciale<!-- Original: footnote ***) on page 188 --><fn xml:id="enriques-1895-fn-serie-caratteristica">Serie caratteristica della rete (sistema lineare <m>\infty^2</m>) è quella serie segata dalle curve del sistema sopra una curva generica di esso: la denominazione di <em>non speciale</em> và intesa nel senso dei sigi Brill-Noether (<pubtitle>Math. Ann.</pubtitle> Bd. 7), (serie non contenuta nella <m>g_{2p-2}^{p-1}</m> appartenente alla curva di genere <m>p</m>).</fn> è razionale o riferibile ad una rigata di genere <m>p</m>, o ad una rigata ellittica.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                La dimostrazione ricorre ancora al concetto di utilizzare il teorema della razionalità delle involuzioni piane che mi ha servito nel <xref ref="enriques-1895-nr-7" text="custom">§ 7</xref>: ma esso compare quì sotto altra forma. Il sigr Castelnuovo nota che quel suo teorema può enunciarsi dicendo: <q>Una superficie <m>\varphi</m> contenente una qualsiasi serie <m>\infty^1</m> razionale di curve razionali è razionale</q>.
+            </p>
+            <!-- page 189 (PDF 193) -->
+            <p>
+                Infatti se si riferiscono biunivocamente le curve della serie ai piani d'un fascio e si proietta ogni curva della serie sul corrispondente piano nasce una superficie <m>F</m> contenente un fascio di sezioni piane razionali e quindi<!-- Original: footnote *) on page 189 --><fn xml:id="enriques-1895-fn-noether-math-ann-3">Noether, <pubtitle>Math. Ann.</pubtitle> Bd. III.</fn> razionale, la quale è in corrispondenza <m>[m, 1]</m> colla <m>\varphi</m> (dove <m>m \geq 1</m>), onde i punti della <m>\varphi</m> vengono a corrispondere biunivocamente ai gruppi d'una involuzione su <m>F</m>, o ai punti di <m>F</m>, e però la <m>\varphi</m> è razionale.
+            </p>
+            <p>
+                Ciò posto si abbia una superficie contenente una rete (sistema lineare <m>\infty^2</m>) di curve iperellittiche di genere <m>p</m>, a serie caratteristica non speciale. Sia dapprima <m>p \gt 1</m>. Sono da distinguere due casi:
+            </p>
+            <p>
+                1º <em>caso.</em> Le curve dalla<!-- As printed: "dalla" for "della". --> rete passanti per un punto di una curva iperellittica non passano pel coniugato (allora la serie caratteristica della rete non è composta colla <m>g_2^1</m> della sua curva generica e quindi è certo non speciale).
+            </p>
+            <p>
+                I punti coniugati d'un punto <m>O</m> della superficie sulle curve iperellittiche della rete descrivono una curva razionale <m>C</m>; variando il punto <m>O</m> sopra una di queste curve <m>C</m> ha luogo (come è facile vedere) uno dei seguenti casi:
+            </p>
+            <p>
+                a) o la curva luogo dei coniugati di <m>O</m> non varia, e coincide colla <m>C</m> stessa o è da essa distinta; allora sulla superficie vi è un <em>fascio</em> di curve razionali, fascio lineare nel primo caso sicchè la superficie è razionale, fascio di genere <m>p</m> nel secondo caso nel quale la superficie può trasformarsi in una rigata di genere <m>p</m> (essendo le curve della rete unisecanti le <m>C</m>);
+            </p>
+            <p>
+                b) o al variare di <m>O</m> su <m>C</m> varia la curva coniugata ad <m>O</m> e descrive una serie razionale di curve razionali ed allora la superficie è razionale (questo caso b) non può in realtà presentarsi).
+            </p>
+            <p>
+                2º <em>caso.</em> La serie caratteristica della rete di curve iperellittiche sulla data superficie <m>F</m> è composta colla <m>g_2^1</m> sulla curva generica della rete. Allora (poichè tale serie caratteristica è non speciale) due curve della rete si segano in più che <m>2(p - 1)</m> punti. La <m>F</m> risulta riferibile ad un piano doppio, ed una discussione più minuta<!-- Original: footnote **) on page 189 --><fn xml:id="enriques-1895-fn-castelnuovo-lc">Cfr. Castelnuovo l. c.</fn> prova che i piani doppi che così nascono sono quelli razionali di Clebsch-Noether<!-- Original: footnote ***) on page 189 --><fn xml:id="enriques-1895-fn-clebsch-noether">Clebsch, <articletitle>Ueber den Zusammenhang <ellipsis/></articletitle> <pubtitle>Math. Ann.</pubtitle> Bd. III. Noether, <articletitle>Ueber die ein-zweideutigen Ebenentransformationen</articletitle>, <pubtitle>Sitzungsberichte d. ph. med. Soc. zu Erlangen</pubtitle> 1878.</fn> e loro degenerazioni.
+            </p>
+            <p>
+                Sia ora <m>p = 1</m> (e quindi certo non speciale la serie caratteristica della rete). Due curve generiche della rete si seghino in <m>n</m> punti.
+            </p>
+            <p>
+                Un punto <m>O</m> della data superficie <m>F</m> contato come <m>(n-1)</m> plo sopra ciascuna curva ellittica della rete per <m>O</m>, individua un gruppo di <m>n</m> punti
+                <!-- page 190 (PDF 194) -->
+                appartenente alla <m>g_n^{n-1}</m> completa contenente la <m>g_n^1</m> caratteristica; questo gruppo contiene un punto fuori di <m>O</m>, che variando la curva per <m>O</m> descrive una linea razionale <m>C</m>. Ora si faccia variare <m>O</m> su <m>C</m>, la linea corrispondente (nel senso indicato) può essere fissa o variabile: nel 1º caso le <m>C</m> formano un fascio (ellittico) e si è condotti alla trasformabilità di <m>F</m> in una rigata ellittica; nel 2º caso si ha su <m>F</m> una serie razionale <m>\infty^1</m> di curve razionali, quindi <m>F</m> è razionale.
+            </p>
+            <p>
+                Così risulta stabilito il teorema.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: II. -->
+    <section xml:id="enriques-1895-s2">
+        <title>I sistemi lineari di superficie ad intersezioni variabili razionali</title>
+
+        <!-- Original: 9. -->
+        <paragraphs xml:id="enriques-1895-nr-9">
+            <title>9</title>
+            <p>
+                Lo studio dei sistemi lineari semplici di superficie le cui intersezioni variabili sono curve razionali si riconduce a quello delle varietà <m>V</m> (di 3 dimensioni) a curve sezioni razionali (cogli <m>S_{n-2}</m> in <m>S_n</m>) di cui i detti sistemi sono rappresentativi.
+            </p>
+            <p>
+                Si supponga la <m>V</m> (ove occorra) proiettata da punti esterni in un <m>S_4</m>.
+            </p>
+            <p>
+                Le superficie sezioni iperplanari della <m>V</m> avendo le sezioni razionali sono rigate o superficie di Steiner (nº <xref ref="enriques-1895-nr-4" text="custom">4</xref>); e nel 1º caso sono quadriche o rigate non quadriche.
+            </p>
+            <p>
+                1º <em>caso.</em> Le superficie sezioni di <m>V</m> sono quadriche. Allora la <m>V</m> è una quadrica di <m>S_4</m>.
+            </p>
+            <p>
+                2º <em>caso.</em> Le superficie sezioni di <m>V</m> sono rigate non quadriche. Allora la <m>V</m> contiene un fascio (serie semplice <m>\infty^1</m>) di piani. Infatti per ogni punto di <m>V</m> passano <m>\infty^1</m> rette di essa formanti un cono; questo cono è un piano avendo comune <em>una</em> generatrice con ogni iperpiano pel punto. Poichè le curve sezioni di <m>V</m> sono razionali anche il fascio di piani su <m>V</m> è razionale.
+            </p>
+            <p>
+                3º <em>caso.</em> Le superficie sezioni di <m>V</m> sono superficie di Steiner del 4º ordine con 3 rette doppie passanti per un punto triplo. Intanto la <m>V</m> è del 4º ordine.
+            </p>
+            <p>
+                Poichè sono <m>\infty^4</m> le superficie sezioni di <m>V</m>, vi sono su <m>V</m> dei punti ciascuno dei quali è triplo per infinite superficie sezioni di <m>V</m> e quindi per <m>V</m>: i punti tripli di <m>V</m> formano una retta (essendovi <em>un</em> punto triplo sopra ogni sezione) e per questa retta passano tre piani doppi luogo delle rette doppie delle superficie sezioni. Alla <m>V</m> appartiene una congruenza di (<m>\infty^2</m>) rette sezioni dei piani per la retta tripla <m>a</m>; tutte queste rette incontrano la <m>a</m> in un punto; dico che questo punto è fisso per le nominate rette ed è quadruplo per la <m>V</m>. Infatti in un punto generico della retta tripla <m>a</m> vi è un cono cubico osculatore costituito dai tre <m>S_3</m> individuati dalle coppie di piani doppi ed i piani doppi costituiscono la completa intersezione di <m>V</m> col nominato cono osculatore: un punto <m>O</m> di <m>a</m> pel quale passi una retta di <m>V</m> fuori dei
+                <!-- page 191 (PDF 195) -->
+                piani doppi (la qual retta deve appartenere al cono osculatore in <m>O</m>) è dunque un punto speciale di <m>a</m> quadruplo per <m>V</m> cdd.
+            </p>
+            <p>
+                Segue che la <m>V</m> è un cono proiettante dal vertice una superficie di Steiner: esso può ritenersi come proiezione (da punti esterni) di un cono normale del 4º ordine in <m>S_6</m> proiettante da un punto una superficie di Veronese<!-- Original: footnote *) on page 191 --><fn xml:id="enriques-1895-fn-veronese">Dicesi di Veronese la superficie normale del 4º ordine in <m>S_5</m> rappresentabile sul piano mediante il sistema lineare della<!-- As printed: "della" for "delle". --> coniche. Questa bella superficie (le cui proiezioni dello stesso ordine in <m>S_3</m> sono superficie di Steiner) si trova già accennata dal Cayley <articletitle>On the Curves which satisfy given conditions</articletitle> (<pubtitle>Phil. Trans.</pubtitle> 1868), ed è stata studiata diffusamente dal sigr Veronese (<pubtitle>Accad. dei Lincei, Memorie</pubtitle> 1883<ndash/>84) e dal sigr Segre <articletitle>Considerazioni intorno alla geometria delle coniche</articletitle> (<pubtitle>Atti Accad. di Torino</pubtitle> 1885). Cfr. anche Study <articletitle>Ueber die Geometrie der Kegelschnitte</articletitle> (<pubtitle>Math. Ann.</pubtitle> Bd. 27).</fn>. Dopo ciò si può enunciare il
+            </p>
+            <!-- Original: "Teorema." in italic, unnumbered -->
+            <theorem xml:id="enriques-1895-thm-curve-sezioni-razionali">
+                <statement>
+                    <p>
+                        Una varietà (di 3 dimensioni) a curve sezioni razionali è
+                    </p>
+                    <p>
+                        1º) una quadrica;
+                    </p>
+                    <p>
+                        2º) o una serie semplicemente infinita di piani;
+                    </p>
+                    <p>
+                        3º) o un cono del 4º ordine proiettante dal vertice una superficie di Veronese o una sua projezione.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 10. -->
+        <paragraphs xml:id="enriques-1895-nr-10">
+            <title>10</title>
+            <p>
+                Le varietà <m>V</m> a curve sezioni razionali sono tutte razionali come è agevole vedere. Come si rappresenteranno esse su <m>S_3</m>?
+            </p>
+            <p>
+                1º <em>caso.</em> La <m>V</m> è una quadrica. Rappresentandola su <m>S_3</m> mediante proiezione da un suo punto si hanno come immagini delle superficie sezioni le <m>\infty^4</m> superficie di 2º ordine passanti per una conica.
+            </p>
+            <p>
+                2º <em>caso.</em> La <m>V</m> contiene un fascio lineare di piani. Allora (come ha dimostrato il sigr Segre<!-- Original: footnote **) on page 191 --><fn xml:id="enriques-1895-fn-segre-varieta-normali"><articletitle>Sulle varietà normali a 3 dimensioni composte di una serie semplice razionale di piani</articletitle> <pubtitle>Atti</pubtitle> (<pubtitle>Accad. di Torino</pubtitle> 1885).</fn>) essa può ritenersi proiezione (da punti esterni) d'una varietà normale <m>W</m> dello stesso ordine <m>n</m> appartenente ad un <m>S_{n+2}</m>, e rappresentarsi quindi su <m>S_3</m> (mediante successive proiezioni da punti della varietà normale <m>W</m>); si hanno allora come immagini delle superficie sezioni iperplanari di <m>V</m> (o di <m>W</m>) superficie d'ordine <m>n</m> con una stessa retta <m>(n-1)</m> pla (ed altri elementi base). Il sigr Segre nel lavoro citato ha considerato più da vicino tali sistemi lineari di superficie il cui ordine può in generale abbassarsi con trasformazioni cremoniane dello spazio.
+            </p>
+            <p>
+                3º <em>caso.</em> Per rappresentare su <m>S_3</m> il cono <m>W</m> del 4º ordine (normale in <m>S_6</m>) proiettante da un punto una superficie di Veronese (cono che insième<!-- As printed, with an accent. --> alle sue proiezioni dello stesso ordine costituisce il 3º tipo delle varietà considerate) basta anche qui ricorrere a successive proiezioni da punti semplici di <m>W</m>. Con ciò le immagini delle sezioni iperplanari di <m>W</m> riescono del 4º ordine; ma l'ordine di tali superficie può essere abbassato con una trasformazione cremoniana dello spazio <m>S_3</m>.
+            </p>
+            <!-- page 192 (PDF 196) -->
+            <p>
+                Per vederlo nel modo più semplice basta considerare che tutti i coni <m>W</m> (di <m>S_6</m>) sono proiettivi fra di loro e quindi due sistemi lineari di superficie in <m>S_3</m> rappresentativi di coni <m>W</m> debbono potersi trasformare birazionalmente l'uno nell'altro: in altre parole un qualunque sistema di superficie in <m>S_3</m> rappresentativo d'un cono <m>W</m> può essere assunto come tipo della famiglia che stiamo considerando; allora si potrà assumere come tipo il sistema <m>\infty^6</m> delle quadriche che toccano un piano in un dato punto di esso (sistema evidentemente rappresentativo d'un cono <m>W</m>).
+            </p>
+            <p>
+                Dopo ciò possiamo enunciare il
+            </p>
+            <!-- Original: "Teorema." in italic, unnumbered -->
+            <theorem xml:id="enriques-1895-thm-sistemi-razionali">
+                <statement>
+                    <p>
+                        I sistemi lineari semplici di superficie algebriche le cui intersezioni variabili sono curve razionali possono trasformarsi birazionalmente in uno dei seguenti tipi:
+                    </p>
+                    <p>
+                        1º) sistema delle quadriche per una conica;
+                    </p>
+                    <p>
+                        2º) sistema di quadriche tangenti in un punto ad un piano;
+                    </p>
+                    <p>
+                        3º) sistema di superficie d'un certo ordine <m>n</m> con retta base <m>(n-1)</m> pla, e (forse) altri elementi base.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="enriques-1895-s3">
+        <!-- As printed: "linari" for "lineari". -->
+        <title>I sistemi linari di superficie ad intersezioni ellittiche</title>
+
+        <!-- Original: 11.*) -->
+        <paragraphs xml:id="enriques-1895-nr-11">
+            <title>11</title>
+            <p>
+                Si consideri<!-- Original: footnote *) on page 192, on the number "11." --><fn xml:id="enriques-1895-fn-mie-note-ellittiche">Cfr. le mie Note <articletitle>Sui sistemi lineari di superficie algebriche le cui intersezioni variabili sono curve ellittiche</articletitle> (<pubtitle>Rendic. Accad. dei Lincei</pubtitle>, Maggio-Giugno 1894).</fn> una varietà <m>W</m> (di 3 dimensioni) a curve sezioni ellittiche in <m>S_4</m>. Le superficie sezioni iperplanari di essa sono rigate o razionali.
+            </p>
+            <p>
+                Nel 1º caso la varietà contiene un fascio ellittico di piani (cfr. nº <xref ref="enriques-1895-nr-9" text="custom">9</xref><ndash/>2º caso). Nel 2º caso col ragionamento del nº <xref ref="enriques-1895-nr-5" text="custom">5</xref> si prova che le curve d'ordine <m>n - 2</m> aggiunte alle sezioni piane di <m>W</m> supposte d'ordine <m>n</m> generano <m>\infty^{n+1}</m> varietà d'ordine <m>n - 2</m> (aggiunte a <m>W</m>) mediante le quali (riferite proiettivamente agli iperpiani di <m>S_{n+1}</m>) la <m>W</m> si trasforma in una varietà <m>V</m> dello stesso ordine <m>n</m> normale in <m>S_{n+1}</m> di cui <m>W</m> può ritenersi come proiezione.
+            </p>
+            <p>
+                Escludendo le varietà contenenti un fascio ellittico di piani (certo non razionali), rivolgiamoci a considerare le varietà normali <m>V</m> d'ordine <m>n</m> in <m>S_{n+1}</m>, a curve sezioni ellittiche.
+            </p>
+            <p>
+                Dimostreremo che per <m>n \gt 3</m> esse sono razionali e ne troveremo la effettiva rappresentazione: rimane il dubbio sul caso <m>n = 3</m>, rimane cioè dubbia la razionalità delle varietà cubiche di <m>S_4</m> prive di punti doppi.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 12. -->
+        <paragraphs xml:id="enriques-1895-nr-12">
+            <title>12</title>
+            <p>
+                Anzitutto si noti che le superficie sezioni iperplanari di <m>V</m> sono normali d'ordine <m>n</m> in <m>S_n</m>; quindi per <m>n \gt 3</m> esiste sopra una superficie sezione generica di <m>V</m> una curva irreduttibile <m>C</m> d'ordine
+                <!-- page 193 (PDF 197) -->
+                <m>n - 3</m> o d'ordine <m>n - 4</m> dalla quale la superficie viene proiettata univocamente sopra un piano o sopra una quadrica (di <m>S_3</m>)<!-- Original: footnote *) on page 193 --><fn xml:id="enriques-1895-fn-cfr-6">Cfr. nº <xref ref="enriques-1895-nr-6" text="custom">6</xref>.</fn>: proiettando <m>V</m> da una tale curva <m>C</m> si ha la rappresentazione univoca di essa sopra un <m>S_3</m> o risp. sopra una quadrica di <m>S_4</m> e così resta intanto provato che: <em>Una varietà di 3 dimensioni a curve sezioni ellittiche d'ordine <m>\gt 3</m> o contiene un fascio ellittico di piani</em> (<em>ed è irrazionale</em>), <em>o è razionale.</em> Dobbiamo ora distinguere il caso in cui la <m>C</m> possa assumersi d'ordine <m>n - 3</m> <m>(n \leq 3)</m><!-- As printed: "(n ≤ 3)", read at 600 dpi. --> da quello in cui sulla superficie sezione di <m>V</m> non esista una curva d'ordine <m>n - 3</m> (possibile soltanto per <m>n = 8</m>). Chiameremo risp. di 1ª e 2ª <em>specie</em> le varietà <m>V</m> che così nascono, come le relative superficie sezioni.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 13. -->
+        <paragraphs xml:id="enriques-1895-nr-13">
+            <title>13</title>
+            <p>
+                Cominciamo ad occuparci delle varietà <m>V</m> di 1ª specie, d'ordine <m>n \gt 3</m>. La curva proiettante <m>C</m> incontra le superficie sezioni d'ordine <m>n</m> in <m>n - 3</m> punti dai quali queste superficie vengono proiettate in superficie cubiche dello <m>S_3</m> rappresentativo: le <m>V</m> di 1ª specie vengono dunque rappresentate su <m>S_3</m> mediante sistemi lineari di superficie cubiche <m>L</m>. Le intersezioni variabili di due <m>L</m> sono curve d'ordine <m>n</m> proiezioni da <m>C</m> delle curve sezioni di <m>W</m> (dello stesso ordine), onde il sistema delle <m>L</m> possiede una curva base <m>K</m> d'ordine <m>9 - n</m>: questa è intersezione parziale di una superficie cubica <m>L</m> con una quadrica fissa <m>Q</m>, residua di ciascun piano rispetto al sistema delle <m>L</m>.
+            </p>
+            <p xml:id="enriques-1895-case-a">
+                a) Per <m>n = 4</m> la quintica base <m>K</m> intersezione parziale di una quadrica con una superficie cubica irreduttibile, individua sempre da sola un sistema <m>\infty^5</m> di superficie cubiche ad intersezioni quartiche ellittiche, rappresentativo d'una varietà <m>V</m> del 4º ordine in <m>S_5</m><!-- Original: footnote **) on page 193 --><fn xml:id="enriques-1895-fn-complesso-quadratico">La varietà <m>V</m> del 4º ordine di <m>S_5</m> può considerarsi come un complesso quadratico di rette (chiamando punti [di una quadrica] le rette di <m>S_3</m>). La data rappresentazione di <m>V</m> coincide con quella data dal sigr Klein in un'aggiunta alla nota del sigr Noether, <articletitle>Zur Theorie der algebraischen Functionen mehrerer complexer Variabeln</articletitle> <pubtitle>Göttinger Nachrichten</pubtitle> 1869). Cfr. anche Caporali, <articletitle>Sui complessi e sulle congruenze di 2º grado</articletitle> (<pubtitle>Memorie dell'Acad. dei Lincei.</pubtitle> 1877<ndash/>78).</fn> (intersezione completa di due quadriche di <m>S_5</m>).
+            </p>
+            <p>
+                Per <m>n \gt 4</m> la curva base <m>K</m> può non individuare più da sola il sistema delle <m>L</m> e quindi possono aversi più tipi di sistemi di <m>L</m> rappresentativi di varietà <m>V</m>.
+            </p>
+            <p>
+                È ciò che dobbiano<!-- As printed: "dobbiano" for "dobbiamo". --> indagare più da vicino.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 14. -->
+        <paragraphs xml:id="enriques-1895-nr-14">
+            <title>14</title>
+            <p>
+                Premettiamo il seguente lemma.
+            </p>
+            <!-- Original: unheaded statement of the lemma, set in roman type, page 193 -->
+            <lemma xml:id="enriques-1895-lemma-proiezione">
+                <statement>
+                    <p>
+                        Proiettando la varietà di 1ª specie <m>V</m> (d'ordine <m>n \gt 4</m> in <m>S_{n+1}</m>) da una sua curva irreduttibile <m>C</m> d'ordine <m>n - 3</m> in <m>S_{n-3}</m>, si ottiene un sistema di superficie cubiche <m>L</m> immagini delle sezioni iperplanari che
+                    </p>
+                    <!-- page 194 (PDF 198) -->
+                    <p>
+                        1º) è determinato dalla curva base <m>K</m> d'ordine <m>9 - n</m> e non ha punti base doppi, se per <m>C</m> non passa alcun <m>S_{n-2}</m> segante <m>V</m> secondo una superficie;
+                    </p>
+                    <p>
+                        2º) nel caso opposto ha, oltre la curva base <m>K</m>, un punto base <m>O</m> doppio per le <m>L</m> e <m>(7 - n + \varrho)</m> plo per la <m>K</m> dove <m>\varrho = 0, 1, 2</m>.
+                    </p>
+                </statement>
+            </lemma>
+            <p>
+                La dimostrazione del lemma si fonda sull'osservazione seguente.<!-- Original: footnote *) on page 194 --><fn xml:id="enriques-1895-fn-seconda-nota">Il lettore troverà svolti i dettagli della dimostrazione nella 2ª delle mie citate Note dell'<pubtitle>Accad. dei Lincei</pubtitle>.</fn> Se esiste un punto <m>O</m> base per le <m>L</m> che impone ad esse nuove condizioni non espresse dal passaggio delle <m>L</m> per <m>K</m>, i piani per <m>O</m> rappresentano sezioni iperplanari parziali di <m>V</m>, d'ordine <m>\lt n</m>; perciò vi è per <m>C</m> uno <m>S_{n-2}</m> segante <m>V</m> secondo una superficie d'ordine <m>n - 3</m> (come la <m>C</m> sua sezione) e gli iperpiani per esso segano ulteriormente <m>V</m> secondo rigate cubiche. I piani per <m>O</m> sono immagini delle nominate rigate cubiche, e quindi <m>O</m> è doppio per le <m>L</m> le quali hanno in ogni piano per <m>O</m> altri due punti base semplici. Questi possono essere ambedue distinti da <m>O</m> che è in tal caso <m>(7 - n)</m> plo per <m>K</m>; oppure uno solo di essi distinto da <m>O</m> <m>\{(8 - n)</m> plo per <m>K\}</m> e l'altro descrivente l'intorno di <m>O</m> sopra un piano osculatore fisso per le <m>L</m>; o infine ambedue infinitamente vicini ad <m>O</m> che è allora <m>(9 - n)</m> plo per la <m>K</m> (composta di <m>9 - n</m> rette), ed in tal caso le <m>L</m> hanno in <m>O</m> lo stesso cono quadrico tangente.
+            </p>
+            <p xml:id="enriques-1895-osservazione-14">
+                <em>Osservazione.</em> Giova inoltre osservare che il secondo dei casi precedenti può presentarsi soltanto per <m>n \leq 6</m>: infatti in tal caso proiettando da <m>C</m> sopra un piano una sezione iperplanare di <m>V</m> per <m>C</m>, si ha come immagine di <m>C</m> una conica spezzata (essendochè della quadrica <m>Q</m> residua di ciascun piano rispetto al sistema delle <m>L</m> si stacchi il piano osculatore in <m>O</m>); una delle rette componenti la nominata conica contiene allora tre punti (di <m>K</m>) base per le <m>L</m>, onde la <m>K</m> contiene una cubica (piana), e si ha appunto <m>n \leq 6</m><!-- The bar under this sign is faint. -->.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 15. -->
+        <paragraphs xml:id="enriques-1895-nr-15">
+            <title>15</title>
+            <p>
+                Il precedente lemma fissa i limiti della discussione che dobbiamo compiere. Vi sono 4 casi da esaminare per ogni valore di <m>n</m>, cioè il caso in cui il sistema delle <m>L</m> è determinato dalla curva base <m>K</m>, e quello in cui vi è inoltre un punto base doppio per le <m>L</m> e <m>(7 - n + \varrho)</m> plo per la <m>K</m> (d'ordine <m>9 - n</m>) dove <m>\varrho = 0, 1, 2</m>. Cominciamo dall'ultimo a cui corrispondono soluzioni per ogni valore di <m>n</m> <m>(\leq 9)</m>.
+            </p>
+            <p xml:id="enriques-1895-case-b">
+                b) La curva base <m>K</m> si compone di <m>9 - n</m> rette per un punto base doppio <m>O</m> nel quale è fissato il cono quadrico tangente alle superficie cubiche <m>L</m>.
+            </p>
+            <p>
+                Da questa condizione nasce effettivamente (per <m>n = 3, 4, 5, 6, 7, 8, 9</m>) un sistema <m>\infty^{n+1}</m> di superficie cubiche <m>L</m> rappresentativo d'una <m>V</m>, e per <m>n \gt 3</m> nasce dalla effettuata projezione della <m>V</m> da una sua curva <m>C</m>
+                <!-- page 195 (PDF 199) -->
+                (razionale normale d'ordine <m>n - 3</m>); per <m>n = 4</m> il sistema rientra come caso particolare nel tipo <xref ref="enriques-1895-case-a" text="custom">a)</xref> nº <xref ref="enriques-1895-nr-13" text="custom">13</xref>. La varietà <m>V</m> così rappresentata è un <em>cono</em>, (cono ottenuto proiettando dal vertice una superficie non rigata d'ordine <m>n</m> in <m>S_n</m> a sezioni ellittiche) ossia ha <m>\infty^2</m> rette per un punto aventi per imagini nello <m>S_3</m> rappresentativo le rette per <m>O</m>. Inoltre si vede facilmente che la projezione di un tal cono da una sua curva <m>C</m> (razionale normale d'ordine <m>n - 3</m>) dà sempre come sistema rappresentativo di <m>L</m> quello <xref ref="enriques-1895-case-b" text="custom">b)</xref> considerato; segue la sua irreducibilità agli altri che verremo trovando.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 16. -->
+        <paragraphs xml:id="enriques-1895-nr-16">
+            <title>16</title>
+            <p>
+                Escludiamo le <m>V</m> che sono coni: restano 3 casi da esaminare per ogni valore di <m>n</m>.
+            </p>
+            <p xml:id="enriques-1895-case-c">
+                c) Sia <m>n = 5</m>. La curva base <m>K</m> sia una <em>quartica di</em> 2ª <em>specie</em> (genere 0).
+            </p>
+            <p>
+                Si ha così l'unico sistema di <m>L</m> corrispondente alla 1ª ipotesi: invero soltanto una quartica di 2ª specie appartiene ad <em>una</em> quadrica (residua di ciascun piano rispetto al sistema delle <m>L</m>) e quindi soltanto una siffatta quartica determina da sola un sistema <m>\infty^6</m> di <m>L</m> rappresentativo d'una <m>V</m>. Sotto la condizione di essere di 2ª specie la quartica <m>K</m> può degenerare (appartenendo sempre ad <em>una</em> quadrica).
+            </p>
+            <p>
+                Le varietà <m>V</m> rappresentate dal sistema <xref ref="enriques-1895-case-c" text="custom">c)</xref> non sono coni. Dico che ogni altra <m>V</m> del 5º ordine che non è un cono può rappresentarsi col sistema <xref ref="enriques-1895-case-c" text="custom">c)</xref>, proiettata su <m>S_3</m> da una conica <m>C</m> opportunamente scelta su di essa. Invero la <m>V</m> del 5º ordine che non è un cono ove sia rappresentata su <m>S_3</m> mediante proiezione da una conica <m>C</m>, non dal sistema <xref ref="enriques-1895-case-c" text="custom">c)</xref>, ha cone<!-- As printed: "cone" for "come". --> sistema rappresentativo un sistema <m>\infty^6</m> di <m>L</m> con un punto base doppio <m>O</m> che è doppio o triplo per la quartica base <m>K</m>; allora si consideri (in <m>S_3</m>) un piano generico per <m>O</m> ed in esso una conica generica <m>\gamma</m> passante per <m>O</m> e per gli altri due punti base per le <m>L</m> nel detto piano (uno dei quali al più è infinitamente vicino ad <m>O</m>); alla <m>\gamma</m> corrisponde su <m>V</m> una conica <m>C</m> per la quale non passa alcuna superficie del 2º ordine; proiettando la <m>V</m> su <m>S_3</m> dalla <m>C</m> si ha dunque (nº <xref ref="enriques-1895-nr-14" text="custom">14</xref>) come sistema rappresentativo di <m>V</m> il sistema <xref ref="enriques-1895-case-c" text="custom">c)</xref>.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 17. -->
+        <paragraphs xml:id="enriques-1895-nr-17">
+            <title>17</title>
+            <p>
+                Sia <m>n = 6</m>. Esclusi i coni <m>V</m> si hanno i 3 casi:
+            </p>
+            <p xml:id="enriques-1895-case-d">
+                d) La cubica base <m>K</m> determina da sola il sistema delle <m>L</m> e però anche <em>una</em> quadrica <m>Q</m> residua di ciascun piano rispetto al sistema, quindi la <m>K</m> si compone di 3 rette sghembe. Effettivamente esiste un sistema <m>\infty^7</m> di <m>L</m> determinato da 3 rette base sghembe rappresentativo d'una <m>V</m> del 6º ordine.
+            </p>
+            <p xml:id="enriques-1895-case-d1">
+                d') Il sistema delle <m>L</m> ha oltre la cubica base <m>K</m> un punto doppio <m>O</m>, semplice per <m>K</m>. Allora <m>K</m> è una cubica gobba appartenente ad <m>\infty^2</m> (e non <m>\infty^3</m>) quadriche residue dei piani per <m>O</m> rispetto al sistema delle <m>L</m>.
+                <!-- page 196 (PDF 200) -->
+                Nasce così effettivamente un sistema <m>\infty^7</m> rappresentativo di una <m>V</m> proiettata su <m>S_3</m> da una sua cubica <m>C</m>.
+            </p>
+            <p xml:id="enriques-1895-case-d2">
+                d'') Il sistema delle <m>L</m> ha oltre la curva base <m>K</m> un punto base doppio <m>O</m> che è doppio anche per <m>K</m>, ed inoltre le <m>L</m> hanno in <m>O</m> un punto biplanare con un piano osculatore fisso (cfr. l'<xref ref="enriques-1895-osservazione-14" text="custom">Osservazione</xref> del nº <xref ref="enriques-1895-nr-14" text="custom">14</xref>). Allora la <m>K</m> è una cubica piana. Un siffatto gruppo base individua effettivamente un sistema <m>\infty^7</m> di <m>L</m> rappresentativo di una <m>V</m> e nascente dalla proiezione di essa da una sua cubica <m>C</m>.
+            </p>
+            <p>
+                I sistemi <xref ref="enriques-1895-case-d" text="custom">d)</xref>, <xref ref="enriques-1895-case-d1" text="custom">d')</xref>, <xref ref="enriques-1895-case-d2" text="custom">d'')</xref> sono irreducibili fra loro, perchè le<!-- A speck over the e makes it look like "lè". --> <m>V</m> rappresentate sono proiettivamente distinte: per verificare l'asserto basta considerare i sistemi di rigate cubiche che possono appartenere alle <m>V</m> dei 3 tipi.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 18. -->
+        <paragraphs xml:id="enriques-1895-nr-18">
+            <title>18</title>
+            <p>
+                Sia <m>n = 7</m>. Esclusi i coni e rammentando l'osservazione del nº <xref ref="enriques-1895-nr-14" text="custom">14</xref>, non vi sono da esaminare che i sistemi di <m>L</m> determinati completamente dalla curva base <m>K</m>, o quelli aventi anche un punto base doppio per le <m>L</m> e <m>(7 - n)</m> plo per <m>K</m>: la 1ª ipotesi è da scartare giacchè una linea d'ordine <m>\lt 3</m> non individua mai da sola <em>una</em> quadrica residua di ciascun piano rispetto al sistema delle <m>L</m>; la 2ª ipotesi conduce soltanto al caso:
+            </p>
+            <p xml:id="enriques-1895-case-e">
+                e) Per <m>n = 7</m>; il sistema <m>\infty^8</m> di <m>L</m> con conica base e punto base doppio fuori di esso. Questo sistema si può trasformare quadraticamente in un sistema di quadriche per un punto.
+            </p>
+            <p>
+                E non potendosi andar oltre, si conclude che per <m>n \gt 7</m> le varietà <m>V</m> di 1ª specie sono coni.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 19. -->
+        <paragraphs xml:id="enriques-1895-nr-19">
+            <title>19</title>
+            <p>
+                Passiamo alle <m>V</m>, normali di 2ª specie. Queste sono di ordine 8: la loro rappresentazione su <m>S_3</m> si ottiene proiettandole da una quartica razionale normale <m>C</m> e da un punto fuori di essa. Proiettiamo anzitutto la <m>V</m> da una sua quartica <m>C</m> sopra una quadrica <m>Q</m> di <m>S_4</m>: le immagini delle sezioni iperplanari di <m>V</m> su <m>Q</m> sono superficie di 4º ordine <m>L</m> intersezioni di <m>Q</m> con quadriche di <m>S_4</m> ed aventi come intersezioni variabili curve d'ordine 8. Sopra <m>V</m> vi è <em>una</em> superficie del 4º ordine passante per <m>C</m> (giacente in un <m>S_5</m>); per ottenerla basta considerare un iperpiano per <m>C</m> tangente a <m>V</m> in due punti di <m>C</m>, la cui superficie sezione (di 2ª specie con due punti doppi) si spezza staccandosi da essa una superficie del 4º ordine <m>\varphi</m> di <m>S_5</m> passante per <m>C</m>. Ciò posto sulla quadrica <m>Q</m> proiezione di <m>V</m> da <m>C</m>, le <m>L</m> (immagini delle sezioni iperplanari di <m>V</m>) hanno <em>un</em> punto base <m>O</m> immagine della <m>\varphi</m> (superficie su <m>V</m> passante per <m>C</m> e contenuta in un <m>S_5</m>): e poichè le <m>L</m> non hanno curva base intersecandosi due a due secondo curve di 8º ordine, e poichè inoltre tre <m>L</m> han comuni 8 punti variabili, il punto <m>O</m> è doppio per le <m>L</m>. Ora se la <m>Q</m> non è un cono col vertice in <m>O</m>, si può scegliere il punto <m>O</m> (immagine di un punto di <m>V</m> su <m>\varphi</m>) per proiettare la <m>Q</m> su un <m>S_3</m>: si ha allora la rappresentazione di <m>V</m>
+                <!-- page 197 (PDF 201) -->
+                su <m>S_3</m> dove le immagini delle sezioni iperplanari sono le <m>\infty^9</m> superficie di 2º ordine. Effettivamente
+            </p>
+            <p xml:id="enriques-1895-case-f">
+                f) il sistema di tutte le quadriche di <m>S_3</m> è rappresentativo di una <m>V</m> normale di 2ª specie (che non è un cono).
+            </p>
+            <p>
+                Si supponga invece che <m>Q</m> sia un cono col vertice in <m>O</m> allora le <m>L</m> sono intersezioni di <m>Q</m> con quadriche passanti per <m>O</m>, e quindi le generatrici di <m>Q</m> sono immagini di rette su <m>V</m>; siccome poi ad una superficie sezione generica di <m>V</m> non appartengono rette (di guisachè la superficie diviene un cono se contiene una retta), la <m>V</m> stessa è un cono, proiettante dal vertice una superficie di 2ª specie. Proiettando <m>V</m> da una sua quartica <m>C</m> e da un punto, su <m>S_3</m>, si ha come sistema rappresentativo
+            </p>
+            <p xml:id="enriques-1895-case-f1">
+                f') il sistema delle superficie di 4º ordine con punto base triplo, due rette doppie per esso e in esso lo stesso quadrico tangente. Un siffatto sistema rappresenta effettivamente un cono <m>V</m> di 2ª specie.
+            </p>
+        </paragraphs>
+
+        <!-- Original: 20. -->
+        <paragraphs xml:id="enriques-1895-nr-20">
+            <title>20</title>
+            <p>
+                Riassumendo i resultati ottenuti sui sistemi lineari di superficie ad intersezioni ellittiche, possiamo enunciare il teorema:
+            </p>
+            <!-- Original: unheaded italic statement, pages 197-198.  The lines "per n = 4", "per n = 5, 6, 7, 8, 9", "oppure: per n = 5", "per n = 6", "per n = 7, 8", "per n = 8 anche:" are centred in the original. -->
+            <theorem xml:id="enriques-1895-thm-sistemi-ellittici">
+                <statement>
+                    <p>
+                        I sistemi lineari semplici di superficie algebriche le cui intersezioni variabili sono curve ellittiche, e dove tre superficie generiche s'incontrano in più di tre punti (sistemi di grado <m>\gt 3</m>), si possono ricondurre con una trasformazione birazionale dello spazio ad uno dei seguenti sistemi lineari tipici di grado <m>n</m> e dimensione <m>n + 1</m>, o ad un sistema contenuto in uno di questi:
+                    </p>
+                    <p>
+                        per <m>n = 4</m>
+                    </p>
+                    <p>
+                        1º) il sistema di superficie cubiche determinato da una quintica intersezione parziale di una quadrica (che può degenerare);
+                    </p>
+                    <p>
+                        per <m>n = 5, 6, 7, 8, 9</m>
+                    </p>
+                    <p>
+                        2º) il sistema <m>\infty^{n+1}</m> di superficie cubiche con punto base doppio, <m>9 - n</m> rette base per esso, ed in esso lo stesso cono quadrico tangente (questo sistema, rappresentativo d'un cono, per <m>n = 4</m> rientra nel 1º tipo);
+                    </p>
+                    <p>
+                        oppure: per <m>n = 5</m>
+                    </p>
+                    <p>
+                        3º) il sistema <m>\infty^6</m> di superficie cubiche determinato da una quartica di 2ª specie (che può degenerare);
+                    </p>
+                    <p>
+                        per <m>n = 6</m>
+                    </p>
+                    <p>
+                        4º) il sistema <m>\infty^7</m> delle superficie cubiche passanti per 3 rette sghembe;
+                    </p>
+                    <p>
+                        5º) il sistema <m>\infty^7</m> delle superficie cubiche aventi un punto base doppio e contenenti una cubica gobba (che può degenerare) passante semplicemente per esso;
+                    </p>
+                    <p>
+                        6º) il sistema <m>\infty^7</m> delle superficie cubiche con un punto base
+                        <!-- page 198 (PDF 202) -->
+                        biplanare ed in esso un piano osculatore fisso, passanti per una cubica piana di cui il nominato punto è doppio;
+                    </p>
+                    <p>
+                        per <m>n = 7, 8</m>
+                    </p>
+                    <p>
+                        7º) il sistema <m>\infty^8</m> o <m>\infty^9</m> delle quadriche con un punto base o risp. di tutte le quadriche;
+                    </p>
+                    <p>
+                        per <m>n = 8</m> anche:
+                    </p>
+                    <p>
+                        8º) il sistema delle superficie di 4º ordine con punto triplo, due rette base doppie per esso, ed in esso lo stesso cono tangente.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+    </section>
+
+    <!-- Original: IV. -->
+    <section xml:id="enriques-1895-s4">
+        <title>I sistemi lineari di superficie ad intersezioni iperellittiche</title>
+
+        <!-- Original: 21.*) -->
+        <paragraphs xml:id="enriques-1895-nr-21">
+            <title>21</title>
+            <p>
+                Rivolgiamoci<!-- Original: footnote *) on page 198, on the number "21." --><fn xml:id="enriques-1895-fn-mia-nota-1894">Cfr. la mia Nota <articletitle>Sui sistemi lineari di superficie algebriche le cui intersezioni variabili sono curve iperellittiche</articletitle> (<pubtitle>Rendic. Accad. d. Lincei</pubtitle>, Decembre 1894).</fn> ora a considerare i sistemi lineari semplici di superficie le cui intersezioni variabili sono curve iperellittiche propriamente dette (di genere <m>p \gt 1</m>). Occorre per ciò considerare le varietà <m>V</m> a curve sezioni iperellitiche<!-- As printed, with one t. -->. Supporremo <m>V</m> proiettata (ove occorra) in una dello stesso ordine in <m>S_4</m>.
+            </p>
+            <p>
+                La varietà <m>V</m> di <m>S_4</m> a sezioni piane iperellittiche può avere le superficie sezioni iperplanari rigate o pur nò: nel 2º caso le nominate superficie sono razionali e contengono un fascio di coniche.
+            </p>
+            <p>
+                Se le sezioni iperplanari di <m>V</m> sono rigate, la <m>V</m> contiene un fascio di piani del genere <m>p</m> (cfr. il nº <xref ref="enriques-1895-nr-9" text="custom">9</xref>) ed è certo irrazionale.
+            </p>
+            <p>
+                Supponiamo l'opposto. Allora sopra ogni superficie <m>F</m> sezione di <m>V</m> vi è un fascio (lineare) di coniche, e queste segano le coppie della <m>g_2^1</m> sopra una sezione piana di <m>F</m>. In conseguenza per una coppia di tale <m>g_2^1</m> vi sono <m>\infty^1</m> coniche su <m>V</m>, una conica appartenendo ad un fascio di iperpiani: le <m>\infty^1</m> coniche stanno in un <m>S_3</m> e generano una superficie non contenente la retta congiungente i due punti della coppia della <m>g_2^1</m> considerata, e però di 2º ordine: analogamente si costruiscono <m>\infty^1</m> quadriche su <m>V</m> partendo dalle altre coppie della <m>g_2^1</m> sopra una sezione piana iperellittica di <m>V</m>. La serie razionale delle quadriche così ottenuta su <m>V</m> è un fascio (ossia per un punto di <m>V</m> ne passa <em>una</em>) giacchè sopra una sezione piana iperellitica<!-- As printed, with one t. --> di <m>V</m> (di genere <m>p \gt 1</m>) non esiste altra serie razionale di coppie di punti che la <m>g_2^1</m><!-- Original: footnote **) on page 198 --><fn xml:id="enriques-1895-fn-segre-pag-72">Cfr. la nota a pag. 72 della citata memoria del sigr Segre (<pubtitle>Annali di Matematica</pubtitle> 1894).</fn>.
+            </p>
+            <p>
+                Ora se si considera una superficie sezione iperplanare generica di <m>V</m>, le quadriche del fascio nominato segano su questa un fascio (razionale) di coniche il quale ammette quantesivogliano curve unisecanti<!-- Original: footnote ***) on page 198 --><fn xml:id="enriques-1895-fn-noether-unisecanti">Noether, <pubtitle>Math. Ann.</pubtitle> Bd. III.</fn>: una di tali curve <m>C</m> sega in un punto ciascuna quadrica del fascio su <m>V</m>.
+            </p>
+            <!-- page 199 (PDF 203) -->
+            <p>
+                Si può supporre che le quadriche del fascio su <m>V</m> appartengano ciascuna ad un <m>S_3</m> di un fascio, giacchè nell'ipotesi opposta basta trasformare la varietà in una <m>W</m> riferendo proiettivamente gli elementi (quadriche) del fascio agli iperpiani per un piano in <m>S_4</m>, e proiettare (da un punto fisso) ciascuna quadrica sul corrispondente iperpiano.
+            </p>
+            <p>
+                Ciò posto si proietti ciascuna quadrica del fascio su <m>V</m> (o su <m>W</m>) dal punto di <m>C</m> sopra un <m>S_3</m>: si otterrà una rappresentazione di <m>V</m> punto per punto su <m>S_3</m>, in modo che alle quadriche di <m>V</m> vengano a corrispondere i piani d'un fascio in <m>S_3</m>. Dunque:
+            </p>
+            <!-- Original: unheaded italic statement, page 199 -->
+            <theorem xml:id="enriques-1895-thm-varieta-iperellittiche">
+                <statement>
+                    <p>
+                        Una varietà (di 3 dimensioni) a curve sezioni iperellittiche di genere <m>p\,(\gt 1)</m>,
+                    </p>
+                    <p>
+                        1º) o contiene un fascio di piani del genere <m>p</m> ed è irrazionale;
+                    </p>
+                    <p>
+                        2º) o è razionale e contiene un fascio di quadriche.
+                    </p>
+                </statement>
+            </theorem>
+        </paragraphs>
+
+        <!-- Original: 22. -->
+        <paragraphs xml:id="enriques-1895-nr-22">
+            <title>22</title>
+            <p>
+                Le varietà razionali <m>V</m> a curve sezioni iperellittiche ci forniscono colla loro rappresentazione su <m>S_3</m> tutti i sistemi lineari semplici di superficie ad intersezioni iperellittiche. Ponendo mente al modo come è stata ottenuta la rappresentazione delle <m>V</m> su <m>S_3</m>, si perviene al teorema:
+            </p>
+            <!-- Original: unheaded italic statement, page 199 -->
+            <theorem xml:id="enriques-1895-thm-sistemi-iperellittici">
+                <statement>
+                    <p>
+                        Ogni sistema lineare semplice di superficie le cui intersezioni variabili sono iperellittiche (di genere <m>\gt 1</m>) può trasformarsi birazionalmente in un sistema di superficie d'un certo ordine <m>n</m> con retta base <m>(n-2)</m> pla, curva base segante in due punti fuori della retta i piani per essa, e (forse) altri elementi base.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Viceversa un tal sistema rappresenta sempre una <m>V</m> contenente un fascio di quadriche e quindi a curve sezioni iperellittiche.
+            </p>
+            <p>
+                Si noti infine che nell'enunciato precedente si deve intendere che la curva base bisecante i piani immagini delle quadriche su <m>V</m> può ridursi (tutta o in parte) a punti della retta.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
