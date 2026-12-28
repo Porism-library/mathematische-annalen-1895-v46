@@ -1,0 +1,51 @@
+entry: picard-1895
+decisions:
+  - pdf_page: 166
+    where: "art. 1, after display (2): \"du premier degrè\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'degrè'
+    corrected: 'degré'
+    prints: '"degrè"'
+    means: '"degré"'
+    note: "the page plainly prints a grave accent; the entry spells it \"degré\" everywhere else. The old \"as printed\" comment is removed."
+  - pdf_page: 167
+    where: "art. 1, before system (S): \"correspondant a une certaine solution\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'correspondant a'
+    corrected: 'correspondant à'
+    prints: '"correspondant a"'
+    means: '"correspondant à"'
+    note: "the page prints a bare \"a\" (the earlier transcriber checked it at 600 dpi); the next line has \"correspondant à\" with the accent, and only the preposition fits. The old \"as printed\" comment is removed."
+  - pdf_page: 168
+    where: "art. 3: \"conditions de l'enoncé\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: "l'enoncé"
+    corrected: "l'énoncé"
+    prints: "\"l'enoncé\""
+    means: "\"l'énoncé\""
+    note: "the first e has no acute accent on the page. The old \"as printed\" comment is removed."
+  - pdf_page: 168
+    where: "art. 3: \"F devient une function\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'devient une function'
+    corrected: 'devient une fonction'
+    prints: '"function"'
+    means: '"fonction"'
+    note: "the page clearly prints \"function\" in a French text that has \"fonction\" everywhere else. The old \"as printed\" comment is removed."
+summary: "The one reviewer found nothing, and the 150 dpi page images agree with the transcription. I sent four misspellings that the entry had kept with \"as printed\" comments (degrè, correspondant a, l'enoncé, function) on as misprints to correct. I left the two-dot ellipsis and the prime set over the comma in V,' as already handled: they are typesetting quirks, not slips."
