@@ -98,10 +98,9 @@
             <mrow xml:id="runge-1895-eq-3a">f\Delta x + (f_1 + f_2 f)\frac{\Delta x^2}{2} \tag{3a}</mrow>
             <mrow>\qquad + \bigl(f_{11} + 2f_{12}f + f_{22}f^2 + 2f_2(f_1 + f_2 f)\bigr)\frac{\Delta x^3}{4} + \cdots.</mrow>
         </md>
-        Der Unterschied zwischen <xref ref="runge-1895-eq-3a" text="custom">(3a)</xref> und <xref ref="runge-1895-exp-2" text="custom">(2)</xref> ist nun
-        <!-- As printed: f_1 (single subscript) as the first term in the parentheses, where (3a) and (2) have f_11.  The display ends in three dots and a full stop with a faint speck beside them. -->
+        Der Unterschied zwischen <xref ref="runge-1895-eq-3a" text="custom">(3a)</xref> und <xref ref="runge-1895-exp-2" text="custom">(2)</xref> ist nun<fn xml:id="runge-1895-corrected-1">The original prints <m>f_1</m> in the first term, an apparent misprint. Equations (2) and (3a) have <m>f_{11}</m>.</fn>
         <md>
-            \left[\frac{1}{8}(f_1 + 2f_{12}f + f_{22}f^2) + \frac{1}{2}f_2(f_1 + f_2 f)\right]\Delta x^3 + \cdots.
+            \left[\frac{1}{8}(f_{11} + 2f_{12}f + f_{22}f^2) + \frac{1}{2}f_2(f_1 + f_2 f)\right]\Delta x^3 + \cdots.
         </md>
         Und wenn man nun den dritten Theil dieses Unterschiedes zu <xref ref="runge-1895-exp-2" text="custom">(2)</xref> hinzufügt, so erhält man einen neuen Näherungswerth
         <!-- Original: (4) -->
@@ -292,8 +291,7 @@
             <cell>1.339</cell>
             <cell/>
             <cell>0.5</cell>
-            <!-- As printed: 2.339 (the value carried over is 1.339, as in the left-hand column and in the sums below). -->
-            <cell>2.339</cell>
+            <cell>1.339<tn>Corrected (Porism note, not in the original). The original prints <q>2.339</q>, an apparent typo. The starting value is 1.339, and the sums below use it.</tn></cell>
         </row>
         <row>
             <cell bottom="minor">0.25</cell>
@@ -431,10 +429,9 @@
         <md>
             f(x + \Delta x, y + \Delta y, z + \Delta z) = f + (f_1 + f_2 f + f_3 g)\Delta x + U\frac{\Delta x^2}{2} + V\frac{\Delta x^2}{2} + \cdots.
         </md>
-        Wenn man die Entwicklung für den dem Sehnentrapez entsprechenden Näherungswerth machen will, so ist
-        <!-- As printed: a full stop, not a comma, after Delta'' y. -->
+        Wenn man die Entwicklung für den dem Sehnentrapez entsprechenden Näherungswerth machen will, so ist<fn xml:id="runge-1895-corrected-2">The original prints a full stop, an apparent typo.</fn>
         <md>
-            f\frac{\Delta x}{2} + f(x + \Delta x,\ y + \Delta'' y.\ z + \Delta'' z)\frac{\Delta x}{2}
+            f\frac{\Delta x}{2} + f(x + \Delta x,\ y + \Delta'' y,\ z + \Delta'' z)\frac{\Delta x}{2}
         </md>
         zu bilden, wo
         <md>

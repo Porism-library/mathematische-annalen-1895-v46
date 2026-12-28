@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "\"sehe man\" is the subjunctive of sehen (\"see ...\"), which the page prints; it is not a misreading of \"sche\"."
+  - pdf_page: 535
+    where: 'p. 531'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'welchcs'
+    corrected: 'welches'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One reviewer finding was fixed: a printed misprint (\"welchcs\") that had been silently corrected is now kept as printed, with a comment. The automatic check on \"sehe\" was rejected because the word is correct German as printed."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

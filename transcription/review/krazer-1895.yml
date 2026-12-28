@@ -1,3 +1,58 @@
 entry: krazer-1895
-decisions: []
+decisions:
+  - pdf_page: 451
+    where: 'p. 447, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>G[\kzo{\sigma}] = \sum_{\varrho_1'
+    corrected: '<mrow>\tilde{G}[\kzo{\sigma}] = \sum_{\varrho_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 452
+    where: 'p. 448'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'die Summationsbuchstaben mit <m>\bar{\varkappa}_\nu</m>'
+    corrected: 'die Summationsbuchstaben mit <m>\bar{\varkappa}_ \mu</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 458
+    where: 'p. 454, the second factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\mu''}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu)(-\gamma_{\nu\mu}\varkappa_\mu + \delta_{\nu\mu}\lambda_\mu) \equiv 0'
+    corrected: '\sum_{\mu''}(\alpha_{\nu\mu}\varkappa_\mu - \beta_{\nu\mu}\lambda_\mu)(-\gamma_{\nu\mu''}\varkappa_{\mu''} + \delta_{\nu\mu''}\lambda_{\mu''}) \equiv 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 461
+    where: 'p. 457, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\hat{h}'' \amp = \frac{1}{2}\gamma\delta - \gamma g + \delta h,'
+    corrected: '\hat{h}'' \amp = \frac{1}{2}\gamma\delta - \gamma g'' + \delta h'','
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 463
+    where: 'p. 459, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(u)_a\\ \amp \quad \sum_{\varkappa = 0}^{\varkappa = 1}'
+    corrected: '(u)_a\\ \amp \quad = \sum_{\varkappa = 0}^{\varkappa = 1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 455
+    where: 'p. 451, the first exponent of the fourth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp \quad \times e^{-\sum\limits_{\nu}g_\nu\hat{\eta}''_\nu\pi i + \sum'
+    corrected: '\amp \quad \times e^{-\sum\limits_{\nu}\hat{g}_\nu\hat{\eta}''_\nu\pi i - \sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 20 pages and reported no findings, and I have nothing to add; the transcription is left unchanged."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

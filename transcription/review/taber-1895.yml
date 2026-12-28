@@ -45,4 +45,203 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page shows a bare x_2 where the subscript n has not printed. Every other place in the article has the same form with x_{2n}, and the reading does not change the mathematics. The file already reads 2n and has a comment saying what the page shows, as the standing rule for faint marks asks."
+  - pdf_page: 567
+    where: 'p. 563'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'is substancially identical'
+    corrected: 'is substantially identical'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 567
+    where: 'p. 563'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'substition'
+    corrected: 'substitution'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 568
+    where: 'p. 564'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<pubtitle>Contes Rendus'
+    corrected: '<pubtitle>Comptes Rendus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 568
+    where: 'p. 564'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'tranverse'
+    corrected: 'transverse'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 569
+    where: 'p. 565'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'symmetris, and this form'
+    corrected: 'symmetric, and this form'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 573
+    where: 'p. 569'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'subtitution'
+    corrected: 'substitution'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 585
+    where: 'p. 581'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'preceeding'
+    corrected: 'preceding'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 567
+    where: 'p. 563, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\varphi \psi) + (\varphi \psi),</mrow>'
+    corrected: '(\varphi \psi) + (\varphi \chi),</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 572
+    where: 'p. 568, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(\varphi - g^r)^{p_r - 1}}'
+    corrected: '\frac{(\varphi - g_r)^{p_r - 1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 575
+    where: 'p. 571, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\Omega^2 + \Omega)^{-1} (\Phi - 1)'
+    corrected: '(\Omega^2 + \Omega)^{-1} (\Omega - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 576
+    where: 'p. 572, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Upsilon_0 = [\Omega + 1) - 2 F(\varphi)]'
+    corrected: '\Upsilon_0 = [(\Omega + 1) - 2 F(\varphi)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 573, the first exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[(z + 1)^p - (g_1'' + 1)^{p''}'
+    corrected: '[(z + 1)^{p''} - (g_1'' + 1)^{p''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 573, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Upsilon_1'' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)],'
+    corrected: '\Upsilon_1'' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)]^{-1},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 573, the third factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\Omega - \Upsilon_0'') (\Omega + \Upsilon_1'') (\Omega - \Upsilon_1'').'
+    corrected: '(\Omega - \Upsilon_0'') (\Omega + \Upsilon_1'')^{-1} (\Omega - \Upsilon_1'').'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 573'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'and if the root of the equation, other'
+    corrected: 'and if the roots of the equation, other'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 577
+    where: 'p. 573, the last root'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g_1'', g_2'', \ldots g_N'', \qquad (N'' ='
+    corrected: 'g_1'', g_2'', \ldots g_{N''}'', \qquad (N'' ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 578
+    where: 'p. 574, the first factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\omega^{-1} \varphi \omega \cdot \Omega'''
+    corrected: '\omega^{-1} \breve{\varphi} \omega \cdot \Omega'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 584
+    where: 'p. 580'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>= \psi^m,</mrow>'
+    corrected: '<mrow>= \psi^{2m+1},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 584
+    where: 'p. 580, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\psi \Omega \psi = e^{-\frac{1}{2m+1}'
+    corrected: '<mrow>\breve{\psi} \Omega \psi = e^{-\frac{1}{2m+1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 586
+    where: 'p. 582'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\breve{\psi}</m> und <m>\psi^{-1}</m>'
+    corrected: '<m>\breve{\psi}</m> and <m>\psi^{-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 586
+    where: 'p. 582'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Circularo'
+    corrected: 'Circulars'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 586
+    where: 'p. 582'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'But since the substitutions <m>\psi</m> and <m>\psi^{-1}</m>'
+    corrected: 'But since the substitutions <m>\breve{\psi}</m> and <m>\psi^{-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "No changes to the transcription. All six findings were rejected: four 'OCR damage' checks are correct English words that the OCR misread (c read as e, and 'his' taken for German 'bis'); the possible 'symmetrie' is a worn c; and the missing n in x_{2n} on PDF 587 is already supplied, with a comment."
+corrections: "2026-12-28: 22 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -92,11 +92,10 @@
     </p>
 
     <p>
-        Trägt man hier für <m>z_3</m> seinen Werth aus F. <xref ref="gordan-1895-eq-1" text="custom">(1)</xref> ein, so erhält man 2 binäre quadratische Formen <m>\Pi</m>, <m>f_3^2</m> in <m>z_1</m>, <m>z_2</m>; schiebt man sie 2 Mal binär übereinander, so erhält man die Ueberschiebung <m>(\Pi, f_3^2)^2</m>, welche sich nach <xref ref="gordan-1895-satz-1" text="custom">Satz I</xref> durch ternäre symbolische Producte so ausdrücken lässt:
+        Trägt man hier für <m>z_3</m> seinen Werth aus F. <xref ref="gordan-1895-eq-1" text="custom">(1)</xref> ein, so erhält man 2 binäre quadratische Formen <m>\Pi</m>, <m>f_3^2</m> in <m>z_1</m>, <m>z_2</m>; schiebt man sie 2 Mal binär übereinander, so erhält man die Ueberschiebung <m>(\Pi, f_3^2)^2</m>, welche sich nach <xref ref="gordan-1895-satz-1" text="custom">Satz I</xref> durch ternäre symbolische Producte so ausdrücken lässt:<fn xml:id="gordan-1895-corrected-1">The original prints <m>(abf)</m> in the last factor, an apparent misprint. Every other bracket factor is squared.</fn><fn xml:id="gordan-1895-corrected-2">The original prints <m>-\frac{3}{2}</m> in the last exponent of the first line, an apparent misprint.</fn>
         <!-- The superscript 3 of the denominator f_3^3 in the first line is faint in the print. The last factor (abf) of the second line has no exponent in the print. -->
-        <!-- Misprint kept as printed: the exponent of the last factor p_x of the first line is printed -3/2 (clear in the archive photograph); the computation gives -5/2, since this term comes from the p_z^2 part of d_2 Pi. -->
         <md>
-            <mrow>\frac{9}{2} (\Pi f_3^2)^2 = \left\{ \begin{array}{l} \frac{5}{f_3^2} p_x^{-\frac{5}{2}} g_x^4 (pgf)^2 - \frac{3}{f_3^3} g_x^5 g_3 a_x^2 (apf)^2 p_x^{-\frac{3}{2}} \\ + \frac{10}{f_3^3} p_x^{-\frac{3}{2}} p_3 g_x^4 a_x^2 (agf)^2 + \frac{6}{f_3^4} p_x^{-\frac{3}{2}} p_3 g_x^5 g_3 a_x^2 b_x^2 (abf) \end{array} \right.</mrow>
+            <mrow>\frac{9}{2} (\Pi f_3^2)^2 = \left\{ \begin{array}{l} \frac{5}{f_3^2} p_x^{-\frac{5}{2}} g_x^4 (pgf)^2 - \frac{3}{f_3^3} g_x^5 g_3 a_x^2 (apf)^2 p_x^{-\frac{5}{2}} \\ + \frac{10}{f_3^3} p_x^{-\frac{3}{2}} p_3 g_x^4 a_x^2 (agf)^2 + \frac{6}{f_3^4} p_x^{-\frac{3}{2}} p_3 g_x^5 g_3 a_x^2 b_x^2 (abf)^2 \end{array} \right.</mrow>
             <mrow>= -\frac{5}{2} p_x^{-\frac{5}{2}} a_x^2 b_x^2 (abp)^2 - \frac{\Delta_3}{f_3} \Pi.</mrow>
         </md>
     </p>

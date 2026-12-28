@@ -28,4 +28,158 @@ decisions:
     severity: minor
     verdict: question
     note: "Split from the p. 235 finding, which the photograph settled: PDF 239 prints ξ (see that decision). There is no full-size photograph of PDF 240-241, and at the scan's resolution the glyph inside δ(·) cannot be told apart as ζ or ξ. The transcription keeps ζ there. That choice rests on the mathematics (δ is estimated at ζ), not on evidence from the page. Someone with a sharper image of PDF 240-241 should check whether those δ arguments are also printed ξ. If they are, keep them as printed with a misprint comment. The file is unchanged."
+  - pdf_page: 208
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'wenn <m>\lambda = 1</m> ist:'
+    corrected: 'wenn <m>\lambda = 0</m> ist:'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 210
+    where: 'p. 206, the second line, first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{\partial\pi_\xi}\, ds_\xi + \delta'
+    corrected: '{\partial n_\xi}\, ds_\xi + \delta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 207, the second denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi} \frac{ds_\xi''}'
+    corrected: '\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi''} \frac{ds_\xi''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 212
+    where: 'p. 208'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'stellt man ein in <m>s_1</m> holomorphes'
+    corrected: 'stellt man ein in <m>S_1</m> holomorphes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 210'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Randelement, <m>ds_\xi</m> das entsprechende'
+    corrected: 'Randelement, <m>ds_\xi''</m> das entsprechende'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 216
+    where: 'p. 212, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3c_2 \mathsf{Z}^2 + \cdots| \lt g_1'
+    corrected: '3c_3 \mathsf{Z}^2 + \cdots| \lt g_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 217
+    where: 'p. 213, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\xi - \xi = \frac{\varepsilon p}'
+    corrected: '<mrow>\xi'' - \xi = \frac{\varepsilon p}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 220
+    where: 'p. 216, the base of the power'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varepsilon \cdot g^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g.</mrow>'
+    corrected: '\varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 217, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '|G_1(\xi'') - G_1''(\xi)|'
+    corrected: '|G_1(\xi'') - G_1(\xi)|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 217, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{ds_\xi''}{\partial s_\xi}\right|'
+    corrected: '\frac{ds_\xi''}{ds_\xi}\right|'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 223
+    where: 'p. 219, the end of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_2 r^2 \cos\varphi + \cdots'
+    corrected: 'a_2 r^2 \cos 2\varphi + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: 'p. 220, the first denominator of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(1 + \frac{r}{r_0}\right)^2} + \frac{\left(\frac{r_1}{r}\right)^2}'
+    corrected: '\left(1 - \frac{r}{r_0}\right)^2} + \frac{\left(\frac{r_1}{r}\right)^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 225'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'kleine Grösse <m>e^\mu'
+    corrected: 'kleine Grösse <m>\varepsilon^\mu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 235
+    where: 'p. 231, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\alpha_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 0 \pmod{2}'
+    corrected: '(a_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 0 \pmod{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 245
+    where: 'p. 241, the lower index'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Gamma_{\zeta\xi_0}^{\xi\eta}\, d\sigma'
+    corrected: '\Gamma_{\zeta\zeta_0}^{\xi\eta}\, d\sigma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 248
+    where: 'p. 244, the bracket of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c_0^+ + (c_0^- + c_0^+)'
+    corrected: 'c_0^+ + (c_0^- - c_0^+)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 249
+    where: 'p. 245'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'einen den Punkt <m>\xi</m> enthaltenden Theil und einen den Punkt <m>\xi</m> nicht'
+    corrected: 'einen den Punkt <m>\zeta_0</m> enthaltenden Theil und einen den Punkt <m>\zeta_0</m> nicht'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error fixed: a dropped prime (λ₁') in case 1) of § 8, which had been passed off as a misprint. The 'beid n' finding was rejected because the mending is already recorded in a comment. In § 11 the ~400 dpi photograph shows ξ as the δ argument on p. 235 (a misprint for ζ, kept as printed, so the entry was right). The δ arguments on pp. 236-237 have no photograph and are still a question."
+corrections: "2026-12-28: 17 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

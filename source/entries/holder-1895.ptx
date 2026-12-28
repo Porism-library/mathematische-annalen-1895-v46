@@ -121,7 +121,7 @@
             <md>
                 J = \begin{pmatrix} T_\alpha \\ T_{\omega(\alpha)} \end{pmatrix}, \quad C = \begin{pmatrix} T_\alpha \\ T_\beta^{-1} T_\alpha T_\beta \end{pmatrix} \qquad (\alpha = 0, 1, 2, \dots n-1).
             </md>
-            Man bilde <m>J^{-1} C J</m>. Zu diesem Zweck hat man, da <m>J</m> und <m>T</m><!-- As printed: "T" (read at 600 dpi); C is meant. --> Substitutionen der Elemente <m>T_0, T_1, \dots, T_{n-1}</m> sind, nur die Substitution <m>J</m> in dem Ausdruck der Substitution <m>C</m> auszuführen. Die Substitution <m>J</m> setzt aber <m>T_{\omega(\alpha)}</m> an Stelle von <m>T_\alpha</m> und <m>T_{\omega(\beta)}</m> an Stelle von <m>T_\beta</m> und, da sie einen Isomorphismus von <m>\Gamma</m> in sich repräsentirt, auch <m>T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)}</m> an Stelle von <m>T_\beta^{-1} T_\alpha T_\beta</m>. Man erhält somit
+            Man bilde <m>J^{-1} C J</m>. Zu diesem Zweck hat man, da <m>J</m> und <m>C</m> Substitutionen<fn xml:id="holder-1895-corrected-1">The original prints <m>T</m>, an apparent misprint.</fn> der Elemente <m>T_0, T_1, \dots, T_{n-1}</m> sind, nur die Substitution <m>J</m> in dem Ausdruck der Substitution <m>C</m> auszuführen. Die Substitution <m>J</m> setzt aber <m>T_{\omega(\alpha)}</m> an Stelle von <m>T_\alpha</m> und <m>T_{\omega(\beta)}</m> an Stelle von <m>T_\beta</m> und, da sie einen Isomorphismus von <m>\Gamma</m> in sich repräsentirt, auch <m>T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)}</m> an Stelle von <m>T_\beta^{-1} T_\alpha T_\beta</m>. Man erhält somit
             <!-- page 326 (PDF 330) -->
             <md xml:id="holder-1895-eq-3" number="yes">
                 J^{-1} C J = \begin{pmatrix} T_{\omega(\alpha)} \\ T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)} \end{pmatrix}.
@@ -201,7 +201,7 @@
             <title>III</title>
             <statement>
                 <p>
-                    Wenn die ausgezeichnete Maximaluntergruppe <m>\Gamma</m> einer Gruppe <m>\Delta</m> keine ausgezeichnete Operation, ausser der identischen, besitzt, so spaltet sich die Cruppe<!-- As printed: "Cruppe" (misprint for "Gruppe"). --> <m>\Gamma</m> von <m>\Delta</m> ab, oder es wird die Gruppe <m>\Delta</m> durch eine Gruppe von Isomorphismen von <m>\Gamma</m> exact repräsentirt. Unter diesen Isomorphismen kommen dann die cogredienten sämmtlich vor.
+                    Wenn die ausgezeichnete Maximaluntergruppe <m>\Gamma</m> einer Gruppe <m>\Delta</m> keine ausgezeichnete Operation, ausser der identischen, besitzt, so spaltet sich die Gruppe <m>\Gamma</m> von<fn xml:id="holder-1895-corrected-2">The original prints <q>Cruppe</q>, an apparent typo.</fn> <m>\Delta</m> ab, oder es wird die Gruppe <m>\Delta</m> durch eine Gruppe von Isomorphismen von <m>\Gamma</m> exact repräsentirt. Unter diesen Isomorphismen kommen dann die cogredienten sämmtlich vor.
                 </p>
             </statement>
         </theorem>
@@ -233,7 +233,7 @@
         <p>
             Sieht man jetzt von der Bedeutung ab, die den Operationen von <m>L</m> als Isomorphismen in Beziehung auf die ursprünglichen Operationen <m>T</m> zukommt, so liegt Folgendes vor. Eine Gruppe <m>L</m> besitzt eine ausgezeichnete Untergruppe <m>N</m>; es ist keine Operation von <m>L</m>, ausser der identischen, mit allen Operationen von <m>N</m> vertauschbar, und es werden alle Isomorphismen der Gruppe <m>N</m> in sich durch Transformation mit den Operationen der umfassenderen Gruppe <m>L</m> erhalten. In den Anwendungen
             <!-- page 330 (PDF 334) -->
-            des letzten Satzes von <xref ref="holder-1895-s3" text="custom">§ 3</xref> sind nun die Untergruppen von <m>L</m>, welche die Gruppe <m>N</m> enthalten, zu untersuchen; es fragt sich, unter welchen Umständen zwei solche Untergruppen holoedrisch isomorph sind. Diese Untersuchung wird unter der beschränkenden Voraussetzung geführt werden, dass <m>L</m> ausser <m>N</m> keine mit <m>N</m> holoedrisch isomorphe Untergruppe besitzt. Nun seien <m>M</m> und <m>M'</m> zwei Untergruppen von <m>L</m>, welche die Gruppe <m>N</m> in sich enthalten. Angenommen, es sei ein bestimmter holoedrischer Isomorphismus zwischen <m>M</m> und <m>M'</m> vorhanden, so wird der Gruppe <m>N</m>, sofern sie Untergruppe von <m>M</m> ist, in der Gruppe <m>M'</m> eine mit <m>N</m> holoedrisch isomorphe Gruppe entsprechen; diese muss aber wegen der gemachten Voraussetzung mit <m>N</m> zusammenfallen. Vermöge der zwischen den Operationen von <m>M</m> und von <m>M'</m> bestehenden Zuordnung ist also eine Zuordnung der Operationen <m>C</m> von <m>N</m> zu den Operationen <m>C</m><!-- As printed: "C", with no prime (read at 600 dpi). -->, d. h. ein Isomorphismus der Gruppe <m>N</m> in sich gegeben. Dieser Isomorphismus muss aber in unserem Fall durch Transformation der Gruppe <m>N</m> mit einer Operation <m>U</m> der Gruppe <m>L</m> erhalten werden können. Es ist also
+            des letzten Satzes von <xref ref="holder-1895-s3" text="custom">§ 3</xref> sind nun die Untergruppen von <m>L</m>, welche die Gruppe <m>N</m> enthalten, zu untersuchen; es fragt sich, unter welchen Umständen zwei solche Untergruppen holoedrisch isomorph sind. Diese Untersuchung wird unter der beschränkenden Voraussetzung geführt werden, dass <m>L</m> ausser <m>N</m> keine mit <m>N</m> holoedrisch isomorphe Untergruppe besitzt. Nun seien <m>M</m> und <m>M'</m> zwei Untergruppen von <m>L</m>, welche die Gruppe <m>N</m> in sich enthalten. Angenommen, es sei ein bestimmter holoedrischer Isomorphismus zwischen <m>M</m> und <m>M'</m> vorhanden, so wird der Gruppe <m>N</m>, sofern sie Untergruppe von <m>M</m> ist, in der Gruppe <m>M'</m> eine mit <m>N</m> holoedrisch isomorphe Gruppe entsprechen; diese muss aber wegen der gemachten Voraussetzung mit <m>N</m> zusammenfallen. Vermöge der zwischen den Operationen von <m>M</m> und von <m>M'</m> bestehenden Zuordnung ist also eine Zuordnung der Operationen <m>C</m> von <m>N</m> zu den Operationen <m>C</m>, d. h. ein Isomorphismus der Gruppe <m>N</m> in sich gegeben. Dieser Isomorphismus muss aber in unserem Fall durch Transformation der Gruppe <m>N</m> mit einer Operation <m>U</m> der Gruppe <m>L</m> erhalten werden können. Es ist also
             <md xml:id="holder-1895-eq-4" number="yes">
                 U^{-1} C_k U = C_{\omega(k)} \qquad (k = 0, 1, 2, \dots n-1),
             </md>
@@ -1151,7 +1151,7 @@
     <section xml:id="holder-1895-s19">
         <title>Umformung der definirenden Relationen</title>
         <p>
-            Wir setzen jezt<!-- As printed: "jezt". -->
+            Wir setzen jetzt<fn xml:id="holder-1895-corrected-3">The original prints <q>jezt</q>, an apparent typo.</fn>
             <md>
                 S' = S\Theta^r, \qquad T' = T\Theta^s.
             </md>
@@ -2112,12 +2112,11 @@
             setzen lassen. Zweitens ergiebt sich, dass die Gruppe <xref ref="holder-1895-eq-49"/> keine Untergruppe besitzt, die von der aus <m>S</m>, <m>T</m>, <m>\Theta</m> erzeugten Untergruppe verschieden und mit dieser holoedrisch isomorph wäre und zugleich die Operation <m>\Theta</m> enthielte. Ganz genau dasselbe gilt auch von der Gruppe <xref ref="holder-1895-eq-50"/>.
         </p>
         <p>
-            Um nun die Verschiedenheit der Gruppen <xref ref="holder-1895-eq-49"/> und <xref ref="holder-1895-eq-50"/> zu zeigen, wollen wir <xref ref="holder-1895-eq-50"/> in die Form
+            Um nun die Verschiedenheit der Gruppen <xref ref="holder-1895-eq-49"/> und <xref ref="holder-1895-eq-50"/> zu zeigen, wollen wir <xref ref="holder-1895-eq-50"/> in die Form<fn xml:id="holder-1895-corrected-4">The original prints <m>U'T'U'</m> in the third equation, an apparent misprint.</fn>
             <md>
-                <mrow xml:id="holder-1895-eq-50a">U'^2 = \Theta', \quad U'^{-1}S'U' = S'T'S'^2T'S'^4\Theta', \quad U'T'U' = T'\Theta', \tag{50a}</mrow>
+                <mrow xml:id="holder-1895-eq-50a">U'^2 = \Theta', \quad U'^{-1}S'U' = S'T'S'^2T'S'^4\Theta', \quad U'^{-1}T'U' = T'\Theta', \tag{50a}</mrow>
                 <mrow>S'^5 = 1, \quad T'^2 = \Theta', \quad (S'T')^3 = 1, \quad \Theta'^2 = 1</mrow>
             </md>
-            <!-- As printed: "U'T'U' = T'Θ'", with no inverse on the first U'. -->
             setzen. Angenommen nun, es bestände zwischen den Gruppen <xref ref="holder-1895-eq-49"/> und <xref ref="holder-1895-eq-50a" text="custom">(50a)</xref> holoedrischer Isomorphismus, so müssten sich die ausgezeichneten Operationen beider Gruppen entsprechen. Dem <m>\Theta</m> müsste also <m>\Theta'</m> entsprechen. Da nun die Operationen <m>S</m>, <m>T</m>, <m>\Theta</m> eine Untergruppe <m>\Gamma</m> von <xref ref="holder-1895-eq-49"/> erzeugen, der in <xref ref="holder-1895-eq-50a" text="custom">(50a)</xref> eine mit <m>\Gamma</m> holoedrisch isomorphe, <m>\Theta'</m> enthaltende Untergruppe entsprechen muss, und da die aus <m>S'</m>, <m>T'</m>, <m>\Theta'</m> erzeugbare Untergruppe von <xref ref="holder-1895-eq-50a" text="custom">(50a)</xref> die einzige ist, die <m>\Theta'</m> enthält und mit <m>\Gamma</m> holoedrisch isomorph ist, so entsprechen in der That den aus <m>S</m>, <m>T</m>, <m>\Theta</m> ableitbaren Operationen die aus <m>S'</m>, <m>T'</m>, <m>\Theta'</m> ableitbaren. Nun müssen denjenigen Operationen von <xref ref="holder-1895-eq-49"/>, deren Quadrate in <m>\Theta</m> ausdrückbar sind, und die nicht aus <m>S</m>, <m>T</m>, <m>\Theta</m> ableitbar sind, diejenigen Operationen von <xref ref="holder-1895-eq-50a" text="custom">(50a)</xref> entsprechen, die nicht aus <m>S'</m>, <m>T'</m>, <m>\Theta'</m>
             <!-- page 382 (PDF 386) -->
             ableitbar sind, und deren Quadrate in <m>\Theta'</m> ausgedrückt werden können. Jene Operationen sind in der Formel
@@ -2921,12 +2920,11 @@
             <md>
                 A_\alpha \Theta^\beta \qquad \begin{pmatrix} \alpha = 1, 2, \dots 60 \\ \beta = 0, 1, \dots p-1 \end{pmatrix}
             </md>
-            einmal enthalten. Man kann jetzt die Operationen <m>U_1, U_2, \dots U_r</m> so aus der Gruppe <m>\Delta</m> auswählen, dass in der Formel
+            einmal enthalten. Man kann jetzt die Operationen <m>U_1, U_2, \dots U_r</m> so aus der Gruppe <m>\Delta</m> auswählen, dass in der Formel<fn xml:id="holder-1895-corrected-5">The original prints <m>1, 2</m> in the last line, an apparent misprint.</fn>
             <md xml:id="holder-1895-eq-82" number="yes">
-                U_\varrho A_\alpha \Theta^\beta \qquad \begin{pmatrix} \varrho = 1, 2, \dots r \\ \alpha = 1, 2, \dots 60 \\ \beta = 1, 2, \dots p-1 \end{pmatrix}
+                U_\varrho A_\alpha \Theta^\beta \qquad \begin{pmatrix} \varrho = 1, 2, \dots r \\ \alpha = 1, 2, \dots 60 \\ \beta = 0, 1, \dots p-1 \end{pmatrix}
             </md>
-            <!-- As printed: "β = 1, 2, ... p − 1" in (82), where the formula above and the one below have "β = 0, 1, ... p − 1". -->
-            jede Operation der Gesammtgruppe <m>\Delta</m> einmal und nicht häufiger vorkommt; zugleich kann man es (vergl. <xref ref="holder-1895-s1" text="custom">§ 1</xref>) so einrichten, dass jede Operation <m>U</m> die Gruppe <m>\Gamma</m> nicht bloss cogredient, sondern identisch in sich transformirt. Jede Operation <m>U</m><!-- This U is printed upright, not italic. --> ist jetzt mit jeder Operation der Gruppe <m>\Gamma</m> vertauschbar. Da auch das Product von zwei Operationen <m>U</m> in die Form <xref ref="holder-1895-eq-82"/> gesetzt werden kann, so ist
+            jede Operation der Gesammtgruppe <m>\Delta</m> einmal und nicht häufiger vorkommt; zugleich kann man es (vergl. <xref ref="holder-1895-s1" text="custom">§ 1</xref>) so einrichten, dass jede Operation <m>U</m> die Gruppe <m>\Gamma</m> nicht bloss cogredient, sondern identisch in sich transformirt. Jede Operation <m>U</m> ist jetzt mit jeder Operation der Gruppe <m>\Gamma</m> vertauschbar. Da auch das Product von zwei Operationen <m>U</m> in die Form <xref ref="holder-1895-eq-82"/> gesetzt werden kann, so ist
             <md xml:id="holder-1895-eq-83" number="yes">
                 U_k U_l = U_m A_n \Theta^w.
             </md>
@@ -3446,11 +3444,10 @@
                     </p>
                 </li>
                 <li>
-                    <p>
-                        <!-- As printed: "(S^4 T)^3 = Θ" (exponent 3, read at 600 dpi), where the system (69) of § 43 has (S^4 T)^4 = Θ. -->
+                    <p><fn xml:id="holder-1895-corrected-6">The original prints the exponent 3 in the last power, an apparent typo. System (69) has <m>(S^4 T)^4 = \Theta</m>.</fn>
                         <md>
                             <mrow>U^2 = \Theta, \quad U^{-1}SU = S^{-1}, \quad U^{-1}TU = T\Theta,</mrow>
-                            <mrow>S^7 = 1, \quad T^2 = \Theta, \quad (S^6 T)^3 = 1, \quad (S^4 T)^3 = \Theta, \quad \Theta^2 = 1;</mrow>
+                            <mrow>S^7 = 1, \quad T^2 = \Theta, \quad (S^6 T)^3 = 1, \quad (S^4 T)^4 = \Theta, \quad \Theta^2 = 1;</mrow>
                         </md>
                     </p>
                 </li>

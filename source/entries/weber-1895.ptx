@@ -127,10 +127,10 @@
         <paragraphs xml:id="weber-1895-nr-5">
             <title>5</title>
             <p>
-                Indem wir den Begriff des Flächenelements <m>n</m>. O. in diese Betrachtung einführen, können wir das durch <xref ref="weber-1895-s1-eq-6" text="custom">(6)</xref> gegebene Integrationsproblem so aussprechen: Jedem Elemente <m>E^{(n)}(x \dots \alpha_n^{(n)})</m>, das <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> genügt, soll ein Element <m>E^{(n+1)}(x \dots \alpha_n^{(n)}, \alpha_0^{(n+1)} \dots \alpha_{n+1}^{(n+1)})</m> so zugeordnet werden, dass sich die so erhaltenen <m>\infty^{\frac{1}{2} n\overline{n+3}+2}</m> Elemente <m>n + 1</m>. O. zu <m>\infty^{\frac{1}{2} n\overline{n+3}}</m> Flächen zusammenordnen lassen. Ist nun <m>E^{(n)}(x \dots \alpha^{(n)})</m> ein Element von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref>, so giebt es <m>\infty^1</m> benachbarte Elemente <m>x + \delta x \dots \alpha_n^{(n)} + \delta\alpha_n^{(n)}</m>, welche mit ihm vereinigt liegen, d. h. den Relationen:
+                Indem wir den Begriff des Flächenelements <m>n</m>. O. in diese Betrachtung einführen, können wir das durch <xref ref="weber-1895-s1-eq-6" text="custom">(6)</xref> gegebene Integrationsproblem so aussprechen: Jedem Elemente <m>E^{(n)}(x \dots \alpha_n^{(n)})</m>, das <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref> genügt, soll ein Element <m>E^{(n+1)}(x \dots \alpha_n^{(n)}, \alpha_0^{(n+1)} \dots \alpha_{n+1}^{(n+1)})</m> so zugeordnet werden, dass sich die so erhaltenen <m>\infty^{\frac{1}{2} n\overline{n+3}+2}</m> Elemente <m>n + 1</m>. O. zu <m>\infty^{\frac{1}{2} n\overline{n+3}}</m> Flächen zusammenordnen lassen. Ist nun <m>E^{(n)}(x \dots \alpha^{(n)})</m> ein Element von <xref ref="weber-1895-s1-eq-1" text="custom">(1)</xref>, so giebt es <m>\infty^1</m> benachbarte Elemente <m>x + \delta x \dots \alpha_n^{(n)} + \delta\alpha_n^{(n)}</m>, welche mit ihm vereinigt liegen, d. h. den Relationen:<fn xml:id="weber-1895-corrected-1">The original prints <m>0, n - 1</m>, an apparent misprint.</fn>
                 <md>
                     <mrow>\delta\alpha_i^{(k)} = \alpha_i^{(k+1)} \delta x + \alpha_{i+1}^{(k+1)} \delta y</mrow>
-                    <mrow>(i = 0, 1 \dots k;\ k = 0, n - 1)</mrow>
+                    <mrow>(i = 0, 1 \dots k;\ k = 0, 1 \dots n - 1)</mrow>
                 </md>
                 genügen und zugleich auf dem Element <m>n + 1</m>. O. gelegen sind, das dem <m>E^{(n)}</m> zugeordnet ist, also die Gleichungen
                 <md>
@@ -213,9 +213,8 @@
                 </md>
                 wenn <m>y'</m> die Tangentenrichtung der stationären Berührung festlegt; die Elimination von <m>\delta t</m>, <m>da_1 \dots da_5</m> aus <xref ref="weber-1895-s1-eq-11" text="custom">(11)</xref>, <xref ref="weber-1895-s1-eq-12" text="custom">(12)</xref>, <xref ref="weber-1895-s1-eq-13" text="custom">(13)</xref> führt dann auf die folgende Gleichung für <m>y'</m>:
                 <md xml:id="weber-1895-s1-eq-15">
-                    0 = \begin{vmatrix} 0 \amp V_{a_1} \amp V_{a_3} \amp \cdots \amp V_{a_5}\\ 0 \amp V_{a_1 x} + pV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ 0 \amp V_{a_1 y} + qV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ y'^2 \amp V_{a_1 xx} + 2pV_{a_1 xz} + p^2 V_{a_1 zz} + rV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ -\, y' \amp V_{a_1 xy} + qV_{a_1 xz} + \cdots \amp \cdot \amp \cdot \amp \cdot\\ 1 \amp V_{a_1 yy} + \cdots \amp \cdot \amp \cdot \amp \cdot \end{vmatrix}. \tag{15}
+                    0 = \begin{vmatrix} 0 \amp V_{a_1} \amp V_{a_2} \amp \cdots \amp V_{a_5}\\ 0 \amp V_{a_1 x} + pV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ 0 \amp V_{a_1 y} + qV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ y'^2 \amp V_{a_1 xx} + 2pV_{a_1 xz} + p^2 V_{a_1 zz} + rV_{a_1 z} \amp \cdot \amp \cdot \amp \cdot\\ -\, y' \amp V_{a_1 xy} + qV_{a_1 xz} + \cdots \amp \cdot \amp \cdot \amp \cdot\\ 1 \amp V_{a_1 yy} + \cdots \amp \cdot \amp \cdot \amp \cdot \end{vmatrix}. \tag{15}
                 </md>
-                <!-- The third entry of the first row is printed V_{a_3} (a_2 meant); the tiny subscript is at the limit of the scan's resolution. -->
             </p>
             <p>
                 Es giebt also 2 benachbarte Flächen, welche die ursprüngliche Fläche im Punkte <m>xyz</m> stationär berühren; die zugehörigen Richtungen <m>y'</m>, welche als Tangentenrichtungen der Schnittcurve unserer Fläche mit je einer der beiden benachbarten doppelt zählen, sind durch <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> oder auch durch
@@ -329,7 +328,7 @@
                     <mrow xml:id="weber-1895-s1-eq-24">\frac{d\alpha_i^{(n)}}{dx} = \alpha_i^{(n+1)} + \alpha_{i+1}^{(n+1)} \Lambda_\nu, \tag{24}</mrow>
                     <mrow>(i = 0, 1 \dots n),</mrow>
                 </md>
-                unter den <m>\alpha_i^{(n+1)}</m> die <em>allgemeinsten</em> Functionen von <m>x \dots \alpha_n^{(n)}</m> verstanden, die <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> befriedigen. Bedeuten die <m>\alpha_i^{(n+1)}</m> jedoch insbesondere jene Grössen, welche durch successive Differentiationen der Gleichung <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> des vollst. Integrals als Functionen von <m>x \dots \alpha_n^{(n)}</m> erhalten werden, so definiren uns die Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> <q><em>die dem v. System <!-- page 9 (PDF 13) -->angehörenden charakteristischen Streifen <m>n</m>. O. oder kurzweg die Charakteristiken des vollständigen Integrals</em></q>; die <q>Trägercurven</q> dieser Streifen, oder, wie wir sagen wollen, die <em>charakteristischen Curven</em>, werden auf jeder Fläche <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> durch eine der Relation <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> ganz analog gebaute Differentialgleichung 1. O. und <m>n</m>. Grades bestimmt.<!-- Original: footnote *) on page 9 --><fn xml:id="weber-1895-fn-gl6">S. die Gl. (6) des § 6.<!-- XREF: Weber, Theorie der Flächenelemente, Mathematische Annalen Bd. 44, § 6, Gl. (6); probably that paper (this article has no § 6), not in this book --></fn>
+                unter den <m>\alpha_i^{(n+1)}</m> die <em>allgemeinsten</em> Functionen von <m>x \dots \alpha_n^{(n)}</m> verstanden, die <xref ref="weber-1895-s1-eq-5" text="custom">(5)</xref> befriedigen. Bedeuten die <m>\alpha_i^{(n+1)}</m> jedoch insbesondere jene Grössen, welche durch successive Differentiationen der Gleichung <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> des vollst. Integrals als Functionen von <m>x \dots \alpha_n^{(n)}</m> erhalten werden, so definiren uns die Gleichungen <xref ref="weber-1895-s1-eq-19" text="custom">(19)</xref>, <xref ref="weber-1895-s1-eq-20" text="custom">(20)</xref>, <xref ref="weber-1895-s1-eq-24" text="custom">(24)</xref> <q><em>die dem v. System <!-- page 9 (PDF 13) -->angehörenden charakteristischen Streifen <m>n</m>. O. oder kurzweg die Charakteristiken des vollständigen Integrals</em></q>; die <q>Trägercurven</q> dieser Streifen, oder, wie wir sagen wollen, die <em>charakteristischen Curven</em>, werden auf jeder Fläche <xref ref="weber-1895-s1-eq-2" text="custom">(2)</xref> durch eine der Relation <xref ref="weber-1895-s1-eq-15" text="custom">(15)</xref> ganz analog gebaute Differentialgleichung 1. O. und <m>n</m>. Grades bestimmt.<!-- Original: footnote *) on page 9 --><fn xml:id="weber-1895-fn-gl6">S. die Gl. (6) des § 3.</fn><fn xml:id="weber-1895-corrected-2">The original prints § 6. The volume's own list of errata corrects it.</fn>
             </p>
         </paragraphs>
 
@@ -507,21 +506,19 @@
                 Bestimmt man die <m>\infty^1</m> Flächen der Schaar <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref>, die eine beliebige Fläche <m>U'</m> berühren, so bilden die zugehörigen Berührpunkte auf <m>U'</m> eine Curve, deren Beschaffenheit in der Nähe eines Berührpunkts <m>\bar{x}\bar{y}\bar{z}</m> von <m>U</m> und <m>U'</m> zu untersuchen ist.
             </p>
             <p>
-                Sei
+                Sei<fn xml:id="weber-1895-corrected-3">The original prints <m>=</m> in the second bracket, an apparent misprint.</fn>
                 <md>
-                    z - \bar{z} = \bar{p}(x - \bar{x}) + \bar{q}(y = \bar{y}) + \tfrac{1}{2} r'(x - \bar{x})^2 + \cdots
+                    z - \bar{z} = \bar{p}(x - \bar{x}) + \bar{q}(y - \bar{y}) + \tfrac{1}{2} r'(x - \bar{x})^2 + \cdots
                 </md>
-                <!-- "(y = \bar{y})" as printed, with = for the minus sign. -->
-                die Gleichung von <m>U'</m>; sind dann <m>xyz</m>, <m>x_1 y_1 z_1</m> die Punkte, wo die Flächen <m>U\, U'</m> bez. von einer Fläche <m>V</m> berührt werden, so folgt, indem wir <m>x - \bar{x}</m>, <m>y - \bar{y}</m>, <m>x_1 - \bar{x}</m>, <m>y_1 - \bar{y}</m> bez. durch <m>\xi</m>, <m>\eta</m>, <m>\xi_1</m>, <m>\eta_1</m> ersetzen:
+                die Gleichung von <m>U'</m>; sind dann <m>xyz</m>, <m>x_1 y_1 z_1</m> die Punkte, wo die Flächen <m>U\, U'</m> bez. von einer Fläche <m>V</m> berührt werden, so folgt, indem wir <m>x - \bar{x}</m>, <m>y - \bar{y}</m>, <m>x_1 - \bar{x}</m>, <m>y_1 - \bar{y}</m> bez. durch <m>\xi</m>, <m>\eta</m>, <m>\xi_1</m>, <m>\eta_1</m> ersetzen:<fn xml:id="weber-1895-corrected-4">The original prints <m>s^0</m> in the sixth line, an apparent misprint.</fn><fn xml:id="weber-1895-corrected-5">The original prints <m>r_0\xi + s_0\eta</m> in the fifth line, right side, an apparent misprint.</fn><fn xml:id="weber-1895-corrected-6">The original prints <m>s</m> without a bar in the fifth line, an apparent misprint.</fn>
                 <md>
                     <mrow>\bar{z} + \bar{p}\xi + \bar{q}\eta + \tfrac{1}{2}\bar{r}\xi^2 + \cdots \amp = z_0 + p_0\xi + q_0\eta + \tfrac{1}{2} r_0\xi^2 + \cdots,</mrow>
                     <mrow>\bar{z} + \bar{p}\xi_1 + \bar{q}\eta_1 + \tfrac{1}{2}\bar{r}\xi_1^2 + \cdots \amp = z_0 + p_0\xi_1 + q_0\eta_1 + \tfrac{1}{2} r_0\xi_1^2 + \cdots,</mrow>
                     <mrow>\bar{p} + \bar{r}\xi + \bar{s}\eta + \cdots \amp = p_0 + r_0\xi + s_0\eta + \cdots,</mrow>
                     <mrow>\bar{p} + r'\xi_1 + s'\eta_1 + \cdots \amp = p_0 + r_0\xi_1 + s_0\eta_1 + \cdots,</mrow>
-                    <mrow>\bar{q} + s\xi + \bar{t}\eta + \cdots \amp = q_0 + r_0\xi + s_0\eta + \cdots,</mrow>
-                    <mrow>\bar{q} + s'\xi_1 + t'\eta_1 + \cdots \amp = q_0 + s^0\xi_1 + t_0\eta_1 + \cdots.</mrow>
+                    <mrow>\bar{q} + \bar{s}\xi + \bar{t}\eta + \cdots \amp = q_0 + s_0\xi + t_0\eta + \cdots,</mrow>
+                    <mrow>\bar{q} + s'\xi_1 + t'\eta_1 + \cdots \amp = q_0 + s_0\xi_1 + t_0\eta_1 + \cdots.</mrow>
                 </md>
-                <!-- Row 5 is printed "s\xi" (no bar) and "r_0\xi + s_0\eta"; row 6 prints "s^0" with a raised 0; all as printed. -->
                 Wiederum können wir für kleine <m>\xi \dots \eta_1</m> die Grössen <m>r_0 s_0 t_0</m> mit denjenigen Werthen identisch setzen, welche der in <m>\bar{x}\bar{y}\bar{z}</m> berührenden Fläche <m>V</m> zukommen. Schreiben wir dann <m>a_0 a_1 a_2</m> für <m>\bar{r} - r_0</m>, <m>\bar{s} - s_0</m>, <m>\bar{t} - t_0</m> und <m>b_0\, b_1\, b_2</m> für <m>r' - r_0</m> etc. so folgt aus den vorigen Relationen
                 <md>
                     <mrow>a_0\xi^2 + 2a_1\xi\eta + a_2\eta^2 \amp = b_0\xi_1^2 + 2b_1\xi_1\eta_1 + b_2\eta_1^2,</mrow>
@@ -569,13 +566,12 @@
                 <md xml:id="weber-1895-s2-eq-14">
                     \xi y' + \eta = 0, \tag{14}
                 </md>
-                worin
+                worin<fn xml:id="weber-1895-corrected-7">The original prints <m>(x_0 r_0)</m>, an apparent misprint. Equation (15) has <m>(z_0 r_0)</m>.</fn><fn xml:id="weber-1895-corrected-8">The original prints <m>x</m> in the first line, an apparent misprint.</fn><fn xml:id="weber-1895-corrected-9">The original prints <m>\alpha_1</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow>\xi \equiv \alpha_1(x - x_0) + b_1(x - y_0),</mrow>
+                    <mrow>\xi \equiv a_1(x - x_0) + b_1(y - y_0),</mrow>
                     <mrow>\eta \equiv a_2(x - x_0) + b_2(y - y_0),</mrow>
-                    <mrow>a_1 = b_2 = (z_0 s_0), \quad b_1 = (z_0 t_0), \quad a_2 = (x_0 r_0)</mrow>
+                    <mrow>a_1 = b_2 = (z_0 s_0), \quad b_1 = (z_0 t_0), \quad a_2 = (z_0 r_0)</mrow>
                 </md>
-                <!-- "\alpha_1" (for a_1), "b_1(x - y_0)" and "(x_0 r_0)" as printed. -->
                 wenn allgemein <m>(f\varphi) = f_a \varphi_b - \varphi_a f_b</m> gesetzt wird.
             </p>
             <p>
@@ -635,7 +631,7 @@
                 Ist die Differentialgleichung <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref> beliebig <em>vorgegeben</em>, so sind diese Sätze nicht richtig.
             </p>
             <p>
-                Es braucht kaum erwähnt zu werden, dass die Resultate dieses Paragraphen nur im Allgemeinen gelten; für specielle Flächenschaaren <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> kann es z. B. eintreten, dass die Gleichungen <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref>, <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref> in Bezug auf <m>p</m>, <m>q</m> nicht unabhängig sind. Bezüglich weiterer Details verweisen wir indess auf die schon citirte Abhandlung von Darboux.<!-- Original: footnote *) on page 15 --><fn xml:id="weber-1895-fn-daselbst">Daselbst finden sich die Ergebnisse der Nr. <xref ref="weber-1895-nr-27" text="custom">27</xref> und <xref ref="weber-1895-nr-28" text="custom">28</xref><!-- Probably this article's Nr. 27 and 28 (§ 4), whose results for n = 1 are the envelope theory. -->, sowie die Existenz von Elementen, die <xref ref="weber-1895-s2-eq-17" text="custom">(17)</xref> befriedigen, zuerst angegeben; die aus <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref> gezogenen Schlüsse, sowie die übrigen Resultate dieses Paragraphen, rühren vom Verf. her.</fn>
+                Es braucht kaum erwähnt zu werden, dass die Resultate dieses Paragraphen nur im Allgemeinen gelten; für specielle Flächenschaaren <xref ref="weber-1895-s2-eq-1" text="custom">(1)</xref> kann es z. B. eintreten, dass die Gleichungen <xref ref="weber-1895-s2-eq-2" text="custom">(2)</xref>, <xref ref="weber-1895-s2-eq-7" text="custom">(7)</xref> in Bezug auf <m>p</m>, <m>q</m> nicht unabhängig sind. Bezüglich weiterer Details verweisen wir indess auf die schon citirte Abhandlung von Darboux.<!-- Original: footnote *) on page 15 --><fn xml:id="weber-1895-fn-daselbst">Daselbst finden sich die Ergebnisse der Nr. <xref ref="weber-1895-nr-12" text="custom">12</xref> und <xref ref="weber-1895-nr-13" text="custom">13</xref>, sowie die Existenz von Elementen, die <xref ref="weber-1895-s2-eq-17" text="custom">(17)</xref> befriedigen, zuerst angegeben; die aus <xref ref="weber-1895-s2-eq-3" text="custom">(3)</xref> gezogenen Schlüsse, sowie die übrigen Resultate dieses Paragraphen, rühren vom Verf. her.</fn><fn xml:id="weber-1895-corrected-10">The original prints 27 und 28. The volume's own list of errata corrects it.</fn>
             </p>
         </paragraphs>
     </section>
@@ -716,7 +712,7 @@
                 <md xml:id="weber-1895-s3-eq-6">
                     \begin{vmatrix} 0 \amp V_{a_1} \amp \cdots \amp V_{a_{\tau_n}}\\ 0 \amp (V_{a_1})_0^1 \amp \amp \\ \cdot \amp \cdot \amp \amp \\ 0 \amp (V_{a_1})_{n-1}^{n-1} \amp \cdots \amp \\ y'^{\,n} \amp (V_{a_1})_0^n \amp \cdots \amp \\ -y'^{\,n-1} \amp (V_{a_1})_1^n \amp \cdots \amp \\ \cdot \amp \cdot \amp \amp \\ (-1)^n \amp (V_{a_1})_n^n \amp \cdots \amp (V_{a_{\tau_n}})_n^n \end{vmatrix} = 0. \tag{6}
                 </md>
-                In dem sing. Element <m>E^{(n)}</m>, das wir betrachten, mögen nicht all<!-- "all" as printed, at the end of the line. --> Determinanten der Matrix
+                In dem sing. Element <m>E^{(n)}</m>, das wir betrachten, mögen nicht alle Determinanten<fn xml:id="weber-1895-corrected-11">The original prints <q>all</q>, an apparent typo.</fn> der Matrix
                 <md xml:id="weber-1895-s3-eq-7">
                     \begin{Vmatrix} V_{a_1} \amp (V_{a_1})_0^1 \amp (V_{a_1})_1^1 \amp \cdots \amp (V_{a_1})_n^n\\ \vdots \amp \amp \amp \amp \vdots\\ V_{a_{\tau_n}} \amp (V_{a_{\tau_n}})_0^1 \amp \cdot \amp \cdots \amp (V_{a_{\tau_n}})_n^n \end{Vmatrix} \tag{7}
                 </md>
@@ -860,22 +856,20 @@
                 <md xml:id="weber-1895-s3-eq-22">
                     (V)_0^1 = 0, \quad (V)_1^1 = 0, \quad (V)_0^2 = 0, \quad (V)_1^2 = 0, \quad (V)_2^2 = 0 \tag{22}
                 </md>
-                berechnet denkt. Man erhält dann durch Differentiation von <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref>, <xref ref="weber-1895-s3-eq-22" text="custom">(22)</xref> für <m>P \equiv \frac{\partial F^{(2)}}{\partial p}</m> folgende Gleichung:
+                berechnet denkt. Man erhält dann durch Differentiation von <xref ref="weber-1895-s3-eq-16" text="custom">(16)</xref>, <xref ref="weber-1895-s3-eq-22" text="custom">(22)</xref> für <m>P \equiv \frac{\partial F^{(2)}}{\partial p}</m> folgende Gleichung:<fn xml:id="weber-1895-corrected-12">The original prints <m>V_2</m> in the first column, an apparent misprint.</fn>
                 <md xml:id="weber-1895-s3-eq-23">
-                    \begin{vmatrix} -P \amp V_{a_1} \amp \cdots \amp V_{a_5}\\ V_2 \amp (V_{a_1})_0^1 \amp \amp \\ 0 \amp (V_{a_1})_1^1 \amp \amp \\ \cdot \amp (V_{a_1})_0^2 \amp \amp \\ \cdot \amp (V_{a_1})_1^2 \amp \amp \\ \cdot \amp (V_{a_1})_2^2 \amp \cdots \amp (V_{a_5})_2^2 \end{vmatrix} = 0 \tag{23}
+                    \begin{vmatrix} -P \amp V_{a_1} \amp \cdots \amp V_{a_5}\\ V_z \amp (V_{a_1})_0^1 \amp \amp \\ 0 \amp (V_{a_1})_1^1 \amp \amp \\ \cdot \amp (V_{a_1})_0^2 \amp \amp \\ \cdot \amp (V_{a_1})_1^2 \amp \amp \\ \cdot \amp (V_{a_1})_2^2 \amp \cdots \amp (V_{a_5})_2^2 \end{vmatrix} = 0 \tag{23}
                 </md>
-                <!-- "V_2" in the first column is printed with a subscript 2 (read at 600 dpi), not the z of V_z. -->
-                und ähnliche Gleichungen für <m>Q</m>, <m>X</m>, <m>Y</m>, <m>Z</m>. Aus der Form dieser Gleichungen schliesst man leicht: Wenn für unser singuläres Element <m>E^{(2)}</m>, wie wir voraussetzen, nicht alle <m>\tau_n</m>-gliedrigen Determinanten der Matrix <xref ref="weber-1895-s3-eq-7" text="custom">(7]</xref><!-- "(7]" as printed. --> verschwinden, so wird keine der Ableitungen <m>XYZPQ</m> für <m>E^{(2)}</m> zu Null.
+                und ähnliche Gleichungen für <m>Q</m>, <m>X</m>, <m>Y</m>, <m>Z</m>. Aus der Form dieser Gleichungen schliesst man leicht: Wenn für unser singuläres Element <m>E^{(2)}</m>, wie wir voraussetzen, nicht alle <m>\tau_n</m>-gliedrigen Determinanten der Matrix <xref ref="weber-1895-s3-eq-7" text="custom">(7)</xref><fn xml:id="weber-1895-corrected-13">The original prints <q>(7]</q>, an apparent typo.</fn> verschwinden, so wird keine der Ableitungen <m>XYZPQ</m> für <m>E^{(2)}</m> zu Null.
             </p>
             <p>
                 Da aber andererseits die Fläche <m>V</m> sich der Voraussetzung nach
                 <!-- page 21 (PDF 25) -->
-                bei <m>E^{(2)}</m> regulär verhält, also endliche 3. Ableitungen <m>uvw\varpi</m> besitzt, so folgt aus den selbstverständlichen Bedingungen
+                bei <m>E^{(2)}</m> regulär verhält, also endliche 3. Ableitungen <m>uvw\varpi</m> besitzt, so folgt aus den selbstverständlichen Bedingungen<fn xml:id="weber-1895-corrected-14">The original prints <m>Tw</m> in the second equation, an apparent misprint.</fn><fn xml:id="weber-1895-corrected-15">The original prints <m>T\omega</m> in the first equation, an apparent misprint.</fn>
                 <md>
-                    <mrow>M + Ru + Sv + T\omega = 0,</mrow>
-                    <mrow>N + Rv + Tw + T\varpi = 0</mrow>
+                    <mrow>M + Ru + Sv + T w = 0,</mrow>
+                    <mrow>N + Rv + Sw + T\varpi = 0</mrow>
                 </md>
-                <!-- "T\omega" (an omega, not w) and the second "T" of the second line are as printed. -->
                 wegen <m>R = S = T = 0</m> sofort
                 <md>
                     <mrow>M \equiv X + Zp + Pr + Qs = 0,</mrow>
@@ -915,12 +909,11 @@
                 <md>
                     E^{(n)}(x \dots \alpha_{n-1}^{(n-1)}\, \alpha_0^{(n)} \dots \alpha_n^{(n)})
                 </md>
-                ein sing. Element I. Art auf der Fläche <m>V = 0</m>, so ist jedem Element
+                ein sing. Element I. Art auf der Fläche <m>V = 0</m>, so ist jedem Element<fn xml:id="weber-1895-corrected-16">The original prints <m>n+1</m> in the first subscript, an apparent misprint.</fn>
                 <md>
-                    x + dx \dots \alpha_{n+1}^{(n-1)} + d\alpha_{n-1}^{(n-1)},
+                    x + dx \dots \alpha_{n-1}^{(n-1)} + d\alpha_{n-1}^{(n-1)},
                 </md>
-                <!-- The subscript n+1 of the first alpha is as printed. -->
-                das auf <m>E^{(n)}</m> gelegen ist, nach Nr. 37<!-- "Nr. 37" as printed; the article has only Nr. 1-31 (probably Nr. 22 is meant), so no link is made. --> ein weiteres sing. Element <m>n</m>. O. zugeordnet, das mit <m>E^{(n)}</m> zusammen ein Schnitt-<m>n</m>-tupel bestimmt. Zwischen den Fortschreitungsrichtungen <m>dx : dy : dz</m> und den zugehörigen Schnitt-<m>n</m>-tupeln besteht solchergestalt eine Correspondenz <m>(1, n)</m>; es zeigt sich aber, dass dies keine Polarcorrespondenz ist (s. <xref ref="weber-1895-s1" text="custom">§ 1</xref>), mit anderen Worten:
+                das auf <m>E^{(n)}</m> gelegen ist, nach Nr. 37 ein weiteres sing. Element <m>n</m>. O. zugeordnet, das mit <m>E^{(n)}</m> zusammen ein Schnitt-<m>n</m>-tupel bestimmt. Zwischen den Fortschreitungsrichtungen <m>dx : dy : dz</m> und den zugehörigen Schnitt-<m>n</m>-tupeln besteht solchergestalt eine Correspondenz <m>(1, n)</m>; es zeigt sich aber, dass dies keine Polarcorrespondenz ist (s. <xref ref="weber-1895-s1" text="custom">§ 1</xref>), mit anderen Worten:
             </p>
             <!-- page 22 (PDF 26) -->
             <!-- Original: unnumbered Satz, page 22 (PDF 26), set in italic -->
@@ -977,10 +970,10 @@
                 <md xml:id="weber-1895-s3-eq-31">
                     \begin{vmatrix} 0 \amp (V_{a_1})_1^2 \amp \cdots \amp (V_{a_5})_1^2\\ 0 \amp V_{a_1} \amp \cdots \amp \cdot\\ 0 \amp (V_{a_1})_1^1 \amp \cdots \amp \cdot\\ D_x(A_1) \amp \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ D_x(A_2) \amp \amp \cdots \amp \cdot\\ D_x(A_3) \amp \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix} \tag{31}
                 </md>
-                einander gleich seien, vorausgesetzt, dass die aus ihnen durch Weglassen der 1. Zeile und Colonne hervorgehende Unterdeterminante nicht verschwindet. Wir betrachten nun die folgende 5-gliedrige Flächenschaar:
+                einander gleich seien, vorausgesetzt, dass die aus ihnen durch Weglassen der 1. Zeile und Colonne hervorgehende Unterdeterminante nicht verschwindet. Wir betrachten nun die folgende 5-gliedrige Flächenschaar:<fn xml:id="weber-1895-corrected-17">The original prints <m>a_4 y(x + 1)^3 + a_5 x(y + 1)^3</m>. The volume's own list of errata corrects it.</fn>
                 <md>
                     <mrow>z = a_1 + (a_2^2 + a_3 a_4)\, x + (a_3^2 + a_2 a_5)\, y + a_2^2 x^2 + a_2 a_3 xy + a_3^2 y^2</mrow>
-                    <mrow>+ a_4 y(x + 1)^3 + a_5 x(y + 1)^3.</mrow>
+                    <mrow>+ a_4(x + 1)^3 + a_5(y + 1)^3.</mrow>
                 </md>
                 Diese Flächen verhalten sich für jeden im Endlichen gelegenen Punkt regulär. Die Matrix <xref ref="weber-1895-s3-eq-4" text="custom">(4)</xref> wird
                 <md>
@@ -1034,14 +1027,13 @@
                 <md xml:id="weber-1895-s4-eq-1">
                     0 = \begin{Vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1 \end{Vmatrix} \tag{1}
                 </md>
-                die folgenden Beziehungen
+                die folgenden Beziehungen<fn xml:id="weber-1895-corrected-18">The original prints <m>\frac{\partial A_1}{\partial a_2}</m> and <m>\frac{\partial A_1}{\partial a_3}</m> in the fourth and fifth rows, an apparent misprint. Each row belongs to one of <m>A_1</m>, <m>A_2</m>, <m>A_3</m>.</fn>
                 <md>
-                    -D \cdot \frac{\partial F^{(1)}}{\partial p} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_2} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_3} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
-                </md>
+                    -D \cdot \frac{\partial F^{(1)}}{\partial p} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_1^1 \amp \cdots \amp (V_{a_5})_1^1\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_2}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
+                </md><fn xml:id="weber-1895-corrected-19">The original prints <m>-D \cdot \frac{\partial F^{(1)}}{\partial q}</m>. The volume's own list of errata corrects it.</fn>
                 <md>
-                    -D \cdot \frac{\partial F^{(1)}}{\partial q} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
+                    D \cdot \frac{\partial F^{(1)}}{\partial q} = V_z \begin{vmatrix} V_{a_1} \amp \cdots \amp V_{a_5}\\ (V_{a_1})_0^1 \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1} \amp \cdots \amp \frac{\partial A_3}{\partial a_5} \end{vmatrix}
                 </md>
-                <!-- Both determinants as printed: the first column of the first reads dA_1/da_1, dA_1/da_2, dA_1/da_3; the second has four rows. -->
                 <!-- page 25 (PDF 29) -->
                 worin <m>D</m> die im Allgemeinen nicht verschwindende Determinante:
                 <md>
@@ -1055,7 +1047,7 @@
                 <md>
                     \begin{vmatrix} V_{a_1} \amp V_{a_2}\\ (V_{a_1})_0^1 \amp (V_{a_2})_0^1 \end{vmatrix} \quad \text{und} \quad \begin{vmatrix} V_{a_1} \amp V_{a_2}\\ (V_{a_1})_1^1 \amp (V_{a_2})_1^1 \end{vmatrix}
                 </md>
-                propotional<!-- "propotional" as printed. --> sind. Der negative Quotient dieser beiden Determinanten, der somit die charakteristische Richtung der singulären <m>F^{(1)}</m> auf einem beliebigen ihrer Elemente 1. O. definirt, ist aber mit demjenigen identisch, welcher sich für <m>y'</m> durch Nullsetzen des zweiten Factors auf der linken Seite von <xref ref="weber-1895-s3-eq-14" text="custom">(14)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> ergiebt.
+                proportional<fn xml:id="weber-1895-corrected-20">The original prints <q>propotional</q>, an apparent typo.</fn> sind. Der negative Quotient dieser beiden Determinanten, der somit die charakteristische Richtung der singulären <m>F^{(1)}</m> auf einem beliebigen ihrer Elemente 1. O. definirt, ist aber mit demjenigen identisch, welcher sich für <m>y'</m> durch Nullsetzen des zweiten Factors auf der linken Seite von <xref ref="weber-1895-s3-eq-14" text="custom">(14)</xref> <xref ref="weber-1895-s3" text="custom">§ 3</xref> ergiebt.
             </p>
             <p>
                 Durch leichte Verallgemeinerung der soeben durchgeführten Ueberlegung erhalten wir die folgende Ergänzung des Theorems der Nr. <xref ref="weber-1895-nr-21" text="custom">21</xref>:
@@ -1083,11 +1075,10 @@
                     \frac{\partial F^{(1)}}{\partial p} = \frac{\partial F^{(1)}}{\partial q} = 0;
                 </md>
                 <!-- page 26 (PDF 30) -->
-                da endlich <m>\frac{\partial F^{(1)}}{\partial x}</m>, <m>\frac{\partial F^{(1)}}{\partial y}</m>, <m>\frac{\partial F^{(1)}}{\partial z}</m> zufolge leichter Rechnung bez. in <m>V_x</m>, <m>V_y</m>, <m>V_z</m> übergehen, so hat man für die Elemente von <m>U</m> identisch
+                da endlich <m>\frac{\partial F^{(1)}}{\partial x}</m>, <m>\frac{\partial F^{(1)}}{\partial y}</m>, <m>\frac{\partial F^{(1)}}{\partial z}</m> zufolge leichter Rechnung bez. in <m>V_x</m>, <m>V_y</m>, <m>V_z</m> übergehen, so hat man für die Elemente von <m>U</m> identisch<fn xml:id="weber-1895-corrected-21">The original prints <m>dF</m> in the last fraction, an apparent misprint.</fn>
                 <md>
-                    \frac{\partial F^{(1)}}{\partial x} + p\frac{\partial F^{(1)}}{\partial z} = 0, \quad \frac{\partial F^{(1)}}{\partial y} + q\frac{dF^{(1)}}{\partial z} = 0,
+                    \frac{\partial F^{(1)}}{\partial x} + p\frac{\partial F^{(1)}}{\partial z} = 0, \quad \frac{\partial F^{(1)}}{\partial y} + q\frac{\partial F^{(1)}}{\partial z} = 0,
                 </md>
-                <!-- The d (not \partial) in the numerator of the last fraction is as printed. -->
                 ohne dass <m>\frac{\partial F^{(1)}}{\partial z}</m> verschwindet; die Fläche <m>U</m> ist also eine <em>singuläre Lösung</em> der singulären <m>F^{(1)}</m>; wir bezeichnen die Gesammtheit ihrer Elemente 1. O. als die <em>zweite derivirte Elementenschaar</em> der vorgelegten Flächenschaar <m>V = 0</m>.
             </p>
         </paragraphs>
@@ -1110,11 +1101,10 @@
             <theorem xml:id="weber-1895-thm-derivirte">
                 <statement>
                     <p>
-                        Die <m>n - k - 1^{\text{te}}</m> derivirte Elementenschaar ist die erste derivirte der <m>n - k^{\text{ten}}</m>, in dem Sinne, dass für alle Elemente <m>n - k</m>. O., welche nach dem Obigen durch <m>F^{(n-k-1)} = 0</m> bestimmt sind, die Beziehungen
+                        Die <m>n - k - 1^{\text{te}}</m> derivirte Elementenschaar ist die erste derivirte der <m>n - k^{\text{ten}}</m>, in dem Sinne, dass für alle Elemente <m>n - k</m>. O., welche nach dem Obigen durch <m>F^{(n-k-1)} = 0</m> bestimmt sind, die Beziehungen<fn xml:id="weber-1895-corrected-22">The original prints no opening parenthesis, an apparent typo.</fn>
                         <md>
-                            M^{n-k)} = 0, \quad N^{(n-k)} = 0, \quad \frac{\partial F^{(n-k)}}{\partial \alpha_i^{(n-k)}} = 0 \quad (i = 0, 1 \dots n - k)
+                            M^{(n-k)} = 0, \quad N^{(n-k)} = 0, \quad \frac{\partial F^{(n-k)}}{\partial \alpha_i^{(n-k)}} = 0 \quad (i = 0, 1 \dots n - k)
                         </md>
-                        <!-- "M^{n-k)}" with its opening bracket missing, as printed. -->
                         bestehen, wenn <m>M^{(n-k)}</m>, <m>N^{(n-k)}</m> aus <m>F^{(n-k)}</m> ebenso gebildet sind, wie <m>M</m> und <m>N</m> aus <m>F^{(n)}</m>; dabei wird für die genannten Elemente keine der Ableitungen
                         <!-- page 27 (PDF 31) -->
                         <md>
@@ -1220,11 +1210,10 @@
                 <md>
                     0 = \overline{F}^{(n)} \equiv \prod_{k=1}^{\mu} V(xyz\,a_1^{(k)} \dots a_{\tau_n}^{(k)}),
                 </md>
-                worin <m>\overline{F}</m> eine ganze rationale Function der <m>x \dots \alpha_n^{(n)}</m> bezeichnet; bedeutet daher <m>\beta</m> irgend eine dieser Grössen, so folgt für jedes Element, das <m>\overline{F}^{(n)} = 0</m> befriedigt:
+                worin <m>\overline{F}</m> eine ganze rationale Function der <m>x \dots \alpha_n^{(n)}</m> bezeichnet; bedeutet daher <m>\beta</m> irgend eine dieser Grössen, so folgt für jedes Element, das <m>\overline{F}^{(n)} = 0</m> befriedigt:<fn xml:id="weber-1895-corrected-23">The original prints <m>k = \nu - 1</m> to <m>n</m> in the limits of the second product, an apparent misprint. The product above runs from 1 to <m>\mu</m>, and the factor <m>k = \nu</m> is taken out.</fn>
                 <md>
-                    \frac{\partial V(xyz\,a_1^{(\nu)} \dots a_{\tau_n}^{(\nu)})}{\partial \beta} = \frac{\frac{\partial \overline{F}^{(n)}}{\partial \beta}}{\prod_{k=1}^{\nu-1} V(xyz\,a_1^{(k)} \dots) \prod_{k=\nu-1}^{n} V(xyz\,a_1^{(k)} \dots)}.
+                    \frac{\partial V(xyz\,a_1^{(\nu)} \dots a_{\tau_n}^{(\nu)})}{\partial \beta} = \frac{\frac{\partial \overline{F}^{(n)}}{\partial \beta}}{\prod_{k=1}^{\nu-1} V(xyz\,a_1^{(k)} \dots) \prod_{k=\nu+1}^{\mu} V(xyz\,a_1^{(k)} \dots)}.
                 </md>
-                <!-- The limits of the second product, k = \nu - 1 and n, are as printed (read at 600 dpi). -->
             </p>
             <p>
                 Für sing. Elemente II. Art unterscheidet sich nun nach der zu Anfang dieser Nr. gemachten Bemerkung eines der Werthsysteme <m>a_1^{(k)} \dots a_{\tau_n}^{(k)}</m> unendlich wenig von dem Systeme <m>a_1^{(\nu)} \dots a_{\tau_n}^{(\nu)}</m>; der Nenner des rechts stehenden Bruches verschwindet mithin, und da die linke Seite dem Vorigen zufolge unter der Form <m>\frac{0}{0}</m> erscheint, so muss man haben

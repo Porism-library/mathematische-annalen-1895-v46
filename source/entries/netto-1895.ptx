@@ -71,10 +71,9 @@
         <md>
             <mrow xml:id="netto-1895-eq-5">\begin{aligned} f_1(x; x') \amp = \varphi_1(x)\,\psi(x') - \varphi_1(x')\,\psi(x),\\ f_2(x; x') \amp = \varphi_2(x)\,\psi(x') - \varphi_2(x')\,\psi(x) \end{aligned} \tag{5}</mrow>
         </md>
-        nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden
+        nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden<fn xml:id="netto-1895-corrected-1">The original prints <m>f_3</m> in the second line, last term, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the second line reads "f_2 = f_3 Q_3 + f_3". -->
-            <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_3,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{$E_1$}</mrow>
+            <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_4,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{$E_1$}</mrow>
         </md>
         Die <m>f_1, f_2, \ldots f_r</m>; <m>Q_2, Q_3, \ldots Q_r</m> sind dabei ganz in <m>x</m> und rational
         <!-- page 312 (PDF 316) -->
@@ -230,15 +229,13 @@
         <md>
             K_\alpha(x; \gamma_1, \gamma_2), \quad \varphi_{\alpha+1}(x; \gamma_1, \gamma_2) \qquad (\alpha = 2, 3, 4, \ldots)
         </md>
-        gehen durch die Substitutionen <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in die Functionen
+        gehen durch die Substitutionen <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in die Functionen<fn xml:id="netto-1895-corrected-2">The original prints <m>f^{\alpha+1}</m>, an apparent misprint.</fn>
         <md>
-            <!-- As printed: the index alpha+1 of f in the numerator is set raised, as a superscript. -->
-            Q_\alpha(x, x'), \qquad \frac{f^{\alpha+1}(x, x')}{\psi(x')}
+            Q_\alpha(x, x'), \qquad \frac{f_{\alpha+1}(x, x')}{\psi(x')}
         </md>
-        über. Insbesondere wird
+        über. Insbesondere wird<fn xml:id="netto-1895-corrected-3">The original prints <m>\varphi(x)</m> both times in both denominators, an apparent misprint. Equation (14) has <m>\psi(x')</m>.</fn>
         <md>
-            <!-- As printed: both denominators inside the bracket are phi(x), not psi(x'). -->
-            <mrow xml:id="netto-1895-eq-15">\varphi_{r+1}\left(x; \frac{\varphi_1(x')}{\varphi(x)}, \frac{\varphi_2(x')}{\varphi(x)}\right) = \frac{f_{r+1}(x, x')}{\psi(x')} = 0 \tag{15}</mrow>
+            <mrow xml:id="netto-1895-eq-15">\varphi_{r+1}\left(x; \frac{\varphi_1(x')}{\psi(x')}, \frac{\varphi_2(x')}{\psi(x')}\right) = \frac{f_{r+1}(x, x')}{\psi(x')} = 0 \tag{15}</mrow>
         </md>
         werden. Aus diesem letzten Umstande folgt, dass in
         <md>

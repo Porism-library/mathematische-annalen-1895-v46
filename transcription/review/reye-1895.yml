@@ -7,4 +7,59 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page plainly prints „concyklischen“ / „concyklische“ (con-cyklisch, 'concyclic'); the 'coneyklischen' form the check counted is itself OCR damage of the same word. Transcription already matches the scan."
+  - pdf_page: 434
+    where: 'p. 430'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'jedem Poldreikant von <m>S_1</m> entspricht'
+    corrected: 'jedem Poldreikant von <m>S</m> entspricht'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 438'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Normalstrahle <m>e</m> und <m>\eta</m>'
+    corrected: 'Normalstrahle <m>e</m> von <m>\eta</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 444
+    where: 'p. 440'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'keiner der der beiden'
+    corrected: 'keiner der beiden'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Gerade <m>a, a''</m> in der Fluchtebene <m>\eta</m> liegen'
+    corrected: 'Gerade <m>a, a''</m> in der Fluchtebene <m>\mu</m> liegen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>aa''</m> oder <m>\eta</m> zur gemein'
+    corrected: '<m>aa''</m> oder <m>\mu</m> zur gemein'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'der Fluchtebene <m>\eta</m> vereinigen'
+    corrected: 'der Fluchtebene <m>\mu</m> vereinigen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no errors. The one automated check (concyklischen vs coneyklischen) is rejected: the scan prints 'concyklischen', as transcribed. No changes to the entry."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

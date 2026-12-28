@@ -77,7 +77,7 @@
                 Fünf Punkte <m>ABCDE</m> der Ebene, von denen keine drei in derselben Geraden liegen, bestimmen einen Kegelschnitt <m>K</m> und definiren als Elemente dieses Kegelschnitts einen gewissen Wurf, den wir auch kurz als den <em>Wurf der fünf Punkte der Ebene</em> bezeichnen, ohne des Trägerkegelschnitts <m>K</m> ausdrücklich Erwähnung zu thun.
             </p>
             <p>
-                Von fünf Punkten der Ebene sagen wir dann und lediglich dann, ihr Wurf sei ein <em>eigentlicher</em><!-- Original: footnote *) on page 287 --><fn xml:id="kohn-1895-fn-4">Dasselbe Attribut ertheilt Standt<!-- As printed: "Standt" (read at 600 dpi). --> Würfen von vier durchaus verschiedenen Elementen eines einförmigen Trägers (<pubtitle>Beitr. z. Geom. d. Lage</pubtitle>, Art. 256).</fn>, wenn keine drei von ihnen in einer Geraden liegen.
+                Von fünf Punkten der Ebene sagen wir dann und lediglich dann, ihr Wurf sei ein <em>eigentlicher</em><!-- Original: footnote *) on page 287 --><fn xml:id="kohn-1895-fn-4">Dasselbe Attribut ertheilt Staudt Würfen von vier durchaus verschiedenen Elementen eines einförmigen Trägers (<pubtitle>Beitr. z. Geom. d. Lage</pubtitle>, Art. 256).</fn>, wenn keine drei von ihnen in einer Geraden liegen.
             </p>
             <p>
                 Wir können jetzt den Satz aussprechen:
@@ -311,7 +311,7 @@
                 </statement>
             </theorem>
             <p>
-                In <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> wurde nämlich bewiesen, dass der Wurf von fünf Punkten <m>ABCPP_1</m> der Ebene gleich ist dem Wurf der fünf Punkte <m>A'B'C'P_1P</m> auf der Verbindungslinie von <m>P</m> und <m>P'</m><!-- As printed: P' (read at 300 dpi), where the argument has P_1. -->, wenn <m>A'B'C'</m> die Schnittpunkte der Seiten des Dreiecks <m>ABC</m> mit dieser Linie bedeuten.
+                In <xref ref="kohn-1895-art-5" text="custom">Art. 5</xref> wurde nämlich bewiesen, dass der Wurf von fünf Punkten <m>ABCPP_1</m> der Ebene gleich ist dem Wurf der fünf Punkte <m>A'B'C'P_1P</m> auf der Verbindungslinie von <m>P</m> und <m>P_1</m>, wenn<fn xml:id="kohn-1895-corrected-1">The original prints <m>P'</m>, an apparent misprint.</fn> <m>A'B'C'</m> die Schnittpunkte der Seiten des Dreiecks <m>ABC</m> mit dieser Linie bedeuten.
             </p>
         </paragraphs>
 
@@ -357,7 +357,7 @@
                         <md>
                             (BCP'P_1') = (CBP_1'P')
                         </md>
-                        dem Theilwurf <m>(BCPP_1)</m> gleich. Auf dieser Geraden giebt es deshalb einen ganz bestimmten Punkt <m>\mathfrak{A}</m>, der so beschaffen ist, dass <m>(\mathfrak{A}CBP_1'P')</m> gleich dem Collineationswurf wird, und die geometrische Bedeutung des Punktes <m>\mathfrak{A}</m> besteht darin, das er das Centrum für die perspective Beziehung ist, die vermöge der Collineation zwischen den Strahlen <m>AP'</m> und <m>AP_1'</m> herrscht.
+                        dem Theilwurf <m>(BCPP_1)</m> gleich. Auf dieser Geraden giebt es deshalb einen ganz bestimmten Punkt <m>\mathfrak{A}</m>, der so beschaffen ist, dass <m>(\mathfrak{A}CBP_1'P')</m> gleich dem Collineationswurf wird, und die geometrische Bedeutung des Punktes <m>\mathfrak{A}</m> besteht darin, dass er das Centrum<fn xml:id="kohn-1895-corrected-2">The original prints <q>das</q>, an apparent typo.</fn> für die perspective Beziehung ist, die vermöge der Collineation zwischen den Strahlen <m>AP'</m> und <m>AP_1'</m> herrscht.
                     </p>
                 </statement>
             </theorem>
@@ -631,7 +631,7 @@
                 </statement>
             </theorem>
             <p>
-                Genau so wie in dem behandelten Specialfall <m>n = 6</m> kann man auch hier die Gleichheit von gewissen entsprechenden Theilwürfen der Würfe <m>(A_1A_2 \ldots A_n)</m> und <m>h\bigl((A_1)(A_2) \ldots (A_n)\bigr)</m> einsehen. Der Theilwurf <m>(A_kA_{k+1} \ldots A_n)</m> z. B. ist zunächst nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> gleich dem Wurf der <m>(n-k+1)</m> Räume <m>R_{k-1}</m>, welche der Reihe nach die Punkte <m>A_kA_{k+1} \ldots A_n</m> aus dem von den Punkten <m>A_1A_2 \ldots A_{k-1}</m> bestimmten Raum <m>R_{k-2}^{(1, 2, \ldots k-1)}</m> projiciren. Für diese Räume <m>R_{k-1}</m> kann man nun, weil sie <m>(n-k+1)</m> Elemente eines linearen Gebiets <m>(n-k-2)^{\text{ter}}</m> Stufe darstellen, den Satz des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> zur Verwendung bringen. Die ersten zwei von diesen Räumen <m>R_{k-1}</m>, nämlich die beiden, welche die Punkte <m>A_k</m> und <m>A_{k+1}</m> projiciren, werden durch den Raum <m>R_k^{(1, 2, \ldots k+1)}</m> verbunden; man erhält daher in diesem Raum <m>(n-k+1)</m> <m>(k-1)</m>-dimensionale Ebenen durch <m>R_{k-2}^{(1, 2, \ldots k-1)}</m>, welche denselben Wurf bestimmen wie die <m>(n-k+1)</m> Räume <m>R_{k-1}</m>. Es sind dies die <m>(k-1)</m>-dimensionalen Ebenen, welche aus <m>R_{k-3}^{(1, 2, \ldots k-1)}</m><!-- As printed: subscript k-3 (read at 600 dpi), where the same space is R_{k-2} two lines above. --> der Reihe nach die Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> projiciren, deren Wurf mit dem Wurf der Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> übereinstimmt. Damit ist die Gleichung
+                Genau so wie in dem behandelten Specialfall <m>n = 6</m> kann man auch hier die Gleichheit von gewissen entsprechenden Theilwürfen der Würfe <m>(A_1A_2 \ldots A_n)</m> und <m>h\bigl((A_1)(A_2) \ldots (A_n)\bigr)</m> einsehen. Der Theilwurf <m>(A_kA_{k+1} \ldots A_n)</m> z. B. ist zunächst nach <xref ref="kohn-1895-art-21" text="custom">Art. 21</xref> gleich dem Wurf der <m>(n-k+1)</m> Räume <m>R_{k-1}</m>, welche der Reihe nach die Punkte <m>A_kA_{k+1} \ldots A_n</m> aus dem von den Punkten <m>A_1A_2 \ldots A_{k-1}</m> bestimmten Raum <m>R_{k-2}^{(1, 2, \ldots k-1)}</m> projiciren. Für diese Räume <m>R_{k-1}</m> kann man nun, weil sie <m>(n-k+1)</m> Elemente eines linearen Gebiets <m>(n-k-2)^{\text{ter}}</m> Stufe darstellen, den Satz des <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> zur Verwendung bringen. Die ersten zwei von diesen Räumen <m>R_{k-1}</m>, nämlich die beiden, welche die Punkte <m>A_k</m> und <m>A_{k+1}</m> projiciren, werden durch den Raum <m>R_k^{(1, 2, \ldots k+1)}</m> verbunden; man erhält daher in diesem Raum <m>(n-k+1)</m> <m>(k-1)</m>-dimensionale Ebenen durch <m>R_{k-2}^{(1, 2, \ldots k-1)}</m>, welche denselben Wurf bestimmen wie die <m>(n-k+1)</m> Räume <m>R_{k-1}</m>. Es sind dies die <m>(k-1)</m>-dimensionalen Ebenen, welche aus <m>R_{k-2}^{(1, 2, \ldots k-1)}</m><fn xml:id="kohn-1895-corrected-3">The original prints <m>k-3</m>, an apparent misprint. Two lines above, the same space is <m>R_{k-2}</m>.</fn> der Reihe nach die Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> projiciren, deren Wurf mit dem Wurf der Punkte <m>(A_k)(A_{k+1}) \ldots (A_n)</m> übereinstimmt. Damit ist die Gleichung
                 <md>
                     (A_kA_{k+1} \ldots A_n) = \bigl((A_k)(A_{k+1}) \ldots (A_n)\bigr)
                 </md>
@@ -647,7 +647,7 @@
         <paragraphs xml:id="kohn-1895-art-24">
             <title>24</title>
             <p>
-                Geht durch die <m>n</m> Punkte <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> keine eigentliche Curve <m>n^{\text{ter}}</m> Ordnung, so wollen wir ihnen als <em>uneigentlichen Wurf</em> den Wurf <m>(A_1'A_2' \ldots A_{n-2}'A_nA_{n-1})</m> zuschreiben, wobei <m>A_1'A_2' \ldots A_{n-2}</m><!-- As printed: no prime on the last point (read at 600 dpi). --> die Schnittpunkte der <m>(n-4)</m>-dimensionalen Ebenen der von den Punkten <m>A_1A_2 \ldots A_n</m> gebildeten Fundamentalpyramide mit der Geraden <m>A_{n-1}A_n</m> bedeuten.
+                Geht durch die <m>n</m> Punkte <m>A_1A_2 \ldots A_n</m> des <m>R_{n-3}</m> keine eigentliche Curve <m>n^{\text{ter}}</m> Ordnung, so wollen wir ihnen als <em>uneigentlichen Wurf</em> den Wurf <m>(A_1'A_2' \ldots A_{n-2}'A_nA_{n-1})</m> zuschreiben, wobei <m>A_1'A_2' \ldots A_{n-2}'</m><fn xml:id="kohn-1895-corrected-4">The original prints <m>A_{n-2}</m>, an apparent misprint.</fn> die Schnittpunkte der <m>(n-4)</m>-dimensionalen Ebenen der von den Punkten <m>A_1A_2 \ldots A_n</m> gebildeten Fundamentalpyramide mit der Geraden <m>A_{n-1}A_n</m> bedeuten.
             </p>
             <p>
                 Eine hieher gehörige Bemerkung lautet:
@@ -915,7 +915,7 @@
         <paragraphs xml:id="kohn-1895-art-30">
             <title>30</title>
             <p>
-                Wenn mit <m>(P)(P')</m><!-- As printed: (P') (read at 600 dpi); the rest of the article writes (P_1). --> die Projectionen der beiden homologen Punkte <m>P</m> und <m>P_1</m> vom Doppelpunkte <m>A</m> aus in die Ebene der drei übrigen Doppelpunkte <m>BCD</m> bezeichnet werden, wenn ferner <m>\mathfrak{A}</m> den Schnittpunkt der Verbindungslinie <m>PP_1</m> mit dieser Ebene bedeutet, so liegen die drei Punkte <m>(P)(P_1)\mathfrak{A}</m> in der Schnittlinie <m>h</m> der Ebenen <m>APP_1</m> und <m>BCD</m>. Trifft die Gerade <m>h</m> die Seiten des Dreiecks <m>BCD</m> in den Punkten <m>(B)(C)(D)</m>, so ist nach <xref ref="kohn-1895-art-23" text="custom">Art. 23</xref>:
+                Wenn mit <m>(P)(P_1)</m><fn xml:id="kohn-1895-corrected-5">The original prints <m>(P')</m>, an apparent misprint. The two homologous points are <m>P</m> and <m>P_1</m>.</fn> die Projectionen der beiden homologen Punkte <m>P</m> und <m>P_1</m> vom Doppelpunkte <m>A</m> aus in die Ebene der drei übrigen Doppelpunkte <m>BCD</m> bezeichnet werden, wenn ferner <m>\mathfrak{A}</m> den Schnittpunkt der Verbindungslinie <m>PP_1</m> mit dieser Ebene bedeutet, so liegen die drei Punkte <m>(P)(P_1)\mathfrak{A}</m> in der Schnittlinie <m>h</m> der Ebenen <m>APP_1</m> und <m>BCD</m>. Trifft die Gerade <m>h</m> die Seiten des Dreiecks <m>BCD</m> in den Punkten <m>(B)(C)(D)</m>, so ist nach <xref ref="kohn-1895-art-23" text="custom">Art. 23</xref>:
                 <md>
                     (ABCDPP_1) = h\bigl(\mathfrak{A}(B)(C)(D)(P_1)(P)\bigr)
                 </md>
@@ -934,7 +934,7 @@
                 <md>
                     (ABCDPP_1) = (B'A'DCP_1'P'),
                 </md>
-                welche nach <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> besteht, wenn mit <m>A'</m> und <m>B'</m> die Projectionen der Punkte <m>A</m> und <m>B</m> aus der Geraden <m>PP_1</m> auf die Verbindungslinie der beiden Doppelpunkte <m>B</m> und <m>C</m> und mit <m>P'</m> und <m>P_1'</m> die Projectionen der Punkte <m>P</m> und <m>P_1</m> aus der Doppellinie <m>AB</m> in die Doppellinie <m>CD</m> bezeichnet werden. Es folgt:
+                welche nach <xref ref="kohn-1895-art-22" text="custom">Art. 22</xref> besteht, wenn mit <m>A'</m> und <m>B'</m> die Projectionen der Punkte <m>A</m> und <m>B</m> aus der Geraden <m>PP_1</m> auf die Verbindungslinie der beiden Doppelpunkte <m>C</m> und <m>D</m> und mit<fn xml:id="kohn-1895-corrected-6">The original prints <m>B</m> und <m>C</m>, an apparent misprint. The points are projected from <m>A</m> and <m>B</m>.</fn> <m>P'</m> und <m>P_1'</m> die Projectionen der Punkte <m>P</m> und <m>P_1</m> aus der Doppellinie <m>AB</m> in die Doppellinie <m>CD</m> bezeichnet werden. Es folgt:
             </p>
             <!-- Original: unheaded italic statement. -->
             <theorem xml:id="kohn-1895-thm-30b">

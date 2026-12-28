@@ -7,4 +7,50 @@ decisions:
     verdict: fixed
     cause: markup
     note: "The page letter-spaces 'Erlangen' in the dateline; the entry's notation comment sets gesperrt words as em, so the place is now <em>Erlangen</em>."
+  - pdf_page: 550
+    where: 'p. 546'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gegegenseitig'
+    corrected: 'gegenseitig'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 553
+    where: 'p. 549'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '_2)_1</m> des Quadrupel'
+    corrected: '_2)_1</m> das Quadrupel'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 551
+    where: 'p. 547'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\mathfrak{K}_1</m>, welche eine Dt. gemeinsam'
+    corrected: '<m>\mathfrak{K}_1</m>, welche keine Dt. gemeinsam'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 550, the first product'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '16 \cdot 24 \cdot 57 , 38,'
+    corrected: '16 \cdot 24 \cdot 57 \cdot 38,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 558
+    where: 'p. 554'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'c) Man verfahre wie in'
+    corrected: 'b) Man verfahre wie in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the scan and fixed: the letter-spaced place in the closing dateline is now em, following the entry's own rule. No other changes."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

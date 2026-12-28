@@ -14,4 +14,86 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints ')A)' with the first parenthesis turned (seen in the zoom). The transcription had set it right as (A). It is now kept as printed, with a comment marking it as a misprint."
+  - pdf_page: 592
+    where: 'p. 588, the first denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^2 y}{a x^2} + \varrho'
+    corrected: '\frac{d^2 y}{d x^2} + \varrho'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 592
+    where: 'p. 588, the first parameter'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C_1 F(a, \beta;'
+    corrected: 'C_1 F(\alpha, \beta;'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 592
+    where: 'p. 588, the upper limit'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\barint_c^{\mathfrak{B}, 0,'
+    corrected: '\barint_c^{(\mathfrak{B}, 0,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 598
+    where: 'p. 594, the third term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{u^2}{v^2} + \cdots'
+    corrected: '\frac{x^2}{v^2} + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 598
+    where: 'p. 594, the upper limit'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\barint_{-\infty}^{)\mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, V\, dv'
+    corrected: '\barint_{-\infty}^{(\mathfrak{A})} (v-x)^{-\alpha}\, v^{\alpha-\sigma}\, V\, dv'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 598
+    where: 'p. 594'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>'
+    corrected: '\int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 599
+    where: 'p. 595, the first argument of $E$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varrho - \frac{1}{1},\ \sigma'
+    corrected: '\varrho - \frac{1}{2},\ \sigma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 606
+    where: 'p. 602'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-44" text="custom">(43)</xref>'
+    corrected: 'Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-44" text="custom">(44)</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 608
+    where: 'p. 604, the second exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\sigma}'
+    corrected: '<mrow>\barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were real: two parenthesis misprints in integration-path indices (PDF 592, 598) had been quietly corrected. Both are now kept as printed, each with a comment. Nothing else was changed."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
