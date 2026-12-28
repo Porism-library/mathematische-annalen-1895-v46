@@ -1,8 +1,195 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xml:id="picard-1895" xmlns:xi="http://www.w3.org/2001/XInclude">
+<chapter xml:id="picard-1895" xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 161 (PDF 165) -->
+    <!-- The title carries a footnote mark "*)" after "linéaires"; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of the text. -->
     <title>Sur les groupes de transformations des équations différentielles linéaires</title>
+    <!-- Byline as printed: "Par M. Émile Picard à Paris." (name in small capitals) -->
     <author>Émile Picard</author>
-    <p>
-        Not yet transcribed (printed pages 161-166).
-    </p>
+
+    <!-- The whole article is the text of a note of the Comptes rendus, printed as one quotation: it opens with «, each later paragraph (including the italic statements) begins with the continuing mark », and it closes with » after "en évidence."  A quotation cannot span paragraphs in PreTeXt, and the marks are not typed characters, so they are recorded here and not printed. -->
+
+    <!-- The article is divided into articles numbered 1 to 5, printed as a number at the head of a paragraph ("» 1. Plaçons-nous ..."), with no titles.  Each is a section with an empty title, which PreTeXt numbers 1 to 5 as printed. -->
+
+    <introduction>
+        <p>
+            J'ai montré autrefois<fn>Aus den <pubtitle>Comptes rendus des séances de l'Académie des Sciences</pubtitle>, t. 119, Sitzung vom 8. Oktober 1894.</fn> (<pubtitle>Comptes rendus</pubtitle>, 1883, et <pubtitle>Annales de la Faculté des Sciences de Toulouse</pubtitle>, 1887) comment on pouvait étendre aux équations différentielles linéaires la théorie célèbre de Galois relative aux équations algébriques. J'ai appelé l'attention sur la notion du <em>groupe de transformations</em> d'une équation linéaire; la proposition fondamentale à ce sujet consiste en un théorème et sa réciproque, celle-ci étant énoncée dans mon Mémoire avec une restriction inutile. Ces questions ont été approfondies récemment par M. Vessiot dans une Thèse extrêmement remarquable; mais M. Vessiot se place dans son travail à un tout autre point de vue que moi, et la marche que j'ai suivie pour poser les bases de cette théorie, marche qui se rapproche beaucoup de celle de Galois pour les équations algébriques, me parait à divers égards préférable. Je crois donc utile de reprendre complètement la question en comblant la légère lacune que j'avais laissée subsister dans la réciproque du théorème fondamental.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="picard-1895-art-1">
+        <title/>
+        <p>
+            Plaçons-nous d'abord dans le cas, le plus simple et le plus intéressant sans doute pour les applications, d'une équation linéaire à coefficients rationnels. Soit donc
+            <md xml:id="picard-1895-eq-1" number="yes">
+                \frac{d^my}{dx^m} + p_1\frac{d^{m-1}y}{dx^{m-1}} + \cdots + p_my = 0
+            </md>
+            une telle équation, où nous supposons que les coefficients sont des fonctions rationnelles de <m>x</m>, et soit <m>y_1, y_2, \ldots, y_m</m> un système fondamental d'intégrales.
+        </p>
+
+        <!-- page 162 (PDF 166) -->
+        <p>
+            J'envisage l'expression suivante
+            <md>
+                V = A_{11}y_1 + \cdots + A_{1m}y_m + A_{21}\frac{dy_1}{dx} + \cdots + A_{2m}\frac{dy_m}{dx} + \cdots + A_{mm}\frac{d^{m-1}y_m}{dx^{m-1}},
+            </md>
+            qui est, comme on voit, une expression linéaire et homogène par rapport aux <m>y</m> et leurs dérivées jusqu'à l'ordre <m>m - 1</m>. Les coefficients <m>A</m> sont des fonctions rationnelles de <m>x</m> arbitrairement choisies. Cette fonction <m>V</m> satisfait à une équation linéaire d'ordre <m>m^2</m> facile à former: désignons-la par
+            <md xml:id="picard-1895-eq-2" number="yes">
+                \frac{d^{m^2}V}{dx^{m^2}} + P_1\frac{d^{m^2-1}V}{dx^{m^2-1}} + \cdots + P_{m^2}V = 0.
+            </md>
+            <!-- As printed: "degrè" (grave accent), confirmed at 600 dpi; "degré" elsewhere in the entry. -->
+            On a, d'ailleurs, en différentiant <m>V</m> un nombre de fois égal à <m>m^2 - 1</m>, <m>m^2</m> équations du premier degrè par rapport aux <m>y</m> et leurs dérivées, qui donnent
+            <md>
+                <mrow>y_1 \amp = \alpha_1V + \alpha_2\frac{dV}{dx} + \cdots + \alpha_{m^2}\frac{d^{m^2-1}V}{dx^{m^2-1}},</mrow>
+                <mrow>y_2 \amp = \beta_1V + \beta_2\frac{dV}{dx} + \cdots + \beta_{m^2}\frac{d^{m^2-1}V}{dx^{m^2-1}},</mrow>
+                <mrow>\amp \hphantom{=} \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+                <mrow>y_m \amp = \lambda_1V + \lambda_2\frac{dV}{dx} + \cdots + \lambda_{m^2}\frac{d^{m^2-1}V}{dx^{m^2-1}},</mrow>
+            </md>
+            où les <m>\alpha, \beta, \ldots, \lambda</m> sont rationnelles en <m>x</m>.
+        </p>
+        <p>
+            A toute intégrale de l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref> correspond un système d'intégrales <m>y_1, y_2, \ldots, y_m</m> de l'équation <xref ref="picard-1895-eq-1" text="custom">(1)</xref>; ce système pourrait n'être pas fondamental. Cela arriverait si le déterminant des <m>y</m> et de leurs dérivées jusqu'à l'ordre <m>m - 1</m> était nul; en écrivant ceci, on obtiendra une certaine équation en <m>V</m>,
+            <md xml:id="picard-1895-eq-3" number="yes">
+                \varphi\left(x,\ V, \frac{dV}{dx}, \cdots; \frac{d^kV}{dx^k}\right) = 0,
+            </md>
+            <m>k</m> étant au plus égal à <m>m^2 - 1</m>.
+        </p>
+        <p>
+            On aura donc un système fondamental <m>y_1, y_2, \ldots, y_m</m> si l'on prend pour <m>V</m> une intégrale de l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref> ne satisfaisant pas à l'équation <xref ref="picard-1895-eq-3" text="custom">(3)</xref>.
+        </p>
+        <p>
+            Ceci posé, il arrivera en général, c'est-à-dire si l'équation <xref ref="picard-1895-eq-1" text="custom">(1)</xref> est prise arbitrairement, que l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref> n'aura aucune solution commune avec une équation différentielle (linéaire ou non linéaire) à coefficients rationnels, d'ordre inférieur à <m>m^2</m>, si l'on fait abstraction des solutions qui satisfont à l'équation <xref ref="picard-1895-eq-3" text="custom">(3)</xref>. Mais il pourra, dans certains cas, en être autrement; supposons donc que l'équation différentielle d'ordre <m>p</m>
+            <!-- page 163 (PDF 167) -->
+            <md xml:id="picard-1895-eq-4" number="yes">
+                f\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right) = 0
+            </md>
+            (<m>f</m> étant un polynome) remplisse cette condition. Je suppose, de plus, l'équation précédente <em>irréductible</em>, c'est-à-dire n'ayant aucune solution commune avec une équation de même forme et d'ordre moindre; dans ces conditions <em>toutes</em> les fonctions <m>V</m> satisfaisant à l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref> satisferont à l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref>, et, de plus, l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref> n'aura avec l'équation <xref ref="picard-1895-eq-3" text="custom">(3)</xref> <em>aucune</em> solution commune; par suite à chaque solution de <m>f = 0</m> correspond un système fondamental d'intégrales pour l'équation linéaire proposée.
+        </p>
+        <p>
+            <!-- As printed: "correspondant a" (no grave accent on "a"), confirmed at 600 dpi. -->
+            Soit donc <m>y_1, \ldots, y_m</m> le système fondamental correspondant a une certaine solution de l'équation <m>f = 0</m> et <m>Y_1, \ldots, Y_m</m> le système correspondant à une solution quelconque de la même équation; on aura
+            <!-- The last line ends with a raised point, read as the full stop. -->
+            <md xml:id="picard-1895-eq-S">
+                \left\{
+                \begin{aligned}
+                Y_1 \amp = a_{11}\,y_1 + \cdots + a_{1m}\,y_m,\\
+                Y_2 \amp = a_{21}\,y_1 + \cdots + a_{2m}\,y_m,\\
+                \amp \hphantom{=} \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot\\
+                Y_m \amp = a_{m1}\,y_1 + \cdots + a_{mm}\,y_m.
+                \end{aligned}
+                \right.
+                \tag{S}
+            </md>
+            Les coefficients <m>a</m> dépendent seulement de <m>p</m> paramètres arbitraires, et l'on voit très facilement qu'on peut les considérer comme des fonctions algébriques de ces paramètres; de plus, ces substitutions forment un <em>groupe</em>. Je désigne par <m>G</m> le groupe continu et algébrique de transformations linéaires défini par les équations <xref ref="picard-1895-eq-S" text="custom">(S)</xref>, et je l'appelle le <em>groupe de transformations</em> relatif à l'équation linéaire <xref ref="picard-1895-eq-1" text="custom">(1)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="picard-1895-art-2">
+        <title/>
+        <p>
+            On peut établir, à l'égard de ce groupe, la proposition suivante qui rappelle le théorème fondamental de Galois dans la théorie des équations algébriques:
+        </p>
+        <!-- Original: an italic statement with no heading. -->
+        <theorem xml:id="picard-1895-thm-fondamental">
+            <statement>
+                <!-- As printed: "y_1, y_2, . ., y_m" with two dots; written \ldots as elsewhere. -->
+                <p>
+                    Toute fonction rationnelle de <m>x</m>, de <m>y_1, y_2, \ldots, y_m</m> et de leurs dérivées, s'exprimant rationnellement en fonction de <m>x</m>, reste invariable quand on effectue sur <m>y_1, y_2, \ldots, y_m</m> les substitutions du groupe <m>G</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Considérons en effet une telle fonction; en y remplaçant <m>y_1, y_2, \ldots, y_m</m> par leur valeur en fonction de <m>V</m>, et égalant à une fonction rationnelle, on aura
+            <md>
+                F\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right) = R(x),
+            </md>
+            <m>F</m> et <m>R</m> étant rationnelles. Or cette équation se trouvera vérifiée pour une certaine solution <m>V</m> de <m>f = 0</m>; elle le sera par suite pour toutes les solutions d'après l'irréductibilité de cette dernière équation. Ceci revient à dire que la fonction rationnelle considérée ne change pas quand on effectue sur <m>y_1, y_2, \ldots, y_m</m> la substitution <m>S</m>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="picard-1895-art-3">
+        <title/>
+        <p>
+            Ce qui précède reproduit ce que j'avais déjà dit antérieurement. Arrivons maintenant au théorème réciproque. Nous allons montrer que:
+        </p>
+        <!-- page 164 (PDF 168) -->
+        <!-- Original: an italic statement with no heading. -->
+        <theorem xml:id="picard-1895-thm-reciproque">
+            <statement>
+                <p>
+                    Toute fonction rationnelle de <m>x</m>, <m>y_1, y_2, \ldots, y_m</m> et leurs dérivées qui reste invariable par les substitutions du groupe <m>G</m> est une fonction rationnelle de <m>x</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: "l'enoncé" (no accent on the first e), confirmed at 600 dpi. -->
+            Je ne l'ai démontré (<pubtitle>Annales de Toulouse</pubtitle>, t. I, p. 5) que si l'équation linéaire proposée a son intégrale régulière dans le voisinage de chaque point singulier (pour les autres cas, j'énonçais fonction <em>uniforme</em> de <m>x</m> au lieu de fonction <em>rationnelle</em> de <m>x</m>). Cette restriction est inutile, et nous allons facilement démontrer le théorème. Soit <m>\Phi(x, y_1, \ldots, y_m, \ldots)</m> une fonction satisfaisant aux conditions de l'enoncé; il faut montrer que, si l'on met à la place de <m>y_1, y_2, \ldots, y_m</m> un certain système fondamental, la fonction <m>\Phi</m> sera une fonction rationnelle de <m>x</m>. Or remplaçons les <m>y</m> et leurs dérivées par leurs valeurs en fonction de <m>V</m>, nous aurons
+            <md>
+                \Phi = F\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right).
+            </md>
+        </p>
+        <p>
+            <!-- As printed: "function" (for "fonction"), confirmed on the zoom. -->
+            Je dis que, si l'on prend pour <m>V</m> une intégrale quelconque de <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, cette expression sera une fonction rationnelle de <m>x</m>. Remarquons d'abord que, d'après l'hypothèse faite sur <m>\Phi</m>, la fonction <m>F(x, V, \ldots)</m> représentera la même fonction de <m>x</m>, quelle que soit la fonction <m>V</m> satisfaisant à l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>. Or soit <m>\mu</m> le degré en <m>\frac{d^pV}{dx^p}</m> de cette dernière équation; pour des valeurs arbitraires données à
+            <md>
+                x,\ V,\ \frac{dV}{dx}, \cdots, \frac{d^{p-1}V}{dx^{p-1}},
+            </md>
+            l'équation <m>f = 0</m> a <m>\mu</m> racines distinctes. En se servant de l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, on peut supposer que dans <m>F</m> la dérivée d'ordre <m>p</m> de <m>V</m> ne figure qu'au degré <m>\mu - 1</m> au plus. Cette substitution faite, <m>F</m> devient une function
+            <md>
+                F_1\left(x,\ V, \ldots, \frac{d^pV}{dx^p}\right),
+            </md>
+            rationnelle par rapport aux lettres dont elle dépend et contenant <m>\frac{d^pV}{dx^p}</m> à la puissance <m>\mu - 1</m> au plus dans son numérateur et son dénominateur. Comme, pour une valeur donnée de <m>x</m>, la fonction <m>F_1</m> prend la même valeur pour toutes les valeurs de <m>V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}</m> satisfaisant à la relation
+            <md>
+                f\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right) = 0,
+            </md>
+            <!-- page 165 (PDF 169) -->
+            qui est irréductible et de degré <m>\mu</m> en <m>\frac{d^pV}{dx^p}</m>, il faut que <m>F_1</m> ne dépende que de <m>x</m>. <em>La fonction <m>\Phi</m> est donc une fonction rationnelle de <m>x</m></em>, comme nous voulions l'établir.
+        </p>
+        <p>
+            On remarquera que, dans les démonstrations précédentes, on ne considère pas les fonctions rationnelles de <m>x</m>, <m>y_1, y_2, \ldots, y_m</m> et leurs dérivées comme contenant des fonctions indéterminées <m>y_1, \ldots, y_m</m>, mais on doit toujours entendre que <m>y_1, y_2, \ldots, y_m</m> représente un certain système fondamental de l'équation linéaire proposée.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="picard-1895-art-4">
+        <title/>
+        <p>
+            Nous nous sommes placé dans le cas le plus simple. Pour avoir la théorie dans toute sa généralité, on peut supposer que les coefficients <m>p_1, \ldots, p_m</m> de l'équation linéaire sont des fonctions rationnelles de <m>x</m> et d'un certain nombre de fonctions <em>adjointes</em>
+            <md>
+                A(x),\ B(x),\ \ldots,\ L(x)
+            </md>
+            et de leurs dérivées jusqu'à un ordre quelconque. Il n'y a aucune modification essentielle à faire à ce qui précède. Seulement les coefficients de l'équation <m>f = 0</m> ne seront pas nécessairement des fonctions rationnelles de <m>x</m>, mais des fonctions rationnelles de <m>x</m>, de <m>A, B, \ldots, L</m> et de leurs dérivées. On a alors à considérer des fonctions rationnelles de <m>x</m>, de <m>A, B, \ldots, L</m> et leurs dérivées, de <m>y_1, y_2, \ldots, y_m</m> et leurs dérivées, et c'est à de telles fonctions que s'appliquent le théorème fondamental et sa réciproque; ceux-ci sont relatifs aux fonctions s'exprimant rationnellement à l'aide de <m>x</m>, de <m>A, \ldots, L</m> et leurs dérivées.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="picard-1895-art-5">
+        <title/>
+        <p>
+            <!-- "nº 1" is printed "n" with a raised small "o" (n⁰); written with the ordinal sign º, since PreTeXt has no superscript in text. -->
+            Pour achever de poser la notion du groupe de transformations d'une équation linéaire, il faut encore démontrer que la double propriété, dont jouissent les substitutions de ce groupe à l'égard de l'équation proposée, leur appartient exclusivement. Considérons à cet effet, en nous plaçant dans le même cas qu'au <xref ref="picard-1895-art-1" text="custom">nº 1</xref>, le premier membre
+            <md>
+                f\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right),
+            </md>
+            de l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, où nous supposons d'abord que <m>V</m> soit une solution quelconque de <xref ref="picard-1895-eq-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            En remplaçant <m>V</m> par sa valeur en <m>y_1, y_2, \ldots, y_m</m> et leurs dérivées, l'expression <m>f</m> deviendra une fonction
+            <md>
+                \Phi(x, y_1, y_2, \ldots, y_m, \ldots)
+            </md>
+        </p>
+        <p>
+            Cette fonction est nulle, quand on prend pour <m>y_1, y_2, \ldots, y_m</m> un système fondamental correspondant à une solution <m>V</m> de l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>. Une substitution <m>\Sigma'</m> effectuée sur <m>y_1, \ldots, y_m</m> et qui n'appartient pas au groupe <m>G</m> ne peut laisser à <m>\Phi</m> une valeur invariable, car une
+            <!-- page 166 (PDF 170) -->
+            telle substitution revenant d'une manière générale à remplacer une solution de l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref> par une autre, soit <m>V</m> par <m>V'</m>, on aurait
+            <!-- The second argument is printed "V,'" with the prime set over the comma; written V', as the sense and the other arguments require. -->
+            <md>
+                f\left(x,\ V', \frac{dV'}{dx}, \cdots, \frac{d^pV'}{dx^p}\right) = 0,
+            </md>
+            et par suite, <m>V'</m> satisfaisant à <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, la substitution <m>\Sigma'</m> appartiendrait au groupe <m>G</m>, dont les propriétés caractéristiques sont bien mises ainsi en évidence.
+        </p>
+    </section>
 </chapter>
