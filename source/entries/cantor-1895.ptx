@@ -454,9 +454,8 @@
                 <mrow xml:id="cantor-1895-s5-eq-5">E_\nu \amp = (E_{\nu-1}, e_\nu) = (e_0, e_1, \ldots e_\nu). \tag{5}</mrow>
             </md>
             Aus der Summendefinition in <xref ref="cantor-1895-s3" text="custom">§ 3</xref> folgt:
-            <!-- Misprint kept as printed: the page sets only one bar over E_{ν-1} on the right (a cardinal number, so two bars are meant). -->
             <md xml:id="cantor-1895-s5-eq-6">
-                \overline{\overline{E}}_\nu = \overline{E}_{\nu-1} + 1, \tag{6}
+                \overline{\overline{E}}_\nu = \overline{\overline{E}}_{\nu-1} + 1, \tag{6}
             </md>
             d. h. jede endliche Cardinalzahl (ausser 1) ist die Summe aus der nächst vorhergehenden und 1.
         </p>
@@ -537,8 +536,7 @@
                 Als Menge mit der Cardinalzahl <m>\nu + 1</m> werde <m>E_\nu = (e_0, e_1, \ldots e_\nu)</m> zu Grunde gelegt; ist der Satz für diese richtig, so folgt ohne Weiteres (<xref ref="cantor-1895-s1" text="custom">§ 1</xref>) auch seine Gültigkeit für jede andere Menge mit derselben Cardinalzahl <m>\nu + 1</m>. Sei <m>E'</m> irgend ein Theil von <m>E_\nu</m>; wir unterscheiden folgende Fälle:
             </p>
             <p>
-                <!-- As printed: "dann ist E entweder", with no prime on E (checked at 600 dpi); E' is meant. -->
-                1) <m>E'</m> enthält <m>e_\nu</m> nicht als Element, dann ist <m>E</m> entweder <m>E_{\nu-1}</m>
+                1) <m>E'</m> enthält <m>e_\nu</m> nicht als Element, dann ist <m>E'</m> entweder<fn xml:id="cantor-1895-corrected-1">The original prints <m>E</m>, an apparent misprint.</fn> <m>E_{\nu-1}</m>
                 <!-- page 491 (PDF 495) -->
                 oder ein Theil von <m>E_{\nu-1}</m>, hat also zur Cardinalzahl entweder <m>\nu</m> oder eine der Zahlen <m>1, 2, 3, \ldots \nu - 1</m>, weil wir ja unsern Satz als richtig für die Menge <m>E_{\nu-1}</m> mit der Cardinalzahl <m>\nu</m> voraussetzen.
             </p>
@@ -1655,8 +1653,7 @@
                     <md>
                         r \lt r_{\varkappa_\nu} \quad \text{für} \quad \nu \geq \nu_0.
                     </md>
-                    <!-- As printed: "welch ein M" (for "welche in M"). -->
-                    Das Bild von <m>\{r_{\varkappa_\nu}\}</m> in <m>M</m> ist eine steigende Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m>, welch ein <m>M</m> von <m>m_0</m> begrenzt wird, und man hat (<xref ref="cantor-1895-s10" text="custom">§ 10</xref>) erstens <m>s_{\lambda_\nu} \prec m_0</m> für jedes <m>\nu</m> und andrerseits <m>s \prec s_{\lambda_\nu}</m>, für <m>\nu \geq \nu_0</m>, daher (<xref ref="cantor-1895-s7" text="custom">§ 7</xref>) <m>s \prec m_0</m>.
+                    Das Bild von <m>\{r_{\varkappa_\nu}\}</m> in <m>M</m> ist eine steigende Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m>, welche in <m>M</m> von <m>m_0</m> begrenzt<fn xml:id="cantor-1895-corrected-2">The original prints <q>welch ein</q>, an apparent typo.</fn> wird, und man hat (<xref ref="cantor-1895-s10" text="custom">§ 10</xref>) erstens <m>s_{\lambda_\nu} \prec m_0</m> für jedes <m>\nu</m> und andrerseits <m>s \prec s_{\lambda_\nu}</m>, für <m>\nu \geq \nu_0</m>, daher (<xref ref="cantor-1895-s7" text="custom">§ 7</xref>) <m>s \prec m_0</m>.
                 </p>
                 <p>
                     Ist <m>r \gt x_0</m>, so schliesst man ähnlich, dass <m>s \succ m_0</m>.

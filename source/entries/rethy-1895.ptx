@@ -97,10 +97,9 @@
                 Die Grösse <m>k</m> bestimmt das Verhältniss der Canalbreite zur Oeffnung, wie auch umgekehrt dieses Verhältniss die Grösse <m>k</m> bestimmt. Die Formel <xref ref="rethy-1895-eq-7" text="custom">(7)</xref> steht aber in Widerspruch mit einem von Herrn F. <em>Auerbach</em> ohne Beweis aufgestellten Zusammenhang, nach welchem sogar in einem (sub <xref ref="rethy-1895-art-11" text="custom">XI</xref>, pag. 15<!-- "pag. 15" is not a page of this volume (the article's art. XI is on p. 263); kept as printed. --> zu beschreibenden) allgemeinern Fall <m>n</m> das harmonische Mittel zwischen <m>c</m> und <m>s</m> sein sollte.<fn xml:id="rethy-1895-fn-4"><em>Winkelmann</em>, <pubtitle>Handbuch der Physik</pubtitle> pag. 419. Bd. I.</fn>
             </p>
             <p>
-                Was schliesslich die Form des Strahls anbelangt, so ist ihre freie Grenze in parametrischer Form durch folgende Gleichungen gegeben:
-                <!-- As printed: "z_4" (twice) where the text has x_4, and "(1 + z^2)" in the first line where the second has v; zoomed at 600 dpi, the page prints z. -->
+                Was schliesslich die Form des Strahls anbelangt, so ist ihre freie Grenze in parametrischer Form durch folgende Gleichungen gegeben:<fn xml:id="rethy-1895-corrected-1">The original prints <m>z^2</m> in the first arc tangent, an apparent misprint.</fn>
                 <md>
-                    <mrow>x \amp = z_4 + \frac{2}{(k^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + z^2)^{\frac{1}{2}}}{(k^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k^2 - 1)^{\frac{1}{2}}}\right),</mrow>
+                    <mrow>x \amp = z_4 + \frac{2}{(k^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + v^2)^{\frac{1}{2}}}{(k^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k^2 - 1)^{\frac{1}{2}}}\right),</mrow>
                     <mrow>y \amp = -2 \operatorname{l.} \left(v + (1 + v^2)^{\frac{1}{2}}\right) + \frac{k}{(k^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{(1 + v^2)^{\frac{1}{2}} - v\,(1 - k^{-2})^{\frac{1}{2}}}{(1 + v^2)^{\frac{1}{2}} + v\,(1 - k^{-2})^{\frac{1}{2}}},</mrow>
                 </md>
                 wo
@@ -250,11 +249,10 @@
                 <md>
                     <mrow xml:id="rethy-1895-eq-11">|y_2| = \sum_{j=0,1} \frac{(-1)^j k_j}{(k_j^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{k_j - (k_j^2 - 1)^{\frac{1}{2}}}{k_j + (k_j^2 - 1)^{\frac{1}{2}}}. \tag{11}</mrow>
                 </md>
-                Man findet ferner als Gleichungen der freien Grenze:
-                <!-- As printed: the first sum's index reads "i = 0, 1" (no dot visible, no descender) while its terms have j; the second line begins "g =" where y is expected (compared with y_2 in (11) at 800 dpi). -->
+                Man findet ferner als Gleichungen der freien Grenze:<fn xml:id="rethy-1895-corrected-2">The original prints <m>g</m> in the left side, an apparent misprint.</fn><fn xml:id="rethy-1895-corrected-3">The original prints <m>i</m> in the index of summation, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="rethy-1895-eq-12">x \amp = x_1 + 2\sum_{i=0,1} \frac{(-1)^{j+1}}{(k_j^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + v^2)^{\frac{1}{2}}}{(k_j^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k_j^2 - 1)^{\frac{1}{2}}}\right), \tag{12}</mrow>
-                    <mrow>g \amp = \sum_{j=0,1} \frac{(-1)^j k_j}{(k_j^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{(1 + v^2)^{\frac{1}{2}} - v(1 - k_j^{-2})^{\frac{1}{2}}}{(1 + v^2)^{\frac{1}{2}} + v(1 - k_j^{-2})^{\frac{1}{2}}}.</mrow>
+                    <mrow xml:id="rethy-1895-eq-12">x \amp = x_1 + 2\sum_{j=0,1} \frac{(-1)^{j+1}}{(k_j^2 - 1)^{\frac{1}{2}}} \left(\operatorname{arc\,tg} \frac{(1 + v^2)^{\frac{1}{2}}}{(k_j^2 - 1)^{\frac{1}{2}}} - \operatorname{arc\,tg} \frac{1}{(k_j^2 - 1)^{\frac{1}{2}}}\right), \tag{12}</mrow>
+                    <mrow>y \amp = \sum_{j=0,1} \frac{(-1)^j k_j}{(k_j^2 - 1)^{\frac{1}{2}}} \operatorname{l.} \frac{(1 + v^2)^{\frac{1}{2}} - v(1 - k_j^{-2})^{\frac{1}{2}}}{(1 + v^2)^{\frac{1}{2}} + v(1 - k_j^{-2})^{\frac{1}{2}}}.</mrow>
                 </md>
             </p>
         </paragraphs>
@@ -289,10 +287,9 @@
                 </md>
             </p>
             <p>
-                Dem Punkt <m>w = -\infty</m> entspricht demnach auf der <m>\zeta</m>-Ebene der Punkt
-                <!-- As printed: the exponent reads 1/3 at 1000 dpi (the bowl of the lower figure is rounded like a 3), where the parallel places have 1/2; possibly a worn 2.  Kept as printed. -->
+                Dem Punkt <m>w = -\infty</m> entspricht demnach auf der <m>\zeta</m>-Ebene der Punkt<fn xml:id="rethy-1895-corrected-4">The original prints <m>\frac{1}{3}</m> in the exponent, an apparent misprint. The parallel places have <m>\frac{1}{2}</m>.</fn>
                 <md>
-                    <mrow>\zeta = -i\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{3}};</mrow>
+                    <mrow>\zeta = -i\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{2}};</mrow>
                 </md>
                 nehmen wir auch hier <m>k_1 \gt 1</m> an, so ist die Strömungsgeschwindigkeit im Unendlichen parallel zur <m>y</m>-Axe.
             </p>
@@ -331,11 +328,10 @@
                     <mrow xml:id="rethy-1895-eq-15">y_3 \amp = \frac{\pi}{(k_0^2 + 1)^{\frac{1}{2}}} + \frac{2k_0}{(k_0^2 + 1)^{\frac{1}{2}}} \operatorname{l.} \left((k_1^2 + 1)^{\frac{1}{2}} - k_0\right) \tag{15}</mrow>
                     <mrow>\amp \phantom{=} + \frac{2k_1}{(k_1^2 + 1)^{\frac{1}{2}}} \operatorname{l.} \left(k_1 + (k_1^2 - 1)^{\frac{1}{2}}\right).</mrow>
                 </md>
-                Die Gleichungen der freien Grenze <m>12\infty</m> wird in parametrischer Form
-                <!-- As printed: v_1^2 (with a subscript 1) in the terms with k_1^2, in both lines. -->
+                Die Gleichungen der freien Grenze <m>12\infty</m> wird in parametrischer Form<fn xml:id="rethy-1895-corrected-5">The original prints <m>v_1^2</m> in the second fraction, an apparent misprint.</fn><fn xml:id="rethy-1895-corrected-6">The original prints <m>v_1^2</m> in the first fraction, an apparent misprint.</fn>
                 <md>
-                    <mrow xml:id="rethy-1895-eq-16">x \amp = x_1 + \int_0^v \left(\frac{1}{v_1^2 + k_1^2} - \frac{1}{v^2 - k_0^2}\right) \frac{2v\, dv}{\sqrt{1 + v^2}}, \tag{16}</mrow>
-                    <mrow>y \amp = \int_0^v \left(\frac{1}{v^2 - k_0^2} - \frac{1}{v_1^2 + k_1^2}\right) \frac{2v^2 dv}{\sqrt{1 + v^2}},</mrow>
+                    <mrow xml:id="rethy-1895-eq-16">x \amp = x_1 + \int_0^v \left(\frac{1}{v^2 + k_1^2} - \frac{1}{v^2 - k_0^2}\right) \frac{2v\, dv}{\sqrt{1 + v^2}}, \tag{16}</mrow>
+                    <mrow>y \amp = \int_0^v \left(\frac{1}{v^2 - k_0^2} - \frac{1}{v^2 + k_1^2}\right) \frac{2v^2 dv}{\sqrt{1 + v^2}},</mrow>
                 </md>
                 bei welchen Integrationen <m>v</m> reelle Werthe durchläuft. Die Gleichungen der freien Grenze <m>32'\infty'</m> sind bei derselben Bemerkung
                 <md>
@@ -491,8 +487,7 @@
                 </md>
             </p>
             <p>
-                <!-- As printed: beta over gamma (1000 dpi), where beta/delta = +1 follows from a), b). -->
-                Im ersten Falle ist <m>\frac{\beta}{\gamma} = +1</m>, im zweiten <m>= -1</m>.
+                Im ersten Falle ist <m>\frac{\beta}{\delta} = +1</m><fn xml:id="rethy-1895-corrected-7">The original prints <m>\gamma</m>, an apparent misprint.</fn>, im zweiten <m>= -1</m>.
             </p>
             <p>
                 Der Werth von <m>\frac{\alpha}{\gamma}</m> ist in beiden Fällen <m>= a</m>.
@@ -671,22 +666,20 @@
                 </md>
                 wo <m>\Pi</m> das Symbol der Multiplication bedeutet.
             </p>
-            <!-- As printed: "e_j" (an italic e, 1000 dpi) here and on p. 267, where phi_j is expected. -->
             <p xml:id="rethy-1895-p-strip">
-                Wenn keines der <m>k_j</m> kleiner ist als 1, und keines der <m>e_j</m> kleiner als 0, so erhalten wir jedenfalls eine Strömung mit freier Grenze, wenn wir die Abbildung der <m>\zeta</m>-Ebene auf die <m>w</m>-Ebene, auf den zwischen <m>\psi = 0</m> und <m>\psi = h</m> befindlichen Streifen beschränken; dabei <m>h</m> so bestimmen, dass im <em>Innern</em> des Streifens kein Punkt sich befinde, in welchen <m>\frac{dz}{dw} = 0</m> oder <m>\infty</m> wird.
+                Wenn keines der <m>k_j</m> kleiner ist als 1, und keines der <m>\varphi_j</m> kleiner als 0, so<fn xml:id="rethy-1895-corrected-8">The original prints <m>e_j</m>, an apparent misprint.</fn> erhalten wir jedenfalls eine Strömung mit freier Grenze, wenn wir die Abbildung der <m>\zeta</m>-Ebene auf die <m>w</m>-Ebene, auf den zwischen <m>\psi = 0</m> und <m>\psi = h</m> befindlichen Streifen beschränken; dabei <m>h</m> so bestimmen, dass im <em>Innern</em> des Streifens kein Punkt sich befinde, in welchen <m>\frac{dz}{dw} = 0</m> oder <m>\infty</m> wird.
             </p>
             <p>
                 Da nämlich keiner der Factoren <m>U_j^{n_j}</m>, dem absoluten Betrag nach, <m>\lt 1</m> wird, so ist auch das Product Aller, nämlich <m>\zeta \lt 1</m>. Da ferner sämmtliche <m>u_j</m> imaginär werden, wenn <m>w</m> über einen gewissen positiven Werth <m>w_0</m> hinaus wächst, so werden auch sämmtliche <m>U_j</m>, daher auch <m>\zeta</m> gleich der complexen Einheit. <em>Jenem Theil der Geraden <m>\psi = 0</m>, auf welchem <m>\varphi \gt w_0</m> ist, entspricht daher auf der Strömungslinie eine freie Grenze;</em> denn auf dieser Linie ist die Geschwindigkeit, wie soeben
                 <!-- page 267 (PDF 271) -->
-                gezeigt wurde, <m>= 1</m>, während sie im Innern der Strömungsebene überall <m>\lt 1</m> ist. Unendlich kann <m>\zeta</m> nur in den Punkten werden, wo
-                <!-- As printed: the second sign is "=" (900 dpi), where u_j = 1 gives e^w = e^{phi_j} - 1/k_j^2. -->
+                gezeigt wurde, <m>= 1</m>, während sie im Innern der Strömungsebene überall <m>\lt 1</m> ist. Unendlich kann <m>\zeta</m> nur in den Punkten werden, wo<fn xml:id="rethy-1895-corrected-9">The original prints <m>=</m> in the second sign, an apparent misprint.</fn>
                 <md>
-                    <mrow>u_j = 1, \quad \text{d. i.} \quad e^w = e^{\varphi_j} = \frac{1}{k_j^2}</mrow>
+                    <mrow>u_j = 1, \quad \text{d. i.} \quad e^w = e^{\varphi_j} - \frac{1}{k_j^2}</mrow>
                 </md>
                 wird; hier wie auch dort, wo <m>\frac{dz}{dw} = 0</m> oder <m>= \infty</m> wird, müssen sich feste Wände befinden.
             </p>
             <p>
-                Die Bedingung, dass keiner der <m>k_j</m> kleiner sei als 1, und keines der <m>e_j</m> kleiner als 0, ist aber keinesfalls eine nothwendige.
+                Die Bedingung, dass keiner der <m>k_j</m> kleiner sei als 1, und keines der <m>\varphi_j</m> kleiner als 0, ist<fn xml:id="rethy-1895-corrected-10">The original prints <m>e_j</m>, an apparent misprint.</fn> aber keinesfalls eine nothwendige.
             </p>
             <p>
                 Die Strömung wird am einfachsten, wenn sämmtliche <m>\varphi_j = 0</m> werden, und
@@ -819,11 +812,10 @@
                 Die eine Seite des Strömungs-Gebietes endet in den hier beschriebenen Fällen in einer freien Grenze des ausfliessenden Strahls, was eine Folge dessen ist, dass dem Punkt <m>w = \infty</m> imaginäre <m>u_j</m> Werthe entsprechen für alle <m>j</m>. Man entfernt diese Beschränkung, wenn man in den <m>\zeta</m>-Formeln an Stelle von <m>e^w</m> eine linear-gebrochene Function von <m>e^w</m> einführt. Man erhält so Strömungsebenen, die zu den ursprünglichen dieselbe Beziehung darbieten, wie Strömungen in <xref ref="rethy-1895-s2" text="custom">§ 2</xref> zu denen in <xref ref="rethy-1895-s1" text="custom">§ 1</xref>.
             </p>
             <p>
-                Man erhält ähnliche Strömungen von allgemeinerer Natur bei Zugrundelegung der Beziehung
+                Man erhält ähnliche Strömungen von allgemeinerer Natur bei Zugrundelegung der Beziehung<fn xml:id="rethy-1895-corrected-11">The original prints <m>c_j</m> in the denominator, an apparent misprint.</fn>
                 <!-- page 272 (PDF 276) -->
-                <!-- As printed: "k_j c_j" in the denominator (600 dpi), where the numerator has k_j v_j. -->
                 <md>
-                    <mrow>\zeta \amp = \prod_{j=1}^m \left(\frac{u_j + k_j v_j}{u_j - k_j c_j}\right)^{n_j},</mrow>
+                    <mrow>\zeta \amp = \prod_{j=1}^m \left(\frac{u_j + k_j v_j}{u_j - k_j v_j}\right)^{n_j},</mrow>
                     <mrow>u_j \amp = \left((a_{j_1} - e^w) \ldots (a_{j_p} - e^w)\right)^{\frac{1}{2}},</mrow>
                     <mrow>v_j \amp = \left((b_{j_1} - e^w) \ldots (b_{j_p} - e^w)\right)^{\frac{1}{2}},</mrow>
                 </md>

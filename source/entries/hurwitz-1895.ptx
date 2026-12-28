@@ -140,7 +140,7 @@
             <md>
                 <mrow xml:id="hurwitz-1895-eq-12" number="yes">F_m = \frac{1}{2\pi i} \int R(z)\, [\Theta(z)]^2\, dz,</mrow>
             </md>
-            erstreckt durch eine alle Pole von <m>R(z)</m> einschliessende Curve, eine quadratische Form der Parameter <m>y_0, y_1, \ldots y_{m-1}</m> dar, die als Coefficient von <m>\frac{1}{z}</m> in der Entwicklung von <m>R(z)[\Theta(z)]^2</m> nach aufsteigenden Potenzen von <m>\frac{1}{z}</m> leicht gebildet werden kann<!-- Original: footnote *) on page 277 --><fn xml:id="hurwitz-1895-fn-4">An Stelle des Integrales (2)<!-- As printed: "(2)"; the integral meant is (12), which the note names itself two lines below.  Left unlinked. --> kann man mit gleichem Erfolge auch das Integral <m>\frac{1}{2\pi i} \int R(z) \cdot \frac{[\Theta(z)]^2}{(z - \alpha)^{2m}}\, dz</m>, erstreckt um die Stelle <m>z = \alpha</m>, betrachten, unter <m>\alpha</m> einen reellen Werth verstanden, für welchen <m>R(z)</m> endlich bleibt. Für dieses Integral spielt <m>z = \alpha</m> dieselbe Rolle, wie <m>z = \infty</m> für das Integral <xref ref="hurwitz-1895-eq-12" text="custom">(12)</xref>. Im Zusammenhange hiermit steht die unmittelbar einleuchtende Thatsache, dass der Index von <m>R\left(\frac{az + b}{cz + d}\right)</m> gleich ist dem Index von <m>R(z)</m>, falls <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> reelle Constanten bedeuten, deren Determinante <m>ad - bc</m> positiv ist.</fn>. Andererseits ist das Integral gleich der Summe der Residuen von <m>R(z)[\Theta(z)]^2</m>, die den Polen von <m>R(z)</m> entsprechen. Es sei <m>z = a</m> ein einfacher Pol von <m>R(z)</m> und
+            erstreckt durch eine alle Pole von <m>R(z)</m> einschliessende Curve, eine quadratische Form der Parameter <m>y_0, y_1, \ldots y_{m-1}</m> dar, die als Coefficient von <m>\frac{1}{z}</m> in der Entwicklung von <m>R(z)[\Theta(z)]^2</m> nach aufsteigenden Potenzen von <m>\frac{1}{z}</m> leicht gebildet werden kann<!-- Original: footnote *) on page 277 --><fn xml:id="hurwitz-1895-fn-4">An Stelle des Integrales (12) kann man mit gleichem Erfolge auch das Integral <m>\frac{1}{2\pi i} \int R(z) \cdot \frac{[\Theta(z)]^2}{(z - \alpha)^{2m}}\, dz</m>, erstreckt um die Stelle <m>z = \alpha</m>, betrachten, unter <m>\alpha</m> einen reellen Werth verstanden, für welchen <m>R(z)</m> endlich bleibt. Für dieses Integral spielt <m>z = \alpha</m> dieselbe Rolle, wie <m>z = \infty</m> für das Integral <xref ref="hurwitz-1895-eq-12" text="custom">(12)</xref>. Im Zusammenhange hiermit steht die unmittelbar einleuchtende Thatsache, dass der Index von <m>R\left(\frac{az + b}{cz + d}\right)</m> gleich ist dem Index von <m>R(z)</m>, falls <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> reelle Constanten bedeuten, deren Determinante <m>ad - bc</m> positiv ist.</fn><fn xml:id="hurwitz-1895-corrected-1">The original prints <q>(2)</q>, an apparent typo. The integral meant is (12), as the note says below.</fn>. Andererseits ist das Integral gleich der Summe der Residuen von <m>R(z)[\Theta(z)]^2</m>, die den Polen von <m>R(z)</m> entsprechen. Es sei <m>z = a</m> ein einfacher Pol von <m>R(z)</m> und
             <md>
                 <mrow xml:id="hurwitz-1895-eq-13" number="yes">R(a + t) = \frac{c}{t} + c_1 + c_2 t + \cdots.</mrow>
             </md>
@@ -186,15 +186,14 @@
             setzen, wo <m>\psi_0, \psi_1, \ldots</m> lineare Functionen der Parameter bedeuten.
         </p>
         <p>
-            Ist <m>a</m> reell, so sind die Coefficienten von <m>\Theta_0, \Theta_1, \ldots \psi_0, \psi_1, \ldots</m> ebenfalls reell und das Residuum kann in die Form
-            <!-- As printed: the third bracket of each of the next two displays has no opening parenthesis ("[½ Θ_{μ-1} + ψ_{μ-1})]²"), checked at 600 dpi. -->
+            Ist <m>a</m> reell, so sind die Coefficienten von <m>\Theta_0, \Theta_1, \ldots \psi_0, \psi_1, \ldots</m> ebenfalls reell und das Residuum kann in die Form<fn xml:id="hurwitz-1895-corrected-2">The original prints no opening parenthesis in the end of the first line, an apparent typo.</fn>
             <md>
-                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
+                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}(\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
                 <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 \quad (\lambda = 2\mu)</mrow>
             </md>
-            oder
+            oder<fn xml:id="hurwitz-1895-corrected-3">The original prints no opening parenthesis in the end of the first line, an apparent typo.</fn>
             <md>
-                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
+                <mrow>\left[\frac{1}{2}(\Theta_0 + \psi_0)\right]^2 - \left[\frac{1}{2}(\Theta_0 - \psi_0)\right]^2 + \cdots + \left[\frac{1}{2}(\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow>
                 <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 + c \Theta_\mu^2 \quad (\lambda = 2\mu + 1)</mrow>
             </md>
             gebracht werden, in welcher es als Aggregat von <m>\lambda</m> Quadraten reeller Linearformen erscheint.
@@ -237,8 +236,7 @@
     <section xml:id="hurwitz-1895-s5">
         <title/>
         <p>
-            <!-- As printed: "nuu" (a turned n), checked at 600 dpi. -->
-            Aus dem Vorhergehenden ergiebt sich nuu folgendes Verfahren zur Bestimmung des Index von <m>R(z)</m>:
+            Aus dem Vorhergehenden ergiebt sich nun folgendes Verfahren zur Bestimmung des Index von <m>R(z)</m>:
         </p>
         <p>
             Es sei
@@ -378,10 +376,9 @@
             <md>
                 <mrow xml:id="hurwitz-1895-eq-30" number="yes">i^n f(-iz) = (a_0 z^n - a_2 z^{n-2} + \cdots) + i(a_1 z^{n-1} - a_3 z^{n-3} + \cdots)</mrow>
             </md>
-            und die in <xref ref="hurwitz-1895-s2" text="custom">Nr. 2</xref> mit <m>\Delta</m> bezeichnete Zahl ist der Index von
-            <!-- As printed: the second term of the denominator is "a_2 z^{n-1}" (checked at 600 dpi); (30) has a_2 z^{n-2}. -->
+            und die in <xref ref="hurwitz-1895-s2" text="custom">Nr. 2</xref> mit <m>\Delta</m> bezeichnete Zahl ist der Index von<fn xml:id="hurwitz-1895-corrected-4">The original prints <m>z^{n-1}</m> in the denominator, an apparent misprint. Equation (30) has <m>a_2 z^{n-2}</m>.</fn>
             <md>
-                <mrow xml:id="hurwitz-1895-eq-31" number="yes">R(z) = \frac{a_1 z^{n-1} - a_3 z^{n-3} + \cdots}{a_0 z^n - a_2 z^{n-1} + \cdots}.</mrow>
+                <mrow xml:id="hurwitz-1895-eq-31" number="yes">R(z) = \frac{a_1 z^{n-1} - a_3 z^{n-3} + \cdots}{a_0 z^n - a_2 z^{n-2} + \cdots}.</mrow>
             </md>
         </p>
         <p>
@@ -429,7 +426,7 @@
             wo <m>f_1(x)</m> und <m>f_2(x)</m> ganze Functionen mit reellen Coefficienten bezeichnen, zu bestimmen, welche einen positiv-imaginären Bestandtheil besitzen. Diese Zahl wird ebenfalls durch die erste Formel <xref ref="hurwitz-1895-eq-8" text="custom">(8)</xref> also durch <m>\frac{n + \Delta}{2}</m> angegeben, unter <m>\Delta</m> den Index von <m>\frac{f_2(x)}{f_1(x)}</m> verstanden.
         </p>
         <p>
-            Mit der letzteren Aufgabe beschäftigt sich Herr <em>Hermite</em> in zwei Abhandlungen<!-- Original: footnote *) on page 284 --><fn xml:id="hurwitz-1895-fn-7"><pubtitle>Crelle's Journal</pubtitle> Bd. 52, pag. 39, <pubtitle>Bulletin de la société mathématique de France</pubtitle>, Bd. 7, pag. 128.</fn>, auf die ich hier verweise. Zum Schluss bemerke ich noch Folgendes: Aus dem Begriff des Index geht unmittelbar hervor, dass eine rationale Function <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann den Index <m>\pm n</m> besitzt, wenn der Nenner <m>f_1(x)</m> in <m>n</m> Punkten der reellen Axe verschwindet (wobei <m>x = \infty</m> als Nullstelle von <m>f(x)</m><!-- As printed: f(x), without a subscript. --> anzusehen ist, falls <m>f_1(x)</m> nur den <m>(n-1)^{\text{ten}}</m> Grad erreicht) und wenn zugleich <m>f_2(x)</m> in je zwei aufeinanderfolgenden dieser Punkte Werthe von entgegengesetztem Vorzeichen annimmt. Hieraus folgert man weiter, dass der Maximalwerth <m>\pm n</m> des Index von <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann eintritt, wenn jede der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> <m>n</m> reelle von einander verschiedene Wurzeln besitzt und zugleich die Wurzeln der einen Gleichung durch die der anderen getrennt werden. Insbesondere haben also die <m>n</m> Wurzeln der Gleichung <xref ref="hurwitz-1895-eq-35" text="custom">(35)</xref> stets und nur dann sämmtlich positiv-imaginären oder sämmtlich negativ-imaginären Bestandtheil, wenn die Wurzeln der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> die eben erwähnte Beschaffenheit besitzen<!-- Original: footnote **) on page 284 --><fn xml:id="hurwitz-1895-fn-8">Vgl. <em>Biehler</em>, <pubtitle>Crelle's Journal</pubtitle> Bd. 87, pag. 350, <em>Laguerre</em>, ib. Bd. 89, pag. 339.</fn>.
+            Mit der letzteren Aufgabe beschäftigt sich Herr <em>Hermite</em> in zwei Abhandlungen<!-- Original: footnote *) on page 284 --><fn xml:id="hurwitz-1895-fn-7"><pubtitle>Crelle's Journal</pubtitle> Bd. 52, pag. 39, <pubtitle>Bulletin de la société mathématique de France</pubtitle>, Bd. 7, pag. 128.</fn>, auf die ich hier verweise. Zum Schluss bemerke ich noch Folgendes: Aus dem Begriff des Index geht unmittelbar hervor, dass eine rationale Function <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann den Index <m>\pm n</m> besitzt, wenn der Nenner <m>f_1(x)</m> in <m>n</m> Punkten der reellen Axe verschwindet (wobei <m>x = \infty</m> als Nullstelle von <m>f_1(x)</m> anzusehen<fn xml:id="hurwitz-1895-corrected-5">The original prints <m>f</m>, an apparent misprint.</fn> ist, falls <m>f_1(x)</m> nur den <m>(n-1)^{\text{ten}}</m> Grad erreicht) und wenn zugleich <m>f_2(x)</m> in je zwei aufeinanderfolgenden dieser Punkte Werthe von entgegengesetztem Vorzeichen annimmt. Hieraus folgert man weiter, dass der Maximalwerth <m>\pm n</m> des Index von <m>\frac{f_2(x)}{f_1(x)}</m> stets und nur dann eintritt, wenn jede der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> <m>n</m> reelle von einander verschiedene Wurzeln besitzt und zugleich die Wurzeln der einen Gleichung durch die der anderen getrennt werden. Insbesondere haben also die <m>n</m> Wurzeln der Gleichung <xref ref="hurwitz-1895-eq-35" text="custom">(35)</xref> stets und nur dann sämmtlich positiv-imaginären oder sämmtlich negativ-imaginären Bestandtheil, wenn die Wurzeln der Gleichungen <m>f_1(x) = 0</m>, <m>f_2(x) = 0</m> die eben erwähnte Beschaffenheit besitzen<!-- Original: footnote **) on page 284 --><fn xml:id="hurwitz-1895-fn-8">Vgl. <em>Biehler</em>, <pubtitle>Crelle's Journal</pubtitle> Bd. 87, pag. 350, <em>Laguerre</em>, ib. Bd. 89, pag. 339.</fn>.
         </p>
         <!-- Original: date line, indented, with the place name spaced out. -->
         <p>

@@ -36,4 +36,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the letter after the z has the same shape as the e that follows it, not the round s of \"Essay\" on the same line. The page prints the misprint \"Nietzeche\", which is now kept as printed with a sic comment."
+  - pdf_page: 479
+    where: 'p. 475'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'im dem'
+    corrected: 'in dem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 480
+    where: 'p. 476'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in Baltimore 1862'
+    corrected: 'in Baltimore 1882'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two silent corrections in footnotes are undone. \"Soc\" without a full stop (PDF 466) and the misprint \"Nietzeche\" (PDF 483) are now kept as printed, each with a sic comment. The three OCR-check findings (Raumcurve(n), Princips) were false alarms: in each case the OCR read c as e."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

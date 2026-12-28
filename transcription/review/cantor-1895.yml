@@ -56,4 +56,23 @@ decisions:
     cause: glyph
     glyphs: ["<", "\\prec"]
     note: "Zoomed at the largest size, the sign in \"Ist r ≺ x₀\" has the narrow, curved form of the ≺ in \"s ≺ m₀\" two lines below. It is not the straight < of the display \"r < r_{κ_ν}\". It is now \\prec, as printed, with a comment. The meaning is the same either way."
+  - pdf_page: 494
+    where: 'p. 490'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'als Element, dann ist <m>E</m> entweder'
+    corrected: 'als Element, dann ist <m>E''</m> entweder'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 516
+    where: 'p. 512'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'welch ein <m>M</m> von <m>m_0</m> begrenzt'
+    corrected: 'welche in <m>M</m> von <m>m_0</m> begrenzt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real findings fixed: a single bar over E_{ν-1} in § 5 (6), a misprint now kept as printed with a comment, and a curved ≺ in § 11 that had been set as <. The OCR-word and relation-sign checks were false alarms. The one open point is a book-wide rule for ≧/≦ (\\geq vs \\geqq)."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

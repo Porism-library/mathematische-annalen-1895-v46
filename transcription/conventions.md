@@ -17,3 +17,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **𝔊 (Fraktur)**: Hölder's group of the modular equation is a Fraktur G with long subscripts. His other groups are italic G, H, K (PDF 325) or upright Δ, Γ (PDF 349). Write: `\mathfrak{G}_{p(p^2-1)}`. (see PDF 352)
 - **Schröder's subsumption ⋹**: An ∈-shape whose middle horizontal stroke runs through it and out to the left (rendered U+22F9); the negated form has a slash through it. It is not ≤ or ⊆. Define one macro for the book, \subsumed, as \mathrel{\isinE} (renders ⋹), with \not\subsumed for the negation. Write: `\subsumed`. (see PDF 149)
 - **Krazer's ϑ and (( ))**: Theta is the curly ϑ. Its argument is set in doubled round parentheses, distinct from single ones, with the characteristic as a two-row bracket in front. Write: `\vartheta\begin{bmatrix} g\\ h\end{bmatrix}(\!(u)\!)_a`. (see PDF 447)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

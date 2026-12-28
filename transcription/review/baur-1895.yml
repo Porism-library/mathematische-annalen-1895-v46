@@ -68,4 +68,185 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "\"Aber aus\" is indented on the page; a new paragraph now begins there"
+  - pdf_page: 51
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="baur-1895-p37-y3" text="custom">Seite 7</xref>'
+    corrected: '<xref ref="baur-1895-p37-y3" text="custom">Seite 37</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 51
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="baur-1895-p37-ty3" text="custom">Seite 7</xref>'
+    corrected: '<xref ref="baur-1895-p37-ty3" text="custom">Seite 37</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 51
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>y_4^3 - \frac{1}{3}A_2^2B^2h_2^2y_4 + 2A_2B^2h_2^3 + 27A_1h_4^2 = 0,</mrow>'
+    corrected: '<mrow>y_4^3 - \frac{1}{3}A_2^2B^2h_2^2y_4 - \frac{A_2^3B}{27}(2A_2B^2h_2^3 + 27A_1h_4^2) = 0,</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 53
+    where: 'p. 49'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\bar{F}(y, \bar{x}) = \bar{y}^3'
+    corrected: '\bar{F}(\bar{y}, \bar{x}) = \bar{y}^3'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 59
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="baur-1895-p46" text="custom">Seite 16</xref>'
+    corrected: '<xref ref="baur-1895-p46" text="custom">Seite 46</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 59
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="baur-1895-eq-55" text="custom">Seite 17</xref>'
+    corrected: '<xref ref="baur-1895-eq-55" text="custom">Seite 47</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 37
+    where: 'p. 33'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'und <m>\varepsilon_{33}</m> berechnet'
+    corrected: 'und <m>e_{33}</m> berechnet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 38
+    where: 'p. 34'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(ksD - 1) - k^2s^2D \equiv 0'
+    corrected: '(ksD - 1) - k^2s^2D^2 \equiv 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 41, the end of the line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \bar{\omega}(x, \bar{y}) \tag{37}'
+    corrected: '= \bar{\omega}(\bar{x}, \bar{y}) \tag{37}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 41, the third entry'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{\omega}(\bar{x}, \bar{y}) - \omega(\bar{x}_0, y^{(i)}_{x_0})]'
+    corrected: '\bar{\omega}(\bar{x}, \bar{y}) - \bar{\omega}(\bar{x}_0, \bar{y}^{(i)}_{x_0})]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 45
+    where: 'p. 41, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\bar{\mathfrak{o}}x \amp = \bar{\mathfrak{p}}'''
+    corrected: '<mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 47
+    where: 'p. 43, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Delta_1 \cdot \bar{x}^{3\alpha_1'' + 2\alpha_2'' + 4\beta}'
+    corrected: '\Delta_1 \cdot \bar{x}^{3\alpha_1'' + 2\alpha_2'' + 4\beta''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 47
+    where: 'p. 43, the last exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Delta_3 \cdot \bar{x}^{\delta_2''}, \tag{45}'
+    corrected: '\Delta_3 \cdot \bar{x}^{\delta_3''}, \tag{45}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 52
+    where: 'p. 48, the second coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \bar{g}_2(x)\,\bar{\omega}'
+    corrected: '+ \bar{g}_2(\bar{x})\,\bar{\omega}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 53
+    where: 'p. 49, the middle term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{f}_2(\bar{x})\,y + \bar{f}_3(\bar{x}) = 0. \tag{36}'
+    corrected: '\bar{f}_2(\bar{x})\,\bar{y} + \bar{f}_3(\bar{x}) = 0. \tag{36}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 53
+    where: 'p. 49, the middle term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{f}_{21}(\bar{x}_1)\,y_1 + \bar{f}_{31}'
+    corrected: '\bar{f}_{21}(\bar{x}_1)\,\bar{y}_1 + \bar{f}_{31}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= c(1 + xg)\,\bar{x}^\gamma\,\bar{D}'
+    corrected: '= c(1 + \bar{x}\bar{g})\,\bar{x}^\gamma\,\bar{D}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c(1 + x\bar{g})\,\bar{x}^\gamma.'
+    corrected: 'c(1 + \bar{x}\bar{g})\,\bar{x}^\gamma.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv -\bar{l}x^{r_3 + r_2'
+    corrected: '\equiv -\bar{l}\bar{x}^{r_3 + r_2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 64
+    where: 'p. 60, the last term in the bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2(\alpha_2 + \beta + \varkappa_1) = 11'
+    corrected: '2(\alpha_2 + \beta + \varkappa_2) = 11'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Five fixes: ζ corrected to ξ in display (55), three paragraph breaks restored after displays (PDF 42, 62, 64), and the word Primideale, divided across a page break, joined. The worker's checks (OCR-looking words, ≦/≧) were all false alarms and are rejected."
+corrections: "2026-12-28: 20 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

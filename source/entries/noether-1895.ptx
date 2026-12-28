@@ -600,8 +600,8 @@
         nur implicit (s. Nr. 307), zur Potenzentwickelung für den Zähler vorgeschritten wird,
         kann als Vorläufer der Veröffentlichungen von Weierstrass bezeichnet werden. Die
         Ergebnisse der ausgedehnten rechnerischen Thätigkeit C.'s im Sinne der
-        <q><pubtitle>Fundamenta</pubtitle></q> sind im Wesentlichen im<!-- As printed: "im dem Werke" (zoomed). -->
-        dem Werke <q><pubtitle>An elementary treatise on elliptic functions</pubtitle></q>, 1876
+        <q><pubtitle>Fundamenta</pubtitle></q> sind im Wesentlichen
+        in dem<fn xml:id="noether-1895-corrected-1">The original prints <q>im dem</q>, an apparent typo.</fn> Werke <q><pubtitle>An elementary treatise on elliptic functions</pubtitle></q>, 1876
         (1880 mit Zusätzen über Transformation von F. Brioschi italienisch herausgegeben), dem
         einzigen selbständigen Buche, das Cayley veröffentlicht hat, gesammelt, wo nur seine
         Determinantenformeln für die Addition (Nr. 94 in <pubtitle>Cr. J.</pubtitle> 41) und
@@ -631,7 +631,7 @@
         hyperelliptischen Fall mit <m>p = 3</m> (vgl. den citirten Bericht über algebr.
         Functionen, Abschn. IX) gipfeln wieder in vergleichenden Tabellen, welche freilich durch
         eine systematische Charakteristikentheorie ersetzt werden könnten. <mdash/> Die
-        Vorlesungen, die er in Baltimore 1862<!-- As printed (zoomed at 487 dpi); page 464 (PDF 468) gives 1882. --> hielt
+        Vorlesungen, die er in Baltimore 1882<fn xml:id="noether-1895-corrected-2">The original prints <q>1862</q>, an apparent typo. Elsewhere the article gives January to May 1882.</fn> hielt
         (<pubtitle>Amer. J.</pubtitle> Bd. 5, 7), beziehen sich wesentlich auf die Grundlagen der
         Clebsch-Gordan'schen Theorie der <em>Abel'schen Functionen</em>, aber mit reichen
         Einzelausführungen und in glücklicher Formulirung. Besonders hinzuweisen ist dabei auf
@@ -768,7 +768,7 @@
         sie geduldige Geister sind, deren Wesen auf Aneinanderreihen und Umspannen einer Menge
         kleiner Thatsachen aufgeht, um daraus ein Gesetz zu finden <mdash/> die besten unter
         ihnen sind aristotelische Köpfe <ellipsis/></q><!-- Original: footnote *) on page 479 --><fn xml:id="noether-1895-fn-brandes">G.
-        Brandes in <q><pubtitle>Menschen und Werke</pubtitle></q>, Essay über F. Nietzeche<!-- Sic: the page prints "Nietzeche" for "Nietzsche". -->, p.
+        Brandes in <q><pubtitle>Menschen und Werke</pubtitle></q>, Essay über F. Nietzsche, p.
         199.</fn>, trifft völlig auf Cayley zu: es liegt nicht in seiner Art, die Begriffe bis in
         ihre letzten Elemente zu analysiren, aus wenigen Voraussetzungen ein System aufzubauen
         oder seinen Entwickelungen eine allgemeingültige, alle Details von selbst

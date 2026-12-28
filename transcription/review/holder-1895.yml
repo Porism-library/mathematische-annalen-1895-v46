@@ -42,4 +42,59 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The last exponent looks like a 1. But in (92), (93) and the table on PDF 422 the same broken superscript stands where 4 is meant and is read as 4. The isomorphism J' of § 49 also requires STS^2TS^4. So this is this font's damaged 4, not a printed misprint. The file already reads 4 and has a comment explaining it. Nothing changed."
+  - pdf_page: 329
+    where: 'p. 325'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'da <m>J</m> und <m>T</m> Substitutionen'
+    corrected: 'da <m>J</m> und <m>C</m> Substitutionen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 332
+    where: 'p. 328'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'die Cruppe <m>\Gamma</m> von'
+    corrected: 'die Gruppe <m>\Gamma</m> von'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 356'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'jezt'
+    corrected: 'jetzt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 385
+    where: 'p. 381, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'U''T''U'' = T''\Theta'', \tag{50a}'
+    corrected: 'U''^{-1}T''U'' = T''\Theta'', \tag{50a}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 407
+    where: 'p. 403, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\beta = 1, 2, \dots p-1 \end{pmatrix}'
+    corrected: '\beta = 0, 1, \dots p-1 \end{pmatrix}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 418, the last power'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(S^4 T)^3 = \Theta, \quad \Theta^2 = 1;</mrow>'
+    corrected: '(S^4 T)^4 = \Theta, \quad \Theta^2 = 1;</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I checked all six findings on the page images and rejected them all: the transcription already matches the scan (nichtcyklische, Ordnuug kept as a misprint, ≧/≦ as \\geqq/\\leqq). The two doubtful glyphs, x_α on PDF 349 and the 4 in (90) on PDF 409, are settled by the same formulas printed clearly elsewhere. The entry file is unchanged."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

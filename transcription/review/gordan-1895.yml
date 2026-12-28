@@ -21,4 +21,23 @@ decisions:
     verdict: rejected
     cause: misread
     note: "Settled on the archive's full-size photograph (zooms g611-final-exp5, g611-final-fives). The numerator is plainly a 3. It has the same rounded top and lower bowl as the 3s of the two -3/2 exponents in line 2 and the 3 of 3/f_3^3. The 5s of the -5/2 exponents in lines 1 and 3, and the 5 of 5/f_3^2, all have a flat top bar and an upright stroke, which this glyph lacks. So the page prints -3/2, and the entry already read it that way. The computation gives -5/2 (this term comes from the p_z^2 part of d_2 Pi), so this is a misprint. Following the standing rule, it is kept as printed, and a misprint comment now stands before the display. The READING 1 mark and the reader note are removed."
+  - pdf_page: 611
+    where: 'p. 607, the last exponent of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(apf)^2 p_x^{-\frac{3}{2}} \\ +'
+    corrected: '(apf)^2 p_x^{-\frac{5}{2}} \\ +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 611
+    where: 'p. 607, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g_x^5 g_3 a_x^2 b_x^2 (abf) \end{array}'
+    corrected: 'g_x^5 g_3 a_x^2 b_x^2 (abf)^2 \end{array}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings from codex, none from the Claude reviewer. The byline is settled by the book's practice and the d_2 Pi subscript is already read as x, with a comment. The archive photograph settles the exponent in the final display as a printed -3/2. The computation gives -5/2, so it is kept as a misprint with a comment, and the reader note is gone."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

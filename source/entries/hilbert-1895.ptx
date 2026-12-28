@@ -97,7 +97,7 @@
         <md>
             \frac{\overline{Y'A}}{\overline{Y'D}}\, \frac{\overline{X'D}}{\overline{X'A}} = \frac{\overline{VA}}{\overline{VC}}\, \frac{\overline{UC}}{\overline{UA}}
         </md>
-        und wegen der perspectiven Lage der beiden Punktreihen <m>Y'</m>, <m>B</m>, <m>D</m>, <m>X</m><!-- As printed: X without a prime (read at 600 dpi); the display that follows uses X'. --> und <m>T</m>, <m>B</m>, <m>C</m>, <m>Z</m> ist
+        und wegen der perspectiven Lage der beiden Punktreihen <m>Y'</m>, <m>B</m>, <m>D</m>, <m>X'</m> und <m>T</m><fn xml:id="hilbert-1895-corrected-1">The original prints <m>X</m>, an apparent misprint. The display that follows has <m>X'</m>.</fn>, <m>B</m>, <m>C</m>, <m>Z</m> ist
         <md>
             \frac{\overline{X'B}}{\overline{X'D}}\, \frac{\overline{Y'D}}{\overline{Y'B}} = \frac{\overline{ZB}}{\overline{ZC}}\, \frac{\overline{TC}}{\overline{TB}}.
         </md>

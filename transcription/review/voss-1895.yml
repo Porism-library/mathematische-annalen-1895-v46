@@ -15,4 +15,95 @@ decisions:
     verdict: fixed
     cause: added
     note: "On the page \"Gauss'schen\" is in ordinary roman type, not spaced. The entry's rule (line 8) makes only italic words and spaced names em, so the em was taken out."
+  - pdf_page: 113
+    where: 'p. 109, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial k''}{\partial u}\right). \tag{20}'
+    corrected: '\frac{\partial u''}{\partial u}\right). \tag{20}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'p. 109, the factor before the bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial v''}{\delta v}\left(\frac{\partial \log k}{\partial u}\frac{\partial u''}{\partial v} -'
+    corrected: '\frac{\partial v''}{\partial v}\left(\frac{\partial \log k}{\partial u}\frac{\partial u''}{\partial v} -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: 'p. 110, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \log \Theta}{du}, \tag{21''}'
+    corrected: '\frac{\partial \log \Theta}{\partial u}, \tag{21''}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 115, the second coefficient'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \frac{1}{2}\frac{\partial e}{\partial v}\frac{\partial}{\partial v} + p(ae + c_2)'
+    corrected: '- \frac{1}{2e}\frac{\partial e}{\partial v}\frac{\partial}{\partial v} + p(ae + c_2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>Eg = Ge</mrow>'
+    corrected: '<mrow>Eg - Ge</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 126
+    where: 'p. 122'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Die Functionen <m>u</m>, <m>v</m>, <m>\Phi</m>'
+    corrected: 'Die Functionen <m>U</m>, <m>V</m>, <m>\Phi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 128
+    where: 'p. 124'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>f''</m>, <m>q''</m> des Längen'
+    corrected: '<m>f''</m>, <m>g''</m> des Längen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 127, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ BE_1 - A_1G'' = 0 \tag{2}'
+    corrected: '+ BE'' - A_1G'' = 0 \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 128, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \frac{u}{\beta}\frac{\partial}{\partial v},'
+    corrected: '- \frac{n}{\beta}\frac{\partial}{\partial v},'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 128, the first bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial \log \frac{m}{\alpha}}{\partial v_1} -'
+    corrected: '\frac{\partial \log \frac{m}{\alpha}}{\partial v''} -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. One was fixed: an unspaced name (Gauss'schen, PDF 122) had been marked em, and the em was taken out. The checks finding on \"Discriminanten\" was rejected, because the page prints that word and the transcription matches it."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

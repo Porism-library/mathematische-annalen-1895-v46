@@ -1,3 +1,13 @@
 entry: stackel-1895
-decisions: []
+decisions:
+  - pdf_page: 522
+    where: 'p. 518'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Function von <m>x</m>, die mit <m>f_n(x)</m>'
+    corrected: 'Function von <m>x</m>, die mit <m>f_h(x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for pages 517-524, and I have nothing to add; the transcription is unchanged. Shell commands were denied in this session, so the scan could not be zoomed independently."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

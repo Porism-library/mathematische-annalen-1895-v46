@@ -1,3 +1,76 @@
 entry: voss-1895-2
-decisions: []
+decisions:
+  - pdf_page: 140
+    where: 'p. 136, the last sign of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}\, e_{vv} = \sum x_{uv}^2,'
+    corrected: '\frac{1}{2}\, e_{vv} - \sum x_{uv}^2,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 140
+    where: 'p. 136'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{4}[e_v - f_u)'
+    corrected: '\frac{1}{4}[(e_v - f_u)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 140
+    where: 'p. 136, the first product'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\qquad (du\,\delta u - dv\,\delta u)'
+    corrected: '\qquad (du\,\delta v - dv\,\delta u)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 141
+    where: 'p. 137, the last denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\mathsf{B}}{ds^2}\Bigr) + \cdots.'
+    corrected: '\frac{\mathsf{B}}{\delta s^2}\Bigr) + \cdots.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 142
+    where: 'p. 138, the end of the line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2du\,dv\,df + dv^2 dg)</mrow>'
+    corrected: '2du\,dv\,df + dv^2 dg]</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 143
+    where: 'p. 139, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ q\,\delta v\,d^2v\bigr)'
+    corrected: '+ g\,\delta v\,d^2v\bigr)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 144
+    where: 'p. 140, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'd^2u = \delta^2u, \quad dv = \delta^2v'
+    corrected: 'd^2u = \delta^2u, \quad d^2v = \delta^2v'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 147
+    where: 'p. 143, the end of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(du\,\delta v + dv\,\delta u) + q\,dv\,\delta v'
+    corrected: '(du\,\delta v + dv\,\delta u) + g\,dv\,\delta v'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 137-147 and reported no findings. I had nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

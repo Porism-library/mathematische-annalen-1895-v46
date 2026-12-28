@@ -7,4 +7,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints \"multipliciren\" (the usual spelling of the period), which the transcription already has. The \"multiplieiren\" the check found elsewhere is more likely OCR damage (c read as e) than this word."
+  - pdf_page: 281
+    where: 'p. 277'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'An Stelle des Integrales (2) kann'
+    corrected: 'An Stelle des Integrales (12) kann'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 282
+    where: 'p. 278, the end of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow> <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 \quad (\lambda = 2\mu)</mrow>'
+    corrected: '\left[\frac{1}{2}(\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow> <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 \quad (\lambda = 2\mu)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 282
+    where: 'p. 278, the end of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left[\frac{1}{2}\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow> <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 + c \Theta_\mu^2'
+    corrected: '\left[\frac{1}{2}(\Theta_{\mu-1} + \psi_{\mu-1})\right]^2</mrow> <mrow>- \left[\frac{1}{2}(\Theta_{\mu-1} - \psi_{\mu-1})\right]^2 + c \Theta_\mu^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 282, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_0 z^n - a_2 z^{n-1} + \cdots}.'
+    corrected: 'a_0 z^n - a_2 z^{n-2} + \cdots}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'als Nullstelle von <m>f(x)</m> anzusehen'
+    corrected: 'als Nullstelle von <m>f_1(x)</m> anzusehen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing to correct. The one worker check (\"multipliciren\" on PDF 277) is rejected because the page prints that word as transcribed. The entry file is unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

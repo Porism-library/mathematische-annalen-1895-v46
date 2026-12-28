@@ -44,9 +44,8 @@
         <!-- page 558 (PDF 562) -->
         der unabhängigen Veränderlichen <m>t</m> findet, dass die, von Herrn Picard benutzte
         Resolvente<fn xml:id="beke-1895-fn-3">Eigentlich kommt die Resolvente in dieser Gestalt
-        zuerst bei Herrn Versiot vor. <pubtitle>Annales de l<rsq/>École normal</pubtitle> 1892.
-        Herr Picard betrachtet auch die Differentialquotienten der Fundamentallösungen.</fn>
-        <!-- "Versiot" and "normal" as printed (zoomed). -->
+        zuerst bei Herrn Vessiot vor. <pubtitle>Annales de l<rsq/>École normale</pubtitle> 1892.
+        Herr Picard betrachtet auch die Differentialquotienten der Fundamentallösungen.</fn><fn xml:id="beke-1895-corrected-1">The original prints <q>normal</q>, an apparent typo.</fn><fn xml:id="beke-1895-corrected-2">The original prints <q>Versiot</q>, an apparent typo.</fn>
         <md xml:id="beke-1895-eq-4" number="yes">
             V = u_1 x_1 + u_2 x_2 + \cdots + u_n x_n
         </md>
@@ -114,7 +113,7 @@
         <md>
             r_{k0}
         </md>
-        verschwinden, dann sind die ersten <m>n^2</m> Gleichungen:
+        verschwinden, dann sind die ersten <m>n^2</m> Gleichungen:<fn xml:id="beke-1895-corrected-3">The original prints <m>r_{ks}</m> in the last row, second term, an apparent misprint.</fn>
         <!-- The label (11) is printed beside the first row of dots. -->
         <!-- Last row: the second term is printed m_{i1} r_{ks} (zoomed); kept as printed. -->
         <md>
@@ -122,7 +121,7 @@
             <mrow>\sum (m_{i0} r_{k1} + m_{i1} r_{k0}) (a_{ik} - a'_{ik}) = 0,</mrow>
             <mrow xml:id="beke-1895-eq-11" number="yes">\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
             <mrow>\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot\;\;\cdot</mrow>
-            <mrow>\sum (m_{i0} r_{ks} + m_{i1} r_{ks} + \cdots + m_{is} r_{k0}) (a_{ik} - a'_{ik}) = 0,</mrow>
+            <mrow>\sum (m_{i0} r_{ks} + m_{i1} r_{k,s-1} + \cdots + m_{is} r_{k0}) (a_{ik} - a'_{ik}) = 0,</mrow>
         </md>
         wo wir statt <m>n^2 - 1</m> der Kürze halber <m>s</m> setzten. <mdash/>
     </p>

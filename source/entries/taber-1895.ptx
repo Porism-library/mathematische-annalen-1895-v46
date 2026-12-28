@@ -98,14 +98,14 @@
             product of two of Cayley<rsq/>s expressions the parameters being all
             finite.<!-- Original: footnote **) --><fn xml:id="taber-1895-fn-4">See <pubtitle>Proceedings of the American Academy of Arts and Sciences</pubtitle>,
             vol. 29, p. 379.</fn>
-            <!-- "congrediant" (with n) as printed here, against "cogrediant" elsewhere (zoomed). -->
+            <!-- "con-grediant" (with n) as printed here, against "cogrediant" elsewhere (zoomed). -->
         </p>
 
         <p>
             The symbolic notation mentioned above, employed by Cayley in
             his memoir, Cayley terms the <q>notation of matrices</q>. The notation
             <!-- page 563 (PDF 567) -->
-            employed by Frobenius is substancially identical with the notation of
+            employed by Frobenius is substantially identical<fn xml:id="taber-1895-corrected-1">The original prints <q>substancially</q>, an apparent typo.</fn> with the notation of
             matrices. This notation will be employed in what follows.
         </p>
 
@@ -135,10 +135,9 @@
             <md>
                 \varphi(\psi \chi) = (\varphi \psi) \chi,
             </md>
-            and
-            <!-- "(\varphi\psi)" at the end of the first line as printed (zoomed); "(\varphi\chi)" would be expected. -->
+            and<fn xml:id="taber-1895-corrected-2">The original prints <m>(\varphi \psi)</m> in the last term, an apparent misprint.</fn>
             <md>
-                <mrow>\varphi(\psi + \chi) = (\varphi \psi) + (\varphi \psi),</mrow>
+                <mrow>\varphi(\psi + \chi) = (\varphi \psi) + (\varphi \chi),</mrow>
                 <mrow>(\varphi + \psi) \chi = (\varphi \chi) + (\psi \chi).</mrow>
             </md>
             But in general we do not have
@@ -181,7 +180,7 @@
             </md>
             <!-- The subscript of the second term is damaged in the print ("r's"); read rs. -->
             And following Cayley this substitution will be denoted simply by <m>g</m>.
-            In particular, the substition whose coefficients are all zero (the
+            In particular, the substitution<fn xml:id="taber-1895-corrected-3">The original prints <q>substition</q>, an apparent typo.</fn> whose coefficients are all zero (the
             substitution or <em>matrix zero</em>) will be denoted simply by 0.
         </p>
 
@@ -196,7 +195,7 @@
             Every linear substitution whose determinant does not vanish has an
             <m>m^{\text{th}}</m> root for any index <m>m</m>. A formula for the <m>m^{\text{th}}</m> root of the linear
             substitution <m>\varphi</m> as a polynomial in <m>\varphi</m> was given by Sylvester in the
-            <pubtitle>Contes Rendus</pubtitle>, vol. 94, pp. 55, 396. This formula Sylvester afterwards
+            <pubtitle>Comptes Rendus</pubtitle><fn xml:id="taber-1895-corrected-4">The original prints <q>Contes</q>, an apparent typo.</fn>, vol. 94, pp. 55, 396. This formula Sylvester afterwards
             extended to any function of <m>\varphi</m> expressable as a polynomial in
             <m>\varphi</m><!-- Original: footnote *) --><fn xml:id="taber-1895-fn-6"><pubtitle>Johns Hopkins University Circulars</pubtitle>, 1884, p. 34.</fn>;
             and <m>\varphi^m</m> for any scalar <m>m</m> can be defined in accordance with this formula.
@@ -215,7 +214,7 @@
             </md>
             <!-- "\breve{g} = g": the second g is faint in the print. -->
             In particular if <m>g</m> is a scalar, <m>\breve{g} = g</m>. Finally, if <m>f(\varphi)</m> denotes any
-            polynomial in powers of <m>\varphi</m>, the tranverse of <m>f(\varphi)</m> is <m>f(\breve{\varphi})</m>.
+            polynomial in powers of <m>\varphi</m>, the transverse<fn xml:id="taber-1895-corrected-5">The original prints <q>tranverse</q>, an apparent typo.</fn> of <m>f(\varphi)</m> is <m>f(\breve{\varphi})</m>.
         </p>
 
         <p>
@@ -310,8 +309,7 @@
             <!-- The footnote mark "**)" is printed at the end of this display; the note is hung on the words that follow it. -->
             <!-- Original: footnote **) --><fn xml:id="taber-1895-fn-8"><pubtitle>Philosophical Transactions</pubtitle>, 1858, p. 41.</fn>
             Since <m>\Omega</m> is skew symmetric, the matrix of the new form is also skew
-            symmetris, and this form is therefore alternate.
-            <!-- "symmetris" as printed (zoomed). -->
+            symmetric, and this form<fn xml:id="taber-1895-corrected-6">The original prints <q>symmetris</q>, an apparent typo.</fn> is therefore alternate.
         </p>
 
         <!-- page 566 (PDF 570) -->
@@ -498,13 +496,13 @@
             <md>
                 (\varphi + 1)^p \Phi_0 = 0, \quad (\varphi - g_r)^{p_r} \Phi_r = 0 \quad (r = 1, 2, \ldots i).
             </md>
-            Finally, if <m>f(z)</m> denotes any rational integral function of <m>z</m>,
+            Finally, if <m>f(z)</m> denotes any rational integral function of <m>z</m>,<fn xml:id="taber-1895-corrected-7">The original prints <m>g^r</m> in the last line, an apparent misprint.</fn>
             <!-- "(\varphi - g^r)^{p_r - 1}" in the last line, with r raised, as printed (zoomed). -->
             <md>
                 <mrow>f(\varphi^{-1}) = \Big[f(z^{-1}) + (\varphi + 1) \frac{d}{dz} f(z^{-1}) + \frac{(\varphi + 1)^2}{2} \frac{d^2}{dz^2} f(z^{-1})</mrow>
                 <mrow>\qquad + \cdots + \frac{(\varphi + 1)^{p-1}}{(p - 1)!} \frac{d^{p-1}}{dz^{p-1}} f(z^{-1})\Big]_{z = -1} \Phi_0</mrow>
                 <mrow>+ \sum_{1}^{i}{}^{r} \Big[f(z^{-1}) + (\varphi - g_r) \frac{d}{dz} f(z^{-1}) + \frac{(\varphi - g_r)^2}{2} \frac{d^2}{dz^2} f(z^{-1})</mrow>
-                <mrow>\qquad + \cdots + \frac{(\varphi - g^r)^{p_r - 1}}{(p_r - 1)!} \frac{d^{p_r - 1}}{dz^{p_r - 1}} f(z^{-1})\Big]_{z = g_r} \Phi_r.</mrow>
+                <mrow>\qquad + \cdots + \frac{(\varphi - g_r)^{p_r - 1}}{(p_r - 1)!} \frac{d^{p_r - 1}}{dz^{p_r - 1}} f(z^{-1})\Big]_{z = g_r} \Phi_r.</mrow>
             </md>
             <!-- The footnote mark "*)" is printed at the end of this display. -->
             <!-- Original: footnote *) --><fn xml:id="taber-1895-fn-11">See paper to appear in a forthcoming number of the <pubtitle>American Journal
@@ -582,7 +580,7 @@
             and since the coefficients of the powers of <m>g</m> in <m>F_0(g)</m> are rational
             symmetric functions of the roots of the equation <m>H(g) = 0</m>, these
             coefficients can be expressed rationally in terms of the coefficients
-            of <m>\varphi</m>. Consequently the coefficients of the linear subtitution <m>F_0(\varphi)</m> are
+            of <m>\varphi</m>. Consequently the coefficients of the linear substitution<fn xml:id="taber-1895-corrected-8">The original prints <q>subtitution</q>, an apparent typo.</fn> <m>F_0(\varphi)</m> are
             rational functions of the coefficients of <m>\varphi</m>.
         </p>
 
@@ -733,10 +731,9 @@
             <md>
                 (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1),
             </md>
-            since
-            <!-- "(\Phi - 1)" on the first line as printed (zoomed); "(\Omega - 1)" would be expected. -->
+            since<fn xml:id="taber-1895-corrected-9">The original prints <m>\Phi</m> in the first line, an apparent misprint.</fn>
             <md>
-                <mrow>\Omega^{-1} (\Omega + 1)^{-1} (\Omega - 1) = (\Omega^2 + \Omega)^{-1} (\Phi - 1)</mrow>
+                <mrow>\Omega^{-1} (\Omega + 1)^{-1} (\Omega - 1) = (\Omega^2 + \Omega)^{-1} (\Omega - 1)</mrow>
                 <mrow>= (\Omega - 1)^{-1} (\Omega - 1)</mrow>
                 <mrow>= 1;</mrow>
             </md>
@@ -792,10 +789,9 @@
                     <md>
                         F(z) = \frac{\left[(z + 1)^p - (g_1 + 1)^p\right] \left[(z + 1)^p - (g_2 + 1)^p\right] \cdots \left[(z + 1)^p - (g_N + 1)^p\right]}{(-1)^N (g_1 + 1)^p (g_2 + 1)^p \cdots (g_N + 1)^p},
                     </md>
-                    we may put
-                    <!-- "[\Omega + 1)" with a square bracket opening and a round one closing, as printed (zoomed). -->
+                    we may put<fn xml:id="taber-1895-corrected-10">The original prints no opening parenthesis in the first line, an apparent typo.</fn>
                     <md>
-                        <mrow>\Upsilon_0 = [\Omega + 1) - 2 F(\varphi)] [(\Omega + 1) - 2 \Omega F(\varphi)]^{-1},</mrow>
+                        <mrow>\Upsilon_0 = [(\Omega + 1) - 2 F(\varphi)] [(\Omega + 1) - 2 \Omega F(\varphi)]^{-1},</mrow>
                         <mrow>\Upsilon_1 = \Omega [(1 - \varphi) + 2 \varphi F(\varphi)] [(1 + \varphi) - 2 \varphi F(\varphi)]^{-1}.</mrow>
                     </md>
                     <!-- The footnote mark "*)" is printed at the end of this display. -->
@@ -825,29 +821,26 @@
                 g_1', g_2', \ldots g_{N'}' \qquad (N' = 2n - p').
             </md>
             <!-- page 573 (PDF 577) -->
-            Further, let
-            <!-- The first exponent of the numerator is p, unprimed, as printed (zoomed at 600 dpi); the others are p'. -->
+            Further, let<fn xml:id="taber-1895-corrected-11">The original prints <m>p</m> in the first exponent, an apparent misprint.</fn>
             <md>
-                F(z) = \frac{\left[(z + 1)^p - (g_1' + 1)^{p'}\right] \left[(z + 1)^{p'} - (g_2' + 1)^{p'}\right] \cdots \left[(z + 1)^{p'} - (g_{N'}' + 1)^{p'}\right]}{(-1)^{N'} (g_1' + 1)^{p'} (g_2' + 1)^{p'} \cdots (g_{N'}' + 1)^{p'}}.
+                F(z) = \frac{\left[(z + 1)^{p'} - (g_1' + 1)^{p'}\right] \left[(z + 1)^{p'} - (g_2' + 1)^{p'}\right] \cdots \left[(z + 1)^{p'} - (g_{N'}' + 1)^{p'}\right]}{(-1)^{N'} (g_1' + 1)^{p'} (g_2' + 1)^{p'} \cdots (g_{N'}' + 1)^{p'}}.
             </md>
         </p>
 
         <p>
-            Then as shown in the last section, if
-            <!-- The second line ends "]," with no exponent -1, as printed (zoomed). -->
+            Then as shown in the last section, if<fn xml:id="taber-1895-corrected-12">The original prints no exponent in the second line, an apparent typo.</fn>
             <md>
                 <mrow>\Upsilon_0' = [(\Omega + 1) - 2 F(\psi)] [(\Omega + 1) - 2 \Omega F(\psi)]^{-1},</mrow>
-                <mrow>\Upsilon_1' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)],</mrow>
+                <mrow>\Upsilon_1' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)]^{-1},</mrow>
             </md>
             <m>\Upsilon_0'</m> and <m>\Upsilon_1'</m> are symmetric, and we have
             <md>
                 \Omega^{-1} \varphi = \psi = \Omega^{-1} (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
-            Therefore
+            Therefore<fn xml:id="taber-1895-corrected-13">The original prints no exponent in the third factor, an apparent typo.</fn>
             <md>
-                \varphi = (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1') (\Omega - \Upsilon_1').
+                \varphi = (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
-            <!-- "(\Omega + \Upsilon_1')" without the exponent -1, as printed. -->
         </p>
 
         <p>
@@ -899,9 +892,9 @@
                     <md>
                         |\varphi - g \Omega| = 0,
                     </md>
-                    and if the root of the equation, other than <m>-1</m>, are
+                    and if the roots of the equation, other<fn xml:id="taber-1895-corrected-14">The original prints <q>root</q>, an apparent typo.</fn> than <m>-1</m>, are<fn xml:id="taber-1895-corrected-15">The original prints <m>g_N'</m> in the last root, an apparent misprint.</fn>
                     <md>
-                        g_1', g_2', \ldots g_N', \qquad (N' = 2n - p')
+                        g_1', g_2', \ldots g_{N'}', \qquad (N' = 2n - p')
                     </md>
                     and if
                     <md>
@@ -951,10 +944,9 @@
             <md>
                 \breve{\varphi} \omega \cdot \frac{\Omega}{\omega^2} \cdot \omega \varphi = \omega \frac{\Omega}{\omega^2} \omega,
             </md>
-            that is
-            <!-- The first \varphi is printed without a breve (zoomed at 600 dpi). -->
+            that is<fn xml:id="taber-1895-corrected-16">The original prints no breve on <m>\varphi</m> in the first factor, an apparent misprint.</fn>
             <md>
-                \omega^{-1} \varphi \omega \cdot \Omega' \cdot \omega \varphi \omega^{-1} = \Omega',
+                \omega^{-1} \breve{\varphi} \omega \cdot \Omega' \cdot \omega \varphi \omega^{-1} = \Omega',
             </md>
             which if
             <md>
@@ -1337,18 +1329,17 @@
             <md>
                 \psi = \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega},
             </md>
-            we then have
+            we then have<fn xml:id="taber-1895-corrected-17">The original prints <m>\psi^m</m>, an apparent misprint.</fn>
             <!-- "= \psi^m" on the last line as printed (zoomed). -->
             <md>
                 <mrow>\varphi = \varphi_0 \varphi_1</mrow>
                 <mrow>= \varphi_0 e^{\Theta \Omega}</mrow>
                 <mrow>= \left(\varphi_0 e^{\frac{1}{2m+1} \Theta \Omega}\right)^{2m+1}</mrow>
-                <mrow>= \psi^m,</mrow>
+                <mrow>= \psi^{2m+1},</mrow>
             </md>
-            and, moreover,
-            <!-- The first \psi of the left-hand member is printed without a breve (zoomed at 600 dpi). -->
+            and, moreover,<fn xml:id="taber-1895-corrected-18">The original prints no breve on the first <m>\psi</m> in the left side, an apparent misprint.</fn>
             <md>
-                <mrow>\psi \Omega \psi = e^{-\frac{1}{2m+1} \Omega \Theta} \breve{\varphi}_0 \Omega \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
+                <mrow>\breve{\psi} \Omega \psi = e^{-\frac{1}{2m+1} \Omega \Theta} \breve{\varphi}_0 \Omega \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
                 <mrow>= e^{-\frac{1}{2m+1} \Omega \Theta} \Omega e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
                 <mrow>= \Omega e^{-\frac{1}{2m+1} \Theta \Omega} e^{\frac{1}{2m+1} \Theta \Omega}</mrow>
                 <mrow>= \Omega.</mrow>
@@ -1438,7 +1429,7 @@
             <md>
                 (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
             </md>
-            then, as shown in the preceeding section, a linear substitution <m>\psi</m>
+            then, as shown in the preceding<fn xml:id="taber-1895-corrected-19">The original prints <q>preceeding</q>, an apparent typo.</fn> section, a linear substitution <m>\psi</m>
             belonging to the group can be found such that
             <md>
                 \varphi = \psi^2.
@@ -1456,7 +1447,7 @@
             <md>
                 \psi = \Omega \psi^{-1} \Omega^{-1};
             </md>
-            that is, <m>\breve{\psi}</m> und <m>\psi^{-1}</m> are
+            that is, <m>\breve{\psi}</m> and <m>\psi^{-1}</m><fn xml:id="taber-1895-corrected-20">The original prints <q>und</q>, an apparent typo.</fn> are
             equivalent<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-18">Two substitutions <m>\varphi</m> and <m>\psi</m> are equivalent if we can find a substitution <m>\chi</m>
             of non-zero determinant such that
             <!-- Original: a display. -->
@@ -1477,8 +1468,7 @@
             <md>
                 |\breve{\psi} - \sqrt{-1}| = 0.
             </md>
-            <!-- "the substitutions \psi and \psi^{-1}": the first \psi is printed without a breve (zoomed). -->
-            But since the substitutions <m>\psi</m> and <m>\psi^{-1}</m> are equivalent, the substitutions
+            But since the substitutions <m>\breve{\psi}</m> and <m>\psi^{-1}</m><fn xml:id="taber-1895-corrected-21">The original prints no breve on <m>\psi</m>, an apparent misprint.</fn> are equivalent, the substitutions
             <m>\breve{\psi} - \sqrt{-1}</m> and <m>\psi^{-1} - \sqrt{-1}</m> are also equivalent. Therefore
             <md>
                 |\psi^{-1} - \sqrt{-1}| = 0;
@@ -1508,8 +1498,7 @@
                 \psi + \sqrt{-1} = \sqrt{-1} \psi (\psi^{-1} - \sqrt{-1})
             </md>
             is <m>m</m>. Whence it follows from the corollary of the law of
-            nullity<!-- Original: footnote ***) --><fn xml:id="taber-1895-fn-20">See <pubtitle>Johns Hopkins University Circularo</pubtitle>, vol 3, p. 10.</fn>
-            <!-- "Circularo" and "vol 3" without a full stop, as printed (zoomed). -->
+            nullity<!-- Original: footnote ***) --><fn xml:id="taber-1895-fn-20">See <pubtitle>Johns Hopkins University Circulars</pubtitle>, vol 3, p. 10.</fn><fn xml:id="taber-1895-corrected-22">The original prints <q>Circularo</q>, an apparent typo.</fn>
             that the nullity of
             <md>
                 \varphi + 1 = (\psi - \sqrt{-1}) (\psi + \sqrt{-1})

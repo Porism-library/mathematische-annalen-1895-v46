@@ -86,7 +86,7 @@
                 <mrow>\amp = \frac{3A_1A_2Bh_4}{D}(6Bh_2t - 1)</mrow>
                 <mrow>\amp = 3A_1A_2Bh_4ks,</mrow>
             </md>
-            und <m>\varepsilon_{33}</m><!-- As printed: epsilon, evidently for e_33. --> berechnet sich am einfachsten daraus, dass, wie die wirkliche Ausrechnung zeigt,
+            und <m>e_{33}</m> berechnet<fn xml:id="baur-1895-corrected-1">The original prints <m>\varepsilon_{33}</m>, an apparent misprint. The coefficient computed in the next lines is <m>e_{33}</m>.</fn> sich am einfachsten daraus, dass, wie die wirkliche Ausrechnung zeigt,
             <md>
                 <mrow>E = 3(e_{22}e_{33} - e_{23}^2),</mrow>
             </md>
@@ -130,9 +130,9 @@
             <md>
                 <mrow>6Bh_2t(ksD - 1) - k^2s^2D^2 \equiv 0 \qquad (\text{mod. } x - a_1)</mrow>
             </md>
-            d. i. (I, p. 517)
+            d. i. (I, p. 517)<fn xml:id="baur-1895-corrected-2">The original prints <m>D</m>, an apparent misprint. The line above has <m>k^2s^2D^2</m>.</fn>
             <md>
-                <mrow>(ksD + 1)(ksD - 1) - k^2s^2D \equiv 0 \quad (\text{mod. } x - a_1)</mrow>
+                <mrow>(ksD + 1)(ksD - 1) - k^2s^2D^2 \equiv 0 \quad (\text{mod. } x - a_1)</mrow>
             </md>
             sein, was nicht stattfindet.
         </p>
@@ -444,16 +444,15 @@
             <md>
                 <mrow xml:id="baur-1895-eq-36">\bar{y}^3 + \bar{f}_2(\bar{x})\,\bar{y} + \bar{f}_3(\bar{x}) = 0, \tag{36}</mrow>
             </md>
-            worin die Functionen <m>\bar{f}_2</m> und <m>\bar{f}_3</m> ganze rationale Functionen von <m>\bar{x}</m> sind <mdash/> dieselben gehen aus den Functionen <m>f_2</m> und <m>f_3</m> bezüglich durch Multiplication mit <m>\bar{x}^{2r_2}</m> und <m>\bar{x}^{3r_2}</m> hervor <mdash/> so bilden die ganzen Functionen
+            worin die Functionen <m>\bar{f}_2</m> und <m>\bar{f}_3</m> ganze rationale Functionen von <m>\bar{x}</m> sind <mdash/> dieselben gehen aus den Functionen <m>f_2</m> und <m>f_3</m> bezüglich durch Multiplication mit <m>\bar{x}^{2r_2}</m> und <m>\bar{x}^{3r_2}</m> hervor <mdash/> so bilden die ganzen Functionen<fn xml:id="baur-1895-corrected-3">The original prints <m>x</m> in the end of the line, an apparent misprint.</fn>
             <md>
                 <mrow xml:id="baur-1895-eq-37">\bar{\omega}_1 \amp = 1,</mrow>
                 <mrow>\bar{\omega}_2 \amp = \bar{y},</mrow>
-                <!-- As printed: the final x is unbarred, "\bar\omega(x, \bar y)". -->
-                <mrow>\bar{\omega}_3 \amp = \frac{1}{\bar{D}}\Bigl(\frac{2}{3}\,\bar{A}_2\bar{B}\,\bar{h}_2 - 9\,\bar{h}_4\bar{t}\,\bar{y} + \frac{\bar{y}^2}{\bar{A}_1\bar{B}}\Bigr) = \bar{\omega}(x, \bar{y}) \tag{37}</mrow>
+                <mrow>\bar{\omega}_3 \amp = \frac{1}{\bar{D}}\Bigl(\frac{2}{3}\,\bar{A}_2\bar{B}\,\bar{h}_2 - 9\,\bar{h}_4\bar{t}\,\bar{y} + \frac{\bar{y}^2}{\bar{A}_1\bar{B}}\Bigr) = \bar{\omega}(\bar{x}, \bar{y}) \tag{37}</mrow>
             </md>
-            eine Basis von <m>\bar{\mathfrak{o}}</m>, wenn man den überstrichenen Grössen in Bezug auf <m>\bar{f}_2</m> und <m>\bar{f}_3</m> dieselbe Bedeutung beilegt wie den entsprechenden nicht überstrichenen Grössen in Bezug auf <m>f_2</m> und <m>f_3</m>. Daher ist dann weiter
+            eine Basis von <m>\bar{\mathfrak{o}}</m>, wenn man den überstrichenen Grössen in Bezug auf <m>\bar{f}_2</m> und <m>\bar{f}_3</m> dieselbe Bedeutung beilegt wie den entsprechenden nicht überstrichenen Grössen in Bezug auf <m>f_2</m> und <m>f_3</m>. Daher ist dann weiter<fn xml:id="baur-1895-corrected-4">The original prints <m>\omega(\bar{x}_0, y^{(i)}_{x_0})</m> in the third entry, an apparent misprint.</fn>
             <md>
-                <mrow>[\bar{x} - \bar{x}_0,\ \bar{y} - \bar{y}^{(i)}_{x_0},\ \bar{\omega}(\bar{x}, \bar{y}) - \omega(\bar{x}_0, y^{(i)}_{x_0})]</mrow>
+                <mrow>[\bar{x} - \bar{x}_0,\ \bar{y} - \bar{y}^{(i)}_{x_0},\ \bar{\omega}(\bar{x}, \bar{y}) - \bar{\omega}(\bar{x}_0, \bar{y}^{(i)}_{x_0})]</mrow>
             </md>
             die allgemeine Form der Primideale in <m>\bar{\mathfrak{o}}</m>, und die Punkte <m>\bar{\mathfrak{P}}'</m>, <m>\bar{\mathfrak{P}}''</m>, <m>\bar{\mathfrak{P}}'''</m><fn xml:id="baur-1895-fn-5"><m>\bar{\mathfrak{P}}^{(i)}</m> hat dieselbe Bedeutung wie <m>\mathfrak{P}^{(i)}_\infty</m>.</fn>, in welchen <m>\bar{x} = 0</m>, erzeugen daher die Primideale
             <md>
@@ -466,10 +465,9 @@
             so ist nach dem Satze <xref ref="baur-1895-thm-p38" text="custom">Seite 38</xref> <m>\bar{x}</m> durch das Quadrat oder durch die 3te<!-- printed with "te" superscript --> oder nur durch die erste Potenz eines Primideals theilbar, je nachdem das Product <m>\bar{A}_1\bar{\Delta}_3</m> oder das Product <m>\bar{A}_2\bar{B}</m> oder keines dieser Producte durch <m>\bar{x}</m> theilbar ist.
         </p>
         <p>
-            Enthalten demnach diese Producte den Factor <m>\bar{x}</m> bezüglich <m>\varkappa_1</m> und <m>\varkappa_2</m> mal, so ist (vergl. I, § 4 unter Berücksichtigung des in der Einleitung zur vorliegenden Arbeit erwähnten Wechsels in der Bezeichnung)
+            Enthalten demnach diese Producte den Factor <m>\bar{x}</m> bezüglich <m>\varkappa_1</m> und <m>\varkappa_2</m> mal, so ist (vergl. I, § 4 unter Berücksichtigung des in der Einleitung zur vorliegenden Arbeit erwähnten Wechsels in der Bezeichnung)<fn xml:id="baur-1895-corrected-5">The original prints <m>x</m> in the first line, an apparent misprint. The next two lines have <m>\bar{x}</m>.</fn>
             <md>
-                <!-- As printed: the first line has x unbarred on the left. -->
-                <mrow>\bar{\mathfrak{o}}x \amp = \bar{\mathfrak{p}}'\bar{\mathfrak{p}}''\bar{\mathfrak{p}}''', \amp\amp \text{wenn} \amp\amp \varkappa_1 = 0,\ \varkappa_2 = 0,</mrow>
+                <mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}'\bar{\mathfrak{p}}''\bar{\mathfrak{p}}''', \amp\amp \text{wenn} \amp\amp \varkappa_1 = 0,\ \varkappa_2 = 0,</mrow>
                 <mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}^2\bar{\mathfrak{p}}'\ , \amp\amp \text{,,} \amp\amp \varkappa_1 = 1,\ \varkappa_2 = 0,</mrow>
                 <mrow>\bar{\mathfrak{o}}\bar{x} \amp = \bar{\mathfrak{p}}^3\ \ \ , \amp\amp \text{,,} \amp\amp \varkappa_1 = 0,\ \varkappa_2 = 1,</mrow>
             </md>
@@ -517,14 +515,12 @@
             </md>
         </p>
         <p>
-            Bezüglich des Zusammenhangs der überstrichenen Functionen mit den nicht überstrichenen mache ich noch folgende Bemerkungen. Da <m>\bar{f}_2</m> und <m>\bar{f}_3</m> sich von <m>f_2</m> bezw. von <m>f_3</m> nur durch multiplicative Potenzen von <m>\bar{x}</m> unterscheiden, so muss auch der grösste gemeinsame Theiler von <m>\bar{f}_2</m> und <m>\bar{f}_3</m> aus dem von <m>f_2</m> und <m>f_3</m> durch Multiplication mit einer bestimmten Potenz von <m>\bar{x}</m> hervorgehen.<fn xml:id="baur-1895-fn-6">Aus <!-- displayed in the original --><m>\bar{A}\bar{B}^2 = \text{Th}(\bar{f}_2, \bar{f}_3) = \text{Th}(f_2\bar{x}^{2r_2}, f_3\bar{x}^{3r_2})</m> folgt nämlich <!-- displayed in the original, on four lines --><m>x^{3r_2} \cdot \bar{A}\bar{B}^2 = \text{Th}(f_2x^{r_2}, f_3) = AB^2\,\text{Th}(h_2x^{r_2}, h_3) = AB^2\,\text{Th}(x^{r_2}, h_3) = AB^2 \cdot x^{r'}</m><!-- The last exponent is tiny: an r with a prime-like mark; read as r'. --> u. s. w.</fn> So weiterschliessend und Schritt für Schritt den genannten Zusammenhang verfolgend findet man, dann
-            <!-- Printed as three columns separated by vertical rules. -->
+            Bezüglich des Zusammenhangs der überstrichenen Functionen mit den nicht überstrichenen mache ich noch folgende Bemerkungen. Da <m>\bar{f}_2</m> und <m>\bar{f}_3</m> sich von <m>f_2</m> bezw. von <m>f_3</m> nur durch multiplicative Potenzen von <m>\bar{x}</m> unterscheiden, so muss auch der grösste gemeinsame Theiler von <m>\bar{f}_2</m> und <m>\bar{f}_3</m> aus dem von <m>f_2</m> und <m>f_3</m> durch Multiplication mit einer bestimmten Potenz von <m>\bar{x}</m> hervorgehen.<fn xml:id="baur-1895-fn-6">Aus <!-- displayed in the original --><m>\bar{A}\bar{B}^2 = \text{Th}(\bar{f}_2, \bar{f}_3) = \text{Th}(f_2\bar{x}^{2r_2}, f_3\bar{x}^{3r_2})</m> folgt nämlich <!-- displayed in the original, on four lines --><m>x^{3r_2} \cdot \bar{A}\bar{B}^2 = \text{Th}(f_2x^{r_2}, f_3) = AB^2\,\text{Th}(h_2x^{r_2}, h_3) = AB^2\,\text{Th}(x^{r_2}, h_3) = AB^2 \cdot x^{r'}</m><!-- The last exponent is tiny: an r with a prime-like mark; read as r'. --> u. s. w.</fn> So weiterschliessend und Schritt für Schritt den genannten Zusammenhang verfolgend findet man, dann<fn xml:id="baur-1895-corrected-6">The original prints <m>\delta_2'</m> in the last exponent, an apparent misprint. The lines below have <m>\delta_3'</m>.</fn><fn xml:id="baur-1895-corrected-7">The original prints <m>\beta</m> in the exponent, an apparent misprint.</fn>
             <md>
-                <mrow xml:id="baur-1895-eq-45">\bar{B} \amp = B \cdot \bar{x}^{\beta'} \amp \Bigm| \quad \bar{A}_1 \amp = A_1\bar{x}^{\alpha_1'} \amp \Bigm| \quad \bar{\Delta}_1 \amp = \Delta_1 \cdot \bar{x}^{3\alpha_1' + 2\alpha_2' + 4\beta}<!-- As printed, as far as the zoom shows: no prime on the last beta, unlike the line below. --></mrow>
+                <mrow xml:id="baur-1895-eq-45">\bar{B} \amp = B \cdot \bar{x}^{\beta'} \amp \Bigm| \quad \bar{A}_1 \amp = A_1\bar{x}^{\alpha_1'} \amp \Bigm| \quad \bar{\Delta}_1 \amp = \Delta_1 \cdot \bar{x}^{3\alpha_1' + 2\alpha_2' + 4\beta'}</mrow>
                 <mrow>\bar{A} \amp = A\bar{x}^{\alpha'} \amp \Bigm| \quad \bar{A}_2 \amp = A_2\bar{x}^{\alpha_2'} \amp \Bigm| \quad \bar{\Delta}_2 \amp = \Delta_2 \cdot \bar{x}^{6r_2 - (3\alpha_1' + 2\alpha_2' + 4\beta')}</mrow>
                 <mrow>\bar{h}_2 \amp = h_2\bar{x}^{2r_2 - (\alpha' + 2\beta')} \amp \Bigm| \quad \bar{h}_2 \amp = h_2\bar{x}^{2r_2 - (\alpha_1' + \alpha_2' + 2\beta')} \amp \Bigm| \quad \bar{D} \amp = D \cdot \bar{x}^{\delta'}</mrow>
-                <!-- The exponent of the last entry is printed with a small subscript that looks like 2 (delta_2'); the text below has delta_3'. Kept as it appears. -->
-                <mrow>\bar{h}_3 \amp = h_3\bar{x}^{3r_2 - (\alpha' + 2\beta')} \amp \Bigm| \quad \bar{h}_4 \amp = h_4\bar{x}^{3r_2 - (2\alpha_1' + \alpha_2' + 2\beta')} \amp \Bigm| \quad \bar{\Delta}_3 \amp = \Delta_3 \cdot \bar{x}^{\delta_2'}, \tag{45}</mrow>
+                <mrow>\bar{h}_3 \amp = h_3\bar{x}^{3r_2 - (\alpha' + 2\beta')} \amp \Bigm| \quad \bar{h}_4 \amp = h_4\bar{x}^{3r_2 - (2\alpha_1' + \alpha_2' + 2\beta')} \amp \Bigm| \quad \bar{\Delta}_3 \amp = \Delta_3 \cdot \bar{x}^{\delta_3'}, \tag{45}</mrow>
             </md>
             wo die Exponenten lauter ganze, nicht negative Zahlen sind, zwischen denen gemäss I (23), (46) die Gleichungen
             <md>
@@ -672,18 +668,18 @@
         <p xml:id="baur-1895-p46">
             Ich habe die bisherigen Betrachtungen vollständig durchgeführt unter Beibehaltung der in meiner vorigen Arbeit aufgestellten Basis <m>\omega_1</m>, <m>\omega_2</m>, <m>\omega_3</m> des Systems <m>\mathfrak{o}</m>. Nachdem man aber einmal weiss, dass die Gleichungsdiscriminante blos den ausserwesentlichen Factor <m>A_1^2B^2D^2</m> besitzt (I, (50) ff.)<!-- the outer parentheses are printed large -->, kann man in jedem gegebenen Falle rascher und einfacher zur Aufstellung einer solchen Basis gelangen. Da nämlich die ganze Function <m>y^2</m> und daher auch die ganze Function <m>y^2 - \frac{1}{3}S(y^2)</m> durch <m>A_1B</m> (I, p. 509) und weiter die unter I (41) eingeführte ganze
             <!-- page 47 (PDF 51) -->
-            Function <m>y_3'</m> <mdash/> die übrigens, wie ich gleich hier erwähnen will, abgesehen von dem Factor <m>\frac{\text{const.}}{A_1^2A_2B^2}</m> nichts anderes ist, als die Discriminante der Grundgleichung (7)<!-- As printed: "(7)"; equation (7) of this article is the definition of C, the Grundgleichung is (1). --> dividirt durch die nach <m>y</m> genommene erste Ableitung der linken Seite dieser Gleichung<fn xml:id="baur-1895-fn-7">Diese Thatsache lässt sich leicht verificiren, erscheint im übrigen aber als specieller Fall eines viel allgemeineren Satzes, auf den ich demnächst zurückzukommen hoffe.</fn> <mdash/> durch <m>D</m> theilbar ist, so gehören die beiden Functionen
+            Function <m>y_3'</m> <mdash/> die übrigens, wie ich gleich hier erwähnen will, abgesehen von dem Factor <m>\frac{\text{const.}}{A_1^2A_2B^2}</m> nichts anderes ist, als die Discriminante der Grundgleichung (7) dividirt durch die nach <m>y</m> genommene erste Ableitung der linken Seite dieser Gleichung<fn xml:id="baur-1895-fn-7">Diese Thatsache lässt sich leicht verificiren, erscheint im übrigen aber als specieller Fall eines viel allgemeineren Satzes, auf den ich demnächst zurückzukommen hoffe.</fn> <mdash/> durch <m>D</m> theilbar ist, so gehören die beiden Functionen
             <md>
                 <mrow xml:id="baur-1895-eq-53">y_4 = -\frac{1}{3}S(y_3) + y_3 = \frac{2}{3}A_2Bh_2 + \frac{y^2}{A_1B}, \tag{53}</mrow>
             </md>
             <md>
                 <mrow xml:id="baur-1895-eq-54">\tilde{y}_3 = \frac{-9h_4y + 6Bh_2y_4}{D} \tag{54}</mrow>
             </md>
-            dem System <m>\mathfrak{o}</m> an und zwar genügt die erste der Gleichung (vergl. die Gleichung für <m>y_3</m> <xref ref="baur-1895-p37-y3" text="custom">Seite 7</xref><!-- As printed: "Seite 7", evidently the page of the separate offprint, = p. 37 of the journal (PDF 41), where the equation for y_3 stands. -->)
+            dem System <m>\mathfrak{o}</m> an und zwar genügt die erste der Gleichung (vergl. die Gleichung für <m>y_3</m> <xref ref="baur-1895-p37-y3" text="custom">Seite 37</xref><fn xml:id="baur-1895-corrected-8">The original prints <m>7</m>. The volume's own list of errata corrects it.</fn>)<fn xml:id="baur-1895-corrected-9">The original prints <m>+ 2A_2B^2h_2^3 + 27A_1h_4^2</m>. The volume's own list of errata corrects it.</fn>
             <md>
-                <mrow>y_4^3 - \frac{1}{3}A_2^2B^2h_2^2y_4 + 2A_2B^2h_2^3 + 27A_1h_4^2 = 0,</mrow>
+                <mrow>y_4^3 - \frac{1}{3}A_2^2B^2h_2^2y_4 - \frac{A_2^3B}{27}(2A_2B^2h_2^3 + 27A_1h_4^2) = 0,</mrow>
             </md>
-            die letzte der Gleichung (vergl. <xref ref="baur-1895-p37-ty3" text="custom">Seite 7</xref> unten<!-- As printed; = p. 37 (PDF 41), foot of the page. -->)
+            die letzte der Gleichung (vergl. <xref ref="baur-1895-p37-ty3" text="custom">Seite 37</xref><fn xml:id="baur-1895-corrected-10">The original prints <m>7</m>. The volume's own list of errata corrects it.</fn> unten)
             <md>
                 <!-- A speck after the leading 3 ("3ıA_2"). -->
                 <mrow>\tilde{y}_3^3 - 3A_2B^2h_2\Delta_3\tilde{y}_3 - A_2B^2D\Delta_3^2 = 0.</mrow>
@@ -741,10 +737,9 @@
             <md>
                 <mrow>\bar{\omega} = \omega\bar{x}^r</mrow>
             </md>
-            besteht dann die Gleichung
+            besteht dann die Gleichung<fn xml:id="baur-1895-corrected-11">The original prints <m>x</m> in the second coefficient, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the argument of the second coefficient is an unbarred x. -->
-                <mrow>\bar{\omega}^3 + \bar{g}_1(\bar{x})\,\bar{\omega}^2 + \bar{g}_2(x)\,\bar{\omega} + \bar{g}_3(\bar{x}) = 0,</mrow>
+                <mrow>\bar{\omega}^3 + \bar{g}_1(\bar{x})\,\bar{\omega}^2 + \bar{g}_2(\bar{x})\,\bar{\omega} + \bar{g}_3(\bar{x}) = 0,</mrow>
             </md>
             wo
             <md>
@@ -784,10 +779,9 @@
             <md>
                 <mrow>y\bar{x}^{r_2} = \bar{y} \tag{35}</mrow>
             </md>
-            über in
+            über in<fn xml:id="baur-1895-corrected-12">The original prints <m>y</m> in the middle term, an apparent misprint.</fn><fn xml:id="baur-1895-corrected-13">The original prints <m>y</m>. The volume's own list of errata corrects it.</fn>
             <md>
-                <!-- As printed: y unbarred in the argument of F-bar and in the middle term. -->
-                <mrow>\bar{F}(y, \bar{x}) = \bar{y}^3 + \bar{f}_2(\bar{x})\,y + \bar{f}_3(\bar{x}) = 0. \tag{36}</mrow>
+                <mrow>\bar{F}(\bar{y}, \bar{x}) = \bar{y}^3 + \bar{f}_2(\bar{x})\,\bar{y} + \bar{f}_3(\bar{x}) = 0. \tag{36}</mrow>
             </md>
         </p>
         <p>
@@ -795,10 +789,9 @@
             <md>
                 <mrow>\bar{x} = \bar{x}_1 - c_1, \quad \bar{y} = \bar{y}_1</mrow>
             </md>
-            und wähle <mdash/> was immer geschehen kann <mdash/> die Constante <m>c_1</m> so, dass <m>\bar{D}(\bar{y})</m> nicht mehr durch <m>\bar{x}_1</m> theilbar ist. Hierdurch gehe die vorige Gleichung über in
+            und wähle <mdash/> was immer geschehen kann <mdash/> die Constante <m>c_1</m> so, dass <m>\bar{D}(\bar{y})</m> nicht mehr durch <m>\bar{x}_1</m> theilbar ist. Hierdurch gehe die vorige Gleichung über in<fn xml:id="baur-1895-corrected-14">The original prints <m>y_1</m> in the middle term, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the middle term has an unbarred y_1. -->
-                <mrow>\bar{F}(\bar{y}_1, \bar{x}_1) = \bar{y}_1^3 + \bar{f}_{21}(\bar{x}_1)\,y_1 + \bar{f}_{31}(\bar{x}_1) = 0,</mrow>
+                <mrow>\bar{F}(\bar{y}_1, \bar{x}_1) = \bar{y}_1^3 + \bar{f}_{21}(\bar{x}_1)\,\bar{y}_1 + \bar{f}_{31}(\bar{x}_1) = 0,</mrow>
             </md>
             dann ist der Exponent von <m>\bar{y}_1</m> in Bezug auf <m>\bar{x}_1</m> nach <xref ref="baur-1895-rem-II" text="custom">II)</xref> auch gleich <m>r_2</m>. Setzt man daher
             <md>
@@ -882,14 +875,13 @@
             </md>
             sein muss. Ferner muss der Bedeutung von <m>l</m> nach der Grad dieser Function kleiner wie der von <m>D</m>, mithin zufolge <xref ref="baur-1895-eq-45" text="custom">(45)</xref> jedenfalls auch kleiner wie <m>\delta'</m> sein, zudem ist <m>r_3 \geqq r_2</m>; der Zähler des vorstehenden Bruches ist demnach eine ganze rationale Function von <m>\bar{x}</m>, und da
             <!-- page 52 (PDF 56) -->
-            auch <m>\bar{k}_2</m> eine ebensolche Function ist, so folgt, dass jener Zähler durch <m>\bar{D}</m> theilbar und demnach zwischen <m>l</m> und <m>\bar{l}</m> eine Gleichung von der Form
+            auch <m>\bar{k}_2</m> eine ebensolche Function ist, so folgt, dass jener Zähler durch <m>\bar{D}</m> theilbar und demnach zwischen <m>l</m> und <m>\bar{l}</m> eine Gleichung von der Form<fn xml:id="baur-1895-corrected-15">The original prints <m>xg</m>, an apparent misprint. The next line names <m>\bar{g}</m>, a function of <m>\bar{x}</m>.</fn>
             <md>
-                <!-- As printed: "(1 + xg)" with x and g unbarred, although g-bar is named just below. -->
-                <mrow>l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} = c(1 + xg)\,\bar{x}^\gamma\,\bar{D}</mrow>
+                <mrow>l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} = c(1 + \bar{x}\bar{g})\,\bar{x}^\gamma\,\bar{D}</mrow>
             </md>
-            bestehen muss, wo <m>c</m> eine Constante, <m>\bar{g}</m> eine ganze rationale Function von <m>\bar{x}</m> und <m>\gamma</m> eine ganze, nicht negative Zahl bedeutet. Demgemäss ist dann
+            bestehen muss, wo <m>c</m> eine Constante, <m>\bar{g}</m> eine ganze rationale Function von <m>\bar{x}</m> und <m>\gamma</m> eine ganze, nicht negative Zahl bedeutet. Demgemäss ist dann<fn xml:id="baur-1895-corrected-16">The original prints <m>x</m>, an apparent misprint. <m>\bar{g}</m> is a function of <m>\bar{x}</m>.</fn>
             <md>
-                <mrow>\bar{k}_2 = c(1 + x\bar{g})\,\bar{x}^\gamma.</mrow>
+                <mrow>\bar{k}_2 = c(1 + \bar{x}\bar{g})\,\bar{x}^\gamma.</mrow>
             </md>
             Nun können 2 Fälle eintreten:
         </p>
@@ -911,10 +903,9 @@
             <md>
                 <mrow>l\bar{x}^{\delta' + r_3 - r_2} - \bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} = c(1 + xg)\,D</mrow>
             </md>
-            sein, und daraus ergiebt sich die Congruenz
+            sein, und daraus ergiebt sich die Congruenz<fn xml:id="baur-1895-corrected-17">The original prints <m>x</m>, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the power is of an unbarred x. -->
-                <mrow>c\bar{D} \equiv -\bar{l}x^{r_3 + r_2 - \frac{1}{2}w_x} \ (\text{mod. } \bar{x}),</mrow>
+                <mrow>c\bar{D} \equiv -\bar{l}\bar{x}^{r_3 + r_2 - \frac{1}{2}w_x} \ (\text{mod. } \bar{x}),</mrow>
             </md>
             die <mdash/> da <m>\bar{D}</m> nicht congruent 0 mod. <m>\bar{x}</m> <mdash/> jedenfalls nur dann bestehen kann, wenn auch jetzt
             <md>
@@ -1066,11 +1057,11 @@
             derart, dass auch umgekehrt bei beliebiger Wahl der Constanten <m>c_\sigma</m>, <m>c_\tau'</m> der vorstehende Ausdruck eine <m>\varphi</m> Function liefert (vergl. Riemann<!-- letterspaced -->, <pubtitle>Theorie der Abel'schen Functionen</pubtitle>, ges. Werke, II. Aufl., Seite 117).
         </p>
         <p>
-            Bemerkenswerth ist noch die Form dieser Functionen. Es ist nämlich <m>\varphi_1</m> nichts anderes als <em>die Quadratwurzel aus dem ausserwesentlichen Theiler der Discriminante der Normalgleichung</em>, der ja stets ein volles Quadrat ist, nämlich (vergl. I, Seite 518 und diese Abhandlung <xref ref="baur-1895-p46" text="custom">Seite 16</xref><!-- As printed: "Seite 16", evidently the page of the separate offprint, = p. 46 of the journal (PDF 50), where the factor A_1^2 B^2 D^2 is named. -->)
+            Bemerkenswerth ist noch die Form dieser Functionen. Es ist nämlich <m>\varphi_1</m> nichts anderes als <em>die Quadratwurzel aus dem ausserwesentlichen Theiler der Discriminante der Normalgleichung</em>, der ja stets ein volles Quadrat ist, nämlich (vergl. I, Seite 518 und diese Abhandlung <xref ref="baur-1895-p46" text="custom">Seite 46</xref><fn xml:id="baur-1895-corrected-18">The original prints <m>16</m>. The volume's own list of errata corrects it.</fn>)
             <md>
                 <mrow xml:id="baur-1895-eq-67">\varphi_1 = A_1BD = \sqrt{\frac{\Delta(1, y, y^2)}{\Delta(1, y, \lambda)}}. \tag{67}</mrow>
             </md>
-            Was ferner <m>\varphi_2</m> angeht, so kommt darin ausser den bereits in dem gemeinsamen Theiler der Gleichungscoefficienten <m>f_2</m> und <m>f_3</m> auftretenden Factoren <m>A_1</m> und <m>B</m> nur noch die auch für <m>\lambda</m> charakteristische Function <m>l</m> vor. Dieselbe genügt, wie die Betrachtung der <xref ref="baur-1895-eq-55" text="custom">Seite 17</xref><!-- As printed: "Seite 17", the offprint page, = p. 47 of the journal (PDF 51), where the functions (55) are introduced. --> auftretenden Functionen zeigt, der Congruenz
+            Was ferner <m>\varphi_2</m> angeht, so kommt darin ausser den bereits in dem gemeinsamen Theiler der Gleichungscoefficienten <m>f_2</m> und <m>f_3</m> auftretenden Factoren <m>A_1</m> und <m>B</m> nur noch die auch für <m>\lambda</m> charakteristische Function <m>l</m> vor. Dieselbe genügt, wie die Betrachtung der <xref ref="baur-1895-eq-55" text="custom">Seite 47</xref><fn xml:id="baur-1895-corrected-19">The original prints <m>17</m>. The volume's own list of errata corrects it.</fn> auftretenden Functionen zeigt, der Congruenz
             <md>
                 <mrow>6Bh_2l \equiv h_6l \equiv h_6nh_5 \equiv h_5 \equiv -9h_4 \quad (\text{mod. } D)</mrow>
             </md>
@@ -1286,10 +1277,9 @@
             <md>
                 <mrow>\bar{B} = 1, \quad \bar{A}_1 = \bar{x}, \quad \bar{A}_2 = 1, \quad \varkappa_1 = 1, \quad \varkappa_2 = 0,</mrow>
             </md>
-            mithin gemäss 1 (56)<!-- As printed: the digit 1, not the Roman I of "Nach I, (56)" on page 58; the earlier paper is meant. -->
+            mithin gemäss I (56)<fn xml:id="baur-1895-corrected-20">The original prints <m>\varkappa_1</m> in the last term in the bracket, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the last term in the bracket is kappa_1 (kappa_2 on page 58). -->
-                <mrow>\amp w_x = \alpha_1 + \delta_3 + \varkappa_1 + 2(\alpha_2 + \beta + \varkappa_1) = 11 + 1 = 12,</mrow>
+                <mrow>\amp w_x = \alpha_1 + \delta_3 + \varkappa_1 + 2(\alpha_2 + \beta + \varkappa_2) = 11 + 1 = 12,</mrow>
                 <mrow>\amp p = \frac{1}{2}w_x - 2 = 4;</mrow>
             </md>
             und weiter

@@ -14,4 +14,32 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The full-size photograph (zooms p319-f4-sub, p319-f4-close) shows the subscript of the last f in 'f_2 = f_3 Q_3 + f_4' as a 4: a diagonal stroke, a crossbar and a stem. It has the same shape as the subscript of φ_4 beside it (p319-phi4-sub) and of f_4(x, x') in the next display (p319-f4-numerator). The subscript 1 of f_1 and γ_1 at the top of the page (p319-top-f1) is a single upright stroke with a flag and no crossbar. The page prints f_4, as the transcription has; at 150 dpi it only looked thin because of blur. This is decided on the photograph, not on the mathematics."
+  - pdf_page: 315
+    where: 'p. 311, the second line, last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f_2 \amp = f_3 Q_3 + f_3,'
+    corrected: 'f_2 \amp = f_3 Q_3 + f_4,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 319
+    where: 'p. 315'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{f^{\alpha+1}(x, x'')}{\psi(x'')}'
+    corrected: '\frac{f_{\alpha+1}(x, x'')}{\psi(x'')}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 319
+    where: 'p. 315, both denominators'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\varphi_1(x'')}{\varphi(x)}, \frac{\varphi_2(x'')}{\varphi(x)}\right) = \frac{f_{r+1}'
+    corrected: '\frac{\varphi_1(x'')}{\psi(x'')}, \frac{\varphi_2(x'')}{\psi(x'')}\right) = \frac{f_{r+1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The quotation markup on PDF 314 is rejected because PreTeXt's <q> cannot contain a display. The possible f_1 misprint on PDF 319 is rejected: the full-size photograph shows the subscript is a 4, as transcribed. The transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

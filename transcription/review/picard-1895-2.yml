@@ -7,4 +7,131 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed at 300 dpi: the page clearly prints \"genéral\" with no accent on the first e. The transcription set the accent anyway. It now keeps \"genéral\" as printed, with a comment, like \"précedentes\" and \"géometrie\" elsewhere in the entry."
+  - pdf_page: 525
+    where: 'p. 521'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'au cas genéral'
+    corrected: 'au cas général'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 525
+    where: 'p. 521'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'c''est á dire'
+    corrected: 'c''est à dire'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 525
+    where: 'p. 521'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'suffissament'
+    corrected: 'suffisamment'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 526
+    where: 'p. 522'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'point singulier considérée'
+    corrected: 'point singulier considéré'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 527
+    where: 'p. 523'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'seule intégrale on une infinité'
+    corrected: 'seule intégrale ou une infinité'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 527
+    where: 'p. 523'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Le second nombre de'
+    corrected: 'Le second membre de'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\,d\varphi = \varrho[\varphi(\Theta)'
+    corrected: '\,d\varrho = \varrho[\varphi(\Theta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<mrow>\amp f(\Theta = -\sin'
+    corrected: '<mrow>\amp f(\Theta) = -\sin'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a_1\cos\Theta + b_2\sin\Theta)}</mrow>'
+    corrected: '(a_2\cos\Theta + b_2\sin\Theta)}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'racines dé l''équation'
+    corrected: 'racines de l''équation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 529
+    where: 'p. 525'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Dan ce cas'
+    corrected: 'Dans ce cas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 529
+    where: 'p. 525'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'précedentes'
+    corrected: 'précédentes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 526'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'coincide avec la tangente à'
+    corrected: 'coïncide avec la tangente à'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 532
+    where: 'p. 528'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'géometrie'
+    corrected: 'géométrie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer's one finding was right: the page prints \"genéral\" and the transcription had silently added the accent. It is now kept as printed, with a comment. No other changes."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

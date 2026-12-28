@@ -51,4 +51,104 @@ decisions:
     verdict: rejected
     cause: misread
     note: "This is the same word as on PDF 187, correctly spelled. \"rivolgiamoei\" is the text layer's OCR."
+  - pdf_page: 183
+    where: 'p. 179'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 's''incontrano cosi con'
+    corrected: 's''incontrano così con'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 185
+    where: 'p. 181'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'sopra une quadrica'
+    corrected: 'sopra una quadrica'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 188
+    where: 'p. 184'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'un sisteme lineare'
+    corrected: 'un sistema lineare'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 191
+    where: 'p. 187'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'al variare di <m>O''</m> su <m>C''</m>'
+    corrected: 'al variare di <m>O''</m> su <m>C</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 191
+    where: 'p. 187'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'le stessa conica'
+    corrected: 'la stessa conica'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Journ. da Math.'
+    corrected: 'Journ. de Math.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '</pubtitle> 1893) e giunto'
+    corrected: '</pubtitle> 1893) è giunto'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 193
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Le curve dalla rete'
+    corrected: 'Le curve della rete'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'p. 191'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'sistema lineare della coniche'
+    corrected: 'sistema lineare delle coniche'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 197
+    where: 'p. 193'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dobbiano'
+    corrected: 'dobbiamo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 199
+    where: 'p. 195'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ha cone sistema'
+    corrected: 'ha come sistema'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I made two glyph fixes: Greek ν for Latin v on PDF 192, and the footnote exponent on PDF 184, which is n on the page (the bracket after it says r), now kept as printed with a comment. I rejected the five automated checks. The OCR spellings are not on the page, and ≥ and ≤ are the ordinary signs."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

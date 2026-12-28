@@ -32,4 +32,59 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page prints inducirt (checked on PDF 299, where the OCR has \"indueirt\"). This is the same c/e OCR confusion"
+  - pdf_page: 296
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Verbindungslinie von <m>P</m> und <m>P''</m>, wenn'
+    corrected: 'Verbindungslinie von <m>P</m> und <m>P_1</m>, wenn'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 297
+    where: 'p. 293'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'besteht darin, das er das Centrum'
+    corrected: 'besteht darin, dass er das Centrum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 300, the subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'welche aus <m>R_{k-3}^{(1, 2, \ldots k-1)}'
+    corrected: 'welche aus <m>R_{k-2}^{(1, 2, \ldots k-1)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 300'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'wobei <m>A_1''A_2'' \ldots A_{n-2}</m>'
+    corrected: 'wobei <m>A_1''A_2'' \ldots A_{n-2}''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 310
+    where: 'p. 306'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Wenn mit <m>(P)(P'')</m>'
+    corrected: 'Wenn mit <m>(P)(P_1)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 310
+    where: 'p. 306'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'beiden Doppelpunkte <m>B</m> und <m>C</m> und mit'
+    corrected: 'beiden Doppelpunkte <m>C</m> und <m>D</m> und mit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: the exponent of ∞ on PDF 299 is 4, not 1, which is now fixed. The worker's flags on spelling (Normcurve, projicirt, inducirt) come from the OCR reading c as e and are rejected."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

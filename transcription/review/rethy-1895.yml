@@ -21,4 +21,104 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Page 267 holds the opening of art. XI and the Fig. 7 figures (7, 7a–7d). It has no displayed formulas, so there is no missing <md>."
+  - pdf_page: 256
+    where: 'p. 252, the first arc tangent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(1 + z^2)^{\frac{1}{2}}}{(k^2 - 1)^{\frac{1}{2}}} -'
+    corrected: '\frac{(1 + v^2)^{\frac{1}{2}}}{(k^2 - 1)^{\frac{1}{2}}} -'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 256, the index of summation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=0,1} \frac{(-1)^{j+1}}'
+    corrected: '\sum_{j=0,1} \frac{(-1)^{j+1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 256, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>g \amp = \sum_{j=0,1} \frac{(-1)^j k_j}'
+    corrected: '<mrow>y \amp = \sum_{j=0,1} \frac{(-1)^j k_j}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 256, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-i\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{3}}'
+    corrected: '-i\left(\frac{k_1 + 1}{k_1 - 1}\right)^{\frac{1}{2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 258, the first fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x_1 + \int_0^v \left(\frac{1}{v_1^2 + k_1^2}'
+    corrected: 'x_1 + \int_0^v \left(\frac{1}{v^2 + k_1^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 262
+    where: 'p. 258, the second fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \frac{1}{v_1^2 + k_1^2}\right) \frac{2v^2 dv}'
+    corrected: '- \frac{1}{v^2 + k_1^2}\right) \frac{2v^2 dv}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 266
+    where: 'p. 262, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Falle ist <m>\frac{\beta}{\gamma} = +1'
+    corrected: 'Falle ist <m>\frac{\beta}{\delta} = +1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 270
+    where: 'p. 266'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'keines der <m>e_j</m> kleiner als 0, so'
+    corrected: 'keines der <m>\varphi_j</m> kleiner als 0, so'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 271
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'keines der <m>e_j</m> kleiner als 0, ist'
+    corrected: 'keines der <m>\varphi_j</m> kleiner als 0, ist'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 271
+    where: 'p. 267, the second sign'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^w = e^{\varphi_j} = \frac{1}{k_j^2}'
+    corrected: 'e^w = e^{\varphi_j} - \frac{1}{k_j^2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 276
+    where: 'p. 272, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{u_j - k_j c_j}'
+    corrected: '{u_j - k_j v_j}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of three findings, one was real: the printed colon after (19a) had been mended to a semicolon and is now restored. The 'Umgehung' check (a correct hyphenated word) and the 'missing displays' on PDF 267 (a page of figures) were false alarms."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

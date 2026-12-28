@@ -67,4 +67,212 @@ decisions:
     verdict: rejected
     cause: misread
     note: "The page image shows \"Identificirt\" at the head of the first line. The OCR read it as \"ie\"."
+  - pdf_page: 13
+    where: 'p. 9'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'des § 6.</fn>'
+    corrected: 'des § 3.</fn>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 27
+    where: 'p. 23'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'x^2 + a_2 a_3 xy + a_3^2 y^2</mrow> <mrow>+ a_4 y(x + 1)^3 + a_5 x(y + 1)^3.</mrow>'
+    corrected: 'x^2 + a_2 a_3 xy + a_3^2 y^2</mrow> <mrow>+ a_4(x + 1)^3 + a_5(y + 1)^3.</mrow>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 28
+    where: 'p. 24'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '-D \cdot \frac{\partial F^{(1)}}{\partial q} = V_z'
+    corrected: 'D \cdot \frac{\partial F^{(1)}}{\partial q} = V_z'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 19
+    where: 'p. 15, the footnote'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="weber-1895-nr-12" text="custom">27</xref> und <xref ref="weber-1895-nr-13" text="custom">28</xref>'
+    corrected: '<xref ref="weber-1895-nr-12" text="custom">12</xref> und <xref ref="weber-1895-nr-13" text="custom">13</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 30
+    where: 'p. 26, the last fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'q\frac{dF^{(1)}}{\partial z}'
+    corrected: 'q\frac{\partial F^{(1)}}{\partial z}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13, the second bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{q}(y = \bar{y})'
+    corrected: '\bar{q}(y - \bar{y})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13, the fifth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>\bar{q} + s\xi + \bar{t}\eta'
+    corrected: '<mrow>\bar{q} + \bar{s}\xi + \bar{t}\eta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13, the fifth line, right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\bar{t}\eta + \cdots \amp = q_0 + r_0\xi + s_0\eta + \cdots'
+    corrected: '\bar{t}\eta + \cdots \amp = q_0 + s_0\xi + t_0\eta + \cdots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 17
+    where: 'p. 13, the sixth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'q_0 + s^0\xi_1 + t_0\eta_1'
+    corrected: 'q_0 + s_0\xi_1 + t_0\eta_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\xi \equiv \alpha_1(x - x_0)'
+    corrected: '\xi \equiv a_1(x - x_0)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'b_1(x - y_0)'
+    corrected: 'b_1(y - y_0)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 18
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_2 = (x_0 r_0)'
+    corrected: 'a_2 = (z_0 r_0)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 21
+    where: 'p. 17'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mögen nicht all Determinanten'
+    corrected: 'mögen nicht alle Determinanten'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 24
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(7]'
+    corrected: '(7)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 25
+    where: 'p. 21, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M + Ru + Sv + T\omega = 0'
+    corrected: 'M + Ru + Sv + T w = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 25
+    where: 'p. 21, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'N + Rv + Tw + T\varpi'
+    corrected: 'N + Rv + Sw + T\varpi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 25
+    where: 'p. 21, the first subscript'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_{n+1}^{(n-1)} + d\alpha'
+    corrected: '\alpha_{n-1}^{(n-1)} + d\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 29
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'propotional'
+    corrected: 'proportional'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 24
+    where: 'p. 20, the first column'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\\ V_2 \amp (V_{a_1})_0^1 \amp \amp \\ 0 \amp (V_{a_1})_1^1'
+    corrected: '\\ V_z \amp (V_{a_1})_0^1 \amp \amp \\ 0 \amp (V_{a_1})_1^1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 30
+    where: 'p. 26'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M^{n-k)} = 0'
+    corrected: 'M^{(n-k)} = 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 8
+    where: 'p. 4'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(i = 0, 1 \dots k;\ k = 0, n - 1)</mrow>'
+    corrected: '(i = 0, 1 \dots k;\ k = 0, 1 \dots n - 1)</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 28
+    where: 'p. 24, the fourth and fifth rows'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_2} \amp \cdots \amp \cdot\\ \frac{\partial A_1}{\partial a_3}'
+    corrected: '\frac{\partial A_1}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_2}{\partial a_1} \amp \cdots \amp \cdot\\ \frac{\partial A_3}{\partial a_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 33
+    where: 'p. 29, the limits of the second product'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\prod_{k=\nu-1}^{n} V(xyz\,a_1^{(k)} \dots)}.'
+    corrected: '\prod_{k=\nu+1}^{\mu} V(xyz\,a_1^{(k)} \dots)}.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four fixes: the root index on PDF 12 is Greek ν (Λ_ν, B_{iν}); the column boundaries were added to determinant (3a); and two printed misprints are now kept with comments, V_{a_3} in (15) and α₁ in the ξ line on PDF 18. The Nr. 27/28 links and the four OCR-based spelling checks were rejected, because the page prints what the file has."
+corrections: "2026-12-28: 23 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,32 @@ decisions:
     verdict: fixed
     cause: structure
     note: "The heavy rule runs across the whole table between the 11/20 row and the row 0.4 | 1.0854 | 0.4175, level with the rule under 0.0674 / 0.2188 in the right half. No rule is printed under the last row. The heavy rule now sits under the 11/20 row, and the final row has none."
+  - pdf_page: 174
+    where: 'p. 170, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{8}(f_1 + 2f_{12}f'
+    corrected: '\frac{1}{8}(f_{11} + 2f_{12}f'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 175
+    where: 'p. 171'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2.339'
+    corrected: '1.339'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 178
+    where: 'p. 174'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\Delta'''' y.\ z'
+    corrected: '\Delta'''' y,\ z'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding, confirmed on the scan and fixed: the heavy rule in the left half of the sideways table on PDF 180 was one row too low."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
