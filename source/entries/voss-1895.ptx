@@ -451,7 +451,7 @@
             <md>
                 <mrow>\frac{\partial^2 u}{\partial u'\,\partial v'} = \frac{\partial}{\partial v'}\left(\frac{\partial u}{\partial u'}\right) = \frac{\partial\, \frac{\partial v'}{\partial v}\frac{1}{k}}{\partial v'},</mrow>
             </md>
-            so ergiebt sich nach <xref ref="voss-1895-eq-s2-16" text="custom">(16)</xref><fn xml:id="voss-1895-corrected-1">The original prints <m>\delta</m> in the factor before the bracket, an apparent misprint.</fn><fn xml:id="voss-1895-corrected-2">The original prints <m>k'</m> in the last fraction, an apparent misprint.</fn>
+            so ergiebt sich nach <xref ref="voss-1895-eq-s2-16" text="custom">(16)</xref><fn xml:id="voss-1895-corrected-1">The original prints <m>\delta</m> in the factor before the bracket, an apparent misprint for <m>\partial</m>.</fn><fn xml:id="voss-1895-corrected-2">The original prints <m>k'</m> in the last fraction, an apparent misprint for <m>u'</m>.</fn>
             <!-- Original: (20).  The denominator of the factor before the bracket is printed with a δ, and the last fraction reads ∂k'/∂u; both kept as printed. -->
             <md xml:id="voss-1895-eq-s2-20">
                 k^2\frac{\partial^2 u}{\partial u'\,\partial v'} = -\frac{\partial^2 v'}{\partial u\,\partial v}\frac{\partial u'}{\partial v} + \frac{\partial^2 v'}{\partial v^2}\frac{\partial u'}{\partial u} + \frac{\partial v'}{\partial v}\left(\frac{\partial \log k}{\partial u}\frac{\partial u'}{\partial v} - \frac{\partial \log k}{\partial v}\frac{\partial u'}{\partial u}\right). \tag{20}
@@ -489,7 +489,7 @@
             <md xml:id="voss-1895-eq-s2-21">
                 -\frac{\partial \log\left(\frac{\varphi\sqrt{H\varphi}\,z'}{(1 + zz')\Theta^2}\right)}{\partial u} - C\frac{z}{z'} = \frac{1 + zz'}{z'}\frac{\partial \log \Theta}{\partial v} \tag{21}
             </md>
-            und durch Vertauschung von <m>u</m> mit <m>v</m>, <m>z</m> mit <m>z'</m><fn xml:id="voss-1895-corrected-3">The original prints <m>du</m> in the last denominator, an apparent misprint.</fn>
+            und durch Vertauschung von <m>u</m> mit <m>v</m>, <m>z</m> mit <m>z'</m><fn xml:id="voss-1895-corrected-3">The original prints <m>du</m> in the last denominator, an apparent misprint for <m>\partial u</m>.</fn>
             <!-- Original: (21').  The last denominator is printed "du" with an upright d, not ∂; kept as printed. -->
             <md xml:id="voss-1895-eq-s2-21p">
                 -\frac{\partial \log\left(\frac{\varphi\sqrt{H\varphi}\,z}{(1 + zz')\Theta^2}\right)}{\partial v} - A_1\frac{z'}{z} = \frac{1 + zz'}{z}\frac{\partial \log \Theta}{\partial u}, \tag{21'}
@@ -703,7 +703,7 @@
                 Die Differentialgleichung <xref ref="voss-1895-eq-s3-3" text="custom">(3)</xref> hat aber noch eine andere Eigenschaft, die hier erwähnt zu werden verdient. <em>Sie geht durch Vertauschung von <m>e</m> mit <m>\frac{1}{e}</m> in sich über, wenn man gleichzeitig die Constanten <m>a</m> und <m>\sqrt{c^2 + c_2^2}</m> unter sich vertauscht.</em> Aus jeder Lösung derselben folgt mithin eine zweite, welche sich auf ein anderes Paar von Flächen constanter mittlerer Krümmung bezieht, welches zu dem ersten nicht isometrisch ist.
             </p>
             <p>
-                <em>Diese zweite Fläche entspringt durch Abbildung der ersten vermittelst paralleler Normalen.</em> Aus den Gleichungen <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, welche jetzt die Form annehmen<fn xml:id="voss-1895-corrected-4">The original prints <m>\frac{1}{2}</m> in the second coefficient, an apparent misprint. The other lines have <m>\frac{1}{2e}</m>.</fn>
+                <em>Diese zweite Fläche entspringt durch Abbildung der ersten vermittelst paralleler Normalen.</em> Aus den Gleichungen <xref ref="voss-1895-eq-s2-3" text="custom">(3)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref>, welche jetzt die Form annehmen<fn xml:id="voss-1895-corrected-4">The original prints <m>\frac{1}{2}</m> in the second coefficient, an apparent misprint for <m>\frac{1}{2e}</m>. The other lines have <m>\frac{1}{2e}</m>.</fn>
                 <md>
                     <mrow>\frac{\partial^2}{\partial u^2} \amp = \phantom{-}\frac{1}{2e}\frac{\partial e}{\partial u}\frac{\partial}{\partial u} - \frac{1}{2e}\frac{\partial e}{\partial v}\frac{\partial}{\partial v} + p(ae + c_2),</mrow>
                     <mrow>\frac{\partial^2}{\partial u\,\partial v} \amp = \phantom{-}\frac{1}{2e}\frac{\partial e}{\partial v}\frac{\partial}{\partial u} + \frac{1}{2e}\frac{\partial e}{\partial u}\frac{\partial}{\partial v} + pc,</mrow>
@@ -921,7 +921,7 @@
         <paragraphs xml:id="voss-1895-nr-4">
             <title>Nr. 4. Flächen constanter positiver Krümmung</title>
             <p>
-                Sollen auf zwei isometrischen Flächen die <em>Krümmungslinien entsprechende Curven</em> sein, so muss bei der Beziehung auf ein gemeinsames charakteristisches Coordinatensystem<fn xml:id="voss-1895-corrected-5">The original prints <m>=</m>, an apparent misprint. The expression itself is to be zero.</fn>
+                Sollen auf zwei isometrischen Flächen die <em>Krümmungslinien entsprechende Curven</em> sein, so muss bei der Beziehung auf ein gemeinsames charakteristisches Coordinatensystem<fn xml:id="voss-1895-corrected-5">The original prints <m>=</m>, an apparent misprint for <m>-</m>. The expression itself is to be zero.</fn>
                 <md>
                     <mrow>Eg - Ge</mrow>
                 </md>
@@ -1026,7 +1026,7 @@
                 </statement>
             </theorem>
             <p>
-                Die Functionen <m>U</m>, <m>V</m>, <m>\Phi</m><fn xml:id="voss-1895-corrected-6">The original prints <m>u</m>, <m>v</m>, an apparent misprint.</fn>, <m>\Psi</m> können nicht beliebig angenommen werden, da noch die Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref> zu erfüllen bleibt. Man kann dieselbe leicht bilden, wenn man von der <em>Liouville</em>'schen Form ausgeht, aber an Stelle der Coordinaten <m>u</m>, <m>v</m> die neuen
+                Die Functionen <m>U</m>, <m>V</m>, <m>\Phi</m><fn xml:id="voss-1895-corrected-6">The original prints <m>u</m>, <m>v</m>, an apparent misprint for <m>U</m>, <m>V</m>.</fn>, <m>\Psi</m> können nicht beliebig angenommen werden, da noch die Gleichung <xref ref="voss-1895-eq-s2-1" text="custom">(1)</xref> des <xref ref="voss-1895-section-2" text="custom">§ 2</xref> zu erfüllen bleibt. Man kann dieselbe leicht bilden, wenn man von der <em>Liouville</em>'schen Form ausgeht, aber an Stelle der Coordinaten <m>u</m>, <m>v</m> die neuen
                 <md>
                     <mrow>u' = u + v, \quad v' = u - v</mrow>
                 </md>
@@ -1098,7 +1098,7 @@
                     <mrow>\frac{\partial \xi}{\partial u} \amp = \frac{1}{\sqrt{e}}\frac{\partial x}{\partial v},</mrow>
                     <mrow>\frac{\partial \xi}{\partial v} \amp = \frac{1}{\sqrt{e}}\frac{\partial x}{\partial u},</mrow>
                 </md>
-                mithin werden die Coefficienten <m>e'</m>, <m>f'</m>, <m>g'</m> des Längen<fn xml:id="voss-1895-corrected-7">The original prints <m>q'</m>, an apparent misprint.</fn>elementes dieser Fläche
+                mithin werden die Coefficienten <m>e'</m>, <m>f'</m>, <m>g'</m> des Längen<fn xml:id="voss-1895-corrected-7">The original prints <m>q'</m>, an apparent misprint for <m>g'</m>.</fn>elementes dieser Fläche
                 <md>
                     <mrow>e' = g' = 1, \qquad f' = \frac{f}{e},</mrow>
                 </md>
@@ -1199,7 +1199,7 @@
             <md>
                 <mrow>-F^2 = \varepsilon^2E'G' - (F + \varepsilon F')^2</mrow>
             </md>
-            folgt jetzt <m>F' = 0</m>. Mithin müssen die <m>E'</m> <m>G'</m> nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref> den Gleichungen<fn xml:id="voss-1895-corrected-8">The original prints <m>BE_1</m> in the second line, an apparent misprint.</fn>
+            folgt jetzt <m>F' = 0</m>. Mithin müssen die <m>E'</m> <m>G'</m> nach <xref ref="voss-1895-section-2" text="custom">§ 2</xref> den Gleichungen<fn xml:id="voss-1895-corrected-8">The original prints <m>BE_1</m> in the second line, an apparent misprint for <m>BE'</m>.</fn>
             <!-- Original: (2).  The second line prints "BE₁" (for BE'); kept as printed. -->
             <md>
                 <mrow>\amp -\frac{\partial G'}{\partial u} + B_1G' - CE' = 0,</mrow>
@@ -1246,7 +1246,7 @@
                 <mrow>\frac{C}{\beta^2} \amp = \frac{1}{\alpha^2}\left(\frac{2}{\beta}\frac{\partial \beta}{\partial u} - B_1\right),</mrow>
                 <mrow>\frac{A_1}{\alpha^2} \amp = \frac{1}{\beta^2}\left(\frac{2}{\alpha}\frac{\partial \alpha}{\partial v} - B\right)</mrow>
             </md>
-            und nach <xref ref="voss-1895-eq-s4-4" text="custom">(4)</xref><fn xml:id="voss-1895-corrected-9">The original prints <m>u</m> in the last fraction, an apparent misprint.</fn>
+            und nach <xref ref="voss-1895-eq-s4-4" text="custom">(4)</xref><fn xml:id="voss-1895-corrected-9">The original prints <m>u</m> in the last fraction, an apparent misprint for <m>n</m>.</fn>
             <md>
                 <mrow>\frac{\partial}{\partial u'} \amp = \frac{m}{\alpha}\frac{\partial}{\partial u} + \frac{m}{\beta}\frac{\partial}{\partial v},</mrow>
                 <mrow>\frac{\partial}{\partial v'} \amp = \frac{n}{\alpha}\frac{\partial}{\partial u} - \frac{n}{\beta}\frac{\partial}{\partial v},</mrow>
@@ -1259,7 +1259,7 @@
             </md>
         </p>
         <p>
-            Man erhält also durch Bildung der zweiten Differentialquotienten nach den <m>u'</m>, <m>v'</m><fn xml:id="voss-1895-corrected-10">The original prints <m>v_1</m> in the first bracket, an apparent misprint.</fn>
+            Man erhält also durch Bildung der zweiten Differentialquotienten nach den <m>u'</m>, <m>v'</m><fn xml:id="voss-1895-corrected-10">The original prints <m>v_1</m> in the first bracket, an apparent misprint for <m>v'</m>.</fn>
             <md>
                 <mrow>2\frac{\partial^2}{\partial u'\,\partial v'} \amp = \frac{\partial}{\partial u'}\left[\frac{n}{\alpha}(A + B_1) + \frac{\partial \log \frac{m}{\alpha}}{\partial v'} - \frac{2n}{\alpha\beta}\frac{\partial \beta}{\partial u} - \frac{n}{\beta}(B + C_1)\right.</mrow>
                 <mrow>\amp \qquad \left. + \frac{\partial \log \frac{m}{\beta}}{\partial v'} + \frac{2n}{\alpha\beta}\frac{\partial \alpha}{\partial v}\right]</mrow>

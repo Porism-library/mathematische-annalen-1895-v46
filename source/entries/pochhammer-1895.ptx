@@ -134,7 +134,7 @@
             <md>
                 <mrow xml:id="pochhammer-1895-eq-15" number="yes">F(\alpha; \varrho; x) = 1 + \frac{\alpha}{1\,.\,\varrho}\, x + \frac{\alpha(\alpha+1)}{1\,.\,2\,.\,\varrho(\varrho+1)}\, x^2 + \cdots \text{ inf.}</mrow>
             </md>
-            und eine analoge mit <m>x^{1-\varrho}</m> multiplicirte Reihe genügen. Für die nachstehenden Rechnungen kommt ausserdem noch eine dritte Differentialgleichung <m>2^{\text{ter}}</m> Ordnung in Betracht, welche dem Falle <m>n = 2</m>, <m>m = 0</m> der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> entspricht, nämlich die Gleichung<fn xml:id="pochhammer-1895-corrected-1">The original prints <m>a x^2</m> in the first denominator, an apparent misprint.</fn>
+            und eine analoge mit <m>x^{1-\varrho}</m> multiplicirte Reihe genügen. Für die nachstehenden Rechnungen kommt ausserdem noch eine dritte Differentialgleichung <m>2^{\text{ter}}</m> Ordnung in Betracht, welche dem Falle <m>n = 2</m>, <m>m = 0</m> der Gleichung <xref ref="pochhammer-1895-eq-1" text="custom">(1)</xref> entspricht, nämlich die Gleichung<fn xml:id="pochhammer-1895-corrected-1">The original prints <m>a x^2</m> in the first denominator, an apparent misprint for <m>d x^2</m>.</fn>
             <md>
                 <mrow xml:id="pochhammer-1895-eq-16" number="yes">x\frac{d^2 y}{d x^2} + \varrho\frac{dy}{dx} - y = 0.</mrow>
             </md>
@@ -153,7 +153,7 @@
                 <mrow>C_5 = e^{-\pi i\varrho}\, \mathfrak{E}(\beta-\varrho+1,\ \varrho-\alpha),</mrow>
                 <mrow>C_6 = e^{-\pi i(\alpha+\beta)}\, \mathfrak{E}(\beta-\alpha,\ 1-\beta),</mrow>
             </md>
-            so sind die Hauptlösungen von <xref ref="pochhammer-1895-eq-13" text="custom">(13)</xref> im allgemeinen Falle gleich den Ausdrücken (Band 35 dieser Annalen, pag. 517<ndash/>526):<fn xml:id="pochhammer-1895-corrected-2">The original prints a Latin <m>a</m> in the first parameter, an apparent misprint.</fn>
+            so sind die Hauptlösungen von <xref ref="pochhammer-1895-eq-13" text="custom">(13)</xref> im allgemeinen Falle gleich den Ausdrücken (Band 35 dieser Annalen, pag. 517<ndash/>526):<fn xml:id="pochhammer-1895-corrected-2">The original prints a Latin <m>a</m> in the first parameter, an apparent misprint for <m>\alpha</m>.</fn>
             <md>
                 <mrow xml:id="pochhammer-1895-eq-18" number="yes">\left\{\begin{aligned} \amp \barint_c^{(\mathfrak{A}, 1, \mathfrak{A}-, 1-)} \Phi\, du = C_1 F(\alpha, \beta; \varrho; x),\\ \amp \barint_c^{(x, 0, x-, 0-)} \Phi\, du = C_2 x^{1-\varrho} F(\alpha-\varrho+1, \beta-\varrho+1; 2-\varrho; x), \end{aligned}\right.</mrow>
             </md><fn xml:id="pochhammer-1895-corrected-3">The original prints no opening parenthesis in the upper limit, an apparent typo.</fn>
@@ -317,7 +317,7 @@
             <xref ref="pochhammer-1895-eq-28" text="custom">(28)</xref> für beliebige Werthe der Constanten <m>\alpha</m>, <m>\varrho</m>, <m>\sigma</m> dar. Auszunehmen sind nur die speciellen Werthe dieser Constanten, für welche die Grössen <m>\mathfrak{E}(\alpha-\varrho+1, 1-\alpha)</m>, <m>\mathfrak{E}(\alpha-\sigma+1, 1-\alpha)</m> verschwinden. In letzteren Fällen wird statt des Doppelumlaufs ein einfacher Umlauf um <m>x</m> oder 0, resp. die geradlinige Strecke von 0 bis <m>x</m> als Weg von <m>v</m> genommen.
         </p>
         <p>
-            Man lasse sodann in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> die Variable <m>v</m> einen geschlossenen Integrationsweg durchlaufen, der im unendlich entfernten Punkte der negativen reellen Axe beginnt und endigt und sowohl den Nullpunkt als auch den Punkt <m>x</m> umschliesst, und zwar möge dieser Weg aus einem (in beiden Richtungen durchlaufenen) Abschnitte der negativen reellen Axe und aus einem um den Nullpunkt beschriebenen Kreise, innerhalb dessen der Punkt <m>x</m> liegt, bestehen. Da mod. <m>v</m> hiernach stets grösser als mod. <m>x</m> ist, so kann die Potenz <m>(v-x)^{-\alpha}</m> in die convergente Reihe<fn xml:id="pochhammer-1895-corrected-4">The original prints <m>u^2</m> in the third term, an apparent misprint.</fn>
+            Man lasse sodann in <xref ref="pochhammer-1895-eq-31" text="custom">(31)</xref> die Variable <m>v</m> einen geschlossenen Integrationsweg durchlaufen, der im unendlich entfernten Punkte der negativen reellen Axe beginnt und endigt und sowohl den Nullpunkt als auch den Punkt <m>x</m> umschliesst, und zwar möge dieser Weg aus einem (in beiden Richtungen durchlaufenen) Abschnitte der negativen reellen Axe und aus einem um den Nullpunkt beschriebenen Kreise, innerhalb dessen der Punkt <m>x</m> liegt, bestehen. Da mod. <m>v</m> hiernach stets grösser als mod. <m>x</m> ist, so kann die Potenz <m>(v-x)^{-\alpha}</m> in die convergente Reihe<fn xml:id="pochhammer-1895-corrected-4">The original prints <m>u^2</m> in the third term, an apparent misprint for <m>x^2</m>.</fn>
             <md>
                 <mrow>v^{-\alpha}\Bigl(1 - \frac{x}{v}\Bigr)^{-\alpha} = v^{-\alpha}\Bigl\{1 + \frac{\alpha}{1}\, \frac{x}{v} + \frac{\alpha(\alpha+1)}{1\,.\,2}\, \frac{x^2}{v^2} + \cdots\Bigr\}</mrow>
             </md>
@@ -330,7 +330,7 @@
             <md>
                 <mrow>\mathfrak{G}_v = \barint_{-\infty}^{(0)} v^{-\sigma-v}\, V\, dv</mrow>
             </md>
-            bezeichnet wird. Man setze nun für <m>V</m> das in <xref ref="pochhammer-1895-eq-34" text="custom">(34)</xref> genannte Integral<fn xml:id="pochhammer-1895-corrected-6">The original prints no lower limit, an apparent typo.</fn>
+            bezeichnet wird. Man setze nun für <m>V</m> das in <xref ref="pochhammer-1895-eq-34" text="custom">(34)</xref> genannte Integral<fn xml:id="pochhammer-1895-corrected-6">The original prints no lower limit, an apparent typo: <m>0</m> is missing.</fn>
             <md>
                 <mrow>\int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>
             </md>
@@ -348,7 +348,7 @@
             <md>
                 <mrow>2^{2\varrho+2v-1} E\Bigl(\varrho - \frac{1}{2} + v,\ \sigma - \varrho + \frac{1}{2}\Bigr)\, \overline{\Gamma}(2-2\varrho-2v),</mrow>
             </md>
-            wofür, wegen der Reductionsformeln der Integrale <m>E</m> und <m>\overline{\Gamma}</m>,<fn xml:id="pochhammer-1895-corrected-7">The original prints <m>\frac{1}{1}</m> in the first argument of <m>E</m>, an apparent misprint.</fn>
+            wofür, wegen der Reductionsformeln der Integrale <m>E</m> und <m>\overline{\Gamma}</m>,<fn xml:id="pochhammer-1895-corrected-7">The original prints <m>\frac{1}{1}</m> in the first argument of <m>E</m>, an apparent misprint for <m>\frac{1}{2}</m>.</fn>
             <md>
                 <mrow>\frac{2^{2\varrho-1} E\bigl(\varrho - \frac{1}{2},\ \sigma - \varrho + \frac{1}{2}\bigr)\, \overline{\Gamma}(2-2\varrho)}{\varrho(\varrho+1)\ldots(\varrho+v-1)\ \sigma(\sigma+1)\ldots(\sigma+v-1)}</mrow>
             </md>
@@ -561,7 +561,7 @@
             </image>
         </figure>
         <p>
-            Endlich lässt sich auch die eindeutige particuläre Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-44" text="custom">(44)</xref><fn xml:id="pochhammer-1895-corrected-8">The original prints (43), an apparent typo. The differential equation is (44).</fn>
+            Endlich lässt sich auch die eindeutige particuläre Lösung der Differentialgleichung <xref ref="pochhammer-1895-eq-44" text="custom">(44)</xref><fn xml:id="pochhammer-1895-corrected-8">The original prints (43), an apparent typo for (44). The differential equation is (44).</fn>
             <md>
                 <mrow>F(\alpha, \beta; \varrho, \sigma; x)</mrow>
             </md>
@@ -583,7 +583,7 @@
             </md>
         </p>
         <p>
-            Man bilde, indem man in <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> an Stelle von <m>V_2</m> das Integral<fn xml:id="pochhammer-1895-corrected-9">The original prints <m>\sigma</m> in the second exponent, an apparent misprint. The double integral (53) has <m>u^{\beta-\varrho}</m>.</fn>
+            Man bilde, indem man in <xref ref="pochhammer-1895-eq-46" text="custom">(46)</xref> an Stelle von <m>V_2</m> das Integral<fn xml:id="pochhammer-1895-corrected-9">The original prints <m>\sigma</m> in the second exponent, an apparent misprint for <m>\varrho</m>. The double integral (53) has <m>u^{\beta-\varrho}</m>.</fn>
             <md>
                 <mrow>\barint_{\infty}^{(1)} (u-v)^{\sigma-\beta-1}\, u^{\beta-\varrho} (u-1)^{\varrho-\alpha-1}\, du</mrow>
             </md>

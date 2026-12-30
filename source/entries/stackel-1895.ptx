@@ -273,7 +273,7 @@
             <md>
                 <mrow>h = n - 1 + |a_0| + |a_1| + \cdots + |a_{n-1}| + |a_n|</mrow>
             </md>
-            zu. Das Product aller Functionen derselben Höhe <m>h</m> ist eine ganze ganzzahlige durch <m>x</m> theilbare Function von <m>x</m>, die mit <m>f_h(x)</m><fn xml:id="stackel-1895-corrected-1">The original prints <m>f_n</m>, an apparent misprint. The height is <m>h</m>.</fn> bezeichnet werde. Bildet man noch die Producte:
+            zu. Das Product aller Functionen derselben Höhe <m>h</m> ist eine ganze ganzzahlige durch <m>x</m> theilbare Function von <m>x</m>, die mit <m>f_h(x)</m><fn xml:id="stackel-1895-corrected-1">The original prints <m>f_n</m>, an apparent misprint for <m>f_h</m>. The height is <m>h</m>.</fn> bezeichnet werde. Bildet man noch die Producte:
             <md>
                 <mrow>g_h(x) = \prod_{\lambda=1}^{h} f_\lambda(x) \qquad (h = 1, 2, 3, \ldots, \infty),</mrow>
             </md>

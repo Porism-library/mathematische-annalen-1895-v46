@@ -121,7 +121,7 @@
             <md>
                 J = \begin{pmatrix} T_\alpha \\ T_{\omega(\alpha)} \end{pmatrix}, \quad C = \begin{pmatrix} T_\alpha \\ T_\beta^{-1} T_\alpha T_\beta \end{pmatrix} \qquad (\alpha = 0, 1, 2, \dots n-1).
             </md>
-            Man bilde <m>J^{-1} C J</m>. Zu diesem Zweck hat man, da <m>J</m> und <m>C</m> Substitutionen<fn xml:id="holder-1895-corrected-1">The original prints <m>T</m>, an apparent misprint.</fn> der Elemente <m>T_0, T_1, \dots, T_{n-1}</m> sind, nur die Substitution <m>J</m> in dem Ausdruck der Substitution <m>C</m> auszuführen. Die Substitution <m>J</m> setzt aber <m>T_{\omega(\alpha)}</m> an Stelle von <m>T_\alpha</m> und <m>T_{\omega(\beta)}</m> an Stelle von <m>T_\beta</m> und, da sie einen Isomorphismus von <m>\Gamma</m> in sich repräsentirt, auch <m>T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)}</m> an Stelle von <m>T_\beta^{-1} T_\alpha T_\beta</m>. Man erhält somit
+            Man bilde <m>J^{-1} C J</m>. Zu diesem Zweck hat man, da <m>J</m> und <m>C</m> Substitutionen<fn xml:id="holder-1895-corrected-1">The original prints <m>T</m>, an apparent misprint for <m>C</m>.</fn> der Elemente <m>T_0, T_1, \dots, T_{n-1}</m> sind, nur die Substitution <m>J</m> in dem Ausdruck der Substitution <m>C</m> auszuführen. Die Substitution <m>J</m> setzt aber <m>T_{\omega(\alpha)}</m> an Stelle von <m>T_\alpha</m> und <m>T_{\omega(\beta)}</m> an Stelle von <m>T_\beta</m> und, da sie einen Isomorphismus von <m>\Gamma</m> in sich repräsentirt, auch <m>T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)}</m> an Stelle von <m>T_\beta^{-1} T_\alpha T_\beta</m>. Man erhält somit
             <!-- page 326 (PDF 330) -->
             <md xml:id="holder-1895-eq-3" number="yes">
                 J^{-1} C J = \begin{pmatrix} T_{\omega(\alpha)} \\ T_{\omega(\beta)}^{-1} T_{\omega(\alpha)} T_{\omega(\beta)} \end{pmatrix}.
@@ -201,7 +201,7 @@
             <title>III</title>
             <statement>
                 <p>
-                    Wenn die ausgezeichnete Maximaluntergruppe <m>\Gamma</m> einer Gruppe <m>\Delta</m> keine ausgezeichnete Operation, ausser der identischen, besitzt, so spaltet sich die Gruppe <m>\Gamma</m> von<fn xml:id="holder-1895-corrected-2">The original prints <q>Cruppe</q>, an apparent typo.</fn> <m>\Delta</m> ab, oder es wird die Gruppe <m>\Delta</m> durch eine Gruppe von Isomorphismen von <m>\Gamma</m> exact repräsentirt. Unter diesen Isomorphismen kommen dann die cogredienten sämmtlich vor.
+                    Wenn die ausgezeichnete Maximaluntergruppe <m>\Gamma</m> einer Gruppe <m>\Delta</m> keine ausgezeichnete Operation, ausser der identischen, besitzt, so spaltet sich die Gruppe <m>\Gamma</m> von<fn xml:id="holder-1895-corrected-2">The original prints <q>Cruppe</q>, an apparent typo for <q>Gruppe</q>.</fn> <m>\Delta</m> ab, oder es wird die Gruppe <m>\Delta</m> durch eine Gruppe von Isomorphismen von <m>\Gamma</m> exact repräsentirt. Unter diesen Isomorphismen kommen dann die cogredienten sämmtlich vor.
                 </p>
             </statement>
         </theorem>
@@ -1151,7 +1151,7 @@
     <section xml:id="holder-1895-s19">
         <title>Umformung der definirenden Relationen</title>
         <p>
-            Wir setzen jetzt<fn xml:id="holder-1895-corrected-3">The original prints <q>jezt</q>, an apparent typo.</fn>
+            Wir setzen jetzt<fn xml:id="holder-1895-corrected-3">The original prints <q>jezt</q>, an apparent typo for <q>jetzt</q>.</fn>
             <md>
                 S' = S\Theta^r, \qquad T' = T\Theta^s.
             </md>
@@ -2112,7 +2112,7 @@
             setzen lassen. Zweitens ergiebt sich, dass die Gruppe <xref ref="holder-1895-eq-49"/> keine Untergruppe besitzt, die von der aus <m>S</m>, <m>T</m>, <m>\Theta</m> erzeugten Untergruppe verschieden und mit dieser holoedrisch isomorph wäre und zugleich die Operation <m>\Theta</m> enthielte. Ganz genau dasselbe gilt auch von der Gruppe <xref ref="holder-1895-eq-50"/>.
         </p>
         <p>
-            Um nun die Verschiedenheit der Gruppen <xref ref="holder-1895-eq-49"/> und <xref ref="holder-1895-eq-50"/> zu zeigen, wollen wir <xref ref="holder-1895-eq-50"/> in die Form<fn xml:id="holder-1895-corrected-4">The original prints <m>U'T'U'</m> in the third equation, an apparent misprint.</fn>
+            Um nun die Verschiedenheit der Gruppen <xref ref="holder-1895-eq-49"/> und <xref ref="holder-1895-eq-50"/> zu zeigen, wollen wir <xref ref="holder-1895-eq-50"/> in die Form<fn xml:id="holder-1895-corrected-4">The original prints <m>U'T'U'</m> in the third equation, an apparent misprint for <m>U'^{-1}T'U'</m>.</fn>
             <md>
                 <mrow xml:id="holder-1895-eq-50a">U'^2 = \Theta', \quad U'^{-1}S'U' = S'T'S'^2T'S'^4\Theta', \quad U'^{-1}T'U' = T'\Theta', \tag{50a}</mrow>
                 <mrow>S'^5 = 1, \quad T'^2 = \Theta', \quad (S'T')^3 = 1, \quad \Theta'^2 = 1</mrow>
@@ -2920,7 +2920,7 @@
             <md>
                 A_\alpha \Theta^\beta \qquad \begin{pmatrix} \alpha = 1, 2, \dots 60 \\ \beta = 0, 1, \dots p-1 \end{pmatrix}
             </md>
-            einmal enthalten. Man kann jetzt die Operationen <m>U_1, U_2, \dots U_r</m> so aus der Gruppe <m>\Delta</m> auswählen, dass in der Formel<fn xml:id="holder-1895-corrected-5">The original prints <m>1, 2</m> in the last line, an apparent misprint.</fn>
+            einmal enthalten. Man kann jetzt die Operationen <m>U_1, U_2, \dots U_r</m> so aus der Gruppe <m>\Delta</m> auswählen, dass in der Formel<fn xml:id="holder-1895-corrected-5">The original prints <m>1, 2</m> in the last line, an apparent misprint for <m>0, 1</m>.</fn>
             <md xml:id="holder-1895-eq-82" number="yes">
                 U_\varrho A_\alpha \Theta^\beta \qquad \begin{pmatrix} \varrho = 1, 2, \dots r \\ \alpha = 1, 2, \dots 60 \\ \beta = 0, 1, \dots p-1 \end{pmatrix}
             </md>
@@ -3444,7 +3444,7 @@
                     </p>
                 </li>
                 <li>
-                    <p><fn xml:id="holder-1895-corrected-6">The original prints the exponent 3 in the last power, an apparent typo. System (69) has <m>(S^4 T)^4 = \Theta</m>.</fn>
+                    <p><fn xml:id="holder-1895-corrected-6">The original prints the exponent 3 in the last power, an apparent typo for 4. System (69) has <m>(S^4 T)^4 = \Theta</m>.</fn>
                         <md>
                             <mrow>U^2 = \Theta, \quad U^{-1}SU = S^{-1}, \quad U^{-1}TU = T\Theta,</mrow>
                             <mrow>S^7 = 1, \quad T^2 = \Theta, \quad (S^6 T)^3 = 1, \quad (S^4 T)^4 = \Theta, \quad \Theta^2 = 1;</mrow>

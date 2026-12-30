@@ -71,7 +71,7 @@
         <md>
             <mrow xml:id="netto-1895-eq-5">\begin{aligned} f_1(x; x') \amp = \varphi_1(x)\,\psi(x') - \varphi_1(x')\,\psi(x),\\ f_2(x; x') \amp = \varphi_2(x)\,\psi(x') - \varphi_2(x')\,\psi(x) \end{aligned} \tag{5}</mrow>
         </md>
-        nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden<fn xml:id="netto-1895-corrected-1">The original prints <m>f_3</m> in the second line, last term, an apparent misprint.</fn>
+        nach dem <em>Euklid</em>'schen Verfahren den grössten gemeinsamen Theiler in <m>x</m>. Hier bedeutet <m>x'</m> einen willkürlichen Werth. Wir bilden<fn xml:id="netto-1895-corrected-1">The original prints <m>f_3</m> in the second line, last term, an apparent misprint for <m>f_4</m>.</fn>
         <md>
             <mrow xml:id="netto-1895-eq-E1">\begin{aligned} f_1 \amp = f_2 Q_2 + f_3,\\ f_2 \amp = f_3 Q_3 + f_4,\\ \amp \cdots\cdots\cdots\\ f_{r-1} \amp = f_r Q_r \qquad \bigl(f_{r+1}(x, x') \equiv 0\bigr). \end{aligned} \tag{$E_1$}</mrow>
         </md>
@@ -229,11 +229,11 @@
         <md>
             K_\alpha(x; \gamma_1, \gamma_2), \quad \varphi_{\alpha+1}(x; \gamma_1, \gamma_2) \qquad (\alpha = 2, 3, 4, \ldots)
         </md>
-        gehen durch die Substitutionen <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in die Functionen<fn xml:id="netto-1895-corrected-2">The original prints <m>f^{\alpha+1}</m>, an apparent misprint.</fn>
+        gehen durch die Substitutionen <xref ref="netto-1895-eq-14" text="custom">(14)</xref> in die Functionen<fn xml:id="netto-1895-corrected-2">The original prints <m>f^{\alpha+1}</m>, an apparent misprint for <m>f_{\alpha+1}</m>.</fn>
         <md>
             Q_\alpha(x, x'), \qquad \frac{f_{\alpha+1}(x, x')}{\psi(x')}
         </md>
-        über. Insbesondere wird<fn xml:id="netto-1895-corrected-3">The original prints <m>\varphi(x)</m> both times in both denominators, an apparent misprint. Equation (14) has <m>\psi(x')</m>.</fn>
+        über. Insbesondere wird<fn xml:id="netto-1895-corrected-3">The original prints <m>\varphi(x)</m> both times in both denominators, an apparent misprint for <m>\psi(x')</m>. Equation (14) has <m>\psi(x')</m>.</fn>
         <md>
             <mrow xml:id="netto-1895-eq-15">\varphi_{r+1}\left(x; \frac{\varphi_1(x')}{\psi(x')}, \frac{\varphi_2(x')}{\psi(x')}\right) = \frac{f_{r+1}(x, x')}{\psi(x')} = 0 \tag{15}</mrow>
         </md>

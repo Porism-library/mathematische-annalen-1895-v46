@@ -105,7 +105,7 @@
             The symbolic notation mentioned above, employed by Cayley in
             his memoir, Cayley terms the <q>notation of matrices</q>. The notation
             <!-- page 563 (PDF 567) -->
-            employed by Frobenius is substantially identical<fn xml:id="taber-1895-corrected-1">The original prints <q>substancially</q>, an apparent typo.</fn> with the notation of
+            employed by Frobenius is substantially identical<fn xml:id="taber-1895-corrected-1">The original prints <q>substancially</q>, an apparent typo for <q>substantially</q>.</fn> with the notation of
             matrices. This notation will be employed in what follows.
         </p>
 
@@ -135,7 +135,7 @@
             <md>
                 \varphi(\psi \chi) = (\varphi \psi) \chi,
             </md>
-            and<fn xml:id="taber-1895-corrected-2">The original prints <m>(\varphi \psi)</m> in the last term, an apparent misprint.</fn>
+            and<fn xml:id="taber-1895-corrected-2">The original prints <m>(\varphi \psi)</m> in the last term, an apparent misprint for <m>(\varphi \chi)</m>.</fn>
             <md>
                 <mrow>\varphi(\psi + \chi) = (\varphi \psi) + (\varphi \chi),</mrow>
                 <mrow>(\varphi + \psi) \chi = (\varphi \chi) + (\psi \chi).</mrow>
@@ -180,7 +180,7 @@
             </md>
             <!-- The subscript of the second term is damaged in the print ("r's"); read rs. -->
             And following Cayley this substitution will be denoted simply by <m>g</m>.
-            In particular, the substitution<fn xml:id="taber-1895-corrected-3">The original prints <q>substition</q>, an apparent typo.</fn> whose coefficients are all zero (the
+            In particular, the substitution<fn xml:id="taber-1895-corrected-3">The original prints <q>substition</q>, an apparent typo for <q>substitution</q>.</fn> whose coefficients are all zero (the
             substitution or <em>matrix zero</em>) will be denoted simply by 0.
         </p>
 
@@ -195,7 +195,7 @@
             Every linear substitution whose determinant does not vanish has an
             <m>m^{\text{th}}</m> root for any index <m>m</m>. A formula for the <m>m^{\text{th}}</m> root of the linear
             substitution <m>\varphi</m> as a polynomial in <m>\varphi</m> was given by Sylvester in the
-            <pubtitle>Comptes Rendus</pubtitle><fn xml:id="taber-1895-corrected-4">The original prints <q>Contes</q>, an apparent typo.</fn>, vol. 94, pp. 55, 396. This formula Sylvester afterwards
+            <pubtitle>Comptes Rendus</pubtitle><fn xml:id="taber-1895-corrected-4">The original prints <q>Contes</q>, an apparent typo for <q>Comptes</q>.</fn>, vol. 94, pp. 55, 396. This formula Sylvester afterwards
             extended to any function of <m>\varphi</m> expressable as a polynomial in
             <m>\varphi</m><!-- Original: footnote *) --><fn xml:id="taber-1895-fn-6"><pubtitle>Johns Hopkins University Circulars</pubtitle>, 1884, p. 34.</fn>;
             and <m>\varphi^m</m> for any scalar <m>m</m> can be defined in accordance with this formula.
@@ -214,7 +214,7 @@
             </md>
             <!-- "\breve{g} = g": the second g is faint in the print. -->
             In particular if <m>g</m> is a scalar, <m>\breve{g} = g</m>. Finally, if <m>f(\varphi)</m> denotes any
-            polynomial in powers of <m>\varphi</m>, the transverse<fn xml:id="taber-1895-corrected-5">The original prints <q>tranverse</q>, an apparent typo.</fn> of <m>f(\varphi)</m> is <m>f(\breve{\varphi})</m>.
+            polynomial in powers of <m>\varphi</m>, the transverse<fn xml:id="taber-1895-corrected-5">The original prints <q>tranverse</q>, an apparent typo for <q>transverse</q>.</fn> of <m>f(\varphi)</m> is <m>f(\breve{\varphi})</m>.
         </p>
 
         <p>
@@ -309,7 +309,7 @@
             <!-- The footnote mark "**)" is printed at the end of this display; the note is hung on the words that follow it. -->
             <!-- Original: footnote **) --><fn xml:id="taber-1895-fn-8"><pubtitle>Philosophical Transactions</pubtitle>, 1858, p. 41.</fn>
             Since <m>\Omega</m> is skew symmetric, the matrix of the new form is also skew
-            symmetric, and this form<fn xml:id="taber-1895-corrected-6">The original prints <q>symmetris</q>, an apparent typo.</fn> is therefore alternate.
+            symmetric, and this form<fn xml:id="taber-1895-corrected-6">The original prints <q>symmetris</q>, an apparent typo for <q>symmetric</q>.</fn> is therefore alternate.
         </p>
 
         <!-- page 566 (PDF 570) -->
@@ -496,7 +496,7 @@
             <md>
                 (\varphi + 1)^p \Phi_0 = 0, \quad (\varphi - g_r)^{p_r} \Phi_r = 0 \quad (r = 1, 2, \ldots i).
             </md>
-            Finally, if <m>f(z)</m> denotes any rational integral function of <m>z</m>,<fn xml:id="taber-1895-corrected-7">The original prints <m>g^r</m> in the last line, an apparent misprint.</fn>
+            Finally, if <m>f(z)</m> denotes any rational integral function of <m>z</m>,<fn xml:id="taber-1895-corrected-7">The original prints <m>g^r</m> in the last line, an apparent misprint for <m>g_r</m>.</fn>
             <!-- "(\varphi - g^r)^{p_r - 1}" in the last line, with r raised, as printed (zoomed). -->
             <md>
                 <mrow>f(\varphi^{-1}) = \Big[f(z^{-1}) + (\varphi + 1) \frac{d}{dz} f(z^{-1}) + \frac{(\varphi + 1)^2}{2} \frac{d^2}{dz^2} f(z^{-1})</mrow>
@@ -580,7 +580,7 @@
             and since the coefficients of the powers of <m>g</m> in <m>F_0(g)</m> are rational
             symmetric functions of the roots of the equation <m>H(g) = 0</m>, these
             coefficients can be expressed rationally in terms of the coefficients
-            of <m>\varphi</m>. Consequently the coefficients of the linear substitution<fn xml:id="taber-1895-corrected-8">The original prints <q>subtitution</q>, an apparent typo.</fn> <m>F_0(\varphi)</m> are
+            of <m>\varphi</m>. Consequently the coefficients of the linear substitution<fn xml:id="taber-1895-corrected-8">The original prints <q>subtitution</q>, an apparent typo for <q>substitution</q>.</fn> <m>F_0(\varphi)</m> are
             rational functions of the coefficients of <m>\varphi</m>.
         </p>
 
@@ -731,7 +731,7 @@
             <md>
                 (\Omega + \Upsilon_1)^{-1} (\Omega - \Upsilon_1),
             </md>
-            since<fn xml:id="taber-1895-corrected-9">The original prints <m>\Phi</m> in the first line, an apparent misprint.</fn>
+            since<fn xml:id="taber-1895-corrected-9">The original prints <m>\Phi</m> in the first line, an apparent misprint for <m>\Omega</m>.</fn>
             <md>
                 <mrow>\Omega^{-1} (\Omega + 1)^{-1} (\Omega - 1) = (\Omega^2 + \Omega)^{-1} (\Omega - 1)</mrow>
                 <mrow>= (\Omega - 1)^{-1} (\Omega - 1)</mrow>
@@ -821,14 +821,14 @@
                 g_1', g_2', \ldots g_{N'}' \qquad (N' = 2n - p').
             </md>
             <!-- page 573 (PDF 577) -->
-            Further, let<fn xml:id="taber-1895-corrected-11">The original prints <m>p</m> in the first exponent, an apparent misprint.</fn>
+            Further, let<fn xml:id="taber-1895-corrected-11">The original prints <m>p</m> in the first exponent, an apparent misprint for <m>{p'}</m>.</fn>
             <md>
                 F(z) = \frac{\left[(z + 1)^{p'} - (g_1' + 1)^{p'}\right] \left[(z + 1)^{p'} - (g_2' + 1)^{p'}\right] \cdots \left[(z + 1)^{p'} - (g_{N'}' + 1)^{p'}\right]}{(-1)^{N'} (g_1' + 1)^{p'} (g_2' + 1)^{p'} \cdots (g_{N'}' + 1)^{p'}}.
             </md>
         </p>
 
         <p>
-            Then as shown in the last section, if<fn xml:id="taber-1895-corrected-12">The original prints no exponent in the second line, an apparent typo.</fn>
+            Then as shown in the last section, if<fn xml:id="taber-1895-corrected-12">The original prints no exponent in the second line, an apparent typo: <m>-1</m> is missing.</fn>
             <md>
                 <mrow>\Upsilon_0' = [(\Omega + 1) - 2 F(\psi)] [(\Omega + 1) - 2 \Omega F(\psi)]^{-1},</mrow>
                 <mrow>\Upsilon_1' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)]^{-1},</mrow>
@@ -837,7 +837,7 @@
             <md>
                 \Omega^{-1} \varphi = \psi = \Omega^{-1} (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
-            Therefore<fn xml:id="taber-1895-corrected-13">The original prints no exponent in the third factor, an apparent typo.</fn>
+            Therefore<fn xml:id="taber-1895-corrected-13">The original prints no exponent in the third factor, an apparent typo: <m>-1</m> is missing.</fn>
             <md>
                 \varphi = (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
@@ -892,7 +892,7 @@
                     <md>
                         |\varphi - g \Omega| = 0,
                     </md>
-                    and if the roots of the equation, other<fn xml:id="taber-1895-corrected-14">The original prints <q>root</q>, an apparent typo.</fn> than <m>-1</m>, are<fn xml:id="taber-1895-corrected-15">The original prints <m>g_N'</m> in the last root, an apparent misprint.</fn>
+                    and if the roots of the equation, other<fn xml:id="taber-1895-corrected-14">The original prints <q>root</q>, an apparent typo for <q>roots</q>.</fn> than <m>-1</m>, are<fn xml:id="taber-1895-corrected-15">The original prints <m>g_N'</m> in the last root, an apparent misprint for <m>g_{N'}'</m>.</fn>
                     <md>
                         g_1', g_2', \ldots g_{N'}', \qquad (N' = 2n - p')
                     </md>
@@ -1329,7 +1329,7 @@
             <md>
                 \psi = \varphi_0 e^{\frac{1}{2m+1} \Theta \Omega},
             </md>
-            we then have<fn xml:id="taber-1895-corrected-17">The original prints <m>\psi^m</m>, an apparent misprint.</fn>
+            we then have<fn xml:id="taber-1895-corrected-17">The original prints <m>\psi^m</m>, an apparent misprint for <m>\psi^{2m+1}</m>.</fn>
             <!-- "= \psi^m" on the last line as printed (zoomed). -->
             <md>
                 <mrow>\varphi = \varphi_0 \varphi_1</mrow>
@@ -1429,7 +1429,7 @@
             <md>
                 (\Omega \between x_1, x_2, \ldots x_{2n} \between y_1, y_2, \ldots y_{2n}),
             </md>
-            then, as shown in the preceding<fn xml:id="taber-1895-corrected-19">The original prints <q>preceeding</q>, an apparent typo.</fn> section, a linear substitution <m>\psi</m>
+            then, as shown in the preceding<fn xml:id="taber-1895-corrected-19">The original prints <q>preceeding</q>, an apparent typo for <q>preceding</q>.</fn> section, a linear substitution <m>\psi</m>
             belonging to the group can be found such that
             <md>
                 \varphi = \psi^2.
@@ -1447,7 +1447,7 @@
             <md>
                 \psi = \Omega \psi^{-1} \Omega^{-1};
             </md>
-            that is, <m>\breve{\psi}</m> and <m>\psi^{-1}</m><fn xml:id="taber-1895-corrected-20">The original prints <q>und</q>, an apparent typo.</fn> are
+            that is, <m>\breve{\psi}</m> and <m>\psi^{-1}</m><fn xml:id="taber-1895-corrected-20">The original prints <q>und</q>, an apparent typo for <q>and</q>.</fn> are
             equivalent<!-- Original: footnote *) --><fn xml:id="taber-1895-fn-18">Two substitutions <m>\varphi</m> and <m>\psi</m> are equivalent if we can find a substitution <m>\chi</m>
             of non-zero determinant such that
             <!-- Original: a display. -->
@@ -1498,7 +1498,7 @@
                 \psi + \sqrt{-1} = \sqrt{-1} \psi (\psi^{-1} - \sqrt{-1})
             </md>
             is <m>m</m>. Whence it follows from the corollary of the law of
-            nullity<!-- Original: footnote ***) --><fn xml:id="taber-1895-fn-20">See <pubtitle>Johns Hopkins University Circulars</pubtitle>, vol 3, p. 10.</fn><fn xml:id="taber-1895-corrected-22">The original prints <q>Circularo</q>, an apparent typo.</fn>
+            nullity<!-- Original: footnote ***) --><fn xml:id="taber-1895-fn-20">See <pubtitle>Johns Hopkins University Circulars</pubtitle>, vol 3, p. 10.</fn><fn xml:id="taber-1895-corrected-22">The original prints <q>Circularo</q>, an apparent typo for <q>Circulars</q>.</fn>
             that the nullity of
             <md>
                 \varphi + 1 = (\psi - \sqrt{-1}) (\psi + \sqrt{-1})

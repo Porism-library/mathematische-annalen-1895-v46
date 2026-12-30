@@ -53,7 +53,7 @@
     <section xml:id="voss-1895-2-s1">
         <title/>
         <p>
-            Durch den Punkt <m>P</m> sei auf der Fläche eine beliebige (analytische) Curve gezogen, auf der ein weiterer Punkt <m>Q</m> heisse. Alsdann verstehe ich unter der <em>Entfernung <m>PQ</m> die Länge der Sehne <m>PQ</m></em> und ebenso unter <m>\Theta</m> <em>den Winkel <m>QPR</m> des geradlinigen Dreiecks <m>QPR</m></em>, welches von den auf zwei solchen Curven gelegenen Punkten <m>Q</m> und <m>R</m> mit <m>P</m> gebildet wird. Zuwachse, welche sich auf Punkte der ersten Curve beziehen, sollen durch <m>d</m>; solche, welche der zweiten angehören, durch <m>\delta</m> bezeichnet werden. Im Folgenden wird es sich um eine Entwickelung der Grössen <m>PQ</m> und <m>\cos\Theta</m> nach den unabhängigen Variabeln <m>u</m> und <m>v</m> handeln, auf welche die Fläche bezogen ist. Dabei haben dann die Fundamentalgrössen <m>e</m>, <m>f</m>, <m>g</m>; <m>E</m>, <m>F</m>, <m>G</m> erster und zweiter Ordnung in Betracht zu kommen, sowie die folgende Gruppe von Formeln, in denen die beigefügten Indices <m>u</m>, <m>uu</m>, <m>v \ldots</m> Differentialquotienten nach den betreffenden Variabeln anzeigen und das Summationszeichen sich auf die Vereinigung der drei gleichartigen Ausdrücke für <m>x</m>, <m>y</m> und <m>z</m> bezieht:<fn xml:id="voss-1895-2-corrected-1">The original prints <m>=</m> in the last sign of the first line, an apparent misprint.</fn>
+            Durch den Punkt <m>P</m> sei auf der Fläche eine beliebige (analytische) Curve gezogen, auf der ein weiterer Punkt <m>Q</m> heisse. Alsdann verstehe ich unter der <em>Entfernung <m>PQ</m> die Länge der Sehne <m>PQ</m></em> und ebenso unter <m>\Theta</m> <em>den Winkel <m>QPR</m> des geradlinigen Dreiecks <m>QPR</m></em>, welches von den auf zwei solchen Curven gelegenen Punkten <m>Q</m> und <m>R</m> mit <m>P</m> gebildet wird. Zuwachse, welche sich auf Punkte der ersten Curve beziehen, sollen durch <m>d</m>; solche, welche der zweiten angehören, durch <m>\delta</m> bezeichnet werden. Im Folgenden wird es sich um eine Entwickelung der Grössen <m>PQ</m> und <m>\cos\Theta</m> nach den unabhängigen Variabeln <m>u</m> und <m>v</m> handeln, auf welche die Fläche bezogen ist. Dabei haben dann die Fundamentalgrössen <m>e</m>, <m>f</m>, <m>g</m>; <m>E</m>, <m>F</m>, <m>G</m> erster und zweiter Ordnung in Betracht zu kommen, sowie die folgende Gruppe von Formeln, in denen die beigefügten Indices <m>u</m>, <m>uu</m>, <m>v \ldots</m> Differentialquotienten nach den betreffenden Variabeln anzeigen und das Summationszeichen sich auf die Vereinigung der drei gleichartigen Ausdrücke für <m>x</m>, <m>y</m> und <m>z</m> bezieht:<fn xml:id="voss-1895-2-corrected-1">The original prints <m>=</m> in the last sign of the first line, an apparent misprint for <m>-</m>.</fn>
             <!-- The label (1) is printed beside the fourth line of the group. -->
             <md>
                 <mrow>\sum x_u^2 = e, \quad \sum x_u x_v = f, \quad \sum x_v^2 = g,</mrow>
@@ -78,7 +78,7 @@
             zu nehmen ist.
         </p>
         <p>
-            Man erhält dann <em>inclusive der Grössen dritter Ordnung</em> aus <xref ref="voss-1895-2-s1-eq-1" text="custom">(1)</xref> die Formel<fn xml:id="voss-1895-2-corrected-2">The original prints <m>\delta u</m> in the first product, an apparent misprint.</fn><fn xml:id="voss-1895-2-corrected-3">The original prints no opening parenthesis, an apparent typo.</fn>
+            Man erhält dann <em>inclusive der Grössen dritter Ordnung</em> aus <xref ref="voss-1895-2-s1-eq-1" text="custom">(1)</xref> die Formel<fn xml:id="voss-1895-2-corrected-2">The original prints <m>\delta u</m> in the first product, an apparent misprint for <m>\delta v</m>.</fn><fn xml:id="voss-1895-2-corrected-3">The original prints no opening parenthesis, an apparent typo.</fn>
             <md>
                 <mrow xml:id="voss-1895-2-s1-eq-2">dx\,\delta x + dy\,\delta y + dz\,\delta z \amp = e\,du\,\delta u + f(du\,\delta v + dv\,\delta u) + g\,dv\,\delta v \tag{2}</mrow>
                 <mrow>\amp \quad + \frac{1}{4}[du\,\delta u\,(de + \delta e) + (dv\,\delta u + du\,\delta v)(df + \delta f)</mrow>
@@ -110,7 +110,7 @@
             <md>
                 PQ = ds\left[1 + \frac{1}{4}\,\frac{A}{ds^2} + \frac{1}{2}\,\frac{B}{ds^2} \cdots\right]
             </md>
-            und<fn xml:id="voss-1895-2-corrected-4">The original prints <m>ds^2</m> in the last denominator, an apparent misprint. The other fraction with a sans-serif letter has <m>\delta s^2</m>.</fn>
+            und<fn xml:id="voss-1895-2-corrected-4">The original prints <m>ds^2</m> in the last denominator, an apparent misprint for <m>\delta s^2</m>. The other fraction with a sans-serif letter has <m>\delta s^2</m>.</fn>
             <md>
                 \frac{PQ}{PR} = \frac{ds}{\delta s}\Bigl[1 + \frac{1}{4}\Bigl(\frac{A}{ds^2} - \frac{\mathsf{A}}{\delta s^2}\Bigr) + \frac{1}{2}\Bigl(\frac{B}{ds^2} - \frac{\mathsf{B}}{\delta s^2}\Bigr) + \cdots.
             </md>
@@ -181,7 +181,7 @@
                 <mrow xml:id="voss-1895-2-s2-eq-1">\sqrt{eg - f^2}\;\frac{ds^3}{R} - (eg - f^2)(du\,d^2v - dv\,d^2u) \tag{1}</mrow>
                 <mrow>= \begin{vmatrix} e\,du + f\,dv \amp du^2 \sum x_u x_{uu} + 2du\,dv \sum x_u x_{uv} + dv^2 \sum x_u x_{vv} \\ f\,du + g\,dv \amp du^2 \sum x_v x_{uu} + 2du\,dv \sum x_v x_{uv} + dv^2 \sum x_v x_{vv} \end{vmatrix}</mrow>
             </md>
-            mit der Determinante <m>(du\,\delta v - dv\,\delta u)</m>. Alsdann entsteht, wenn die linke Seite von <xref ref="voss-1895-2-s2-eq-1" text="custom">(1)</xref> durch <m>C</m> bezeichnet wird, die Formel<fn xml:id="voss-1895-2-corrected-5">The original prints a round bracket in the end of the line, an apparent typo.</fn>
+            mit der Determinante <m>(du\,\delta v - dv\,\delta u)</m>. Alsdann entsteht, wenn die linke Seite von <xref ref="voss-1895-2-s2-eq-1" text="custom">(1)</xref> durch <m>C</m> bezeichnet wird, die Formel<fn xml:id="voss-1895-2-corrected-5">The original prints a round bracket in the end of the line, an apparent typo for a square bracket.</fn>
             <md>
                 <mrow>C(du\,\delta v - dv\,\delta u) \amp = \frac{ds^2}{2}[du\,\delta u\,de + df(du\,\delta v + dv\,\delta u) + dv\,\delta v\,dg]</mrow>
                 <mrow>\amp \quad - \frac{ds\,\delta s}{2}\cos\Theta_0 [du^2 de + 2du\,dv\,df + dv^2 dg]</mrow>
@@ -191,7 +191,7 @@
         <p>
             Verwendet man diese, so wie die analoge Formel für <m>\Gamma</m>, welche zu der geodätischen Krümmung <m>\frac{1}{\Pi}</m> nach der Richtung <m>\delta</m> gehört, zur
             <!-- page 139 (PDF 143) -->
-            Vereinfachung des in <xref ref="voss-1895-2-s1" text="custom">§ 1</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> gegebenen Ausdruckes für <m>dx\,\delta x + dy\,\delta y + dz\,\delta z</m>, so ergiebt sich, wenn man noch berücksichtigt, dass<fn xml:id="voss-1895-2-corrected-6">The original prints <m>q</m> in the last term, an apparent misprint.</fn>
+            Vereinfachung des in <xref ref="voss-1895-2-s1" text="custom">§ 1</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> gegebenen Ausdruckes für <m>dx\,\delta x + dy\,\delta y + dz\,\delta z</m>, so ergiebt sich, wenn man noch berücksichtigt, dass<fn xml:id="voss-1895-2-corrected-6">The original prints <m>q</m> in the last term, an apparent misprint for <m>g</m>.</fn>
             <md>
                 <mrow>\amp (eg - f^2)(du\,d^2v - dv\,d^2u)(du\,\delta v - dv\,\delta u)</mrow>
                 <mrow>\amp = ds^2 \bigl(e\,\delta u\,d^2u + f(\delta u\,d^2v + \delta v\,d^2u) + g\,\delta v\,d^2v\bigr)</mrow>
@@ -236,7 +236,7 @@
             <em>Dieselbe drückt die unendlich kleine Differenz dieser Winkel, welche beide in erster Annäherung durch <m>\Theta_0</m> gemessen werden, durch die geodätischen Contingenzwinkel ihrer Schenkel aus.</em>
         </p>
         <p>
-            Hierbei ist freilich zunächst vorauszusetzen, dass <m>\Theta_0</m> ein von 0 oder <m>\pi</m> verschiedener Winkel ist. Denn, wenn z. B. die Incremente <m>du</m>, <m>dv</m>, <m>d^2u</m>, <m>d^2v</m>; <m>\delta u</m>, <m>\delta v</m>, <m>\delta^2u</m>, <m>\delta^2v</m> ein und derselben analytischen Curve durch den Punkt <m>P</m> angehören, also<fn xml:id="voss-1895-2-corrected-7">The original prints <m>dv</m> in the second equation, an apparent misprint.</fn>
+            Hierbei ist freilich zunächst vorauszusetzen, dass <m>\Theta_0</m> ein von 0 oder <m>\pi</m> verschiedener Winkel ist. Denn, wenn z. B. die Incremente <m>du</m>, <m>dv</m>, <m>d^2u</m>, <m>d^2v</m>; <m>\delta u</m>, <m>\delta v</m>, <m>\delta^2u</m>, <m>\delta^2v</m> ein und derselben analytischen Curve durch den Punkt <m>P</m> angehören, also<fn xml:id="voss-1895-2-corrected-7">The original prints <m>dv</m> in the second equation, an apparent misprint for <m>d^2v</m>.</fn>
             <md>
                 <mrow>du = -\delta u, \quad dv = -\delta v,</mrow>
                 <mrow>d^2u = \delta^2u, \quad d^2v = \delta^2v</mrow>
@@ -322,7 +322,7 @@
             unter <m>\varrho</m> und <m>\varrho'</m> auch die totalen Krümmungen der correspondirenden Curven verstehen kann. <em>Die Differenz correspondirender Entfernungen ist hier also immer eine Grösse dritter Ordnung. Nur für die Richtungspaare der charakteristischen Curven der beiden isometrischen Flächen,</em> deren Realität in der <xref ref="voss-1895" text="custom">vorhergehenden Note über isometrische Flächen</xref> genau untersucht ist, <em>erhöht sich diese Ordnung auf die vierte.</em>
         </p>
         <p>
-            Ich entwickele endlich noch die Formel, welche der des <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> entspricht. Da auch <m>EG - F^2</m> nur von den ersten und zweiten Differentialquotienten der <m>e</m>, <m>f</m>, <m>g</m> abhängt, so ergiebt sich, falls wieder alle Glieder fortgelassen werden, die nicht von Einfluss sind, bis inclusive der Grössen <em>vierter</em> Ordnung:<fn xml:id="voss-1895-2-corrected-8">The original prints <m>q</m> in the end of the first line, an apparent misprint.</fn>
+            Ich entwickele endlich noch die Formel, welche der des <xref ref="voss-1895-2-s1" text="custom">§ I</xref>, <xref ref="voss-1895-2-s1-eq-2" text="custom">(2)</xref> entspricht. Da auch <m>EG - F^2</m> nur von den ersten und zweiten Differentialquotienten der <m>e</m>, <m>f</m>, <m>g</m> abhängt, so ergiebt sich, falls wieder alle Glieder fortgelassen werden, die nicht von Einfluss sind, bis inclusive der Grössen <em>vierter</em> Ordnung:<fn xml:id="voss-1895-2-corrected-8">The original prints <m>q</m> in the end of the first line, an apparent misprint for <m>g</m>.</fn>
             <md>
                 <mrow>dx\,\delta x + dy\,\delta y + dz\,\delta z \amp = e\,du\,\delta u + f(du\,\delta v + dv\,\delta u) + g\,dv\,\delta v</mrow>
                 <mrow>\amp \quad + \frac{1}{4}[E\,du^2 + 2F\,du\,dv + G\,dv^2]\,[E\,\delta u^2 + 2F\,\delta u\,\delta v</mrow>
