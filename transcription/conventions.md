@@ -12,11 +12,12 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **a / α**: Italic a has a closed bowl and a short upright stem with a tail. α is a rounded open loop that crosses into a short tail at the right, with no stem; it is slightly wider and lower. Write: `a, \alpha`. (see PDF 447)
 - **o / σ, p / ϱ**: σ is a round o with a flat tail at the upper right; italic o has none. Rho is the open-tailed ϱ (round bowl with a curved descender), unlike italic p, which has a straight descender and serif. Write: `\sigma, \varrho`. (see PDF 605)
 - **w / ω**: ω is two rounded bowls with no serifs at the top. Italic w (Réthy's w-plane) has pointed vertices and serifed tops. Write: `\omega, w`. (see PDF 514)
-- **< / ≺**: Cantor's order sign has concave, curved arms and is set wider (≺, ≻). The ordinary < has straight arms. Write \prec / \succ only for Cantor's Rangordnung (from § 7 on, PDF 500 ff.); elsewhere < >. Write: `<, \prec, \succ`. (see PDF 496, 500) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **< / ≺**: Cantor's order sign has concave, curved arms and is set wider (≺, ≻). The ordinary < has straight arms. Write \prec / \succ only for Cantor's Rangordnung (from § 7 on, PDF 500 ff.); elsewhere < >. Write: `<, \prec, \succ`. (see PDF 496, 500) The two signs cannot be told apart by shape in the scan; the choice rests on the text: § 7 introduces the order relation as a sign of its own. (Settled 2026-12-30 from the list of open questions.)
 - **ℵ**: Cantor's Alef: a Hebrew letter, always with subscript 0 here. Write: `\aleph_0`. (see PDF 496)
 - **𝔊 (Fraktur)**: Hölder's group of the modular equation is a Fraktur G with long subscripts. His other groups are italic G, H, K (PDF 325) or upright Δ, Γ (PDF 349). Write: `\mathfrak{G}_{p(p^2-1)}`. (see PDF 352)
 - **Schröder's subsumption ⋹**: An ∈-shape whose middle horizontal stroke runs through it and out to the left (rendered U+22F9); the negated form has a slash through it. It is not ≤ or ⊆. Define one macro for the book, \subsumed, as \mathrel{\isinE} (renders ⋹), with \not\subsumed for the negation. Write: `\subsumed`. (see PDF 149)
 - **Krazer's ϑ and (( ))**: Theta is the curly ϑ. Its argument is set in doubled round parentheses, distinct from single ones, with the characteristic as a two-row bracket in front. Write: `\vartheta\begin{bmatrix} g\\ h\end{bmatrix}(\!(u)\!)_a`. (see PDF 447)
+- **≧ / ≦**: Where an article prints the angle with two full bars (Cantor's does), write `\geqq, \leqq`. (see PDF 492) (Settled 2026-12-30 from the list of open questions.)
 
 ## Corrected misprints
 

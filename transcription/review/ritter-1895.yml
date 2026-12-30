@@ -26,7 +26,9 @@ decisions:
     where: "§ 11, pp. 236-237, argument of δ in |δ(ζ)| (text and display on p. 236; final display on p. 237)"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Kept as ζ. On the full-size photograph of p. 236 the letter in δ( ) has the shape of the sure ζ at the foot of the page (\"Functionen von ζ, welche, wenn ζ in\"), and not that of the ξ in the exponents beside it."
     note: "Split from the p. 235 finding, which the photograph settled: PDF 239 prints ξ (see that decision). There is no full-size photograph of PDF 240-241, and at the scan's resolution the glyph inside δ(·) cannot be told apart as ζ or ξ. The transcription keeps ζ there. That choice rests on the mathematics (δ is estimated at ζ), not on evidence from the page. Someone with a sharper image of PDF 240-241 should check whether those δ arguments are also printed ξ. If they are, keep them as printed with a misprint comment. The file is unchanged."
   - pdf_page: 208
     where: 'p. 204'
