@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 46
+# Mathematische Annalen, Volume 46
 
 1895
 
