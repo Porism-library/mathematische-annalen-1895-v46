@@ -18,7 +18,8 @@ decisions:
     where: "every \\geq and \\leq in the entry (§ 4, § 10, § 11)"
     reviewers: [checks]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "Written ≧ and ≦, as the page prints them. Now a rule in conventions.md."
     note: "The archive photograph of PDF 492 (zoom p492-geq-leq-photo2) settles what is printed: in \"die ≧ 0 und ≦ 1 sind\" each sign is an angle with two full horizontal bars under it, each bar as long and heavy as those of the = in display (11) (zoom p492-equals-photo). The plain < in \"x = (2ν+1)/2^μ < 1\" on the same page has no bar (zoom p492-less-photo4). So the glyph is ≧/≦, i.e. \\geqq/\\leqq, not the one-barred ≥/≤. The file writes \\geq, \\leq, with a comment saying the page prints the double-barred sign. The meaning is the same either way, so nothing about the mathematics decides this. The photograph does not settle the open point, which is a book-wide rule that conventions.md does not give: keep \\geq/\\leq with the comment, or write \\geqq/\\leqq to follow the glyph. (PDF 516, which has no photograph, prints ν ≧ ν₀ in a form that looks different and should be checked when the rule is set.) The entry is left unchanged."
   - pdf_page: 493
     where: "§ 5, display (6), right-hand side"
