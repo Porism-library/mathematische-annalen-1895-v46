@@ -144,7 +144,7 @@
             geschrieben sein und die Amplitude <m>\lambda 2\pi</m> (<m>\lambda = 0, 1, 2, \ldots</m>) haben.
         </p>
         <p>
-            Ich setze dann, wenn <m>\lambda = 0</m> ist:<fn xml:id="ritter-1895-corrected-1">The original prints <m>1</m>, an apparent misprint.</fn>
+            Ich setze dann, wenn <m>\lambda = 0</m> ist:<fn xml:id="ritter-1895-corrected-1">The original prints <m>1</m>, an apparent misprint for <m>0</m>.</fn>
             <md>
                 <mrow>\frac{(\zeta\beta')}{(\zeta\alpha')} = \log \mathsf{Z},</mrow>
             </md>
@@ -216,7 +216,7 @@
             das Integral mit der Integrationsvariablen <m>\xi</m> über irgend eine geschlossene die Punkte <m>\zeta</m> und <m>\zeta_0</m> umschliessende Curve erstreckt, die Normale <m>n_\xi</m> nach Aussen gerichtet gedacht.
         </p>
         <p>
-            Als Integrationscurve wähle ich jetzt die Berandung des Vergleichsbereichs <m>\Sigma</m>. Dabei fasse ich jedes auf ein Element <m>ds</m> bezügliche Integralelement mit demjenigen zusammen, welches sich auf das entsprechende Randelement <m>ds'</m> bezieht. Ich bekomme so eine Summe von Theilintegralen:<fn xml:id="ritter-1895-corrected-2">The original prints <m>\partial\pi_\xi</m> in the second line, first denominator, an apparent misprint.</fn>
+            Als Integrationscurve wähle ich jetzt die Berandung des Vergleichsbereichs <m>\Sigma</m>. Dabei fasse ich jedes auf ein Element <m>ds</m> bezügliche Integralelement mit demjenigen zusammen, welches sich auf das entsprechende Randelement <m>ds'</m> bezieht. Ich bekomme so eine Summe von Theilintegralen:<fn xml:id="ritter-1895-corrected-2">The original prints <m>\partial\pi_\xi</m> in the second line, first denominator, an apparent misprint for <m>\partial n_\xi</m>.</fn>
             <md>
                 <mrow>\sum \frac{1}{2\pi} \int \frac{\partial\delta}{\partial n_\xi} \Gamma^{\zeta\zeta_0}_{\xi\eta}\, ds_\xi + \frac{\partial\delta}{\partial n_\xi'} \Gamma^{\zeta\zeta_0}_{\xi'\eta}\, ds_\xi'</mrow>
                 <mrow>- \sum \frac{1}{2\pi} \int \delta(\xi) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi + \delta(\xi') \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi'\eta}}{\partial n_\xi'}\, ds_\xi'</mrow>
@@ -253,7 +253,7 @@
             Der Unstetigkeitspunkt <m>\eta</m> von <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> fällt aus dem Integral heraus, weil <m>\int \frac{\partial\delta}{\partial n_\xi}\, ds_\xi</m>, um die ganze Begrenzung von <m>\Sigma</m> herum erstreckt, verschwindet.
         </p>
         <p>
-            Die Aufgabe ist also jetzt die, für die einzelnen Bestandtheile unter den Integralzeichen, also für <m>G(\xi') - G(\xi)</m>, <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</m><fn xml:id="ritter-1895-corrected-3">The original prints <m>n_\xi</m>, an apparent misprint.</fn>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m>, <m>\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}</m> längs der Curven <m>s</m>, und für <m>\frac{\partial G}{\partial n_\xi}</m>, <m>\frac{\partial G'}{\partial n_\xi}</m>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> längs der Curvenstücke <m>\sigma</m> obere Grenzen des absoluten Werthes abzuschätzen.
+            Die Aufgabe ist also jetzt die, für die einzelnen Bestandtheile unter den Integralzeichen, also für <m>G(\xi') - G(\xi)</m>, <m>\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}</m><fn xml:id="ritter-1895-corrected-3">The original prints <m>n_\xi</m>, an apparent misprint for <m>n_\xi'</m>.</fn>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m>, <m>\frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}</m> längs der Curven <m>s</m>, und für <m>\frac{\partial G}{\partial n_\xi}</m>, <m>\frac{\partial G'}{\partial n_\xi}</m>, <m>\Gamma^{\zeta\zeta_0}_{\xi\eta}</m> längs der Curvenstücke <m>\sigma</m> obere Grenzen des absoluten Werthes abzuschätzen.
         </p>
     </section>
 
@@ -277,7 +277,7 @@
             Dann bildet man ein in <m>S_2</m> holomorphes Potential <m>u_2</m>, das längs <m>s_2</m> die Werthe <m>u_1'' - \frac{\cos(\varphi - \varphi_0)}{r_2}</m> hat; die Werthe desselben längs <m>s_1</m> sollen <m>u_2'</m> heissen.
         </p>
         <p>
-            Darauf stellt man ein in <m>S_1</m> holomorphes<fn xml:id="ritter-1895-corrected-4">The original prints <m>s_1</m>, an apparent misprint.</fn> Potential <m>u_3</m> her, längs <m>s</m> den automorphen Grenzbedingungen genügend, längs <m>s_1</m> in Uebereinstimmung mit <m>u_2' + \frac{\cos(\varphi - \varphi_0)}{r_1}</m>. Seine Werthe längs <m>s_2</m> heissen <m>u_3''</m>.
+            Darauf stellt man ein in <m>S_1</m> holomorphes<fn xml:id="ritter-1895-corrected-4">The original prints <m>s_1</m>, an apparent misprint for <m>S_1</m>.</fn> Potential <m>u_3</m> her, längs <m>s</m> den automorphen Grenzbedingungen genügend, längs <m>s_1</m> in Uebereinstimmung mit <m>u_2' + \frac{\cos(\varphi - \varphi_0)}{r_1}</m>. Seine Werthe längs <m>s_2</m> heissen <m>u_3''</m>.
         </p>
         <p>
             <m>u_4</m> ist dann wieder ein in <m>S_2</m> holomorphes Potential mit den Werthen <m>u_3'' - \frac{\cos(\varphi - \varphi_0)}{r_2}</m> längs <m>s_2</m> u. s. w.
@@ -347,7 +347,7 @@
                 <mrow>\int \bigl(G(\xi') - G(\xi)\bigr) \frac{\partial\Gamma^{\zeta\zeta_0}_{\xi\eta}}{\partial n_\xi}\, ds_\xi,</mrow>
                 <mrow>\int \left(\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right) \Gamma^{\zeta\zeta_0}_{\xi\eta}\, ds_\xi</mrow>
             </md>
-            bedeutet <m>\xi</m> einen auf einer Randcurve <m>s</m> des Bereiches <m>\Sigma</m>, also auch auf dem Rande von <m>S'</m> gelegenen Punkt, <m>\xi'</m> den ihm zugeordneten auf der Randcurve <m>s'</m> gelegenen Punkt; <m>ds_\xi</m> ist ein an der Stelle <m>\xi</m> gelegenes Randelement, <m>ds_\xi'</m> das entsprechende<fn xml:id="ritter-1895-corrected-5">The original prints <m>ds_\xi</m>, an apparent misprint.</fn> Randelement an der Stelle <m>\xi'</m>; <m>\partial n_\xi</m> bedeutet eine Differentiation normal zum Randelement <m>ds_\xi</m>, <m>\partial n_\xi'</m> eine solche normal zu <m>ds_\xi'</m>, beidemal nach aussen gerichtet.
+            bedeutet <m>\xi</m> einen auf einer Randcurve <m>s</m> des Bereiches <m>\Sigma</m>, also auch auf dem Rande von <m>S'</m> gelegenen Punkt, <m>\xi'</m> den ihm zugeordneten auf der Randcurve <m>s'</m> gelegenen Punkt; <m>ds_\xi</m> ist ein an der Stelle <m>\xi</m> gelegenes Randelement, <m>ds_\xi'</m> das entsprechende<fn xml:id="ritter-1895-corrected-5">The original prints <m>ds_\xi</m>, an apparent misprint for <m>ds_\xi'</m>.</fn> Randelement an der Stelle <m>\xi'</m>; <m>\partial n_\xi</m> bedeutet eine Differentiation normal zum Randelement <m>ds_\xi</m>, <m>\partial n_\xi'</m> eine solche normal zu <m>ds_\xi'</m>, beidemal nach aussen gerichtet.
         </p>
         <p>
             Für <m>G</m> ist <m>\xi</m> bezw. <m>\xi'</m> jetzt laufende Variable, während die irgendwo im Innern festliegende Unstetigkeitsstelle von <m>G</m> mit <m>\zeta_0</m> bezeichnet ist.
@@ -435,7 +435,7 @@
                 <mrow>|c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots| \lt M \cdot 2\sqrt{2} \cdot \frac{r_0}{(r_0 - r)^2},</mrow>
                 <mrow>\frac{d\mathsf{Z}}{d\zeta} = \mathsf{Z} \cdot \frac{\alpha - \beta}{\lambda(\zeta - \beta)} \cdot \frac{1}{\zeta - \alpha}.</mrow>
             </md>
-            Hieraus geht hervor, wenn man sich nur auf eine hinreichend kleine endliche Umgebung der Ecke, z. B. <m>r \leqq \frac{1}{2} r_0</m> beschränkt, dass dann in dem ganzen Gebiet<fn xml:id="ritter-1895-corrected-6">The original prints <m>c_2</m> in the third term, an apparent misprint.</fn>
+            Hieraus geht hervor, wenn man sich nur auf eine hinreichend kleine endliche Umgebung der Ecke, z. B. <m>r \leqq \frac{1}{2} r_0</m> beschränkt, dass dann in dem ganzen Gebiet<fn xml:id="ritter-1895-corrected-6">The original prints <m>c_2</m> in the third term, an apparent misprint for <m>c_3</m>.</fn>
             <md>
                 <mrow>|c_1 + 2c_2 \mathsf{Z} + 3c_3 \mathsf{Z}^2 + \cdots| \lt g_1,</mrow>
                 <mrow>\left|\frac{d\mathsf{Z}}{d\zeta}\right| \lt \frac{r}{\varrho} \cdot g_2, \quad (\varrho = |\zeta - \alpha|),</mrow>
@@ -476,7 +476,7 @@
                 <mrow>G(\xi') - G(\xi) = \int^{\xi'} \frac{\partial G}{\partial t}\, dt.</mrow>
             </md>
             <!-- page 213 (PDF 217) -->
-            Hierin ist <m>\left|\frac{\partial G}{\partial t}\right|</m> unterhalb der oben angegebenen Grenze gelegen. Es ist noch die Länge des Integrationsweges <m>t</m> abzuschätzen. Nach <xref ref="ritter-1895-s1" text="custom">§ 1</xref> ist<fn xml:id="ritter-1895-corrected-7">The original prints <m>\xi</m> in the left side, an apparent misprint.</fn>
+            Hierin ist <m>\left|\frac{\partial G}{\partial t}\right|</m> unterhalb der oben angegebenen Grenze gelegen. Es ist noch die Länge des Integrationsweges <m>t</m> abzuschätzen. Nach <xref ref="ritter-1895-s1" text="custom">§ 1</xref> ist<fn xml:id="ritter-1895-corrected-7">The original prints <m>\xi</m> in the left side, an apparent misprint for <m>\xi'</m>.</fn>
             <md>
                 <mrow>\xi' - \xi = \frac{\varepsilon p}{1 - \varepsilon q},</mrow>
             </md>
@@ -628,7 +628,7 @@
                         <mrow>\varepsilon g,</mrow>
                     </md>
                     <!-- page 216 (PDF 220) -->
-                    in der Umgebung einer Ecke mit der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> eine obere Grenze von der Gestalt<fn xml:id="ritter-1895-corrected-8">The original prints <m>g</m> in the base of the power, an apparent misprint.</fn>
+                    in der Umgebung einer Ecke mit der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> eine obere Grenze von der Gestalt<fn xml:id="ritter-1895-corrected-8">The original prints <m>g</m> in the base of the power, an apparent misprint for <m>\varrho</m>.</fn>
                     <md>
                         <mrow>\varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 1} \cdot g.</mrow>
                     </md>
@@ -688,7 +688,7 @@
             <md>
                 <mrow>\left|\frac{\partial G_1}{\partial t}\right|, \ \left|\frac{\partial G_2}{\partial t}\right| \lt \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g_4,</mrow>
             </md>
-            und hiernach<fn xml:id="ritter-1895-corrected-9">The original prints <m>G_1'</m> in the first line, an apparent misprint.</fn>
+            und hiernach<fn xml:id="ritter-1895-corrected-9">The original prints <m>G_1'</m> in the first line, an apparent misprint for <m>G_1</m>.</fn>
             <md>
                 <mrow>|G_1(\xi') - G_1(\xi)| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g,</mrow>
                 <mrow>|G_2(\xi') - G_2(\xi)| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g.</mrow>
@@ -705,7 +705,7 @@
                     <md>
                         <mrow>\left|\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right| \lt \varepsilon g</mrow>
                     </md>
-                    ist, für jeden in der Umgebung einer Ecke <m>\alpha</m> des Bereiches <m>S</m> mit einer Substitution von der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> in der Entfernung <m>\varrho</m> von derselben gelegenen Punkt <m>\xi</m> dagegen lässt sich eine endliche Grösse <m>g</m> angeben, so dass<fn xml:id="ritter-1895-corrected-10">The original prints <m>\partial s_\xi</m> in the last denominator, an apparent misprint.</fn>
+                    ist, für jeden in der Umgebung einer Ecke <m>\alpha</m> des Bereiches <m>S</m> mit einer Substitution von der Amplitude <m>(\lambda_1 + i\lambda_2) 2\pi</m> in der Entfernung <m>\varrho</m> von derselben gelegenen Punkt <m>\xi</m> dagegen lässt sich eine endliche Grösse <m>g</m> angeben, so dass<fn xml:id="ritter-1895-corrected-10">The original prints <m>\partial s_\xi</m> in the last denominator, an apparent misprint for <m>ds_\xi</m>.</fn>
                     <md>
                         <mrow>\left|\frac{\partial G}{\partial n_\xi} + \frac{\partial G}{\partial n_\xi'} \frac{ds_\xi'}{ds_\xi}\right| \lt \varepsilon \cdot \varrho^{\frac{\lambda_1}{\lambda_1^2 + \lambda_2^2} - 2} \cdot g</mrow>
                     </md>
@@ -797,7 +797,7 @@
             <md>
                 <mrow>\Gamma = \Re(\cdots + c_{-2} \Xi^{-2} + c_{-1} \Xi^{-1} + c_0 + c_1 \Xi + c_2 \Xi^2 + \cdots + c \log \Xi),</mrow>
             </md>
-            oder, wenn ich <m>c_\nu = a_\nu + i b_\nu</m> schreibe:<fn xml:id="ritter-1895-corrected-11">The original prints <m>\cos\varphi</m> in the end of the first line, an apparent misprint.</fn>
+            oder, wenn ich <m>c_\nu = a_\nu + i b_\nu</m> schreibe:<fn xml:id="ritter-1895-corrected-11">The original prints <m>\cos\varphi</m> in the end of the first line, an apparent misprint for <m>\cos 2\varphi</m>.</fn>
             <md>
                 <mrow>\Gamma = \begin{matrix} \cdots + a_{-2} r^{-2} \cos 2\varphi + a_{-1} r^{-1} \cos\varphi + a_0 + a_1 r \cos\varphi + a_2 r^2 \cos 2\varphi + \cdots \\ \cdots + b_{-2} r^{-2} \sin 2\varphi + b_{-1} r^{-1} \sin\varphi \qquad - b_1 r \sin\varphi - b_2 r^2 \sin 2\varphi + \cdots \\ + a \log r - b \varphi. \end{matrix}</mrow>
             </md>
@@ -833,7 +833,7 @@
             <md>
                 <mrow>\left|\frac{d\Xi}{d\xi}\right| \lt \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1} \cdot g,</mrow>
             </md>
-            unter <m>\varrho'</m> den Abstand von der Ecke <m>\alpha'</m> verstanden, und wenn man dies, sowie die für <m>c_\nu</m>, <m>c_{-\nu}</m> angegebenen Ungleichungen benutzt, wird<fn xml:id="ritter-1895-corrected-12">The original prints <m>+</m> in the first denominator of the second line, an apparent misprint.</fn>
+            unter <m>\varrho'</m> den Abstand von der Ecke <m>\alpha'</m> verstanden, und wenn man dies, sowie die für <m>c_\nu</m>, <m>c_{-\nu}</m> angegebenen Ungleichungen benutzt, wird<fn xml:id="ritter-1895-corrected-12">The original prints <m>+</m> in the first denominator of the second line, an apparent misprint for <m>-</m>.</fn>
             <md>
                 <mrow>\left|\frac{\partial\Gamma}{\partial t}\right| \amp\lt M \cdot g \cdot 2\sqrt{2} \left(\cdots + \frac{2r_1^4}{r_0^2 r^3} + \frac{r_1^2}{r_0 r^2} + \frac{1}{r_0} + \frac{2r}{r_0^2} + \cdots\right) \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1}</mrow>
                 <mrow>\amp = \frac{M \cdot g \cdot 2\sqrt{2}}{r_0} \left(\frac{1}{\left(1 - \frac{r}{r_0}\right)^2} + \frac{\left(\frac{r_1}{r}\right)^2}{\left(1 - \frac{r_1^2}{r_0 r}\right)^2}\right) \cdot \varrho'^{\frac{\lambda_1'}{\lambda_1'^2 + \lambda_2'^2} - 1}.</mrow>
@@ -1024,7 +1024,7 @@
         <theorem xml:id="ritter-1895-s8-schlussresultat">
             <statement>
                 <p>
-                    Wird ein Fundamentalbereich <m>S</m> um unendlich kleine Grössen von der Ordnung <m>\varepsilon</m> abgeändert, so ändert sich ein Elementarpotential <m>G_\xi^\zeta</m>, dessen Unstetigkeitsstelle <m>\xi</m> im Innern des Bereichs in angebbarer Entfernung vom Rande liegt und bei der Abänderung sammt der Art des Unendlichwerdens festgehalten wird, in jedem im Innern des Bereichs in angebbarer Entfernung vom Rande gelegenen Punkte <m>\zeta</m> um weniger als eine kleine Grösse <m>\varepsilon^\mu \cdot g \bigl(\text{ev. } \varepsilon \log\frac{1}{\varepsilon} \cdot g\bigr)</m><fn xml:id="ritter-1895-corrected-13">The original prints <m>e^\mu</m>, an apparent misprint.</fn>, worin <m>\mu</m> und <m>g</m> durch eine endliche Anzahl von Schritten abschätzbare den Ungleichungen
+                    Wird ein Fundamentalbereich <m>S</m> um unendlich kleine Grössen von der Ordnung <m>\varepsilon</m> abgeändert, so ändert sich ein Elementarpotential <m>G_\xi^\zeta</m>, dessen Unstetigkeitsstelle <m>\xi</m> im Innern des Bereichs in angebbarer Entfernung vom Rande liegt und bei der Abänderung sammt der Art des Unendlichwerdens festgehalten wird, in jedem im Innern des Bereichs in angebbarer Entfernung vom Rande gelegenen Punkte <m>\zeta</m> um weniger als eine kleine Grösse <m>\varepsilon^\mu \cdot g \bigl(\text{ev. } \varepsilon \log\frac{1}{\varepsilon} \cdot g\bigr)</m><fn xml:id="ritter-1895-corrected-13">The original prints <m>e^\mu</m>, an apparent misprint for <m>\varepsilon^\mu</m>.</fn>, worin <m>\mu</m> und <m>g</m> durch eine endliche Anzahl von Schritten abschätzbare den Ungleichungen
                     <md>
                         <mrow>0 \lt \mu \leqq 1, \qquad 0 \lt g \lt +\infty</mrow>
                     </md>
@@ -1234,7 +1234,7 @@
                 <mrow>A_{2\mu} \amp = -\frac{1}{2\pi} \int_0^{2\pi} \frac{\mu}{\lambda} \left\{\begin{matrix} c_\mu \bar{\gamma}_\mu (1 - \vartheta e^{-i\psi})^{\frac{\mu}{\lambda} - 1} \\ + \bar{c}_\mu \gamma_\mu (1 - \vartheta e^{+i\psi})^{\frac{\mu}{\lambda} - 1} \end{matrix}\right\} d\psi = -\mu (c_\mu \bar{\gamma}_\mu + \bar{c}_\mu \gamma_\mu)</mrow>
                 <mrow>\amp = -\frac{\mu}{2} (a_\mu \alpha_\mu + b_\mu \beta_\mu).</mrow>
             </md>
-            Dagegen der Coefficient <m>A_\lambda</m> von <m>\varepsilon</m> wird:<fn xml:id="ritter-1895-corrected-14">The original prints <m>\alpha_\mu</m> in the last bracket, an apparent misprint.</fn>
+            Dagegen der Coefficient <m>A_\lambda</m> von <m>\varepsilon</m> wird:<fn xml:id="ritter-1895-corrected-14">The original prints <m>\alpha_\mu</m> in the last bracket, an apparent misprint for <m>a_\mu</m>.</fn>
             <md>
                 <mrow>A_\lambda \amp = -\frac{\lambda}{4} \bigl(a_{\frac{\lambda}{2}} \alpha_{\frac{\lambda}{2}} + b_{\frac{\lambda}{2}} \beta_{\frac{\lambda}{2}}\bigr) - \vartheta \cdot \sum_{\substack{\mu = 1 \\ \nu = \lambda - 1}}^{\substack{\nu = 0 \\ \mu = \lambda}} \frac{\mu \cdot \nu}{2\lambda} (a_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 0 \pmod{2},</mrow>
                 <mrow>A_\lambda \amp = \phantom{-\frac{\lambda}{4} \bigl(a_{\frac{\lambda}{2}} \alpha_{\frac{\lambda}{2}} + b_{\frac{\lambda}{2}} \beta_{\frac{\lambda}{2}}\bigr)} - \vartheta \sum_{\substack{\mu = 1 \\ \nu = \lambda - 1}}^{\substack{\nu = 0 \\ \mu = \lambda}} \frac{\mu\nu}{2\lambda} (a_\mu \alpha_\nu - b_\mu \beta_\nu), \amp \amp \text{wenn } \lambda \equiv 1 \pmod{2}.</mrow>
@@ -1563,7 +1563,7 @@
             Nun sei ein Potential <m>\Gamma_{\zeta\zeta_0}^{\xi\eta}</m> mit der laufenden Variablen <m>\xi</m> dadurch definirt, dass es in der Fläche <m>\Sigma</m> eindeutig ist, längs der Begrenzungslinien <m>\sigma</m> der Bedingung <m>\frac{\partial\Gamma}{\partial n} = 0</m> genügt, an der Stelle <m>\zeta</m> positiv, an der Stelle <m>\zeta_0</m> negativ logarithmisch unendlich wird und an der Stelle <m>\eta</m> verschwindet. Die so definirte Function hat, wenn <m>\Sigma</m> aus mehreren getrennten Stücken besteht, nur dann einen Sinn, wenn <m>\zeta</m> und <m>\zeta_0</m> in demselben Stück von <m>\Sigma</m> liegen.
         </p>
         <p>
-            Dann lässt sich die Differenz <m>\delta(\zeta) = G_{\zeta_0}^\zeta - G_{\zeta_0}'^\zeta</m> in demjenigen Stück der Fläche <m>\Sigma</m>, welches den Punkt <m>\zeta_0</m> enthält, durch folgendes über alle Begrenzungskreise <m>\sigma</m> zu erstreckende Integral ausdrücken:<fn xml:id="ritter-1895-corrected-15">The original prints <m>\xi_0</m> in the lower index, an apparent misprint.</fn>
+            Dann lässt sich die Differenz <m>\delta(\zeta) = G_{\zeta_0}^\zeta - G_{\zeta_0}'^\zeta</m> in demjenigen Stück der Fläche <m>\Sigma</m>, welches den Punkt <m>\zeta_0</m> enthält, durch folgendes über alle Begrenzungskreise <m>\sigma</m> zu erstreckende Integral ausdrücken:<fn xml:id="ritter-1895-corrected-15">The original prints <m>\xi_0</m> in the lower index, an apparent misprint for <m>\zeta_0</m>.</fn>
             <md>
                 <mrow>\delta(\zeta) = \frac{1}{2\pi} \int \frac{\partial\delta(\xi)}{\partial n_\xi} \cdot \Gamma_{\zeta\zeta_0}^{\xi\eta}\, d\sigma_\xi,</mrow>
             </md>
@@ -1634,7 +1634,7 @@
             so dass also sowohl <m>\frac{r}{r_0}</m> wie <m>\frac{\varepsilon}{r}</m> mit <m>\varepsilon</m> stetig verschwinden.
         </p>
         <p>
-            Es ist also längs des Kreises mit dem Radius <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m><fn xml:id="ritter-1895-corrected-16">The original prints <m>+</m> in the bracket of the second line, an apparent misprint.</fn>
+            Es ist also längs des Kreises mit dem Radius <m>\frac{r_0}{\log\frac{r_0}{\varepsilon}}</m><fn xml:id="ritter-1895-corrected-16">The original prints <m>+</m> in the bracket of the second line, an apparent misprint for <m>-</m>.</fn>
             <md>
                 <mrow>\delta \amp = (c_0^+ - c_0^-) \cdot \frac{\log r_0 - \log\log\frac{r_0}{\varepsilon}}{\log r_0 - \log\varepsilon} + \frac{c_0^- \log r_0 - c_0^+ \log\varepsilon}{\log r_0 - \log\varepsilon} + (\varepsilon)</mrow>
                 <mrow>\amp = c_0^+ + (c_0^- - c_0^+) \frac{\log\log\frac{r_0}{\varepsilon}}{\log\frac{r_0}{\varepsilon}} + (\varepsilon),</mrow>
@@ -1671,7 +1671,7 @@
         <theorem xml:id="ritter-1895-s12-satz-2">
             <statement>
                 <p>
-                    Wenn die <m>\lambda</m>-mal umlaufende Kreislinie <m>\sigma</m> für sich allein die Fläche <m>S'</m> in einen den Punkt <m>\zeta_0</m> enthaltenden Theil und einen den Punkt <m>\zeta_0</m> nicht<fn xml:id="ritter-1895-corrected-17">The original prints <m>\xi</m> both times, an apparent misprint.</fn> enthaltenden Theil zerschneidet, so nähert sich <m>G'</m> auch in der Ausartungsstelle selbst, sowie in dem ganzen bei der Ausartung eventuell sich abschnürenden Theil der Fläche stetig gegen den Werth von <m>G</m> in der Ausartungsstelle.
+                    Wenn die <m>\lambda</m>-mal umlaufende Kreislinie <m>\sigma</m> für sich allein die Fläche <m>S'</m> in einen den Punkt <m>\zeta_0</m> enthaltenden Theil und einen den Punkt <m>\zeta_0</m> nicht<fn xml:id="ritter-1895-corrected-17">The original prints <m>\xi</m> both times, an apparent misprint for <m>\zeta_0</m>.</fn> enthaltenden Theil zerschneidet, so nähert sich <m>G'</m> auch in der Ausartungsstelle selbst, sowie in dem ganzen bei der Ausartung eventuell sich abschnürenden Theil der Fläche stetig gegen den Werth von <m>G</m> in der Ausartungsstelle.
                 </p>
             </statement>
         </theorem>

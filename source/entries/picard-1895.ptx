@@ -37,7 +37,7 @@
             <md xml:id="picard-1895-eq-2" number="yes">
                 \frac{d^{m^2}V}{dx^{m^2}} + P_1\frac{d^{m^2-1}V}{dx^{m^2-1}} + \cdots + P_{m^2}V = 0.
             </md>
-            On a, d'ailleurs, en différentiant <m>V</m> un nombre de fois égal à <m>m^2 - 1</m>, <m>m^2</m> équations du premier degré<fn xml:id="picard-1895-corrected-1">The original prints <q>degrè</q>, an apparent typo.</fn> par rapport aux <m>y</m> et leurs dérivées, qui donnent
+            On a, d'ailleurs, en différentiant <m>V</m> un nombre de fois égal à <m>m^2 - 1</m>, <m>m^2</m> équations du premier degré<fn xml:id="picard-1895-corrected-1">The original prints <q>degrè</q>, an apparent typo for <q>degré</q>.</fn> par rapport aux <m>y</m> et leurs dérivées, qui donnent
             <md>
                 <mrow>y_1 \amp = \alpha_1V + \alpha_2\frac{dV}{dx} + \cdots + \alpha_{m^2}\frac{d^{m^2-1}V}{dx^{m^2-1}},</mrow>
                 <mrow>y_2 \amp = \beta_1V + \beta_2\frac{dV}{dx} + \cdots + \beta_{m^2}\frac{d^{m^2-1}V}{dx^{m^2-1}},</mrow>
@@ -65,7 +65,7 @@
             (<m>f</m> étant un polynome) remplisse cette condition. Je suppose, de plus, l'équation précédente <em>irréductible</em>, c'est-à-dire n'ayant aucune solution commune avec une équation de même forme et d'ordre moindre; dans ces conditions <em>toutes</em> les fonctions <m>V</m> satisfaisant à l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref> satisferont à l'équation <xref ref="picard-1895-eq-2" text="custom">(2)</xref>, et, de plus, l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref> n'aura avec l'équation <xref ref="picard-1895-eq-3" text="custom">(3)</xref> <em>aucune</em> solution commune; par suite à chaque solution de <m>f = 0</m> correspond un système fondamental d'intégrales pour l'équation linéaire proposée.
         </p>
         <p>
-            Soit donc <m>y_1, \ldots, y_m</m> le système fondamental correspondant à<fn xml:id="picard-1895-corrected-2">The original prints <q>correspondant a</q>, an apparent typo.</fn> une certaine solution de l'équation <m>f = 0</m> et <m>Y_1, \ldots, Y_m</m> le système correspondant à une solution quelconque de la même équation; on aura
+            Soit donc <m>y_1, \ldots, y_m</m> le système fondamental correspondant à<fn xml:id="picard-1895-corrected-2">The original prints <q>correspondant a</q>, an apparent typo for <q>correspondant à</q>.</fn> une certaine solution de l'équation <m>f = 0</m> et <m>Y_1, \ldots, Y_m</m> le système correspondant à une solution quelconque de la même équation; on aura
             <!-- The last line ends with a raised point, read as the full stop. -->
             <md xml:id="picard-1895-eq-S">
                 \left\{
@@ -122,7 +122,7 @@
             </statement>
         </theorem>
         <p>
-            Je ne l'ai démontré (<pubtitle>Annales de Toulouse</pubtitle>, t. I, p. 5) que si l'équation linéaire proposée a son intégrale régulière dans le voisinage de chaque point singulier (pour les autres cas, j'énonçais fonction <em>uniforme</em> de <m>x</m> au lieu de fonction <em>rationnelle</em> de <m>x</m>). Cette restriction est inutile, et nous allons facilement démontrer le théorème. Soit <m>\Phi(x, y_1, \ldots, y_m, \ldots)</m> une fonction satisfaisant aux conditions de l'énoncé<fn xml:id="picard-1895-corrected-3">The original prints <q>l'enoncé</q>, an apparent typo.</fn>; il faut montrer que, si l'on met à la place de <m>y_1, y_2, \ldots, y_m</m> un certain système fondamental, la fonction <m>\Phi</m> sera une fonction rationnelle de <m>x</m>. Or remplaçons les <m>y</m> et leurs dérivées par leurs valeurs en fonction de <m>V</m>, nous aurons
+            Je ne l'ai démontré (<pubtitle>Annales de Toulouse</pubtitle>, t. I, p. 5) que si l'équation linéaire proposée a son intégrale régulière dans le voisinage de chaque point singulier (pour les autres cas, j'énonçais fonction <em>uniforme</em> de <m>x</m> au lieu de fonction <em>rationnelle</em> de <m>x</m>). Cette restriction est inutile, et nous allons facilement démontrer le théorème. Soit <m>\Phi(x, y_1, \ldots, y_m, \ldots)</m> une fonction satisfaisant aux conditions de l'énoncé<fn xml:id="picard-1895-corrected-3">The original prints <q>l'enoncé</q>, an apparent typo for <q>l'énoncé</q>.</fn>; il faut montrer que, si l'on met à la place de <m>y_1, y_2, \ldots, y_m</m> un certain système fondamental, la fonction <m>\Phi</m> sera une fonction rationnelle de <m>x</m>. Or remplaçons les <m>y</m> et leurs dérivées par leurs valeurs en fonction de <m>V</m>, nous aurons
             <md>
                 \Phi = F\left(x,\ V, \frac{dV}{dx}, \cdots, \frac{d^pV}{dx^p}\right).
             </md>
@@ -132,7 +132,7 @@
             <md>
                 x,\ V,\ \frac{dV}{dx}, \cdots, \frac{d^{p-1}V}{dx^{p-1}},
             </md>
-            l'équation <m>f = 0</m> a <m>\mu</m> racines distinctes. En se servant de l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, on peut supposer que dans <m>F</m> la dérivée d'ordre <m>p</m> de <m>V</m> ne figure qu'au degré <m>\mu - 1</m> au plus. Cette substitution faite, <m>F</m> devient une fonction<fn xml:id="picard-1895-corrected-4">The original prints <q>function</q>, an apparent typo.</fn>
+            l'équation <m>f = 0</m> a <m>\mu</m> racines distinctes. En se servant de l'équation <xref ref="picard-1895-eq-4" text="custom">(4)</xref>, on peut supposer que dans <m>F</m> la dérivée d'ordre <m>p</m> de <m>V</m> ne figure qu'au degré <m>\mu - 1</m> au plus. Cette substitution faite, <m>F</m> devient une fonction<fn xml:id="picard-1895-corrected-4">The original prints <q>function</q>, an apparent typo for <q>fonction</q>.</fn>
             <md>
                 F_1\left(x,\ V, \ldots, \frac{d^pV}{dx^p}\right),
             </md>

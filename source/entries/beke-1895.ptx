@@ -45,7 +45,7 @@
         der unabhängigen Veränderlichen <m>t</m> findet, dass die, von Herrn Picard benutzte
         Resolvente<fn xml:id="beke-1895-fn-3">Eigentlich kommt die Resolvente in dieser Gestalt
         zuerst bei Herrn Vessiot vor. <pubtitle>Annales de l<rsq/>École normale</pubtitle> 1892.
-        Herr Picard betrachtet auch die Differentialquotienten der Fundamentallösungen.</fn><fn xml:id="beke-1895-corrected-1">The original prints <q>normal</q>, an apparent typo.</fn><fn xml:id="beke-1895-corrected-2">The original prints <q>Versiot</q>, an apparent typo.</fn>
+        Herr Picard betrachtet auch die Differentialquotienten der Fundamentallösungen.</fn><fn xml:id="beke-1895-corrected-1">The original prints <q>normal</q>, an apparent typo for <q>normale</q>.</fn><fn xml:id="beke-1895-corrected-2">The original prints <q>Versiot</q>, an apparent typo for <q>Vessiot</q>.</fn>
         <md xml:id="beke-1895-eq-4" number="yes">
             V = u_1 x_1 + u_2 x_2 + \cdots + u_n x_n
         </md>
@@ -113,7 +113,7 @@
         <md>
             r_{k0}
         </md>
-        verschwinden, dann sind die ersten <m>n^2</m> Gleichungen:<fn xml:id="beke-1895-corrected-3">The original prints <m>r_{ks}</m> in the last row, second term, an apparent misprint.</fn>
+        verschwinden, dann sind die ersten <m>n^2</m> Gleichungen:<fn xml:id="beke-1895-corrected-3">The original prints <m>r_{ks}</m> in the last row, second term, an apparent misprint for <m>r_{k,s-1}</m>.</fn>
         <!-- The label (11) is printed beside the first row of dots. -->
         <!-- Last row: the second term is printed m_{i1} r_{ks} (zoomed); kept as printed. -->
         <md>
