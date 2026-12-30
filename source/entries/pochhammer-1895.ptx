@@ -330,7 +330,7 @@
             <md>
                 <mrow>\mathfrak{G}_v = \barint_{-\infty}^{(0)} v^{-\sigma-v}\, V\, dv</mrow>
             </md>
-            bezeichnet wird. Man setze nun für <m>V</m> das in <xref ref="pochhammer-1895-eq-34" text="custom">(34)</xref> genannte Integral<fn xml:id="pochhammer-1895-corrected-6">The original prints no lower limit, an apparent typo.</fn>
+            bezeichnet wird. Man setze nun für <m>V</m> das in <xref ref="pochhammer-1895-eq-34" text="custom">(34)</xref> genannte Integral<fn xml:id="pochhammer-1895-corrected-6">The original prints no lower limit, an apparent typo: <m>0</m> is missing.</fn>
             <md>
                 <mrow>\int_0^v (e^{2\sqrt{u}} + e^{-2\sqrt{u}})\, (v-u)^{\sigma-\varrho-\frac{1}{2}}\, \frac{du}{\sqrt{u}}</mrow>
             </md>

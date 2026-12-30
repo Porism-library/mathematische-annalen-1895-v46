@@ -367,8 +367,7 @@
             Wie inhaltreich und weittragend diese einfachen auf die Mächtigkeiten ausgedehnten Formeln sind, erkennt man an folgendem Beispiel:
         </p>
         <p>
-            <!-- The page prints the double-barred signs ≧ and ≦; written \geq, \leq. -->
-            Bezeichnen wir die Mächtigkeit des Linearcontinuums <m>X</m> (d. h. des Inbegriffs <m>X</m> aller reellen Zahlen <m>x</m>, die <m>\geq 0</m> und <m>\leq 1</m> sind) mit <m>\mathfrak{o}</m>, so überzeugt man sich leicht, dass sie sich unter anderm durch die Formel
+            Bezeichnen wir die Mächtigkeit des Linearcontinuums <m>X</m> (d. h. des Inbegriffs <m>X</m> aller reellen Zahlen <m>x</m>, die <m>\geqq 0</m> und <m>\leqq 1</m> sind) mit <m>\mathfrak{o}</m>, so überzeugt man sich leicht, dass sie sich unter anderm durch die Formel
             <md xml:id="cantor-1895-s4-eq-11">
                 \mathfrak{o} = 2^{\aleph_0} \tag{11}
             </md>
@@ -1472,10 +1471,9 @@
             </md>
         </p>
         <p>
-            <!-- The page prints the double-barred sign ≧ here and below; written \geq. -->
             2) für jedes Element <m>m</m> von <m>M</m> das <m>\prec m_0</m>, eine gewisse Zahl <m>\nu_0</m> existirt, so dass
             <md>
-                a_\nu \succ m, \quad \text{für} \quad \nu \geq \nu_0,
+                a_\nu \succ m, \quad \text{für} \quad \nu \geqq \nu_0,
             </md>
             so wollen wir <m>m_0</m> <sq><em>Grenzelement von <m>\{a_\nu\}</m> in <m>M</m></em></sq> und zugleich ein <sq><em>Hauptelement von <m>M</m></em></sq> nennen.
         </p>
@@ -1491,7 +1489,7 @@
         <p>
             2) für jedes Element <m>m</m> von <m>M</m>, das <m>\succ m_0</m>, existirt eine gewisse Zahl <m>\nu_0</m>, so dass
             <md>
-                b_\nu \prec m, \quad \text{für} \quad \nu \geq \nu_0.
+                b_\nu \prec m, \quad \text{für} \quad \nu \geqq \nu_0.
             </md>
         </p>
         <p>
@@ -1581,8 +1579,7 @@
     <section xml:id="cantor-1895-s11">
         <title>Der Ordnungstypus <m>\theta</m> des Linearcontinuums <m>X</m></title>
         <p>
-            <!-- The page prints the double-barred signs ≧ and ≦; written \geq, \leq. -->
-            Wir wenden uns zur Untersuchung des Ordnungstypus der Menge <m>X = \{x\}</m> aller reellen Zahlen <m>x</m>, die <m>\geq 0</m> und <m>\leq 1</m> sind, in ihrer natürlichen Rangordnung, so dass bei zwei beliebigen Elementen <m>x</m> und <m>x'</m> derselben
+            Wir wenden uns zur Untersuchung des Ordnungstypus der Menge <m>X = \{x\}</m> aller reellen Zahlen <m>x</m>, die <m>\geqq 0</m> und <m>\leqq 1</m> sind, in ihrer natürlichen Rangordnung, so dass bei zwei beliebigen Elementen <m>x</m> und <m>x'</m> derselben
             <md xml:id="cantor-1895-s11-eq-1">
                 x \prec x', \quad \text{falls} \quad x \lt x'. \tag{1}
             </md>
@@ -1651,9 +1648,9 @@
                     <!-- Signs as printed: straight < > between real numbers (r, x_0), curved ≺ ≻ between elements of M; but in "Ist r ≺ x_0" the page sets the narrow curved sign, as in "s ≺ m_0" below, so \prec is kept here as printed. -->
                     Ist <m>r \prec x_0</m>, so giebt es eine steigende Fundamentalreihe <m>\{r_{\varkappa_\nu}\}</m>, welche von <m>x_0</m> begrenzt wird, und es ist von einem gewissen <m>\nu_0</m> an
                     <md>
-                        r \lt r_{\varkappa_\nu} \quad \text{für} \quad \nu \geq \nu_0.
+                        r \lt r_{\varkappa_\nu} \quad \text{für} \quad \nu \geqq \nu_0.
                     </md>
-                    Das Bild von <m>\{r_{\varkappa_\nu}\}</m> in <m>M</m> ist eine steigende Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m>, welche in <m>M</m> von <m>m_0</m> begrenzt<fn xml:id="cantor-1895-corrected-2">The original prints <q>welch ein</q>, an apparent typo for <q>welche in</q>.</fn> wird, und man hat (<xref ref="cantor-1895-s10" text="custom">§ 10</xref>) erstens <m>s_{\lambda_\nu} \prec m_0</m> für jedes <m>\nu</m> und andrerseits <m>s \prec s_{\lambda_\nu}</m>, für <m>\nu \geq \nu_0</m>, daher (<xref ref="cantor-1895-s7" text="custom">§ 7</xref>) <m>s \prec m_0</m>.
+                    Das Bild von <m>\{r_{\varkappa_\nu}\}</m> in <m>M</m> ist eine steigende Fundamentalreihe <m>\{s_{\lambda_\nu}\}</m>, welche in <m>M</m> von <m>m_0</m> begrenzt<fn xml:id="cantor-1895-corrected-2">The original prints <q>welch ein</q>, an apparent typo for <q>welche in</q>.</fn> wird, und man hat (<xref ref="cantor-1895-s10" text="custom">§ 10</xref>) erstens <m>s_{\lambda_\nu} \prec m_0</m> für jedes <m>\nu</m> und andrerseits <m>s \prec s_{\lambda_\nu}</m>, für <m>\nu \geqq \nu_0</m>, daher (<xref ref="cantor-1895-s7" text="custom">§ 7</xref>) <m>s \prec m_0</m>.
                 </p>
                 <p>
                     Ist <m>r \gt x_0</m>, so schliesst man ähnlich, dass <m>s \succ m_0</m>.

@@ -828,7 +828,7 @@
         </p>
 
         <p>
-            Then as shown in the last section, if<fn xml:id="taber-1895-corrected-12">The original prints no exponent in the second line, an apparent typo.</fn>
+            Then as shown in the last section, if<fn xml:id="taber-1895-corrected-12">The original prints no exponent in the second line, an apparent typo: <m>-1</m> is missing.</fn>
             <md>
                 <mrow>\Upsilon_0' = [(\Omega + 1) - 2 F(\psi)] [(\Omega + 1) - 2 \Omega F(\psi)]^{-1},</mrow>
                 <mrow>\Upsilon_1' = \Omega [(1 - \psi) + 2 \psi F(\psi)] [(1 + \psi) - 2 \psi F(\psi)]^{-1},</mrow>
@@ -837,7 +837,7 @@
             <md>
                 \Omega^{-1} \varphi = \psi = \Omega^{-1} (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
-            Therefore<fn xml:id="taber-1895-corrected-13">The original prints no exponent in the third factor, an apparent typo.</fn>
+            Therefore<fn xml:id="taber-1895-corrected-13">The original prints no exponent in the third factor, an apparent typo: <m>-1</m> is missing.</fn>
             <md>
                 \varphi = (\Omega + \Upsilon_0')^{-1} (\Omega - \Upsilon_0') (\Omega + \Upsilon_1')^{-1} (\Omega - \Upsilon_1').
             </md>
